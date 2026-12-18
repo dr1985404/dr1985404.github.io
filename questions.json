@@ -5,12 +5,12 @@
   "sub": "General Pediatrics",
   "text": "A 3-year-old child with a painful elbow held in pronation after a traction injury. Diagnosis?",
   "options": [
-   "Fracture",
-   "Dislocation",
    "Radial head subluxation",
-   "Septic arthritis"
+   "Fracture",
+   "Septic arthritis",
+   "Dislocation"
   ],
-  "correct": 2,
+  "correct": 0,
   "rationale": "Dx: Nursemaid's Elbow (radial head subluxation) - occurs after pulling on child's arm."
  },
  {
@@ -19,12 +19,12 @@
   "sub": "Urology",
   "text": "Trauma patient with pelvic fractures, blood at the meatus, and a high-riding prostate. Next step?",
   "options": [
-   "Urethral catheterization",
+   "Pelvic ultrasound",
    "Suprapubic catheterization",
-   "Retrograde urethrography",
-   "Pelvic ultrasound"
+   "Urethral catheterization",
+   "Retrograde urethrography"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "Dx: Urethral injury. Retrograde urethrography before any catheter attempt."
  },
  {
@@ -33,12 +33,12 @@
   "sub": "General Surgery",
   "text": "A 45-year-old obese male... 3-3-2 rule. What does the \"2\" evaluate?",
   "options": [
-   "2 fingers incisors",
-   "Thyromental 2 fingers",
    "2 fingers laryngeal notch",
-   "Mallampati"
+   "Thyromental 2 fingers",
+   "Mallampati",
+   "2 fingers incisors"
   ],
-  "correct": 2,
+  "correct": 0,
   "rationale": "3-3-2 rule for predicting a difficult airway: 3 fingers mouth opening between incisors, 3 fingers hyoid-to-chin (thyromental) distance, and 2 fingers thyroid-notch-to-floor-of-mouth distance. The final 2 evaluates the thyroid-to-hyoid/floor-of-mouth space, not Mallampati class, which is a separate visual grading of oropharyngeal structures."
  },
  {
@@ -47,12 +47,12 @@
   "sub": "Confidentiality & Privacy",
   "text": "Surgeon performs elective cholecystectomy. Minor liver laceration repaired without harm. Disclosure obligation?",
   "options": [
-   "No disclosure needed",
    "Disclose + empathic apology",
+   "Legal team discloses",
    "Disclose only if complications",
-   "Legal team discloses"
+   "No disclosure needed"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "Canadian ethics: Disclose adverse events + apology (not legal admission)."
  },
  {
@@ -61,12 +61,12 @@
   "sub": "General Ethics & Legal",
   "text": "6yo in hemorrhagic shock. Jehovah's Witness parents refuse transfusion. Next step?",
   "options": [
+   "Court order first",
    "Withhold transfusion",
    "Administer transfusion",
-   "Court order first",
    "Ask child assent"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "Best interests of child override parental religious refusal in life-threatening emergency."
  },
  {
@@ -75,12 +75,12 @@
   "sub": "Mandatory Reporting & Public Safety",
   "text": "A 6-year-old child is brought to the emergency department in hemorrhagic shock following a severe motor vehicle collision. The trauma team determines that an immediate, life-saving blood transfusion is required. The child's parents, who are devout Jehovah's Witnesses, firmly refuse the blood transfusion on religious grounds. According to Canadian medical ethics and legal standards, what is the most appropriate next step for the physician?",
   "options": [
-   "Respect the parents' autonomy and withhold the blood transfusion, providing alternative volume expanders only.",
-   "Administer the life-saving blood transfusion, as the physician has a strong obligation to act in the child's best interests.",
+   "Ask the 6-year-old child for their assent before proceeding with the transfusion.",
    "Delay the transfusion until a court order can be obtained from a judge.",
-   "Ask the 6-year-old child for their assent before proceeding with the transfusion."
+   "Respect the parents' autonomy and withhold the blood transfusion, providing alternative volume expanders only.",
+   "Administer the life-saving blood transfusion, as the physician has a strong obligation to act in the child's best interests."
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "SDMs (parents) must act in the child's BEST INTERESTS, not based on religious beliefs. In life-threatening emergencies, physicians must administer life-saving treatment even against parental refusal. Child welfare authorities are notified concurrently."
  },
  {
@@ -104,11 +104,11 @@
   "text": "A 72-year-old male with progressive exertional dyspnea. ECG: QRS 145 msec, broad/notched R waves in leads I, aVL, V5, V6, and deep S waves in V1-V2. No Q waves in lateral leads. What is the correct interpretation?",
   "options": [
    "Right Bundle Branch Block (RBBB)",
-   "Left Bundle Branch Block (LBBB)",
    "Left Anterior Fascicular Block (LAFB)",
-   "Ventricular Tachycardia (VT)"
+   "Ventricular Tachycardia (VT)",
+   "Left Bundle Branch Block (LBBB)"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "LBBB criteria: QRS >120ms + broad/notched R waves in lateral leads (I, aVL, V5, V6) + deep S waves in V1-V2. RBBB = 'rabbit ear' rsR pattern in V1. New LBBB in chest pain = treat as STEMI equivalent (Sgarbossa criteria)."
  },
  {
@@ -118,11 +118,11 @@
   "text": "A 26-year-old pregnant patient (14 weeks) with IV substance use disorder is admitted with infective endocarditis. She frequently leaves AMA to use illicit substances. Can she be legally detained to protect the fetus?",
   "options": [
    "She can be detained under the Mental Health Act to protect the fetus.",
-   "The fetus has independent legal rights overriding maternal autonomy after 12 weeks.",
    "She cannot be detained or treated against her will to protect the fetus, as the fetus has no legal rights until born alive.",
-   "The physician can obtain a court order to mandate her admission until delivery."
+   "The physician can obtain a court order to mandate her admission until delivery.",
+   "The fetus has independent legal rights overriding maternal autonomy after 12 weeks."
   ],
-  "correct": 2,
+  "correct": 1,
   "rationale": "Under Canadian law, a fetus has NO legal rights until born alive (Criminal Code). A pregnant woman with capacity CANNOT be detained/forced to undergo treatment solely to protect the fetus. Maternal autonomy takes full precedence."
  },
  {
@@ -131,8 +131,8 @@
   "sub": "Trauma",
   "text": "A 30-year-old male requires emergency laparotomy after stab wound. BP 75/40 mmHg (hypovolemic shock) with severe active asthma. Which IV induction agent is most appropriate for RSI?",
   "options": [
-   "Propofol",
    "Thiopental",
+   "Propofol",
    "Ketamine",
    "Dexmedetomidine"
   ],
@@ -145,12 +145,12 @@
   "sub": "Cardiology",
   "text": "A 65-year-old collapses in telemetry unit. Unresponsive, no pulse. Monitor shows Ventricular Fibrillation (VF). CPR initiated. According to ACLS guidelines, what is the most critical immediate next step?",
   "options": [
-   "Administration of 1 mg IV Epinephrine",
    "Immediate delivery of a biphasic defibrillation shock",
+   "Administration of 1 mg IV Epinephrine",
    "Endotracheal intubation",
    "Administration of 300 mg IV Amiodarone"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "VF/pVT = shockable rhythms → IMMEDIATE defibrillation is priority. CPR continues while charging. Epinephrine (every 3-5 min) and Amiodarone (300mg after 3rd shock) come later if rhythm remains refractory."
  },
  {
@@ -159,12 +159,12 @@
   "sub": "General Surgery",
   "text": "A 35-year-old female receives spinal anesthetic for C-section. 10 minutes later: nausea, dyspnea, BP 80/45, HR 45. Sensory block at T2 level. Primary pathophysiological mechanism?",
   "options": [
-   "Local anesthetic systemic toxicity affecting the cerebral cortex",
-   "Anaphylactic reaction to the local anesthetic",
+   "Vagal nerve stimulation from surgical incision",
    "Blockade of cardiac sympathetic fibers (T1-T4)",
-   "Vagal nerve stimulation from surgical incision"
+   "Anaphylactic reaction to the local anesthetic",
+   "Local anesthetic systemic toxicity affecting the cerebral cortex"
   ],
-  "correct": 2,
+  "correct": 1,
   "rationale": "High Spinal: anesthetic ascends to T1-T4 → blocks cardiac accelerator sympathetic fibers → unopposed vagal tone → bradycardia + hypotension. Tx: IV fluids, Ephedrine, Atropine, left lateral decubitus position."
  },
  {
@@ -174,11 +174,11 @@
   "text": "A 75-year-old competent male with terminal pancreatic cancer requests MAID. Unbearable pain not relieved by palliative care. Meets all criteria. Under Canadian legislation, how many independent medical assessments are required?",
   "options": [
    "One",
-   "Two",
    "Three",
-   "None, if the patient has a written directive."
+   "None, if the patient has a written directive.",
+   "Two"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "MAID requires TWO independent assessors (physician or NP) who must both independently confirm all eligibility criteria: natural death reasonably foreseeable, grievous/irremediable condition, enduring intolerable suffering, capable voluntary consent."
  },
  {
@@ -188,11 +188,11 @@
   "text": "A 45-year-old female with anorexia nervosa and chronic diarrhea has muscle cramps and palpitations. ECG: QTc 540 msec with normal T waves. Which electrolyte abnormality is most likely?",
   "options": [
    "Hyperkalemia",
+   "Hyponatremia",
    "Hypercalcemia",
-   "Hypocalcemia",
-   "Hyponatremia"
+   "Hypocalcemia"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "Hypocalcemia prolongs phase 2 of cardiac action potential → prolonged ST segment → prolonged QT. Mnemonic: HypoCa = long QT. Hypercalcemia = short QT. Hyperkalemia = peaked T waves + wide QRS."
  },
  {
@@ -215,12 +215,12 @@
   "sub": "Cardiology",
   "text": "A 65-year-old male presents confused, diaphoretic, BP 80/50 mmHg. Cardiac monitor shows sinus bradycardia at 35 bpm. According to ACLS guidelines, what is the most appropriate first-line pharmacological intervention?",
   "options": [
-   "Intravenous Amiodarone",
-   "Intravenous Atropine",
    "Intravenous Adenosine",
-   "Intravenous Metoprolol"
+   "Intravenous Amiodarone",
+   "Intravenous Metoprolol",
+   "Intravenous Atropine"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "Symptomatic bradycardia (hypotension + AMS) → First-line: IV Atropine 1mg. If ineffective → transcutaneous pacing OR dopamine/epinephrine infusion."
  },
  {
@@ -230,11 +230,11 @@
   "text": "A First Nations child on a reserve requires a specialized medical device for a chronic condition. Jurisdictional dispute between provincial and federal governments threatens to delay the child's care. Which legal obligation mandates prompt equitable access to the device while the payment dispute is resolved later?",
   "options": [
    "The Indian Act",
-   "Jordan's Principle",
    "The Canada Health Act",
-   "The Truth and Reconciliation Commission Calls to Action"
+   "The Truth and Reconciliation Commission Calls to Action",
+   "Jordan's Principle"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "Jordan's Principle: First Nations children get prompt equitable access to healthcare. Care is provided FIRST, payment dispute resolved LATER."
  },
  {
@@ -243,12 +243,12 @@
   "sub": "Cardiology",
   "text": "A 55-year-old ICU patient becomes unresponsive. Monitor shows asystole (flat line). No palpable pulse. High-quality CPR initiated. According to ACLS Adult Cardiac Arrest Algorithm, what is the most appropriate next step?",
   "options": [
-   "Defibrillate with 360 Joules",
    "Administer IV Amiodarone",
-   "Administer IV Epinephrine as soon as possible",
-   "Perform synchronized cardioversion"
+   "Perform synchronized cardioversion",
+   "Defibrillate with 360 Joules",
+   "Administer IV Epinephrine as soon as possible"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "Asystole and PEA = NON-shockable rhythms. For non-shockable rhythms continue high-quality CPR + IV Epinephrine ASAP + treat reversible causes."
  },
  {
@@ -257,12 +257,12 @@
   "sub": "General Surgery",
   "text": "A 40-year-old female scheduled for elective laparoscopic cholecystectomy. The anesthesiologist evaluates her PONV risk. Which combination represents recognized independent clinical risk factors for PONV?",
   "options": [
+   "Female gender, current smoker, use of regional anesthesia",
    "Male gender, current smoker, history of motion sickness",
-   "Female gender, non-smoker, history of PONV",
    "Male gender, non-smoker, age over 65",
-   "Female gender, current smoker, use of regional anesthesia"
+   "Female gender, non-smoker, history of PONV"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "Apfel PONV Risk Factors: female gender, non-smoker, history of PONV or motion sickness, and postoperative opioid use."
  },
  {
@@ -272,9 +272,9 @@
   "text": "A 58-year-old male with acute severe retrosternal chest pain. ECG: ST elevation in leads I, aVL, V5, V6 with reciprocal ST depression in inferior leads. Which coronary artery territory is most likely involved?",
   "options": [
    "Anterior wall (Left Anterior Descending artery)",
-   "Inferior wall (Right Coronary Artery)",
+   "Right ventricle (Right Coronary Artery)",
    "Lateral wall (Left Circumflex artery)",
-   "Right ventricle (Right Coronary Artery)"
+   "Inferior wall (Right Coronary Artery)"
   ],
   "correct": 2,
   "rationale": "ST elevation I, aVL, V5, V6 = Lateral STEMI = Left Circumflex artery."
@@ -285,10 +285,10 @@
   "sub": "Consent & Capacity",
   "text": "A 72-year-old male with severe COPD exacerbation requires intubation to survive. Full capacity assessment confirms he understands his condition and that refusal means death. He firmly refuses intubation. Most appropriate action?",
   "options": [
+   "Request emergency psychiatric assessment to force life-saving treatment.",
    "Intubate the patient under beneficence, as refusal leads to death.",
-   "Contact his SDM to override the patient's refusal.",
    "Respect the patient's autonomy and withhold intubation, providing palliative symptom management.",
-   "Request emergency psychiatric assessment to force life-saving treatment."
+   "Contact his SDM to override the patient's refusal."
   ],
   "correct": 2,
   "rationale": "Capable patient has the right to refuse any treatment, even life-saving. Provide palliative care and document the capacity assessment."
@@ -313,12 +313,12 @@
   "sub": "General Internal Medicine",
   "text": "A 32-year-old female with sudden palpitations and lightheadedness. BP stable 120/80 mmHg. Monitor: regular narrow-complex tachycardia at 180 bpm. Vagal maneuvers failed. According to ACLS, what is the most appropriate next pharmacological intervention?",
   "options": [
-   "Intravenous Amiodarone",
    "Synchronized cardioversion",
    "Intravenous Adenosine",
+   "Intravenous Amiodarone",
    "Intravenous Epinephrine"
   ],
-  "correct": 2,
+  "correct": 1,
   "rationale": "Stable narrow-complex tachycardia after failed vagal maneuvers is treated with rapid IV adenosine."
  },
  {
@@ -329,8 +329,8 @@
   "options": [
    "Accept travel and lunch if the physician agrees to prescribe the medication to appropriate patients.",
    "Decline the sponsorship for travel expenses, as it is inappropriate unless the physician is a presenter.",
-   "Accept the lunch and travel but disclose this to all patients receiving the medication.",
-   "Allow the company to review prescribing data in exchange for the benefits."
+   "Allow the company to review prescribing data in exchange for the benefits.",
+   "Accept the lunch and travel but disclose this to all patients receiving the medication."
   ],
   "correct": 1,
   "rationale": "Travel sponsorship to attend industry events is inappropriate unless the physician is participating in a legitimate professional role such as presenter."
@@ -341,10 +341,10 @@
   "sub": "General Surgery",
   "text": "A 29-year-old postpartum patient who received epidural for labor analgesia reports severe headache on day 2. Headache worsens significantly when sitting/standing and almost completely resolves when lying flat. Most likely diagnosis?",
   "options": [
+   "Subarachnoid hemorrhage",
    "Severe Preeclampsia",
-   "Migraine headache",
    "Post-dural puncture headache",
-   "Subarachnoid hemorrhage"
+   "Migraine headache"
   ],
   "correct": 2,
   "rationale": "Post-dural puncture headache is classically postural and occurs after dural puncture from spinal or epidural procedures."
@@ -355,12 +355,12 @@
   "sub": "General Population Health",
   "text": "In a randomized controlled trial, the case fatality rate was lower in patients who received a drug. The result reported P = 0.05. What does this mean?",
   "options": [
-   "Treated patients were 20 times less likely to die",
-   "The probability that the observed difference occurred by chance alone is 1 in 20",
+   "Ninety-five percent of treated patients survived",
    "The same result will occur in 19 out of 20 trials",
-   "Ninety-five percent of treated patients survived"
+   "The probability that the observed difference occurred by chance alone is 1 in 20",
+   "Treated patients were 20 times less likely to die"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "P=0.05 means there is a 5% probability the observed difference occurred by chance alone if the null hypothesis were true."
  },
  {
@@ -369,12 +369,12 @@
   "sub": "Rheumatology",
   "text": "A 25-year-old man presents with 2 months of knee swelling and pain, plus 2 years of low back pain and morning stiffness. Which investigation would most likely confirm the diagnosis?",
   "options": [
-   "Uric acid level",
    "Antinuclear antibodies",
-   "Radiography of the sacroiliac joints",
-   "Rheumatoid factor"
+   "Rheumatoid factor",
+   "Uric acid level",
+   "Radiography of the sacroiliac joints"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "Ankylosing spondylitis is supported by sacroiliitis on X-ray or MRI of the sacroiliac joints."
  },
  {
@@ -383,12 +383,12 @@
   "sub": "Toxicology",
   "text": "A woman is found unconscious in her car in a closed garage. Her PaO2 is normal, but pulse oximetry shows low oxygen saturation. What explains this discrepancy?",
   "options": [
-   "Hypoventilation",
    "Acetaminophen toxicity",
-   "Carbon monoxide poisoning",
-   "Alcohol intoxication"
+   "Hypoventilation",
+   "Alcohol intoxication",
+   "Carbon monoxide poisoning"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "Carbon monoxide poisoning can present with normal PaO2 because dissolved oxygen is unaffected, while hemoglobin is occupied by carbon monoxide."
  },
  {
@@ -399,10 +399,10 @@
   "options": [
    "Interstitial cystitis",
    "Prostate cancer",
-   "Neurogenic bladder",
-   "Overflow incontinence"
+   "Overflow incontinence",
+   "Neurogenic bladder"
   ],
-  "correct": 3,
+  "correct": 2,
   "rationale": "Overflow incontinence presents with chronic retention, a full bladder, and continuous leakage, often from BPH in older men."
  },
  {
@@ -411,12 +411,12 @@
   "sub": "Pediatric Pulmonology",
   "text": "An 8-year-old boy has a persistent barking cough for 6 months. His mother reports frequent blinking and head shaking movements. Which aspect of the patient's history is most important?",
   "options": [
-   "Vomiting",
    "Family history of epilepsy",
-   "Academic performance",
-   "Exposure to allergens"
+   "Vomiting",
+   "Exposure to allergens",
+   "Academic performance"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "Tourette syndrome commonly coexists with ADHD and learning issues, so the effect on school and academic performance is important."
  },
  {
@@ -425,12 +425,12 @@
   "sub": "Confidentiality & Privacy",
   "text": "A woman reports physical abuse by her husband. A police officer requests medical information for the investigation. What is the best next step?",
   "options": [
-   "Review the patient's file and speak with police",
-   "Contact the patient to discuss the request",
    "Send a medical report to police",
-   "Refuse to speak with police"
+   "Refuse to speak with police",
+   "Review the patient's file and speak with police",
+   "Contact the patient to discuss the request"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "Patient consent should be sought before releasing information to police unless a specific legal exception applies."
  },
  {
@@ -439,12 +439,12 @@
   "sub": "Normal Pregnancy & Prenatal Care",
   "text": "A pregnant woman with BMI 58 asks how much weight she should gain during pregnancy. What is the best advice?",
   "options": [
-   "Gain 12-18 kg",
-   "Weight gain should be based on prepregnancy BMI",
    "Gain 11-16 kg",
-   "Begin a calorie-restricted diet"
+   "Begin a calorie-restricted diet",
+   "Gain 12-18 kg",
+   "Weight gain should be based on prepregnancy BMI"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "Recommended gestational weight gain depends on prepregnancy BMI, and patients with obesity should generally gain less than those with normal BMI."
  },
  {
@@ -454,9 +454,9 @@
   "text": "A patient taking paroxetine develops anejaculation and wants to switch antidepressants. Which medication is most appropriate?",
   "options": [
    "Fluoxetine",
-   "Venlafaxine",
+   "Clomipramine",
    "Bupropion",
-   "Clomipramine"
+   "Venlafaxine"
   ],
   "correct": 2,
   "rationale": "Bupropion is less likely than SSRIs or SNRIs to cause sexual dysfunction."
@@ -481,9 +481,9 @@
   "sub": "Psychotic Disorders",
   "text": "A teacher believes coworkers are sending secret messages about him through hand signals. He has no hallucinations and maintains normal functioning. What is the most likely diagnosis?",
   "options": [
-   "Schizophrenia",
-   "Schizoaffective disorder",
    "Body dysmorphic disorder",
+   "Schizoaffective disorder",
+   "Schizophrenia",
    "Delusional disorder"
   ],
   "correct": 3,
@@ -495,12 +495,12 @@
   "sub": "General Emergency Medicine",
   "text": "A patient receives a penicillin injection and 30 minutes later develops: BP 70/30, HR 130, wheezing, and flushed skin. What is the most appropriate treatment?",
   "options": [
+   "Epinephrine",
    "Corticosteroids",
    "Salbutamol",
-   "Epinephrine",
    "Diphenhydramine"
   ],
-  "correct": 2,
+  "correct": 0,
   "rationale": "The first-line treatment for anaphylaxis is intramuscular epinephrine."
  },
  {
@@ -510,11 +510,11 @@
   "text": "In a randomized controlled trial evaluating a new drug, the mortality rate in the treated group is lower than in the control group. The result is reported as P = 0.05. What does this indicate?",
   "options": [
    "The drug reduces mortality by 95%",
-   "The difference observed could have occurred by chance with a probability of 5%",
    "The treatment will work in 19 of 20 patients",
-   "The mortality rate is 1 in 20"
+   "The mortality rate is 1 in 20",
+   "The difference observed could have occurred by chance with a probability of 5%"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "P=0.05 indicates a 5% probability that the difference observed could have occurred by chance."
  },
  {
@@ -523,10 +523,10 @@
   "sub": "Rheumatology",
   "text": "A 25-year-old man presents with knee swelling and pain for 2 months plus chronic back pain and morning stiffness for 2 years. Which investigation confirms the diagnosis?",
   "options": [
-   "Serum uric acid",
+   "Rheumatoid factor",
    "ANA test",
    "Sacroiliac joint radiography",
-   "Rheumatoid factor"
+   "Serum uric acid"
   ],
   "correct": 2,
   "rationale": "Sacroiliac joint imaging supports the diagnosis of ankylosing spondylitis."
@@ -538,9 +538,9 @@
   "text": "A patient is found unconscious in a car inside a closed garage. Arterial oxygen pressure (PaO2) is normal, but pulse oximetry shows low oxygen saturation. Most likely cause?",
   "options": [
    "Hypoventilation",
-   "Alcohol intoxication",
+   "Metabolic acidosis",
    "Carbon monoxide poisoning",
-   "Metabolic acidosis"
+   "Alcohol intoxication"
   ],
   "correct": 2,
   "rationale": "Carbon monoxide poisoning should be suspected when exposure history is typical and oxygen measurements appear discordant."
@@ -565,12 +565,12 @@
   "sub": "General Pediatrics",
   "text": "An 8-year-old boy has frequent blinking, head shaking, and repeated coughing sounds for several months. Which condition is most likely?",
   "options": [
-   "ADHD",
    "Tourette syndrome",
+   "Autism spectrum disorder",
    "Epilepsy",
-   "Autism spectrum disorder"
+   "ADHD"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "Tourette syndrome requires both motor and vocal tics with onset before age 18."
  },
  {
@@ -580,11 +580,11 @@
   "text": "A woman reports physical abuse by her partner. Police request medical records. What is the best next step?",
   "options": [
    "Provide the records immediately",
-   "Contact the patient for consent",
+   "Transfer the case to social services",
    "Refuse communication with police",
-   "Transfer the case to social services"
+   "Contact the patient for consent"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "Confidentiality generally requires patient consent before disclosure unless there is a defined legal exception."
  },
  {
@@ -607,10 +607,10 @@
   "sub": "Psychopharmacology",
   "text": "A patient taking paroxetine develops sexual dysfunction. Which antidepressant is least likely to cause this side effect?",
   "options": [
-   "Fluoxetine",
+   "Clomipramine",
    "Venlafaxine",
    "Bupropion",
-   "Clomipramine"
+   "Fluoxetine"
   ],
   "correct": 2,
   "rationale": "Bupropion is among the antidepressants least associated with sexual side effects."
@@ -621,12 +621,12 @@
   "sub": "General Psychiatry",
   "text": "A patient reports fear of abandonment, unstable relationships, impulsivity, and emotional instability. Diagnosis?",
   "options": [
-   "Antisocial personality disorder",
    "Narcissistic personality disorder",
    "Borderline personality disorder",
-   "Schizotypal personality disorder"
+   "Schizotypal personality disorder",
+   "Antisocial personality disorder"
   ],
-  "correct": 2,
+  "correct": 1,
   "rationale": "Borderline personality disorder is characterized by instability in relationships, self-image, and affect, with marked impulsivity."
  },
  {
@@ -636,9 +636,9 @@
   "text": "A teacher believes coworkers communicate secret messages about him using hand gestures. No hallucinations, normal functioning. Diagnosis?",
   "options": [
    "Schizophrenia",
-   "Schizoaffective disorder",
+   "Bipolar disorder",
    "Delusional disorder",
-   "Bipolar disorder"
+   "Schizoaffective disorder"
   ],
   "correct": 2,
   "rationale": "Delusional disorder involves persistent delusions with otherwise preserved functioning."
@@ -649,10 +649,10 @@
   "sub": "Pediatric Infectious Disease",
   "text": "A child develops fever, drooling, and stridor. Most likely diagnosis?",
   "options": [
-   "Croup",
+   "Asthma",
    "Epiglottitis",
-   "Bronchiolitis",
-   "Asthma"
+   "Croup",
+   "Bronchiolitis"
   ],
   "correct": 1,
   "rationale": "Epiglottitis classically causes fever, drooling, distress, and stridor and is an airway emergency."
@@ -665,8 +665,8 @@
   "options": [
    "Influenza",
    "RSV",
-   "Asthma",
-   "Pertussis"
+   "Pertussis",
+   "Asthma"
   ],
   "correct": 1,
   "rationale": "RSV is the most common cause of bronchiolitis in infants, typically after a viral upper-respiratory prodrome with cough, wheeze, crackles, poor feeding, and increased work of breathing. Management is supportive: oxygen, hydration, suctioning, and monitoring for apnea, especially in young or premature infants. Routine bronchodilators, steroids, and antibiotics do not help."
@@ -691,10 +691,10 @@
   "sub": "Pulmonology",
   "text": "A patient with severe pancreatitis develops dyspnea and dullness to percussion on the left chest. Most likely diagnosis?",
   "options": [
-   "Pneumonia",
+   "Pulmonary embolism",
    "Pneumothorax",
    "Pleural effusion",
-   "Pulmonary embolism"
+   "Pneumonia"
   ],
   "correct": 2,
   "rationale": "Severe pancreatitis can cause a reactive pleural effusion, often left sided."
@@ -719,12 +719,12 @@
   "sub": "Substance Use Disorders",
   "text": "A patient taking alprazolam daily stops suddenly and develops tremor, anxiety, sweating, and agitation. Best treatment?",
   "options": [
-   "Buspirone",
    "Citalopram",
    "Restart alprazolam and taper gradually",
+   "Buspirone",
    "Antipsychotic"
   ],
-  "correct": 2,
+  "correct": 1,
   "rationale": "Benzodiazepine withdrawal is treated by restarting a benzodiazepine and tapering gradually."
  },
  {
@@ -733,12 +733,12 @@
   "sub": "Pregnancy Complications",
   "text": "A pregnant woman with hypertension, proteinuria, headache, and epigastric pain presents at 38 weeks. Which test should be included in evaluation for HELLP syndrome?",
   "options": [
+   "Amylase",
    "Lactate dehydrogenase (LDH)",
-   "Troponin",
    "Bilirubin",
-   "Amylase"
+   "Troponin"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "HELLP evaluation includes LDH, liver enzymes, platelet count, and hemolysis markers."
  },
  {
@@ -749,10 +749,10 @@
   "options": [
    "Chest X-ray",
    "CT scan",
-   "Polysomnography",
-   "Blood test"
+   "Blood test",
+   "Polysomnography"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "Polysomnography is the gold standard test for obstructive sleep apnea."
  },
  {
@@ -761,12 +761,12 @@
   "sub": "Psychopharmacology",
   "text": "A patient with schizoaffective disorder gains 15 kg after starting an atypical antipsychotic. Best management?",
   "options": [
-   "Diet counseling only",
    "Switch to another atypical antipsychotic with fewer metabolic effects",
-   "Continue current medication",
-   "Bariatric surgery"
+   "Diet counseling only",
+   "Bariatric surgery",
+   "Continue current medication"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "Switching to an antipsychotic with fewer metabolic effects is often appropriate when weight gain is clinically significant."
  },
  {
@@ -789,12 +789,12 @@
   "sub": "Growth & Development",
   "text": "A 9-month-old infant is not crawling, can sit only with support, and has mild head lag when pulled to sitting. What is the best next step?",
   "options": [
-   "Reassure the mother",
    "Refer to a pediatrician for developmental assessment",
    "Order MRI of the brain",
-   "Repeat evaluation in one year"
+   "Repeat evaluation in one year",
+   "Reassure the mother"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "Head lag and motor delay at 9 months are red flags that warrant developmental assessment."
  },
  {
@@ -817,12 +817,12 @@
   "sub": "Epidemiology & Biostatistics",
   "text": "A physician studies dermatitis cases among factory workers using workplace records. What type of study is this?",
   "options": [
-   "Randomized controlled trial",
    "Cohort study",
    "Case-control study",
-   "Descriptive observational study"
+   "Descriptive observational study",
+   "Randomized controlled trial"
   ],
-  "correct": 3,
+  "correct": 2,
   "rationale": "Descriptive observational studies describe disease patterns without assigning exposure or intervention."
  },
  {
@@ -831,12 +831,12 @@
   "sub": "General Pediatrics",
   "text": "A child is extremely aggressive, steals, lies, and harms animals. What medication may help control aggression?",
   "options": [
-   "Lithium",
-   "Lorazepam",
+   "Risperidone",
    "Methylphenidate",
-   "Risperidone"
+   "Lorazepam",
+   "Lithium"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "Risperidone may help severe aggression in disruptive behavior disorders when indicated."
  },
  {
@@ -845,9 +845,9 @@
   "sub": "Benign Gynecology",
   "text": "A pregnant woman at 30 weeks presents with vaginal bleeding and severe back pain. Best initial step?",
   "options": [
+   "Obtain detailed history",
    "Perform cesarean section",
    "Assess fetal heart rate",
-   "Obtain detailed history",
    "Start IV fluids"
   ],
   "correct": 3,
@@ -859,12 +859,12 @@
   "sub": "General Surgery",
   "text": "A 23-year-old man presents with periumbilical pain migrating to the right lower quadrant with anorexia and localized rebound tenderness. What is the most likely diagnosis?",
   "options": [
+   "Mesenteric adenitis",
    "Acute appendicitis",
    "Acute cholecystitis",
-   "Diverticulitis",
-   "Mesenteric adenitis"
+   "Diverticulitis"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Dx: Acute appendicitis. In Canadian-style emergency general surgery practice, appendectomy remains standard treatment for uncomplicated adult appendicitis, with early surgical assessment and imaging used selectively."
  },
  {
@@ -873,12 +873,12 @@
   "sub": "General Surgery",
   "text": "A 23-year-old man presents with colicky abdominal pain, vomiting, abdominal distension, and high-pitched bowel sounds after prior abdominal surgery. What is the most likely diagnosis?",
   "options": [
-   "Small bowel obstruction",
-   "Large bowel obstruction",
    "Acute pancreatitis",
-   "Perforated ulcer"
+   "Large bowel obstruction",
+   "Perforated ulcer",
+   "Small bowel obstruction"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Dx: Small bowel obstruction, most often from adhesions after prior surgery. Initial care is NPO, IV fluids, electrolyte correction, and NG decompression with urgent surgical review."
  },
  {
@@ -887,12 +887,12 @@
   "sub": "General Surgery",
   "text": "A 23-year-old man presents with sudden severe epigastric pain with a rigid abdomen and free air under the diaphragm on upright imaging. What is the most likely diagnosis?",
   "options": [
-   "Perforated peptic ulcer",
    "Acute pancreatitis",
-   "Biliary colic",
-   "Ascending cholangitis"
+   "Perforated peptic ulcer",
+   "Ascending cholangitis",
+   "Biliary colic"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Dx: Perforated peptic ulcer. This is a surgical emergency requiring resuscitation, broad-spectrum antibiotics, IV PPI, and urgent operative consultation."
  },
  {
@@ -901,12 +901,12 @@
   "sub": "General Surgery",
   "text": "A 23-year-old man presents with a painful non-reducible groin mass with vomiting and abdominal distension. What is the most likely diagnosis?",
   "options": [
+   "Femoral neuropathy",
    "Incarcerated inguinal hernia",
    "Hydrocele",
-   "Femoral neuropathy",
    "Varicocele"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Dx: Incarcerated inguinal hernia, concerning for bowel obstruction and possible strangulation. Urgent surgical assessment is required."
  },
  {
@@ -915,12 +915,12 @@
   "sub": "General Surgery",
   "text": "A 23-year-old man presents with a tender erythematous irreducible groin bulge with tachycardia, fever, and overlying skin changes. What is the most likely diagnosis?",
   "options": [
-   "Strangulated hernia",
    "Reducible hernia",
+   "Epididymitis",
    "Lymphadenitis",
-   "Epididymitis"
+   "Strangulated hernia"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Dx: Strangulated hernia. Systemic toxicity or skin changes suggest ischemic bowel and mandate emergency surgery."
  },
  {
@@ -931,8 +931,8 @@
   "options": [
    "Postoperative ileus",
    "Mechanical small bowel obstruction",
-   "Anastomotic leak",
-   "Mesenteric ischemia"
+   "Mesenteric ischemia",
+   "Anastomotic leak"
   ],
   "correct": 0,
   "rationale": "Dx: Postoperative ileus. Management is supportive with fluids, electrolyte correction, early mobilization, and minimizing opioids."
@@ -943,12 +943,12 @@
   "sub": "General Surgery",
   "text": "A 23-year-old man presents with fever, tachycardia, abdominal pain, and peritonitis several days after colorectal resection. What is the most likely diagnosis?",
   "options": [
-   "Anastomotic leak",
-   "Atelectasis",
    "Urinary retention",
-   "Postoperative ileus"
+   "Atelectasis",
+   "Postoperative ileus",
+   "Anastomotic leak"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Dx: Anastomotic leak. Early CT with contrast and urgent source control are critical because this can rapidly progress to sepsis."
  },
  {
@@ -957,12 +957,12 @@
   "sub": "General Surgery",
   "text": "A 23-year-old man presents with a tense distended abdomen with oliguria, rising ventilator pressures, and hypotension after major trauma resuscitation. What is the most likely diagnosis?",
   "options": [
-   "Abdominal compartment syndrome",
    "Paralytic ileus",
-   "Spontaneous bacterial peritonitis",
-   "Sigmoid volvulus"
+   "Sigmoid volvulus",
+   "Abdominal compartment syndrome",
+   "Spontaneous bacterial peritonitis"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Dx: Abdominal compartment syndrome. Elevated intra-abdominal pressure with organ dysfunction requires urgent decompression."
  },
  {
@@ -971,12 +971,12 @@
   "sub": "General Surgery",
   "text": "A 23-year-old man presents with progressive distension, constipation, tympany, and a coffee-bean appearance on abdominal radiograph. What is the most likely diagnosis?",
   "options": [
-   "Sigmoid volvulus",
    "Cecal volvulus",
    "Ulcerative colitis flare",
-   "Diverticulitis"
+   "Diverticulitis",
+   "Sigmoid volvulus"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Dx: Sigmoid volvulus. Initial management is endoscopic decompression if there are no peritoneal signs; ischemia or perforation needs surgery."
  },
  {
@@ -985,12 +985,12 @@
   "sub": "General Surgery",
   "text": "A 23-year-old man presents with acute obstructive symptoms with marked right-sided distension and a displaced dilated cecum on imaging. What is the most likely diagnosis?",
   "options": [
-   "Cecal volvulus",
-   "Sigmoid volvulus",
+   "Ileus",
    "Appendicitis",
-   "Ileus"
+   "Cecal volvulus",
+   "Sigmoid volvulus"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Dx: Cecal volvulus. Unlike sigmoid volvulus, it usually requires operative management."
  },
  {
@@ -1001,8 +1001,8 @@
   "options": [
    "Acute cholecystitis",
    "Biliary colic",
-   "Pancreatitis",
-   "Perforated appendicitis"
+   "Perforated appendicitis",
+   "Pancreatitis"
   ],
   "correct": 0,
   "rationale": "Dx: Acute cholecystitis. Early laparoscopic cholecystectomy is standard in most medically fit patients."
@@ -1013,12 +1013,12 @@
   "sub": "Hepatobiliary & Pancreatic Surgery",
   "text": "A 23-year-old man presents with fever, jaundice, and right upper quadrant pain with hypotension and confusion. What is the most likely diagnosis?",
   "options": [
-   "Ascending cholangitis",
-   "Acute hepatitis",
    "Peptic ulcer disease",
+   "Acute hepatitis",
+   "Ascending cholangitis",
    "Splenic infarct"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Dx: Ascending cholangitis. This is biliary sepsis and requires antibiotics plus urgent biliary decompression, usually ERCP."
  },
  {
@@ -1028,9 +1028,9 @@
   "text": "A 23-year-old man presents with jaundice and biliary colic with elevated bilirubin and a dilated common bile duct on ultrasound. What is the most likely diagnosis?",
   "options": [
    "Choledocholithiasis",
-   "Acute cholecystitis",
    "Pyelonephritis",
-   "Appendicitis"
+   "Appendicitis",
+   "Acute cholecystitis"
   ],
   "correct": 0,
   "rationale": "Dx: Choledocholithiasis. Obstructing CBD stones usually need ERCP or operative duct clearance depending on local expertise."
@@ -1041,12 +1041,12 @@
   "sub": "Hepatobiliary & Pancreatic Surgery",
   "text": "A 23-year-old man presents with small bowel obstruction in an older patient with pneumobilia and an ectopic gallstone on CT. What is the most likely diagnosis?",
   "options": [
-   "Gallstone ileus",
-   "Small bowel obstruction from adhesions",
    "Crohn flare",
-   "Mesenteric ischemia"
+   "Small bowel obstruction from adhesions",
+   "Mesenteric ischemia",
+   "Gallstone ileus"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Dx: Gallstone ileus. The classic picture is SBO plus pneumobilia and a migrated stone."
  },
  {
@@ -1055,12 +1055,12 @@
   "sub": "Hepatobiliary & Pancreatic Surgery",
   "text": "A 23-year-old man presents with persistent bilious drain output, jaundice, and abdominal pain after laparoscopic cholecystectomy. What is the most likely diagnosis?",
   "options": [
-   "Bile duct injury after cholecystectomy",
-   "Retained CBD stone",
    "Acute pancreatitis",
-   "Bowel perforation"
+   "Bowel perforation",
+   "Bile duct injury after cholecystectomy",
+   "Retained CBD stone"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Dx: Bile duct injury. Early recognition, drainage, imaging, and hepatobiliary referral are essential."
  },
  {
@@ -1070,8 +1070,8 @@
   "text": "A 23-year-old man presents with fever, right upper quadrant pain, and a liver lesion with rim enhancement on imaging. What is the most likely diagnosis?",
   "options": [
    "Liver abscess",
-   "Acute cholecystitis",
    "Hepatocellular carcinoma",
+   "Acute cholecystitis",
    "Budd-Chiari syndrome"
   ],
   "correct": 0,
@@ -1083,12 +1083,12 @@
   "sub": "Colorectal Surgery",
   "text": "A 23-year-old man presents with progressive distension, constipation, weight loss, and an apple-core lesion on CT. What is the most likely diagnosis?",
   "options": [
-   "Large bowel obstruction from colon cancer",
    "Small bowel obstruction",
+   "Toxic megacolon",
    "Volvulus",
-   "Toxic megacolon"
+   "Large bowel obstruction from colon cancer"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Dx: Large bowel obstruction from colorectal cancer. Surgical decompression or resection is usually required."
  },
  {
@@ -1097,12 +1097,12 @@
   "sub": "Colorectal Surgery",
   "text": "A 23-year-old man presents with left lower quadrant pain, fever, leukocytosis, and a pericolic fluid collection on CT. What is the most likely diagnosis?",
   "options": [
+   "Ischemic colitis",
    "Diverticulitis with abscess",
    "Appendicitis",
-   "Ischemic colitis",
    "Crohn disease"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Dx: Complicated diverticulitis with abscess. Percutaneous drainage is often used for larger abscesses along with antibiotics."
  },
  {
@@ -1111,12 +1111,12 @@
   "sub": "Colorectal Surgery",
   "text": "A 23-year-old man presents with severe colitis with fever, tachycardia, abdominal distension, and a markedly dilated colon. What is the most likely diagnosis?",
   "options": [
-   "Toxic megacolon",
-   "Sigmoid volvulus",
    "Simple constipation",
-   "Irritable bowel syndrome"
+   "Irritable bowel syndrome",
+   "Sigmoid volvulus",
+   "Toxic megacolon"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Dx: Toxic megacolon, a life-threatening complication of severe colitis. Surgical consultation is urgent because perforation risk is high."
  },
  {
@@ -1125,12 +1125,12 @@
   "sub": "Colorectal Surgery",
   "text": "A 23-year-old man presents with throbbing anal pain, fever, and a tender fluctuant perianal swelling. What is the most likely diagnosis?",
   "options": [
-   "Perianal abscess",
    "Hemorrhoids",
    "Anal fissure",
+   "Perianal abscess",
    "Rectal prolapse"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Dx: Perianal abscess. Definitive management is incision and drainage, not antibiotics alone."
  },
  {
@@ -1139,12 +1139,12 @@
   "sub": "Colorectal Surgery",
   "text": "A 23-year-old man presents with rapidly progressive perineal pain out of proportion, crepitus, foul discharge, and systemic toxicity. What is the most likely diagnosis?",
   "options": [
-   "Necrotizing perineal infection",
-   "Perianal abscess",
+   "Hemorrhoids",
    "Cellulitis",
-   "Hemorrhoids"
+   "Necrotizing perineal infection",
+   "Perianal abscess"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Dx: Necrotizing perineal infection. Broad-spectrum antibiotics and immediate surgical debridement are required."
  },
  {
@@ -1153,12 +1153,12 @@
   "sub": "Trauma",
   "text": "A 23-year-old man presents with left upper quadrant pain with referred shoulder pain after blunt abdominal trauma. What is the most likely diagnosis?",
   "options": [
-   "Splenic injury",
    "Liver laceration",
    "Pancreatic injury",
+   "Splenic injury",
    "Renal colic"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Dx: Splenic injury. Hemodynamically stable patients are often managed nonoperatively with CT and close monitoring."
  },
  {
@@ -1167,12 +1167,12 @@
   "sub": "Trauma",
   "text": "A 23-year-old man presents with right upper quadrant tenderness and rising transaminases after blunt abdominal trauma. What is the most likely diagnosis?",
   "options": [
-   "Liver laceration",
-   "Splenic injury",
    "Hollow viscus perforation",
-   "Acute cholecystitis"
+   "Liver laceration",
+   "Acute cholecystitis",
+   "Splenic injury"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Dx: Liver laceration. Stable patients are often observed with serial exams and imaging."
  },
  {
@@ -1181,12 +1181,12 @@
   "sub": "Trauma",
   "text": "A 23-year-old man presents with gross hematuria and inability to void after pelvic trauma, with a distended suprapubic area. What is the most likely diagnosis?",
   "options": [
-   "Bladder rupture",
    "Urethral injury",
-   "Renal artery stenosis",
-   "Testicular torsion"
+   "Testicular torsion",
+   "Bladder rupture",
+   "Renal artery stenosis"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Dx: Bladder rupture. Retrograde cystography is used to define the injury."
  },
  {
@@ -1195,12 +1195,12 @@
   "sub": "Trauma",
   "text": "A 23-year-old man presents with blood at the urethral meatus and a high-riding prostate after a pelvic fracture. What is the most likely diagnosis?",
   "options": [
-   "Urethral injury",
-   "Acute prostatitis",
    "Epididymitis",
-   "Simple urinary retention"
+   "Acute prostatitis",
+   "Simple urinary retention",
+   "Urethral injury"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Dx: Urethral injury. Retrograde urethrography must be done before catheterization."
  },
  {
@@ -1210,9 +1210,9 @@
   "text": "A 23-year-old man presents with severe dyspnea, hypotension, distended neck veins, absent breath sounds on one side, and tracheal deviation. What is the most likely diagnosis?",
   "options": [
    "Tension pneumothorax",
-   "Massive hemothorax",
    "Cardiac tamponade",
-   "Pulmonary embolism"
+   "Pulmonary embolism",
+   "Massive hemothorax"
   ],
   "correct": 0,
   "rationale": "Dx: Tension pneumothorax. Immediate needle or finger decompression precedes chest tube placement."
@@ -1223,12 +1223,12 @@
   "sub": "Trauma",
   "text": "A 23-year-old man presents with shock with unilateral absent breath sounds and dullness to percussion after chest trauma. What is the most likely diagnosis?",
   "options": [
-   "Massive hemothorax",
-   "Tension pneumothorax",
    "Pulmonary contusion",
+   "Tension pneumothorax",
+   "Massive hemothorax",
    "Simple pleural effusion"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Dx: Massive hemothorax. Large-bore chest tube and trauma surgery assessment are urgent."
  },
  {
@@ -1238,8 +1238,8 @@
   "text": "A 23-year-old man presents with penetrating chest trauma followed by hypotension, distended neck veins, and muffled heart sounds. What is the most likely diagnosis?",
   "options": [
    "Cardiac tamponade",
-   "Tension pneumothorax",
    "Aortic dissection",
+   "Tension pneumothorax",
    "Myocardial infarction"
   ],
   "correct": 0,
@@ -1252,9 +1252,9 @@
   "text": "A 23-year-old man presents with severe limb pain out of proportion with pain on passive stretch after a fracture. What is the most likely diagnosis?",
   "options": [
    "Compartment syndrome",
+   "Simple contusion",
    "Cellulitis",
-   "DVT",
-   "Simple contusion"
+   "DVT"
   ],
   "correct": 0,
   "rationale": "Dx: Compartment syndrome. Delay in fasciotomy can cause irreversible muscle and nerve loss."
@@ -1265,12 +1265,12 @@
   "sub": "Trauma",
   "text": "A 23-year-old man presents with head trauma followed by a lucid interval, then rapid neurologic deterioration and a biconvex bleed on CT. What is the most likely diagnosis?",
   "options": [
-   "Epidural hematoma",
-   "Subdural hematoma",
+   "Migraine",
    "Diffuse axonal injury",
-   "Migraine"
+   "Epidural hematoma",
+   "Subdural hematoma"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Dx: Epidural hematoma, classically due to middle meningeal artery injury. Neurosurgical evacuation is often required."
  },
  {
@@ -1279,12 +1279,12 @@
   "sub": "Trauma",
   "text": "A 23-year-old man presents with progressive confusion after a fall, with a crescent-shaped collection on CT. What is the most likely diagnosis?",
   "options": [
-   "Subdural hematoma",
    "Epidural hematoma",
-   "Temporal arteritis",
-   "Subarachnoid hemorrhage"
+   "Subarachnoid hemorrhage",
+   "Subdural hematoma",
+   "Temporal arteritis"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Dx: Subdural hematoma, often from bridging vein injury. Older adults and patients on anticoagulants are at increased risk."
  },
  {
@@ -1293,12 +1293,12 @@
   "sub": "Vascular Surgery",
   "text": "A 23-year-old man presents with sudden back or abdominal pain, hypotension, and a pulsatile abdominal mass. What is the most likely diagnosis?",
   "options": [
+   "Pancreatitis",
    "Ruptured abdominal aortic aneurysm",
-   "Renal colic",
    "Perforated ulcer",
-   "Pancreatitis"
+   "Renal colic"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Dx: Ruptured AAA. Immediate vascular surgery involvement and permissive resuscitation are key."
  },
  {
@@ -1307,12 +1307,12 @@
   "sub": "Vascular Surgery",
   "text": "A 23-year-old man presents with a cold pulseless painful leg with paresthesias and sudden onset of symptoms. What is the most likely diagnosis?",
   "options": [
-   "Acute limb ischemia",
    "Cellulitis",
+   "Acute limb ischemia",
    "DVT",
    "Chronic venous insufficiency"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Dx: Acute limb ischemia. Start heparin promptly unless contraindicated and obtain urgent vascular consultation."
  },
  {
@@ -1335,12 +1335,12 @@
   "sub": "Vascular Surgery",
   "text": "A 23-year-old man presents with rest pain in the foot with nonhealing toe ulcers and absent distal pulses. What is the most likely diagnosis?",
   "options": [
-   "Chronic limb-threatening ischemia",
-   "Varicose veins",
    "Cellulitis",
-   "Peripheral neuropathy"
+   "Peripheral neuropathy",
+   "Varicose veins",
+   "Chronic limb-threatening ischemia"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Dx: Chronic limb-threatening ischemia. Revascularization assessment is indicated to prevent limb loss."
  },
  {
@@ -1349,12 +1349,12 @@
   "sub": "Vascular Surgery",
   "text": "A 23-year-old man presents with tearing chest pain radiating to the back with pulse asymmetry and a widened mediastinum. What is the most likely diagnosis?",
   "options": [
-   "Aortic dissection, Stanford A",
+   "Pericarditis",
    "Acute coronary syndrome",
-   "Pulmonary embolism",
-   "Pericarditis"
+   "Aortic dissection, Stanford A",
+   "Pulmonary embolism"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Dx: Stanford A aortic dissection. This is a surgical emergency involving the ascending aorta."
  },
  {
@@ -1363,12 +1363,12 @@
   "sub": "Thoracic Surgery",
   "text": "A 23-year-old man presents with severe chest pain and subcutaneous emphysema after forceful vomiting. What is the most likely diagnosis?",
   "options": [
-   "Esophageal perforation",
    "Mallory-Weiss tear",
    "Boerhaave syndrome is a perforation",
-   "Peptic ulcer disease"
+   "Peptic ulcer disease",
+   "Esophageal perforation"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Dx: Esophageal perforation. Early diagnosis, antibiotics, NPO status, and thoracic surgical input are essential."
  },
  {
@@ -1377,12 +1377,12 @@
   "sub": "Thoracic Surgery",
   "text": "A 23-year-old man presents with persistent fever after pneumonia with a loculated pleural collection and pleuritic pain. What is the most likely diagnosis?",
   "options": [
+   "Pulmonary embolism",
    "Empyema",
    "Simple parapneumonic effusion",
-   "Pulmonary embolism",
    "Asthma"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Dx: Empyema. Management usually requires drainage plus antibiotics."
  },
  {
@@ -1391,12 +1391,12 @@
   "sub": "Thoracic Surgery",
   "text": "A 23-year-old man presents with sudden pleuritic chest pain and unilateral decreased breath sounds in a tall thin young patient. What is the most likely diagnosis?",
   "options": [
-   "Primary spontaneous pneumothorax",
-   "Pneumonia",
+   "COPD exacerbation",
    "Pleural effusion",
-   "COPD exacerbation"
+   "Pneumonia",
+   "Primary spontaneous pneumothorax"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Dx: Primary spontaneous pneumothorax. Management depends on size and symptoms, ranging from observation to drainage."
  },
  {
@@ -1405,12 +1405,12 @@
   "sub": "Thoracic Surgery",
   "text": "A 23-year-old man presents with paradoxical chest wall movement after multiple adjacent rib fractures. What is the most likely diagnosis?",
   "options": [
-   "Flail chest",
    "Pulmonary embolism",
-   "Pericarditis",
-   "Simple rib contusion"
+   "Flail chest",
+   "Simple rib contusion",
+   "Pericarditis"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Dx: Flail chest. Good analgesia, respiratory support, and associated injury assessment are priorities."
  },
  {
@@ -1419,12 +1419,12 @@
   "sub": "Thoracic Surgery",
   "text": "A 23-year-old man presents with high-speed deceleration trauma with chest pain and a widened mediastinum on chest radiograph. What is the most likely diagnosis?",
   "options": [
+   "Stable angina",
    "Traumatic aortic injury",
    "Esophageal spasm",
-   "Pericardial effusion",
-   "Stable angina"
+   "Pericardial effusion"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Dx: Traumatic aortic injury. CT angiography is the usual diagnostic test in stable patients."
  },
  {
@@ -1447,12 +1447,12 @@
   "sub": "Breast & Endocrine Surgery",
   "text": "A 23-year-old man presents with rapid diffuse breast erythema, edema, peau d’orange, and a firm underlying mass. What is the most likely diagnosis?",
   "options": [
-   "Inflammatory breast cancer",
    "Breast abscess",
    "Fibrocystic change",
+   "Inflammatory breast cancer",
    "Mastitis"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Dx: Inflammatory breast cancer. This aggressive presentation requires urgent biopsy and oncologic referral."
  },
  {
@@ -1461,12 +1461,12 @@
   "sub": "Breast & Endocrine Surgery",
   "text": "A 23-year-old man presents with a mobile rubbery painless breast lump in a young patient. What is the most likely diagnosis?",
   "options": [
-   "Fibroadenoma",
    "Breast abscess",
+   "Fibroadenoma",
    "Invasive ductal carcinoma",
    "Fat necrosis"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Dx: Fibroadenoma. Triple assessment is still important when the diagnosis is uncertain."
  },
  {
@@ -1475,12 +1475,12 @@
   "sub": "Breast & Endocrine Surgery",
   "text": "A 23-year-old man presents with a thyroid nodule with cervical lymph nodes and fine calcifications on ultrasound. What is the most likely diagnosis?",
   "options": [
-   "Papillary thyroid carcinoma",
    "Graves disease",
    "Subacute thyroiditis",
-   "Parathyroid adenoma"
+   "Parathyroid adenoma",
+   "Papillary thyroid carcinoma"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Dx: Papillary thyroid carcinoma. It is the most common thyroid cancer and often spreads to cervical lymph nodes."
  },
  {
@@ -1489,12 +1489,12 @@
   "sub": "Breast & Endocrine Surgery",
   "text": "A 23-year-old man presents with kidney stones, constipation, depression, and elevated calcium with inappropriately high PTH. What is the most likely diagnosis?",
   "options": [
-   "Primary hyperparathyroidism",
-   "Vitamin D deficiency",
    "Secondary hyperparathyroidism",
-   "Pancreatitis"
+   "Pancreatitis",
+   "Primary hyperparathyroidism",
+   "Vitamin D deficiency"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Dx: Primary hyperparathyroidism, usually from a parathyroid adenoma. Symptomatic disease is an indication for parathyroidectomy."
  },
  {
@@ -1503,12 +1503,12 @@
   "sub": "Breast & Endocrine Surgery",
   "text": "A 23-year-old man presents with episodic headache, sweating, palpitations, and labile hypertension. What is the most likely diagnosis?",
   "options": [
-   "Pheochromocytoma",
    "Hyperthyroidism",
    "Carcinoid syndrome",
+   "Pheochromocytoma",
    "Panic disorder"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Dx: Pheochromocytoma. Preoperative alpha blockade must come before beta blockade."
  },
  {
@@ -1517,12 +1517,12 @@
   "sub": "Breast & Endocrine Surgery",
   "text": "A 23-year-old man presents with a thyroid mass with diarrhea, flushing, and elevated calcitonin. What is the most likely diagnosis?",
   "options": [
+   "Paraganglioma",
    "Medullary thyroid carcinoma",
    "Papillary thyroid carcinoma",
-   "Hashimoto thyroiditis",
-   "Paraganglioma"
+   "Hashimoto thyroiditis"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Dx: Medullary thyroid carcinoma. Consider MEN2 and screen for pheochromocytoma before thyroid surgery."
  },
  {
@@ -1531,12 +1531,12 @@
   "sub": "Urology",
   "text": "A 23-year-old man presents with sudden severe unilateral scrotal pain with a high-riding testis and absent cremasteric reflex. What is the most likely diagnosis?",
   "options": [
-   "Testicular torsion",
-   "Epididymitis",
    "Hydrocele",
-   "Varicocele"
+   "Varicocele",
+   "Testicular torsion",
+   "Epididymitis"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Dx: Testicular torsion. Do not delay urologic exploration for prolonged imaging if suspicion is high."
  },
  {
@@ -1545,12 +1545,12 @@
   "sub": "Urology",
   "text": "A 23-year-old man presents with flank pain, fever, hydronephrosis, and an obstructing stone on imaging. What is the most likely diagnosis?",
   "options": [
-   "Obstructed infected ureteric stone",
-   "Simple renal colic",
    "Acute cystitis",
-   "Pyelonephritis without obstruction"
+   "Obstructed infected ureteric stone",
+   "Pyelonephritis without obstruction",
+   "Simple renal colic"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Dx: Obstructed infected system. This is a urologic emergency requiring urgent decompression plus antibiotics."
  },
  {
@@ -1559,12 +1559,12 @@
   "sub": "Urology",
   "text": "A 23-year-old man presents with gross painless hematuria with a solid renal mass on imaging. What is the most likely diagnosis?",
   "options": [
-   "Renal cell carcinoma",
-   "Bladder cancer",
    "Pyelonephritis",
-   "Nephrolithiasis"
+   "Renal cell carcinoma",
+   "Nephrolithiasis",
+   "Bladder cancer"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Dx: Renal cell carcinoma. Surgical management depends on stage and renal function."
  },
  {
@@ -1573,12 +1573,12 @@
   "sub": "Urology",
   "text": "A 23-year-old man presents with severe perineal pain, crepitus, and rapid tissue necrosis in a diabetic patient. What is the most likely diagnosis?",
   "options": [
+   "Scrotal hematoma",
    "Fournier gangrene",
    "Cellulitis",
-   "Scrotal hematoma",
    "Hydrocele"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Dx: Fournier gangrene. Immediate broad-spectrum antibiotics and aggressive debridement are lifesaving."
  },
  {
@@ -1587,12 +1587,12 @@
   "sub": "Urology",
   "text": "A 23-year-old man presents with sudden inability to void with a painful palpable bladder in an older male with LUTS. What is the most likely diagnosis?",
   "options": [
+   "Pyelonephritis",
    "Acute urinary retention from BPH",
    "Urethral stricture",
-   "Bladder cancer",
-   "Pyelonephritis"
+   "Bladder cancer"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Dx: Acute urinary retention, often from BPH. Initial treatment is bladder decompression if urethral injury is not suspected."
  },
  {
@@ -1601,12 +1601,12 @@
   "sub": "Pediatric Surgery",
   "text": "A 23-year-old man presents with projectile nonbilious vomiting in a young infant with visible peristalsis and an olive-shaped mass. What is the most likely diagnosis?",
   "options": [
-   "Hypertrophic pyloric stenosis",
-   "Malrotation with volvulus",
    "Intussusception",
+   "Malrotation with volvulus",
+   "Hypertrophic pyloric stenosis",
    "Gastroenteritis"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Dx: Hypertrophic pyloric stenosis. Correct dehydration and alkalosis before pyloromyotomy."
  },
  {
@@ -1615,12 +1615,12 @@
   "sub": "Pediatric Surgery",
   "text": "A 23-year-old man presents with episodic colicky pain, drawing up of legs, and currant jelly stool. What is the most likely diagnosis?",
   "options": [
-   "Intussusception",
-   "Pyloric stenosis",
    "Meckel diverticulum",
-   "Appendicitis"
+   "Pyloric stenosis",
+   "Appendicitis",
+   "Intussusception"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Dx: Intussusception. Ultrasound often shows a target sign, and air enema is both diagnostic and therapeutic in stable patients."
  },
  {
@@ -1629,12 +1629,12 @@
   "sub": "Pediatric Surgery",
   "text": "A 23-year-old man presents with delayed passage of meconium, abdominal distension, and explosive stool after rectal exam. What is the most likely diagnosis?",
   "options": [
-   "Hirschsprung disease",
    "Pyloric stenosis",
-   "Celiac disease",
-   "Appendicitis"
+   "Appendicitis",
+   "Hirschsprung disease",
+   "Celiac disease"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Dx: Hirschsprung disease. Rectal suction biopsy confirms the diagnosis."
  },
  {
@@ -1643,12 +1643,12 @@
   "sub": "Pediatric Surgery",
   "text": "A 23-year-old man presents with bilious vomiting in an infant with acute abdominal pain and rapid clinical deterioration. What is the most likely diagnosis?",
   "options": [
+   "Intussusception",
    "Malrotation with volvulus",
-   "Pyloric stenosis",
    "Necrotizing enterocolitis",
-   "Intussusception"
+   "Pyloric stenosis"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Dx: Malrotation with volvulus. Bilious vomiting in an infant is a surgical emergency until proven otherwise."
  },
  {
@@ -1657,12 +1657,12 @@
   "sub": "Pediatric Surgery",
   "text": "A 23-year-old man presents with a premature neonate with feeding intolerance, abdominal distension, and pneumatosis intestinalis. What is the most likely diagnosis?",
   "options": [
-   "Necrotizing enterocolitis",
-   "Infantile colic",
+   "Simple constipation",
    "Pyloric stenosis",
-   "Simple constipation"
+   "Infantile colic",
+   "Necrotizing enterocolitis"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Dx: Necrotizing enterocolitis. Bowel rest, broad-spectrum antibiotics, and urgent neonatal/surgical management are required."
  },
  {
@@ -1671,12 +1671,12 @@
   "sub": "Orthopedic Surgery",
   "text": "A 23-year-old man presents with an acutely swollen painful joint with fever and inability to bear weight. What is the most likely diagnosis?",
   "options": [
+   "Osteoarthritis",
    "Septic arthritis",
-   "Gout",
    "Cellulitis",
-   "Osteoarthritis"
+   "Gout"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Dx: Septic arthritis. Joint aspiration and urgent washout or drainage may be required because cartilage destruction can occur quickly."
  },
  {
@@ -1685,12 +1685,12 @@
   "sub": "Orthopedic Surgery",
   "text": "A 23-year-old man presents with a deformed limb with bone visible through the skin after trauma. What is the most likely diagnosis?",
   "options": [
-   "Open fracture",
-   "Closed fracture",
+   "Simple sprain",
    "Muscle strain",
-   "Simple sprain"
+   "Closed fracture",
+   "Open fracture"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Dx: Open fracture. Early IV antibiotics, tetanus prophylaxis, irrigation, and operative debridement are core steps."
  },
  {
@@ -1699,12 +1699,12 @@
   "sub": "Neurology",
   "text": "A 68-year-old man with atrial fibrillation presents with sudden left-sided weakness and facial droop. Onset 2 hours ago. CT head: no hemorrhage. BP 160/90. Most appropriate next step?",
   "options": [
-   "Administer IV tPA (alteplase)",
-   "Start aspirin and observe",
    "Urgent carotid endarterectomy",
-   "Start heparin infusion"
+   "Start heparin infusion",
+   "Start aspirin and observe",
+   "Administer IV tPA (alteplase)"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Ischemic stroke within 4.5 hours with no contraindications → IV tPA is first-line. Must exclude hemorrhage with non-contrast CT first. Canadian Stroke Best Practices guidelines support tPA up to 4.5h from onset."
  },
  {
@@ -1714,11 +1714,11 @@
   "text": "A 72-year-old woman develops sudden onset severe headache described as 'worst headache of my life'. No focal deficits. CT head is negative. Most appropriate next step?",
   "options": [
    "Discharge with analgesics",
+   "EEG",
    "MRI brain with gadolinium",
-   "Lumbar puncture",
-   "EEG"
+   "Lumbar puncture"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "Thunderclap headache with negative CT → LP is mandatory to rule out subarachnoid hemorrhage (SAH). CT misses up to 5% of SAH, especially after 6 hours. LP shows xanthochromia in SAH."
  },
  {
@@ -1727,12 +1727,12 @@
   "sub": "Neurology",
   "text": "A 25-year-old woman is brought in actively seizing for 8 minutes. IV access obtained. First-line treatment?",
   "options": [
-   "IV Phenytoin",
    "IV Lorazepam",
    "IV Levetiracetam",
+   "IV Phenytoin",
    "Rectal diazepam"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "Status epilepticus first-line: IV benzodiazepine (lorazepam 0.1 mg/kg). If no IV access → IM midazolam. Phenytoin/levetiracetam are second-line agents. Canadian guidelines: treat >5 min seizure as status epilepticus."
  },
  {
@@ -1741,12 +1741,12 @@
   "sub": "Neurology",
   "text": "A 35-year-old woman has recurrent unilateral throbbing headaches with photophobia, phonophobia, and nausea lasting 4–72 hours. Best acute treatment?",
   "options": [
+   "Prednisone",
    "Codeine",
    "Sumatriptan",
-   "Carbamazepine",
-   "Prednisone"
+   "Carbamazepine"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "Migraine acute treatment: triptans (sumatriptan) are first-line for moderate-severe attacks not responding to NSAIDs. Avoid opioids (risk of medication overuse headache). NSAIDs ± antiemetics for mild attacks."
  },
  {
@@ -1755,12 +1755,12 @@
   "sub": "Infectious Disease",
   "text": "A 19-year-old university student presents with fever, neck stiffness, and photophobia. CSF: cloudy, WBC 3000 (neutrophils), protein elevated, glucose low. Most likely organism?",
   "options": [
-   "Listeria monocytogenes",
-   "Neisseria meningitidis",
+   "Herpes simplex virus",
    "Cryptococcus neoformans",
-   "Herpes simplex virus"
+   "Neisseria meningitidis",
+   "Listeria monocytogenes"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "Bacterial meningitis in young adults/university students → N. meningitidis most common. Treatment: IV ceftriaxone + dexamethasone ASAP. Do not delay antibiotics for LP if CT needed. Notify public health (reportable in Canada)."
  },
  {
@@ -1769,12 +1769,12 @@
   "sub": "Neurology",
   "text": "A 65-year-old man had sudden right arm weakness and slurred speech lasting 20 minutes, now fully resolved. ABCD2 score is 6. Best management?",
   "options": [
-   "Reassure and follow up in 2 weeks",
-   "Urgent admission and investigation within 24 hours",
+   "CT head only and discharge",
    "Start warfarin and discharge",
-   "CT head only and discharge"
+   "Urgent admission and investigation within 24 hours",
+   "Reassure and follow up in 2 weeks"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "High-risk TIA (ABCD2 ≥4) → urgent workup within 24h (brain imaging, ECG, echo, carotids). Early dual antiplatelet therapy (ASA + clopidogrel x 21 days) reduces early stroke risk. Canadian Stroke Best Practices 2022."
  },
  {
@@ -1783,12 +1783,12 @@
   "sub": "Neurology",
   "text": "A 28-year-old woman has two episodes of neurological symptoms separated in time and space: optic neuritis 6 months ago and now leg weakness. MRI: multiple periventricular white matter lesions. Diagnosis?",
   "options": [
+   "Vitamin B12 deficiency",
    "Neuromyelitis optica",
-   "Multiple sclerosis",
    "CNS vasculitis",
-   "Vitamin B12 deficiency"
+   "Multiple sclerosis"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "MS diagnosis requires lesions disseminated in time AND space (McDonald Criteria 2017). MRI periventricular plaques, optic neuritis, and spinal cord lesions are classic. Disease-modifying therapy improves outcomes."
  },
  {
@@ -1797,12 +1797,12 @@
   "sub": "Neurology",
   "text": "A 65-year-old man has resting tremor, bradykinesia, cogwheel rigidity, and shuffling gait. First-line treatment?",
   "options": [
-   "Haloperidol",
-   "Levodopa/Carbidopa",
    "Memantine",
-   "Donepezil"
+   "Haloperidol",
+   "Donepezil",
+   "Levodopa/Carbidopa"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "Parkinson's disease: Levodopa/carbidopa remains the most effective treatment. Carbidopa prevents peripheral conversion. Dopamine agonists (pramipexole) used in younger patients to delay levodopa. Avoid antipsychotics (worsen PD)."
  },
  {
@@ -1811,12 +1811,12 @@
   "sub": "Endocrinology",
   "text": "A 22-year-old type 1 diabetic presents with nausea, vomiting, Kussmaul breathing, and fruity breath. Blood glucose 28 mmol/L, pH 7.1, bicarbonate 10, ketones +++. Most critical initial step?",
   "options": [
-   "Start insulin infusion immediately",
    "Aggressive IV normal saline resuscitation",
+   "Start insulin infusion immediately",
    "Administer IV bicarbonate",
    "Give subcutaneous insulin and oral fluids"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "DKA management: FIRST priority is IV fluid resuscitation (0.9% NaCl). Corrects hypovolemia, dilutes glucose/ketones. Start insulin drip only AFTER fluids are running (avoid hypokalemia). Replace potassium if K+ <3.5. Bicarb rarely needed."
  },
  {
@@ -1827,10 +1827,10 @@
   "options": [
    "Metformin",
    "SGLT-2 inhibitor (empagliflozin)",
-   "GLP-1 agonist (semaglutide)",
-   "Sulfonylurea (glyburide)"
+   "Sulfonylurea (glyburide)",
+   "GLP-1 agonist (semaglutide)"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "CKD stage 3 (eGFR 30-60): GLP-1 agonists are safe and preferred. Metformin: hold if eGFR <30. SGLT-2 inhibitors: less effective eGFR <45. Sulfonylureas: avoid (hypoglycemia risk with renal impairment). Canadian Diabetes Association 2023."
  },
  {
@@ -1839,12 +1839,12 @@
   "sub": "Endocrinology",
   "text": "A 45-year-old woman presents with fatigue, weight gain, cold intolerance, constipation, and dry skin. TSH 12 mIU/L, free T4 low. Diagnosis and treatment?",
   "options": [
-   "Hyperthyroidism – start methimazole",
    "Hypothyroidism – start levothyroxine",
-   "Subclinical hypothyroidism – observe only",
-   "Hashimoto's thyroiditis – start prednisone"
+   "Hashimoto's thyroiditis – start prednisone",
+   "Hyperthyroidism – start methimazole",
+   "Subclinical hypothyroidism – observe only"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "Primary hypothyroidism: elevated TSH + low T4. Most common cause in Canada = Hashimoto's thyroiditis (autoimmune). Treatment: levothyroxine. Start low in elderly/cardiac patients. Monitor TSH every 6-8 weeks until stable."
  },
  {
@@ -1853,12 +1853,12 @@
   "sub": "Endocrinology",
   "text": "A 32-year-old woman presents with palpitations, weight loss, heat intolerance, tremor, and exophthalmos. TSH undetectable, T4 elevated. Most appropriate first-line treatment?",
   "options": [
+   "Propranolol alone",
    "Radioactive iodine",
    "Thyroidectomy",
-   "Methimazole (antithyroid drug)",
-   "Propranolol alone"
+   "Methimazole (antithyroid drug)"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "Graves' disease (most common hyperthyroidism in young women): anti-thyroid drugs (methimazole) are first-line in Canada. Propranolol controls symptoms (tremor, palpitations) but is not definitive. RAI or surgery if medical therapy fails."
  },
  {
@@ -1867,12 +1867,12 @@
   "sub": "Endocrinology",
   "text": "A 55-year-old woman with known Graves' disease develops fever 40°C, HR 145, hypertension, agitation, and confusion after surgery. Most likely diagnosis?",
   "options": [
-   "Septic shock",
-   "Thyroid storm",
    "Malignant hyperthermia",
-   "Neuroleptic malignant syndrome"
+   "Septic shock",
+   "Neuroleptic malignant syndrome",
+   "Thyroid storm"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "Thyroid storm (Burch-Wartofsky score): precipitated by surgery, infection, or trauma. Treatment: PTU or methimazole, iodine (1h after PTU), propranolol, hydrocortisone, cooling, and ICU. Life-threatening emergency."
  },
  {
@@ -1881,12 +1881,12 @@
   "sub": "Endocrinology",
   "text": "A 35-year-old woman on long-term prednisone suddenly stops her medication. She presents with hypotension, hyponatremia, hyperkalemia, and hypoglycemia. Most likely diagnosis?",
   "options": [
-   "Cushing's syndrome",
    "Primary adrenal insufficiency (Addison's disease)",
    "Pheochromocytoma",
-   "SIADH"
+   "SIADH",
+   "Cushing's syndrome"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "Adrenal crisis from abrupt steroid withdrawal (secondary adrenal insufficiency). Treatment: IV hydrocortisone 100mg stat, IV fluids. Key features: hypotension not responding to fluids, hyponatremia, hyperkalemia. Never abruptly stop long-term steroids."
  },
  {
@@ -1895,12 +1895,12 @@
   "sub": "Endocrinology",
   "text": "Screening criteria for Type 2 diabetes in Canada. Which patient should be screened?",
   "options": [
-   "25-year-old BMI 22 with no risk factors",
-   "40-year-old with BMI 27 and hypertension",
    "30-year-old marathon runner BMI 20",
-   "18-year-old with no family history"
+   "18-year-old with no family history",
+   "25-year-old BMI 22 with no risk factors",
+   "40-year-old with BMI 27 and hypertension"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "Canadian Diabetes Association: screen every 3 years starting age 40, OR earlier if risk factors present: obesity (BMI≥25), hypertension, dyslipidemia, family history, Indigenous/South Asian/African ethnicity, gestational DM history, or prediabetes."
  },
  {
@@ -1923,12 +1923,12 @@
   "sub": "Pulmonology",
   "text": "A 65-year-old man presents with fever, productive cough, lobar consolidation on CXR, and confusion. PSI score high-risk. Most appropriate management?",
   "options": [
-   "Outpatient oral amoxicillin",
    "Hospital admission + IV ceftriaxone + azithromycin",
-   "Outpatient azithromycin monotherapy",
-   "Await sputum culture before starting antibiotics"
+   "Await sputum culture before starting antibiotics",
+   "Outpatient oral amoxicillin",
+   "Outpatient azithromycin monotherapy"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "Community-acquired pneumonia (CAP) requiring hospitalization: IV beta-lactam + macrolide or respiratory fluoroquinolone (IDSA/ATS guidelines). CURB-65 or PSI guides admission. Confusion (encephalopathy) = high risk → admit. Start antibiotics promptly."
  },
  {
@@ -1937,12 +1937,12 @@
   "sub": "Infectious Disease",
   "text": "A 30-year-old man presents with fever, night sweats, and lymphadenopathy 3 weeks after unprotected sex. HIV Ag/Ab 4th generation test is positive. Next step?",
   "options": [
+   "ELISA only is sufficient",
    "Start ART immediately without further testing",
    "Confirm with HIV-1/2 differentiation immunoassay + viral load",
-   "Repeat the screening test in 3 months",
-   "ELISA only is sufficient"
+   "Repeat the screening test in 3 months"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "HIV diagnosis in Canada: reactive 4th-generation screening → confirm with HIV-1/2 differentiation immunoassay. Check viral load (HIV RNA PCR) and CD4 count. Acute HIV seroconversion illness presents 2-4 weeks post-exposure. Start ART as soon as diagnosis confirmed."
  },
  {
@@ -1965,12 +1965,12 @@
   "sub": "General Internal Medicine",
   "text": "A 22-year-old sexually active woman has vaginal discharge and cervical motion tenderness on exam. No peritoneal signs. Most likely diagnosis and treatment?",
   "options": [
-   "Bacterial vaginosis – metronidazole",
    "Pelvic inflammatory disease – ceftriaxone + doxycycline + metronidazole",
    "Candidiasis – fluconazole",
-   "Chlamydia only – doxycycline alone"
+   "Chlamydia only – doxycycline alone",
+   "Bacterial vaginosis – metronidazole"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "PID treatment (PHAC Canadian STI Guidelines): ceftriaxone 500mg IM + doxycycline 100mg BID x14d + metronidazole 500mg BID x14d. Treat empirically for N. gonorrhoeae + C. trachomatis + anaerobes. Partner notification required."
  },
  {
@@ -1979,12 +1979,12 @@
   "sub": "Infectious Disease",
   "text": "A 28-year-old non-pregnant woman has dysuria, frequency, and urgency. Urinalysis: positive nitrites, WBC 20/hpf. No fever or flank pain. Best treatment?",
   "options": [
-   "IV ceftriaxone",
-   "Nitrofurantoin 100mg BID x 5 days",
+   "TMP-SMX x 7 days",
    "Ciprofloxacin 500mg x 3 days",
-   "TMP-SMX x 7 days"
+   "IV ceftriaxone",
+   "Nitrofurantoin 100mg BID x 5 days"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "Uncomplicated UTI in non-pregnant women: nitrofurantoin is first-line (AMMI Canada guidelines). Avoids fluoroquinolone resistance. TMP-SMX second-line if susceptibility known. Ciprofloxacin reserved for complicated UTI or pyelonephritis."
  },
  {
@@ -1993,12 +1993,12 @@
   "sub": "Screening & Prevention",
   "text": "A 52-year-old average-risk woman asks about colorectal cancer screening. According to Canadian Task Force guidelines, what is the recommended approach?",
   "options": [
-   "Colonoscopy every 10 years starting age 50",
    "Fecal immunochemical test (FIT) every 2 years for ages 50–74",
+   "Colonoscopy every 10 years starting age 50",
    "Sigmoidoscopy every 5 years",
    "No screening recommended unless symptomatic"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "Canadian Task Force on Preventive Health Care (CTFPHC) 2016: FIT every 2 years OR flexible sigmoidoscopy every 10 years for average-risk adults 50-74. Colonoscopy is not recommended as primary screening (unlike USA). Abnormal FIT → colonoscopy."
  },
  {
@@ -2007,12 +2007,12 @@
   "sub": "Screening & Prevention",
   "text": "A 48-year-old woman asks about cervical cancer screening in Ontario. What is the current recommendation?",
   "options": [
+   "HPV co-testing every 5 years starting age 30",
    "Annual Pap smear starting age 18",
    "Pap smear every 3 years for ages 25-69",
-   "HPV co-testing every 5 years starting age 30",
    "No screening if fully vaccinated"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "Ontario cervical cancer screening: Pap smear every 3 years for women ages 25-69 who are or have been sexually active. Screening continues regardless of HPV vaccination status. Colposcopy if HSIL/ASC-H on Pap."
  },
  {
@@ -2021,12 +2021,12 @@
   "sub": "Screening & Prevention",
   "text": "A 52-year-old woman with average risk asks about breast cancer screening. Canadian Task Force recommendation?",
   "options": [
-   "Annual mammogram starting age 40",
-   "Mammogram every 2-3 years for ages 50-74",
    "Monthly self-breast exam + annual clinical exam",
-   "MRI breast annually"
+   "MRI breast annually",
+   "Annual mammogram starting age 40",
+   "Mammogram every 2-3 years for ages 50-74"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "CTFPHC 2018: mammography every 2-3 years for women aged 50-74. Routine screening not recommended for ages 40-49 due to harms vs benefits ratio. High-risk women (BRCA, family history) → earlier/more frequent screening with MRI."
  },
  {
@@ -2035,12 +2035,12 @@
   "sub": "General Population Health",
   "text": "A 65-year-old healthy Canadian asks what vaccines are recommended. Which is most important for his age group?",
   "options": [
-   "MMR booster",
    "Influenza annually + Pneumococcal (PCV20) + Shingles (RZV)",
-   "Hepatitis B series",
-   "Meningococcal quadrivalent"
+   "MMR booster",
+   "Meningococcal quadrivalent",
+   "Hepatitis B series"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "NACI Canadian Immunization Guide for adults ≥65: Annual influenza, Pneumococcal (PCV20 or PPCV23+PCV15), Shingles (Shingrix/RZV x2 doses), Tdap every 10 years. Influenza + pneumococcal together prevent significant mortality in elderly."
  },
  {
@@ -2049,12 +2049,12 @@
   "sub": "Screening & Prevention",
   "text": "A 45-year-old man has office BP of 148/94 on two visits. No target organ damage. According to Hypertension Canada 2023, what is the threshold for diagnosis and treatment initiation?",
   "options": [
+   "≥130/80 with lifestyle only",
    "≥160/100 for treatment",
    "≥140/90 on 2 visits = high BP; treat if ≥160/100 or with risk factors",
-   "≥130/80 with lifestyle only",
    "Only treat if symptomatic"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "Hypertension Canada 2023: High BP confirmed if ≥140/90 on 2+ visits. Lifestyle modification for all. Pharmacotherapy if: BP ≥160/100 OR ≥140/90 with diabetes/CKD/target organ damage/high CV risk. Home BP monitoring recommended."
  },
  {
@@ -2063,9 +2063,9 @@
   "sub": "Screening & Prevention",
   "text": "According to Canadian Cardiovascular Society (CCS) 2021, who should be screened for dyslipidemia?",
   "options": [
-   "All adults annually",
-   "Men ≥40, women ≥50 or postmenopausal, or those with cardiovascular risk factors",
    "Only patients with known heart disease",
+   "Men ≥40, women ≥50 or postmenopausal, or those with cardiovascular risk factors",
+   "All adults annually",
    "Men ≥50, women ≥60 only"
   ],
   "correct": 1,
@@ -2077,10 +2077,10 @@
   "sub": "Hematology",
   "text": "A 35-year-old woman has fatigue, pallor, MCV 68 fL, serum ferritin 6 ng/mL, low iron, high TIBC. Most appropriate treatment?",
   "options": [
-   "B12 injection",
+   "Folic acid",
    "Oral ferrous sulfate",
-   "Blood transfusion",
-   "Folic acid"
+   "B12 injection",
+   "Blood transfusion"
   ],
   "correct": 1,
   "rationale": "Iron deficiency anemia: low ferritin (<30) is diagnostic. Oral ferrous sulfate is first-line. Investigate underlying cause (menorrhagia, GI bleed). IV iron for malabsorption, intolerance, or urgent need. Treat for 3+ months after hemoglobin normalizes."
@@ -2091,12 +2091,12 @@
   "sub": "Cardiology",
   "text": "A 55-year-old woman, 1 week post-knee surgery, presents with sudden dyspnea, pleuritic chest pain, and hypoxia. Most appropriate diagnostic step?",
   "options": [
-   "D-dimer only",
-   "CT pulmonary angiography (CTPA)",
    "V/Q scan as first-line",
-   "Lower limb Doppler only"
+   "D-dimer only",
+   "Lower limb Doppler only",
+   "CT pulmonary angiography (CTPA)"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "Pulmonary embolism: CTPA is gold standard for high-probability PE. D-dimer useful only in LOW pretest probability (Wells score). Post-surgical setting = high pre-test probability → go directly to CTPA. Anticoagulate immediately if high suspicion."
  },
  {
@@ -2105,12 +2105,12 @@
   "sub": "Hematology",
   "text": "A patient on heparin day 8 develops new thrombosis and platelet count drops from 230 to 75 × 10⁹/L. Most likely diagnosis?",
   "options": [
-   "ITP (immune thrombocytopenia)",
-   "TTP",
    "Heparin-Induced Thrombocytopenia (HIT)",
+   "TTP",
+   "ITP (immune thrombocytopenia)",
    "DIC"
   ],
-  "correct": 2,
+  "correct": 0,
   "rationale": "HIT: platelet drop >50% on days 5-14 of heparin + new thrombosis = 4T score. STOP all heparin (including flushes). Switch to direct thrombin inhibitor (argatroban) or fondaparinux. Never use warfarin acutely. Confirm with anti-PF4 antibody test."
  },
  {
@@ -2121,9 +2121,9 @@
   "options": [
    "Increase oxygen to keep saturation at 100% and reassess in four hours",
    "Reduce oxygen to target saturation 88–92%, start nebulized bronchodilators and systemic corticosteroids, give antibiotics for purulent exacerbation, and start non-invasive ventilation with close monitoring",
-   "Give intravenous bicarbonate to correct the pH",
+   "Order CT pulmonary angiography before any treatment",
    "Sedate him with lorazepam for air hunger and observe on the ward",
-   "Order CT pulmonary angiography before any treatment"
+   "Give intravenous bicarbonate to correct the pH"
   ],
   "correct": 1,
   "rationale": "This is an acute hypercapnic COPD exacerbation with respiratory acidosis. Excess oxygen worsens hypercapnia through ventilation-perfusion mismatch and reduced hypoxic drive, so controlled oxygen targeting 88–92% is essential. Short-acting bronchodilators, systemic corticosteroids, and antibiotics when sputum is purulent or ventilation is required are standard. Non-invasive ventilation is indicated for persistent hypercapnic acidosis (pH below about 7.35) despite initial therapy, provided he can protect his airway and cooperate; it reduces intubation and mortality. He needs a monitored setting, repeat blood gases, venous thromboembolism prophylaxis, and an advance-care discussion about intubation preferences while he can still participate. Why the others are wrong: A worsens CO2 retention and drowsiness. C does not fix hypoventilation and can worsen intracellular acidosis. D suppresses respiratory drive and risks arrest. E delays life-saving ventilation; PE is considered later if he fails to improve or features suggest it. Canadian trap: In COPD, more oxygen is not better. Target 88–92%, treat the exacerbation, and use non-invasive ventilation for hypercapnic acidosis."
@@ -2134,13 +2134,13 @@
   "sub": "Pulmonology",
   "text": "A 24-year-old woman with asthma presents after two days of worsening wheeze despite frequent salbutamol. She speaks in single words, respiratory rate is 34, saturation is 91% on oxygen, and her chest is now almost silent with poor air entry. Peak flow is 30% of predicted. She has received nebulized salbutamol, ipratropium, and oral prednisone. What is the most appropriate next step?",
   "options": [
-   "Discharge home because the wheeze has resolved",
+   "Sedate her to reduce anxiety and respiratory rate",
    "Repeat peak flow in six hours on the ward without further treatment",
-   "Give intravenous magnesium sulfate, continue bronchodilators and oxygen, involve critical care early, and prepare for possible intubation by an experienced team if she tires or deteriorates",
    "Start oral antibiotics and a leukotriene antagonist and review next week",
-   "Sedate her to reduce anxiety and respiratory rate"
+   "Discharge home because the wheeze has resolved",
+   "Give intravenous magnesium sulfate, continue bronchodilators and oxygen, involve critical care early, and prepare for possible intubation by an experienced team if she tires or deteriorates"
   ],
-  "correct": 2,
+  "correct": 4,
   "rationale": "A silent chest in severe asthma means airflow is too low to generate wheeze; it is an ominous sign, not improvement. Single-word speech, tachypnea, hypoxemia, and peak flow at 30% of predicted define a life-threatening attack. Continue oxygen and repeated or continuous nebulized beta-agonist with ipratropium, ensure systemic corticosteroids are given early, and add intravenous magnesium sulfate, which helps in severe attacks. Early critical-care involvement is essential because deterioration can be abrupt; intubation, if needed, is high-risk and should be done by the most experienced team with preparation for dynamic hyperinflation. Check blood gas and potassium, look for pneumothorax, and do not be reassured by a normal PaCO2, which in this setting signals fatigue. Why the others are wrong: A misreads silence as recovery and could be fatal. B wastes the window for escalation. D is far too slow and antibiotics are not routine without infection. E suppresses ventilation in a patient who is already failing. Canadian trap: Wheeze disappearing with poor air entry is deterioration. Treat severe asthma aggressively and call critical care early."
  },
  {
@@ -2151,9 +2151,9 @@
   "options": [
    "A respiratory fluoroquinolone such as levofloxacin, after reviewing QT interval, tendons, glucose, and interacting drugs",
    "Amoxicillin-clavulanate plus azithromycin",
-   "Cephalexin alone",
    "No antibiotics because most pneumonia is viral",
-   "Intravenous vancomycin plus piperacillin-tazobactam for 14 days"
+   "Intravenous vancomycin plus piperacillin-tazobactam for 14 days",
+   "Cephalexin alone"
   ],
   "correct": 0,
   "rationale": "An older outpatient with comorbidities such as diabetes and kidney disease needs coverage for Streptococcus pneumoniae and atypical organisms. Standard options are a beta-lactam plus a macrolide or doxycycline, or monotherapy with a respiratory fluoroquinolone. A history of penicillin anaphylaxis removes the beta-lactam combination, so levofloxacin or moxifloxacin is appropriate after checking QT prolongation, tendon and aortic risks, dysglycemia, and drug interactions, and adjusting for kidney function. Arrange close follow-up within 48–72 hours, safety-net for worsening dyspnea or confusion, review influenza, COVID-19, pneumococcal, and RSV vaccination after recovery, and ensure follow-up imaging to exclude an underlying lesion in a smoker or older adult as locally advised. Why the others are wrong: B and C risk a severe allergic reaction; cephalexin also lacks atypical coverage. D undertreats bacterial pneumonia in a comorbid older adult. E is unnecessarily broad, intravenous, and also contains a penicillin. Canadian trap: Allergy history changes the regimen, not the need for coverage. In Canada, check vaccination status and arrange follow-up imaging and review."
@@ -2164,13 +2164,13 @@
   "sub": "Pulmonology",
   "text": "A 31-year-old woman at 28 weeks of pregnancy presents with pleuritic chest pain, dyspnea, tachycardia, and unilateral calf swelling. She is hemodynamically stable, saturation is 95% on room air, and chest radiograph is normal. What is the most appropriate diagnostic approach?",
   "options": [
-   "Reassure her that dyspnea and leg swelling are normal in pregnancy",
-   "Order D-dimer only; if positive, treat without imaging",
    "Start thrombolysis immediately",
+   "Order D-dimer only; if positive, treat without imaging",
    "Assess with a pregnancy-adapted algorithm, perform bilateral leg compression ultrasound given leg symptoms, and proceed to CT pulmonary angiography or ventilation-perfusion scanning without delay if imaging is still required; start anticoagulation while awaiting imaging if suspicion is high and bleeding risk is low",
+   "Reassure her that dyspnea and leg swelling are normal in pregnancy",
    "Order MRI pelvis and review in one week"
   ],
-  "correct": 3,
+  "correct": 2,
   "rationale": "Pregnancy increases venous thromboembolism risk, and pleuritic pain with tachycardia and unilateral leg swelling must not be dismissed. Hemodynamically stable patients are assessed with validated pregnancy-adapted algorithms that may use clinical criteria and D-dimer to avoid imaging in selected low-risk patients, but leg symptoms make compression ultrasound a useful first test: a positive study confirms venous thromboembolism and treatment can start without chest radiation. If ultrasound is negative or unavailable and suspicion persists, CT pulmonary angiography or perfusion scanning should not be delayed; both deliver low fetal radiation doses, and missing a pulmonary embolism is far more dangerous. Low-molecular-weight heparin is the treatment of choice in pregnancy; warfarin and direct oral anticoagulants are avoided. Why the others are wrong: A is a classic and dangerous dismissal. B over-relies on D-dimer, which is often elevated in pregnancy. C is reserved for hemodynamic instability. E delays diagnosis of a potentially fatal condition. Canadian trap: Do not withhold imaging in pregnancy when pulmonary embolism is suspected. Ultrasound first with leg symptoms, then CTPA or V/Q without delay."
  },
  {
@@ -2180,12 +2180,12 @@
   "text": "A 42-year-old newcomer to Canada has three months of cough, night sweats, weight loss, and hemoptysis. Chest radiograph shows a right upper-lobe cavitary infiltrate. Sputum smear is positive for acid-fast bacilli. He lives with his spouse and two young children. What is the most appropriate management?",
   "options": [
    "Start isoniazid alone and review in one month",
-   "Place him in airborne isolation, notify public health immediately, start standard four-drug therapy under specialist and public-health direction after baseline tests, arrange HIV testing and contact investigation, and use directly observed therapy as advised",
-   "Reassure him that cavitation means the infection is contained and no follow-up is needed",
    "Give a fluoroquinolone alone for community-acquired pneumonia",
-   "Tell him to isolate at home for a year and avoid all medical follow-up"
+   "Place him in airborne isolation, notify public health immediately, start standard four-drug therapy under specialist and public-health direction after baseline tests, arrange HIV testing and contact investigation, and use directly observed therapy as advised",
+   "Tell him to isolate at home for a year and avoid all medical follow-up",
+   "Reassure him that cavitation means the infection is contained and no follow-up is needed"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "Cavitary upper-lobe disease with acid-fast bacilli is infectious pulmonary tuberculosis until proven otherwise. He needs airborne precautions, prompt notification to public health (tuberculosis is reportable in every province and territory), sputum culture and molecular testing for drug resistance, HIV testing, and baseline liver, kidney, vision, and blood tests before standard therapy with isoniazid, rifampin, pyrazinamide, and ethambutol, adjusted by specialists. Public health leads contact investigation, especially for young children who may need window prophylaxis and testing, and supports directly observed therapy and treatment completion. Counsel him with an interpreter if needed, address stigma and income or housing barriers, and explain isolation requirements and when he can return to work or school. Why the others are wrong: A breeds resistance and undertreats active disease. C ignores infectiousness and progression. D masks tuberculosis, delays diagnosis, and can create fluoroquinolone resistance. E is punitive, impractical, and abandons curative treatment. Canadian trap: Tuberculosis care is medical and public-health care together: isolate, notify, treat with four drugs, and protect child contacts."
  },
  {
@@ -2194,10 +2194,10 @@
   "sub": "Pulmonology",
   "text": "A 35-year-old woman who immigrated from a high-incidence country two years ago has a positive interferon-gamma release assay on screening. She feels well, chest radiograph is normal, and sputum testing is not indicated. She has no HIV infection, liver disease, or interacting medications, and she is not pregnant. What is the most appropriate next step?",
   "options": [
-   "Reassure her that a positive test never needs treatment",
    "Start four-drug therapy for active tuberculosis",
-   "Offer treatment for latent tuberculosis infection with a recommended short-course regimen such as four months of daily rifampin or three months of weekly rifapentine plus isoniazid, after counselling on adherence, liver symptoms, and drug interactions",
    "Repeat the interferon-gamma release assay monthly until it becomes negative",
+   "Offer treatment for latent tuberculosis infection with a recommended short-course regimen such as four months of daily rifampin or three months of weekly rifapentine plus isoniazid, after counselling on adherence, liver symptoms, and drug interactions",
+   "Reassure her that a positive test never needs treatment",
    "Isolate her from her family for two weeks"
   ],
   "correct": 2,
@@ -2210,12 +2210,12 @@
   "text": "A 63-year-old man smoked one pack daily for 35 years and quit six years ago. He feels well and asks about lung cancer screening after seeing an advertisement. He has no hemoptysis, weight loss, or chest pain. What is the most appropriate advice?",
   "options": [
    "Screening is never recommended in Canada",
-   "Order a chest radiograph every year for screening",
+   "Discuss low-dose CT screening through an organized program if available, because adults aged about 55–74 with at least a 30 pack-year history who currently smoke or quit within 15 years are the group shown to benefit, including counselling on false positives, follow-up scans, and smoking abstinence",
    "Order sputum cytology annually",
-   "Order tumour markers and a PET scan",
-   "Discuss low-dose CT screening through an organized program if available, because adults aged about 55–74 with at least a 30 pack-year history who currently smoke or quit within 15 years are the group shown to benefit, including counselling on false positives, follow-up scans, and smoking abstinence"
+   "Order a chest radiograph every year for screening",
+   "Order tumour markers and a PET scan"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "Low-dose CT screening reduces lung-cancer mortality in high-risk adults, and Canadian guidance supports offering it to people roughly 55–74 years old with at least a 30 pack-year smoking history who currently smoke or quit within the past 15 years, ideally within organized programs with standardized nodule follow-up. This man has a 35 pack-year history and quit six years ago, so he fits the high-risk group. Shared decision-making must cover false positives, incidental findings, radiation, possible invasive procedures, and the fact that screening does not replace staying smoke-free. Symptomatic patients need diagnostic imaging, not screening. Eligibility details and program availability vary by province, so referral pathways should be checked locally. Why the others are wrong: A is outdated. B and C do not reduce mortality as screening tests. D is not screening and invites harm and cost. Only low-dose CT in the defined high-risk group has proven benefit. Canadian trap: Screen the right lungs: age, pack-years, and quit time decide. Chest radiographs and tumour markers do not."
  },
  {
@@ -2224,13 +2224,13 @@
   "sub": "Pulmonology",
   "text": "A 59-year-old man treated for pneumonia remains febrile on day five with a moderate pleural effusion. Ultrasound-guided thoracentesis yields cloudy fluid with pH 7.05, low glucose, high LDH, and Gram-positive cocci. What is the most appropriate management?",
   "options": [
-   "Continue antibiotics alone and repeat imaging in one month",
-   "Arrange prompt chest-tube drainage with antibiotics and specialist input, because infected pleural fluid with pH below 7.2 will not resolve with antibiotics alone",
    "Give diuretics and restrict fluids",
    "Perform therapeutic thoracentesis once and discharge him",
+   "Arrange prompt chest-tube drainage with antibiotics and specialist input, because infected pleural fluid with pH below 7.2 will not resolve with antibiotics alone",
+   "Continue antibiotics alone and repeat imaging in one month",
    "Start anticoagulation for presumed pulmonary embolism"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "Persistent fever with a parapneumonic effusion demands diagnostic thoracentesis. Fluid that is purulent, Gram-stain or culture positive, or has pH below about 7.2 indicates a complicated parapneumonic effusion or empyema that requires drainage in addition to antibiotics; otherwise loculation, sepsis, and trapped lung follow. Ultrasound guidance improves safety, and respirology or thoracic surgery input helps decide on tube size, fibrinolytics, or surgical referral if drainage fails. Continue antibiotics covering typical pneumonia organisms and anaerobes as advised, send fluid for culture and chemistry, and monitor for bronchopleural fistula or sepsis. Light's criteria help classify exudates, but in infected fluid the pH and microbiology drive the drainage decision. Why the others are wrong: A allows an empyema to organize. C treats heart failure that is not described. D leaves infected fluid behind. E treats the wrong problem and increases bleeding risk around procedures. Canadian trap: In parapneumonic effusion, pH below 7.2 means drain. Antibiotics alone will not sterilize an empyema."
  },
  {
@@ -2239,13 +2239,13 @@
   "sub": "Pulmonology",
   "text": "A 70-year-old woman with severe COPD develops sudden dyspnea and pleuritic pain. Saturation is 89% on room air. Chest radiograph shows a moderate right pneumothorax with underlying emphysema. She is normotensive and alert. What is the most appropriate management?",
   "options": [
-   "Discharge home with analgesia because she is normotensive",
+   "Start thrombolysis for presumed pulmonary embolism",
+   "Give high-dose corticosteroids and review in one week",
    "Needle aspiration in clinic and immediate discharge without observation",
    "Admit to hospital, give controlled oxygen, arrange chest-tube drainage with specialist input, monitor for air leak and re-expansion, and counsel against air travel until resolved and cleared and against scuba diving",
-   "Start thrombolysis for presumed pulmonary embolism",
-   "Give high-dose corticosteroids and review in one week"
+   "Discharge home with analgesia because she is normotensive"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "A pneumothorax in a patient with underlying lung disease is a secondary spontaneous pneumothorax and is poorly tolerated even when moderate in size. Hypoxemia with severe COPD warrants admission, controlled oxygen, and usually chest-tube drainage rather than simple observation or discharge after aspiration, because recurrence and persistent air leak are common and respiratory reserve is limited. Monitor for tension physiology, subcutaneous emphysema, and re-expansion pulmonary edema, provide analgesia and thromboprophylaxis, and involve respirology or thoracic surgery early, especially if the lung does not re-expand. Counsel her not to fly until the pneumothorax has fully resolved and she is cleared, and that scuba diving is generally contraindicated after spontaneous pneumothorax unless definitive surgery and specialist clearance occur. Why the others are wrong: A and B underestimate secondary pneumothorax risk. D treats a different emergency. E does not re-expand the lung. Stability now does not guarantee stability tonight. Canadian trap: Secondary pneumothorax means admit and drain. The underlying lung disease is what makes it dangerous."
  },
  {
@@ -2254,13 +2254,13 @@
   "sub": "Pulmonology",
   "text": "A 68-year-old man has two years of progressive exertional dyspnea, dry cough, clubbing, and bibasal fine Velcro-like crackles. High-resolution CT shows basal subpleural honeycombing with traction bronchiectasis and no ground-glass predominance. Autoimmune screen is negative and he has no relevant exposures. What is the most appropriate management?",
   "options": [
-   "Start high-dose prednisone plus azathioprine",
    "Reassure him that crackles are due to aging and review in five years",
-   "Start long-term broad-spectrum antibiotics",
    "Refer urgently to respirology for confirmation of idiopathic pulmonary fibrosis, discuss antifibrotic therapy, pulmonary rehabilitation, vaccination, oxygen assessment, reflux and sleep-apnea management, transplant suitability, and advance-care planning; avoid immunosuppression",
+   "Start high-dose prednisone plus azathioprine",
+   "Start long-term broad-spectrum antibiotics",
    "Order weekly chest radiographs to monitor honeycombing"
   ],
-  "correct": 3,
+  "correct": 1,
   "rationale": "Progressive dyspnea, clubbing, Velcro crackles, and basal subpleural honeycombing define a usual interstitial pneumonia pattern consistent with idiopathic pulmonary fibrosis after exposures and connective-tissue disease are excluded. Antifibrotic drugs such as nintedanib or pirfenidone slow decline in lung function and are started through specialist care after liver, bleeding, gastrointestinal, and drug-interaction review. Supportive care matters as much: pulmonary rehabilitation, influenza, pneumococcal, COVID-19, and RSV vaccination as eligible, supplemental oxygen when indicated, treatment of reflux and sleep apnea, smoking abstinence, early transplant referral for suitable patients, and honest advance-care planning. Immunosuppression with prednisone and azathioprine increased harm in idiopathic pulmonary fibrosis and must be avoided unless another diagnosis emerges. Why the others are wrong: A is a harmful historical regimen. B abandons a progressive fatal disease. C does not treat fibrosis. E adds radiation without changing management. Specialist confirmation and antifibrotic discussion are the priorities. Canadian trap: Honeycombing plus Velcro crackles is fibrosis, not infection. Steroids harm in IPF; antifibrotics and supportive care help."
  },
  {
@@ -2269,13 +2269,13 @@
   "sub": "Pulmonology",
   "text": "A 52-year-old long-haul truck driver in Ontario reports loud snoring, witnessed apneas, morning headaches, and falling asleep at red lights. BMI is 36, neck circumference is large, and blood pressure is 152/94 despite two drugs. He begs you not to document sleep apnea because he fears losing his licence. What is the most appropriate approach?",
   "options": [
-   "Promise secrecy and prescribe a sedative for sleep",
    "Arrange urgent sleep testing and treatment such as CPAP if confirmed, counsel him not to drive while sleepy, explain provincial reporting duties for conditions that may impair driving, document the discussion, and support him through licensing and workplace processes",
-   "Tell him caffeine before driving is sufficient",
+   "Promise secrecy and prescribe a sedative for sleep",
+   "Advise him to drive only at night when traffic is lighter",
    "Order a brain MRI and take no other action",
-   "Advise him to drive only at night when traffic is lighter"
+   "Tell him caffeine before driving is sufficient"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "Excessive daytime sleepiness with witnessed apneas, obesity, large neck, morning headaches, and resistant hypertension is obstructive sleep apnea until proven otherwise, and in a commercial driver it is a public-safety emergency. He needs prompt sleep-medicine assessment, objective testing, and effective therapy, usually CPAP, with adherence support because treatment improves sleepiness, blood pressure, and crash risk. Counsel him clearly not to drive while sleepy. In Ontario and several other provinces, physicians have mandatory reporting duties for medical conditions that may impair driving, including sleep apnea with daytime sleepiness; rules differ by province, so explain your duty honestly, document carefully, and help him understand that treatment and demonstrated control are the route back to licensing. Empathy and practical support matter, but secrecy does not. Why the others are wrong: A endangers the public and worsens apnea with sedation. C masks sleepiness without treating obstruction. D delays the real diagnosis. E increases risk when sleepiness is worst. Canadian trap: Sleep apnea plus a commercial licence is a safety issue, not a secret. Test, treat, counsel, and follow provincial reporting rules."
  },
  {
@@ -2284,13 +2284,13 @@
   "sub": "Pulmonology",
   "text": "A 47-year-old woman who smokes 20 cigarettes daily wants to quit after a COPD diagnosis. She has tried willpower alone twice. She has no history of seizures, eating disorder, or unstable psychiatric illness, is not pregnant, and takes no interacting drugs. What is the most appropriate plan?",
   "options": [
-   "Offer combination pharmacotherapy and behavioural support, such as varenicline started before a set quit date or combination nicotine replacement, with follow-up, trigger planning, and referral to provincial quit resources",
-   "Tell her to cut down by one cigarette per month without medication or follow-up",
-   "Prescribe an antibiotic to prevent exacerbations instead of addressing smoking",
+   "Wait until she develops lung cancer before discussing cessation",
    "Advise e-cigarettes indefinitely without a quit plan or follow-up",
-   "Wait until she develops lung cancer before discussing cessation"
+   "Tell her to cut down by one cigarette per month without medication or follow-up",
+   "Offer combination pharmacotherapy and behavioural support, such as varenicline started before a set quit date or combination nicotine replacement, with follow-up, trigger planning, and referral to provincial quit resources",
+   "Prescribe an antibiotic to prevent exacerbations instead of addressing smoking"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Smoking cessation is the single most effective therapy in COPD, and combination treatment beats willpower. Varenicline, started about a week before the quit date, or combination nicotine replacement (a patch plus a short-acting form for cravings), plus counselling, quit-date planning, trigger and withdrawal strategies, and scheduled follow-up, roughly doubles or triples success compared with unaided attempts. Screen for contraindications and interactions, discuss nausea and vivid dreams with varenicline and skin or sleep effects with nicotine replacement, and connect her with provincial quit lines and programs, which often subsidize medication. Congratulate her, plan for slips without shame, and review mood, weight, inhaler technique, vaccinations, and exacerbation action plan at follow-up. Why the others are wrong: B is slow and usually fails without support. C does not address the cause. D substitutes one dependence for another without a plan. E abandons prevention. Pharmacotherapy plus counselling plus follow-up is the standard. Canadian trap: Do not send a motivated quitter out with willpower alone. Medication, counselling, a quit date, and follow-up change outcomes."
  },
  {
@@ -2300,12 +2300,12 @@
   "text": "A healthy 67-year-old man in Canada asks which vaccines he should have. He had childhood immunizations, received influenza vaccine last year, has never had pneumococcal or shingles vaccine, and has no immunocompromise or vaccine allergy. What is the most appropriate recommendation?",
   "options": [
    "No vaccines are needed after age 65",
-   "Annual influenza vaccine only",
-   "Recommend annual influenza, COVID-19 vaccination as currently advised, pneumococcal vaccination with a conjugate vaccine such as PCV20 according to current Canadian guidance, recombinant zoster vaccine, and discuss RSV vaccine, which is recommended for older adults in Canada, documenting shared decision-making",
    "MMR, varicella, and yellow fever vaccines",
-   "Antibiotic prophylaxis every winter instead of vaccines"
+   "Antibiotic prophylaxis every winter instead of vaccines",
+   "Annual influenza vaccine only",
+   "Recommend annual influenza, COVID-19 vaccination as currently advised, pneumococcal vaccination with a conjugate vaccine such as PCV20 according to current Canadian guidance, recombinant zoster vaccine, and discuss RSV vaccine, which is recommended for older adults in Canada, documenting shared decision-making"
   ],
-  "correct": 2,
+  "correct": 4,
   "rationale": "Older adults carry the highest risk of severe influenza, COVID-19, pneumococcal disease, shingles, and RSV. Canadian guidance recommends annual influenza vaccination, staying up to date with COVID-19 vaccination, pneumococcal conjugate vaccination for adults 65 and older (with PCV20 simplifying schedules for many), recombinant zoster vaccine for adults 50 and older, and RSV vaccination for older adults, with age thresholds and funding varying by province. Review his record, prior reactions, egg or component allergy, anticoagulant use for intramuscular injection, and timing after recent infection or vaccination. Vaccination visits are also a chance to review smoking, inhaler use if relevant, blood pressure, cancer screening, and advance-care planning. Why the others are wrong: A and B leave preventable disease unaddressed. D targets diseases and travel risks not indicated here. E promotes resistance and adverse effects without preventing viral or pneumococcal disease. Canadian trap: At 67, the vaccine list is influenza, COVID-19, pneumococcal, shingles, and a discussion about RSV. Check provincial funding and record it."
  },
  {
@@ -2314,13 +2314,13 @@
   "sub": "Pulmonology",
   "text": "A 60-year-old man with prior tuberculosis and bronchiectasis coughs up about 300 mL of blood over one hour. He is tachypneic, saturation is 90% on oxygen, and blood is coming from the right lung based on imaging and examination. What is the most appropriate immediate management?",
   "options": [
-   "Send him for outpatient bronchoscopy next week",
-   "Start oral tranexamic acid and discharge if bleeding slows",
-   "Give a cough suppressant and reassess tomorrow",
    "Call for airway and critical-care help, position him with the bleeding right side down, give oxygen, establish large-bore access, correct coagulopathy, keep him nil by mouth, and arrange urgent bronchoscopy and bronchial artery embolization through interventional radiology",
-   "Start full-dose anticoagulation for possible pulmonary embolism"
+   "Give a cough suppressant and reassess tomorrow",
+   "Start oral tranexamic acid and discharge if bleeding slows",
+   "Start full-dose anticoagulation for possible pulmonary embolism",
+   "Send him for outpatient bronchoscopy next week"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "Massive hemoptysis kills by asphyxiation more often than by blood loss. Airway protection comes first: call anesthesia, critical care, respirology, thoracic surgery, and interventional radiology early; give oxygen; position the patient bleeding-side down to protect the non-bleeding lung; establish large-bore intravenous access; type and crossmatch; correct coagulopathy and hold anticoagulants or antiplatelets as advised. Urgent bronchoscopy can localize and temporize bleeding, while bronchial artery embolization is often definitive for bronchiectasis or prior tuberculosis. CT angiography, when he is stable enough, maps the bleeding vessel. Intubation, if needed, should use a large-bore tube to allow bronchoscopy and suction, performed by the most experienced team available. Why the others are wrong: A, B, and C dangerously underestimate airway risk. E worsens bleeding. Positioning and early embolization pathways save lives. Canadian trap: In massive hemoptysis, protect the good lung: bleeding side down, airway help early, embolization fast."
  },
  {
@@ -2329,13 +2329,13 @@
   "sub": "Pulmonology",
   "text": "A 45-year-old woman has cough, dyspnea, bilateral hilar lymphadenopathy, erythema nodosum, and uveitis. Calcium is 3.05 mmol/L with suppressed PTH, creatinine is rising, and vitamin D supplements were recently started for fatigue. Biopsy shows non-caseating granulomas with negative stains and cultures. What is the most appropriate management?",
   "options": [
-   "Increase vitamin D and calcium intake for bone health",
    "Stop vitamin D and calcium supplements, hydrate, avoid sun overexposure, refer to respirology and ophthalmology, and start corticosteroids for symptomatic hypercalcemia with renal impairment and uveitis under specialist direction",
-   "Start antituberculosis therapy immediately without further review",
    "Reassure her that hypercalcemia is unrelated and needs no follow-up",
-   "Give a thiazide diuretic to lower blood pressure"
+   "Start antituberculosis therapy immediately without further review",
+   "Give a thiazide diuretic to lower blood pressure",
+   "Increase vitamin D and calcium intake for bone health"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "Sarcoid granulomas produce calcitriol outside normal feedback control, causing hypercalcemia and hypercalciuria that worsen with vitamin D or calcium supplements and sun exposure. Suppressed PTH with hilar adenopathy, erythema nodosum, uveitis, and non-caseating granulomas fits sarcoidosis after infection and malignancy are excluded. Stop supplements, hydrate, monitor calcium and kidney function, and involve respirology and ophthalmology. Corticosteroids are indicated for symptomatic hypercalcemia with renal impairment, sight-threatening uveitis, cardiac or neurologic disease, or progressive pulmonary involvement. Screen for cardiac sarcoidosis with history, ECG, and further testing as advised, assess bone health before prolonged steroids, and arrange vaccination and infection screening. Why the others are wrong: A fuels calcitriol-mediated hypercalcemia. C treats tuberculosis that workup does not support. D ignores kidney and eye risk. E thiazides raise calcium further. Canadian trap: In sarcoidosis, vitamin D can be poison. Stop supplements, hydrate, and use steroids when organs are threatened."
  },
  {
@@ -2344,13 +2344,13 @@
   "sub": "Pulmonology",
   "text": "A 55-year-old dairy farmer reports recurrent fever, cough, and dyspnea four to eight hours after cleaning a moldy barn, improving on holidays. Examination shows crackles, saturation falls with exertion, and CT shows diffuse ground-glass opacities with mosaic attenuation. What is the most appropriate management?",
   "options": [
+   "Reassure him that farming exposures never cause lung disease",
    "Advise antigen avoidance with respiratory protection and workplace changes, refer to respirology and occupational health, assess lung function, and use corticosteroids only for severe or progressive disease under specialist direction",
-   "Prescribe repeated antibiotics after every barn exposure",
    "Tell him to keep working without protection to build tolerance",
    "Start antifungal therapy for invasive aspergillosis",
-   "Reassure him that farming exposures never cause lung disease"
+   "Prescribe repeated antibiotics after every barn exposure"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Recurrent flu-like symptoms hours after moldy hay or barn exposure, improvement away from work, crackles, exertional desaturation, and ground-glass change with mosaic attenuation point to hypersensitivity pneumonitis. The cornerstone is identifying and avoiding the antigen, with occupational-health involvement, ventilation and storage changes, and properly fitted respiratory protection; continued exposure can lead to irreversible fibrosis. Respirology assessment includes spirometry with diffusion capacity, imaging review, exposure history, and sometimes bronchoalveolar lavage or biopsy. Corticosteroids help severe or progressive inflammatory disease but do not substitute for avoidance. Counsel him about income and farm-operation pressures, involve family, and document occupational disease reporting or workers' compensation pathways as provincially required. Why the others are wrong: B treats infection that is not present. C accelerates fibrosis. D mislabels an immune reaction as invasive fungal infection. E dismisses a preventable occupational lung disease. Canadian trap: In hypersensitivity pneumonitis, avoidance is treatment. Steroids cannot outrun continued exposure."
  },
  {
@@ -2360,10 +2360,10 @@
   "text": "A 58-year-old woman with severe pneumonia is intubated. On FiO2 0.8 and PEEP 12 cm H2O, PaO2 is 68 mm Hg, giving a PaO2/FiO2 ratio of 85. Chest imaging shows bilateral infiltrates not explained by heart failure. Blood pressure is stable on low-dose vasopressor. What is the most appropriate ventilatory strategy?",
   "options": [
    "Use large tidal volumes to recruit the lung and normalize PaCO2 quickly",
-   "Extubate to room air to avoid ventilator-induced injury",
+   "Hyperventilate her to a PaCO2 of 25 mm Hg",
    "Use lung-protective ventilation with low tidal volumes based on predicted body weight, limit plateau pressure, apply appropriate PEEP, consider prone positioning for prolonged sessions, and treat the underlying cause with critical-care guidance",
    "Give high-dose diuretics and stop antibiotics",
-   "Hyperventilate her to a PaCO2 of 25 mm Hg"
+   "Extubate to room air to avoid ventilator-induced injury"
   ],
   "correct": 2,
   "rationale": "A PaO2/FiO2 ratio below 100 with bilateral infiltrates and no cardiac explanation is severe acute respiratory distress syndrome. Lung-protective ventilation with tidal volumes around 6 mL/kg predicted body weight and plateau pressure below 30 cm H2O reduces mortality, even if PaCO2 rises modestly. Appropriate PEEP, conservative fluids after resuscitation, treatment of pneumonia and sepsis, thromboprophylaxis, and early prone positioning for prolonged sessions in severe hypoxemia improve outcomes. Neuromuscular blockade, inhaled pulmonary vasodilators, and extracorporeal support are specialist decisions for refractory cases. Daily sedation interruption, head-of-bed elevation, and ventilator-associated pneumonia prevention remain part of care. Why the others are wrong: A causes ventilator-induced lung injury. B abandons a patient in severe respiratory failure. D misses source control and may worsen shock. E risks alkalosis, reduced cerebral perfusion, and lung injury. Canadian trap: In ARDS, small tidal volumes and prone positioning save lives. Chasing a normal PaCO2 injures the lung."
@@ -2375,12 +2375,12 @@
   "text": "A 29-year-old woman with cystic fibrosis has increased cough, thicker green sputum, fever, weight loss, and a drop in FEV1 from 68% to 52% predicted. Sputum cultures repeatedly grow Pseudomonas aeruginosa. She uses airway clearance and inhaled therapies. What is the most appropriate management?",
   "options": [
    "Reassure her that green sputum is expected and review in six months",
-   "Arrange urgent cystic fibrosis centre care with intravenous anti-pseudomonal antibiotics guided by prior cultures, intensified airway clearance, nutrition support, diabetes and liver review, and assessment for CFTR modulator eligibility and adherence",
-   "Start oral amoxicillin alone for seven days",
+   "Prescribe systemic corticosteroids as sole therapy",
    "Stop airway clearance to rest the lungs",
-   "Prescribe systemic corticosteroids as sole therapy"
+   "Start oral amoxicillin alone for seven days",
+   "Arrange urgent cystic fibrosis centre care with intravenous anti-pseudomonal antibiotics guided by prior cultures, intensified airway clearance, nutrition support, diabetes and liver review, and assessment for CFTR modulator eligibility and adherence"
   ],
-  "correct": 1,
+  "correct": 4,
   "rationale": "A fall in FEV1 with increased cough, sputum purulence, fever, and weight loss is a cystic fibrosis pulmonary exacerbation, and chronic Pseudomonas colonization predicts worse outcomes. She needs urgent CF-centre involvement, intravenous anti-pseudomonal therapy guided by previous susceptibilities (often two agents), intensified airway clearance, pancreatic enzyme and nutrition optimization, screening for CF-related diabetes and liver disease, and review of inhaled antibiotics, mucolytics, and highly effective CFTR modulator therapy, which has transformed prognosis for eligible genotypes. Check drug levels and kidney and hearing function with aminoglycosides, update vaccinations, assess mental health and treatment burden, and plan home intravenous therapy only when safe and supported. Why the others are wrong: A misses a prognostically important exacerbation. C lacks Pseudomonas coverage. D removes a cornerstone of care. E does not treat infection and worsens glucose and bone health. Canadian trap: In cystic fibrosis, an FEV1 drop is an emergency for the lungs. Treat Pseudomonas early and protect nutrition."
  },
  {
@@ -2389,13 +2389,13 @@
   "sub": "Pulmonology",
   "text": "A 38-year-old woman has progressive exertional dyspnea, syncope on climbing stairs, loud P2, right ventricular heave, and edema. Echocardiogram shows a dilated right ventricle with estimated pulmonary artery systolic pressure of 70 mm Hg and no left-heart disease. What is the most appropriate next step?",
   "options": [
-   "Start a calcium-channel blocker at high dose in clinic",
    "Start lifelong anticoagulation and reassure her",
    "Prescribe sildenafil from an online pharmacy without testing",
-   "Refer urgently to a pulmonary hypertension centre for right-heart catheterization and classification, evaluate causes such as connective-tissue disease, HIV, liver disease, congenital heart disease, and chronic thromboembolism, and avoid empiric vasodilators until assessed",
-   "Tell her to exercise through syncope to build stamina"
+   "Start a calcium-channel blocker at high dose in clinic",
+   "Tell her to exercise through syncope to build stamina",
+   "Refer urgently to a pulmonary hypertension centre for right-heart catheterization and classification, evaluate causes such as connective-tissue disease, HIV, liver disease, congenital heart disease, and chronic thromboembolism, and avoid empiric vasodilators until assessed"
   ],
-  "correct": 3,
+  "correct": 4,
   "rationale": "Exertional syncope with right-heart failure signs and severe pulmonary hypertension on echocardiogram requires urgent specialist classification. Right-heart catheterization confirms pulmonary arterial hypertension, measures pressures and cardiac output, and tests vasoreactivity in selected patients; only a minority are true vasodilator responders who benefit from high-dose calcium-channel blockers, and empiric use can cause collapse. Workup must separate pulmonary arterial hypertension from left-heart disease, lung disease, chronic thromboembolic disease (which may be surgically curable), and other causes, with autoimmune, HIV, liver, sleep, and congenital-heart assessment. Modern targeted therapies, diuretics, oxygen, vaccination, pregnancy counselling, and transplant referral are centre-based decisions. Advise her to avoid strenuous exertion and seek urgent care for syncope or chest pain. Why the others are wrong: A can precipitate right-heart failure without vasoreactivity testing. B is not routine and misses classification. C bypasses diagnosis and safety monitoring. E risks sudden death. Canadian trap: Pulmonary hypertension needs a catheter and a centre, not a guess. Empiric vasodilators can collapse the right ventricle."
  },
  {
@@ -2404,13 +2404,13 @@
   "sub": "Pulmonology",
   "text": "A 42-year-old man who smoked lightly in his twenties has severe basal emphysema, chronic dyspnea, and a brother with liver disease. Spirometry shows FEV1 38% predicted with reduced diffusion capacity. What is the most appropriate evaluation and management?",
   "options": [
+   "Advise him to take up vaping to replace cigarettes",
+   "Start lifelong oral corticosteroids",
    "Test alpha-1 antitrypsin level and genotype, refer to respirology, ensure complete smoking and dust avoidance, optimize inhalers, rehabilitation, and vaccination, assess liver disease, offer family testing, and discuss augmentation therapy and transplant referral as specialist options",
    "Reassure him that emphysema at 42 is always due to smoking alone",
-   "Start lifelong oral corticosteroids",
-   "Order annual whole-body PET scans",
-   "Advise him to take up vaping to replace cigarettes"
+   "Order annual whole-body PET scans"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Early-onset basal emphysema out of proportion to smoking, especially with a family history of lung or liver disease, should prompt alpha-1 antitrypsin testing. Deficiency allows unopposed neutrophil elastase to destroy lung tissue and can also cause liver disease from polymer accumulation. Management combines complete avoidance of smoking, vaping, and occupational dusts; inhaler optimization; pulmonary rehabilitation; influenza, pneumococcal, COVID-19, and RSV vaccination as eligible; oxygen assessment; and treatment of exacerbations. Augmentation therapy with intravenous alpha-1 antitrypsin is a specialist decision for selected patients with severe deficiency and emphysema, and early transplant referral matters in advanced disease. Offer cascade testing and genetic counselling to relatives and assess his liver with enzymes, imaging, and hepatology input as needed. Why the others are wrong: B misses a hereditary, family-relevant diagnosis. C adds harm without slowing emphysema. D adds radiation without purpose. E substitutes another inhaled injury. Canadian trap: Emphysema too early or too basal means test alpha-1. Protect the lungs, check the liver, and test the family."
  },
  {
@@ -2419,13 +2419,13 @@
   "sub": "Pulmonology",
   "text": "A 66-year-old man with alcohol use disorder and poor dentition has three weeks of fever, foul-smelling sputum, weight loss, and a cavitary infiltrate with an air-fluid level in the right lower lobe. He is stable, saturation is 94% on room air, and there is no empyema. What is the most appropriate management?",
   "options": [
-   "Insert a chest tube into the abscess immediately",
-   "Give three days of oral azithromycin and discharge without follow-up",
    "Start antibiotics with anaerobic coverage such as amoxicillin-clavulanate (adjusted for allergy and severity), arrange dental care, alcohol-use support, nutrition, and follow-up imaging until resolution, reserving bronchoscopy or drainage for obstruction, failure to improve, or complications",
+   "Perform immediate lobectomy",
    "Start antituberculosis therapy without sputum testing",
-   "Perform immediate lobectomy"
+   "Give three days of oral azithromycin and discharge without follow-up",
+   "Insert a chest tube into the abscess immediately"
   ],
-  "correct": 2,
+  "correct": 0,
   "rationale": "Foul sputum, poor dentition, alcohol use, subacute fever, and a cavitary air-fluid level in a dependent lobe define an aspiration lung abscess, usually polymicrobial with anaerobes. Most patients respond to prolonged antibiotics with anaerobic coverage, guided by severity, allergy, and local guidance, continued until clinical and radiographic resolution, which may take weeks. Dental source control, alcohol-use treatment, nutrition, physiotherapy, and aspiration precautions matter. Bronchoscopy is reserved for suspected obstruction by tumour or foreign body, failure to improve, or atypical features; percutaneous or surgical drainage is for selected failures or complications because routine drainage risks bronchopleural fistula and empyema. Send sputum studies, consider tuberculosis and malignancy if the course is atypical, and ensure follow-up imaging in an older smoker. Why the others are wrong: A risks pleural contamination. B is too short and lacks reliable anaerobic coverage. D skips diagnostics. E is excessive first-line therapy in a stable patient. Canadian trap: Lung abscess needs weeks of anaerobic coverage and dental care, not a routine chest tube."
  },
  {
@@ -2434,10 +2434,10 @@
   "sub": "Pulmonology",
   "text": "A 71-year-old man with COPD on a long-acting beta-agonist plus long-acting muscarinic antagonist has had two exacerbations requiring steroids in the past year. Blood eosinophils are 340 cells/microL. Inhaler technique and adherence are good, and he has quit smoking. What is the most appropriate next step?",
   "options": [
-   "Stop all inhalers because exacerbations mean treatment failure",
-   "Add inhaled corticosteroid to make triple therapy, counsel on pneumonia, oral candidiasis, and hoarseness, provide an exacerbation action plan, and review vaccination and pulmonary rehabilitation",
    "Start daily oral prednisone indefinitely",
+   "Add inhaled corticosteroid to make triple therapy, counsel on pneumonia, oral candidiasis, and hoarseness, provide an exacerbation action plan, and review vaccination and pulmonary rehabilitation",
    "Prescribe chronic opioids for dyspnea without specialist review",
+   "Stop all inhalers because exacerbations mean treatment failure",
    "Switch to a short-acting inhaler only"
   ],
   "correct": 1,
@@ -2449,11 +2449,11 @@
   "sub": "Pulmonology",
   "text": "A 30-year-old woman at 18 weeks of pregnancy has asthma controlled on a daily inhaled corticosteroid. She wants to stop it because she fears harming the baby. She has had one prior emergency visit for asthma. What is the most appropriate counselling?",
   "options": [
+   "Advise termination of pregnancy because of asthma",
    "Advise her to stop the inhaled corticosteroid and use salbutamol only",
    "Switch to daily oral prednisone to avoid inhalers",
-   "Tell her asthma always improves in pregnancy so no plan is needed",
    "Recommend continuing inhaled corticosteroid therapy, explain that uncontrolled asthma poses greater risk to mother and fetus than controller medication, provide an action plan, review technique and triggers, and ensure influenza and other recommended vaccinations in pregnancy",
-   "Advise termination of pregnancy because of asthma"
+   "Tell her asthma always improves in pregnancy so no plan is needed"
   ],
   "correct": 3,
   "rationale": "Uncontrolled asthma in pregnancy increases risks of preeclampsia, preterm birth, low birth weight, and maternal hypoxemia, whereas inhaled corticosteroids have a reassuring safety record and remain the controller of choice. Stopping therapy because of medication fear is a common and dangerous trap. Continue the lowest effective dose, review inhaler technique and adherence, treat rhinitis and reflux, avoid smoke and triggers, and give a written action plan for worsening symptoms, including when to seek urgent care and that oral corticosteroids should not be withheld in a severe attack. Influenza, COVID-19, Tdap, and RSV vaccination in pregnancy follow current Canadian guidance and also protect the infant. Coordinate obstetric and primary-care follow-up and monitor fetal growth if asthma is severe or poorly controlled. Why the others are wrong: A and B increase risk; oral steroids are for exacerbations, not daily control. C is false, as asthma may worsen, improve, or stay the same. E is inappropriate and harmful counselling. Canadian trap: In pregnancy, uncontrolled asthma is the danger, not the inhaled steroid. Keep the controller and give an action plan."
@@ -2464,13 +2464,13 @@
   "sub": "Pulmonology",
   "text": "A 21-year-old man presents with one week of dyspnea, cough, fever, nausea, and weight loss. Saturation is 88% on room air. CT shows bilateral ground-glass opacities. He vapes cannabis cartridges bought informally several times daily. Infectious workup is negative so far. What is the most appropriate management?",
   "options": [
-   "Reassure him that vaping cannot injure lungs and discharge him",
-   "Advise complete cessation of vaping, admit for oxygen and monitoring, involve respirology, exclude infection and other causes, consider corticosteroids for significant hypoxemia under specialist direction, and report and counsel on product source and addiction support",
+   "Order outpatient spirometry in six months only",
    "Start antituberculosis therapy",
+   "Reassure him that vaping cannot injure lungs and discharge him",
    "Prescribe a nicotine patch and tell him to keep vaping cannabis",
-   "Order outpatient spirometry in six months only"
+   "Advise complete cessation of vaping, admit for oxygen and monitoring, involve respirology, exclude infection and other causes, consider corticosteroids for significant hypoxemia under specialist direction, and report and counsel on product source and addiction support"
   ],
-  "correct": 1,
+  "correct": 4,
   "rationale": "Subacute dyspnea, hypoxemia, gastrointestinal symptoms, bilateral ground-glass opacities, and heavy use of informally sourced cannabis vaping products fit e-cigarette or vaping product use-associated lung injury, linked especially to vitamin E acetate in illicit THC cartridges. It remains a diagnosis of exclusion, so infection including influenza, COVID-19, and other pathogens, cardiac failure, and other interstitial diseases must be assessed. He needs admission, oxygen, complete vaping cessation, respirology input, and corticosteroids when hypoxemia is significant, with monitoring for relapse during taper. Counsel non-judgmentally about addiction, product source, and risks to friends using the same supply, offer cessation resources, and follow provincial reporting pathways for vaping-related illness where applicable. Why the others are wrong: A dismisses a potentially fatal injury. C and E delay correct care. D ignores the exposure causing disease. Cessation plus supportive and anti-inflammatory therapy is the core. Canadian trap: Vaping can cause severe lung injury, especially informal THC cartridges. Stop exposure, support oxygenation, exclude infection."
  },
  {
@@ -2479,13 +2479,13 @@
   "sub": "Pulmonology",
   "text": "A 50-year-old man with smear-positive pulmonary tuberculosis refuses isolation and treatment, saying he must work and does not trust authorities. He coughs in a crowded shelter and has young grandchildren at home. He has decision-making capacity. What is the most appropriate approach?",
   "options": [
-   "Respect his refusal completely and take no further action",
    "Physically restrain him in clinic and force medication without legal process",
-   "Engage him with interpreter and cultural supports, address income, housing, and stigma barriers, notify public health immediately, use the least restrictive measures first such as supported isolation and directly observed therapy, and involve public-health legal orders or detention only as provincial law allows when risk persists",
+   "Respect his refusal completely and take no further action",
    "Discharge him and warn the shelter by posting his name publicly",
-   "Tell his family to lock him in a room at home"
+   "Tell his family to lock him in a room at home",
+   "Engage him with interpreter and cultural supports, address income, housing, and stigma barriers, notify public health immediately, use the least restrictive measures first such as supported isolation and directly observed therapy, and involve public-health legal orders or detention only as provincial law allows when risk persists"
   ],
-  "correct": 2,
+  "correct": 4,
   "rationale": "Capacity does not end the analysis when an infectious patient endangers others. Tuberculosis is reportable, and public health has legal tools that balance individual liberty with protection of contacts, especially young children and shelter residents. Start with engagement: interpreter, trusted community or Indigenous health supports where appropriate, clear explanation, and practical help with income, housing, food, and work so isolation and treatment are feasible. Offer directly observed therapy and incentives or enablers. If he continues to refuse and remains infectious, provincial public-health legislation permits orders for examination, isolation, and treatment, and detention as a last resort with due process. Confidentiality still matters: share information only as required for public-health protection, never by public shaming. Why the others are wrong: A abandons contacts to preventable infection. B and E are unlawful and unsafe. D breaches privacy and trust. Supported, least-restrictive public-health action is the Canadian approach. Canadian trap: With infectious tuberculosis, autonomy meets public safety. Support first, notify public health, use legal orders only as needed."
  }
 ]
