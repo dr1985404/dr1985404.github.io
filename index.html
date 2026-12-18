@@ -1724,5 +1724,340 @@
   },500);
 })();
 </script>
+<!-- Topic-filter fix, 2026-12-18: strong-phrase topic matching, stem only; nothing removed -->
+<script>
+(function(){
+/*MVCORE*/
+  // Strong phrases only: a topic match needs a disease-specific phrase in the
+  // stem (never rationale/options), or a combination of characteristic signs.
+  // Single generic symptoms (chest pain, dyspnea, edema, fever, weakness,
+  // bleeding, creatinine, potassium...) never match on their own.
+  // s=strong phrases, g=sign groups (alternatives), n=groups needed,
+  // k=at least one of these key signs must be present, w=weak fill terms.
+  // A trailing * means prefix match (glomerul* matches glomerular).
+  var MV_TOPICS={
+    'Heart Failure':{s:['heart failure','hfref','hfpef','systolic dysfunction','diastolic dysfunction','reduced ejection fraction','ejection fraction','bnp','nt-probnp','brain natriuretic','natriuretic peptide','cardiogenic pulmonary edema','acute decompensated','nyha','left ventricular dysfunction','ventricular dysfunction','dilated cardiomyopathy','cardiac resynchronization'],
+      g:[['orthopnea','orthopnoea'],['paroxysmal nocturnal dyspnea','paroxysmal nocturnal dyspnoea','pnd'],['jugular venous','jvp','neck vein distension','distended neck veins'],['crackles','rales','bibasal crepitations','crepitations'],['peripheral edema','pitting edema','pedal edema','ankle edema','leg edema','lower extremity edema'],['dyspnea','dyspnoea','shortness of breath','breathlessness'],['s3 gallop','third heart sound','gallop rhythm'],['pulmonary edema','pulmonary oedema'],['weight gain','gained weight'],['cardiomegaly','enlarged cardiac silhouette']],
+      n:3,k:['orthopnea','orthopnoea','paroxysmal nocturnal','jugular venous','jvp','crackles','rales','crepitations','gallop','pulmonary edema','pulmonary oedema'],
+      w:['edema','dyspnea','shortness of breath','furosemide','diuretic','orthopnea','crackles']},
+    'Acute Coronary Syndrome':{s:['myocardial infarction','stemi','nstemi','acute coronary syndrome','unstable angina','st elevation','st-segment elevation','st segment elevation','coronary occlusion','primary pci','thrombolysis for'],
+      g:[['troponin'],['chest pain','chest pressure','chest tightness','retrosternal'],['st depression','t wave inversion','ecg changes','ischemic changes'],['radiat* to the jaw','radiat* to the left arm','radiating to']],
+      n:3,k:['troponin','st depression','t wave inversion'],
+      w:['angina','troponin','chest pain','coronary']},
+    'Arrhythmia':{s:['atrial fibrillation','atrial flutter','ventricular tachycardia','ventricular fibrillation','supraventricular tachycardia','svt','wolff-parkinson','wpw','heart block','atrioventricular block','av block','sick sinus','torsades','long qt','brugada','pacemaker','cardioverter','defibrillator','sinus node dysfunction','premature ventricular','ventricular ectop*','atrial ectop*'],
+      g:[['palpitations'],['irregularly irregular'],['heart rate of 1','heart rate of 2','pulse of 1','rate of 1','rate of 2'],['syncope','presyncope','lightheaded']],
+      n:2,k:['irregularly irregular'],
+      w:['arrhythmia','tachycardia','bradycardia','palpitations','ecg']},
+    'Hypertension':{s:['hypertension','hypertensive','antihypertensive','resistant hypertension','hypertensive emergency','hypertensive urgency','blood pressure is 1','blood pressure is 2','bp is 1','bp is 2','blood pressure of 1','blood pressure of 2'],
+      g:[['blood pressure'],['mmhg'],['headache','visual changes','papilledema']],
+      n:2,k:['mmhg'],
+      w:['blood pressure','hypertension']},
+    'Valves & Murmurs':{s:['aortic stenosis','aortic regurgitation','mitral stenosis','mitral regurgitation','mitral valve prolapse','tricuspid regurgitation','tricuspid stenosis','pulmonic stenosis','pulmonary stenosis','valvular','prosthetic valve','endocarditis','opening snap','austin flint'],
+      g:[['murmur'],['diastolic','systolic','holosystolic','pansystolic','crescendo','decrescendo'],['radiat* to the carotid','radiat* to the axilla','carotid upstroke','pulsus parvus']],
+      n:2,k:['murmur'],
+      w:['murmur','valve','mitral','aortic']},
+    'Stroke & TIA':{s:['ischemic stroke','hemorrhagic stroke','haemorrhagic stroke','transient ischemic','tia','alteplase','thrombolysis','thrombectomy','hemiparesis','hemiplegia','aphasia','facial droop','nihss','subarachnoid hemorrhage','subarachnoid haemorrhage'],
+      g:[['weakness','numbness'],['sudden onset','suddenly'],['speech','vision loss','facial']],
+      n:3,k:['sudden onset','suddenly'],
+      w:['stroke','weakness']},
+    'Headache':{s:['migraine','cluster headache','tension headache','subarachnoid','thunderclap','temporal arteritis','giant cell arteritis','meningitis','pseudotumor','idiopathic intracranial'],
+      g:[['headache'],['vomiting','photophobia','neck stiffness','visual aura','aura'],['worst headache','sudden onset']],
+      n:2,k:['headache'],
+      w:['headache']},
+    'Seizure':{s:['seizure','epilepsy','epileptic','status epilepticus','tonic-clonic','absence seizure','febrile seizure','antiepileptic','convulsion*'],
+      w:['seizure','epilepsy']},
+    'Weakness & Neuropathy':{s:['neuropathy','guillain','myasthenia','foot drop','peripheral neuropathy','mononeuropathy','radiculopathy','plexopathy','motor neuron','amyotrophic','demyelinat*','multiple sclerosis'],
+      g:[['weakness'],['reflex*','areflexia','hyporeflexia'],['numbness','tingling','paresthesia','sensory loss'],['ascending','progressive']],
+      n:3,k:['reflex*','areflexia','numbness','tingling','paresthesia'],
+      w:['weakness','numbness']},
+    'Dementia & Delirium':{s:['dementia','delirium','alzheimer','lewy body','vascular dementia','frontotemporal','cognitive impairment','mmse','moca'],
+      g:[['confusion','disoriented'],['memory loss','forgetful*'],['fluctuat*','inattention']],
+      n:2,k:['memory loss','forgetful*','fluctuat*'],
+      w:['confusion','memory']},
+    'GI Bleeding':{s:['hematemesis','haematemesis','melena','melaena','hematochezia','variceal bleed*','variceal hemorrhage','gi bleed','gastrointestinal bleed*','upper gi','lower gi bleed','coffee ground','bloody stool','blood per rectum'],
+      w:['bleeding','blood']},
+    'Liver Disease':{s:['cirrhosis','hepatitis','ascites','hepatic encephalopathy','liver failure','hepatic failure','portal hypertension','jaundice with','hepatocellular','cholangitis','primary biliary','hemochromatosis','wilson disease','liver transplant'],
+      g:[['jaundice','icterus'],['asterixis','spider angioma','palmar erythema','gynecomastia'],['bilirubin','transaminase*','alt of','ast of']],
+      n:2,k:['asterixis','spider angioma','palmar erythema'],
+      w:['liver','jaundice','ascites']},
+    'Abdominal Pain':{s:['appendicitis','cholecystitis','pancreatitis','diverticulitis','peritonitis','bowel obstruction','perforated','mesenteric ischemia','mesenteric ischaemia','cholangitis','choledocholithiasis','nephrolithiasis','ectopic pregnancy'],
+      g:[['abdominal pain','abdominal tenderness'],['guarding','rebound','rigidity'],['vomiting','fever']],
+      n:2,k:['abdominal pain','abdominal tenderness'],
+      w:['abdominal pain']},
+    'Diarrhea & IBD':{s:['crohn','ulcerative colitis','inflammatory bowel','c. difficile','clostridium difficile','clostridioides','infectious diarrhea','chronic diarrhea','bloody diarrhea','traveler* diarrhea','traveller* diarrhea'],
+      g:[['diarrhea','diarrhoea'],['blood in','bloody','mucus'],['weight loss','abdominal pain','fever']],
+      n:2,k:['diarrhea','diarrhoea'],
+      w:['diarrhea','colitis']},
+    'Asthma & COPD':{s:['asthma','copd','chronic obstructive','emphysema','chronic bronchitis','spirometry','fev1','bronchodilator','status asthmaticus'],
+      g:[['wheez*'],['dyspnea','shortness of breath'],['smoking','smoker']],
+      n:3,k:['wheez*'],
+      w:['wheezing','dyspnea']},
+    'Pneumonia':{s:['pneumonia','lobar consolidation','community-acquired','hospital-acquired','aspiration pneumonitis','pneumococcal'],
+      g:[['cough'],['fever'],['consolidation','crackles','infiltrate'],['sputum']],
+      n:3,k:['consolidation','infiltrate'],
+      w:['cough','fever','pneumonia']},
+    'Pulmonary Embolism':{s:['pulmonary embolism','pulmonary embolus','deep vein thrombosis','dvt','venous thromboembolism','saddle embolus','ct pulmonary angiogram','ctpa'],
+      g:[['pleuritic'],['dyspnea','shortness of breath'],['calf swelling','leg swelling','unilateral leg'],['tachycardia','tachypnea']],
+      n:3,k:['pleuritic','calf swelling','leg swelling'],
+      w:['embolism','dvt','dyspnea']},
+    'Pleural Disease':{s:['pleural effusion','pneumothorax','empyema','hemothorax','haemothorax','pleural fluid','thoracentesis','chest tube','tension pneumothorax'],
+      g:[['effusion'],['dyspnea','shortness of breath'],['decreased breath sounds','absent breath sounds','dullness to percussion','hyperresonan*']],
+      n:2,k:['decreased breath sounds','absent breath sounds','dullness to percussion','hyperresonan*'],
+      w:['effusion','pleural']},
+    'Acute Kidney Injury':{s:['acute kidney injury','acute renal failure','aki','oliguria','anuria','uremia','uraemia','creatinine has risen','creatinine rose','rising creatinine','creatinine increased','creatinine doubled'],
+      g:[['creatinine'],['oliguria','low urine output','decreased urine'],['hyperkalemia','metabolic acidosis']],
+      n:2,k:['oliguria','low urine output','decreased urine'],
+      w:['creatinine','kidney']},
+    'Electrolytes':{s:['hyperkalemia','hyperkalaemia','hypokalemia','hypokalaemia','hyponatremia','hyponatraemia','hypernatremia','hypernatraemia','hypercalcemia','hypercalcaemia','hypocalcemia','hypocalcaemia','hyperphosphatemia','hypomagnesemia','metabolic acidosis','metabolic alkalosis','anion gap','siadh','diabetes insipidus'],
+      g:[['potassium of','sodium of','calcium of'],['ecg','peaked t','u waves','qt prolongation']],
+      n:2,k:['potassium of','sodium of','calcium of'],
+      w:['potassium','sodium','electrolyte']},
+    'Glomerular Disease':{s:['glomerul*','nephrotic','nephritic','proteinuria','hematuria with','iga nephropathy','minimal change','membranous','focal segmental','lupus nephritis','renal biopsy','red cell casts','dysmorphic'],
+      g:[['proteinuria','protein in urine'],['edema','periorbital'],['hematuria','cola-colored','tea-colored']],
+      n:2,k:['proteinuria','protein in urine','cola-colored','tea-colored'],
+      w:['proteinuria','hematuria','edema']},
+    'Dialysis':{s:['dialysis','hemodialysis','haemodialysis','peritoneal dialysis','uremic pericarditis','uraemic pericarditis','arteriovenous fistula','end-stage renal','end stage renal','esrd'],
+      w:['dialysis','uremia']},
+    'Diabetes':{s:['diabetes','diabetic','hba1c','ketoacidosis','hyperosmolar','hypoglycemia','hypoglycaemia','insulin','metformin','glucose of','blood sugar'],
+      w:['diabetes','glucose']},
+    'Thyroid':{s:['hyperthyroid*','hypothyroid*','thyroid storm','graves','hashimoto','thyroiditis','thyroid nodule','thyroid cancer','levothyroxine','goiter','goitre'],
+      g:[['tsh'],['t4','free t4','thyroxine'],['weight loss','heat intolerance','tremor','weight gain','cold intolerance']],
+      n:2,k:['tsh'],
+      w:['thyroid','tsh']},
+    'Adrenal & Pituitary':{s:['adrenal insufficiency','addison','cushing','pheochromocytoma','phaeochromocytoma','pituitary adenoma','prolactinoma','acromegaly','hyperaldosteronism','conn syndrome','adrenal crisis','hypopituitarism','diabetes insipidus'],
+      g:[['cortisol'],['acth','dexamethasone suppression'],['hyperpigmentation','striae','moon face','buffalo hump']],
+      n:2,k:['hyperpigmentation','striae','moon face','buffalo hump','dexamethasone suppression'],
+      w:['adrenal','cortisol','pituitary']},
+    'Anemia':{s:['anemia','anaemia','iron deficiency','megaloblastic','hemolytic','haemolytic','aplastic','sickle cell','thalassemia','thalassaemia','b12 deficiency','folate deficiency','hemoglobin of','haemoglobin of','low hemoglobin','low haemoglobin','ferritin'],
+      w:['anemia','hemoglobin','iron']},
+    'Bleeding & Clotting':{s:['thrombocytopenia','hemophilia','haemophilia','von willebrand','disseminated intravascular','dic','anticoagul*','warfarin','heparin-induced','heparin induced','platelet count','inr of','prolonged pt','prolonged aptt','prolonged ptt','factor v leiden','antiphospholipid','immune thrombocytopenic','itp','ttp','thrombotic thrombocytopenic'],
+      g:[['bruising','petechiae','purpura'],['bleeding','hemorrhage','haemorrhage'],['platelet','inr','ptt']],
+      n:2,k:['bruising','petechiae','purpura'],
+      w:['bleeding','platelet','warfarin']},
+    'Leukemia & Lymphoma':{s:['leukemia','leukaemia','lymphoma','hodgkin','myeloma','myelodysplastic','blast cells','lymphadenopathy with','b symptoms','philadelphia chromosome'],
+      w:['leukemia','lymphoma']},
+    'Antibiotics':{s:['antibiotic','antimicrobial','penicillin','cephalosporin','vancomycin','metronidazole','ciprofloxacin','levofloxacin','azithromycin','doxycycline','aminoglycoside','beta-lactam','macrolide','antibiotic resistance','mrsa'],
+      w:['antibiotic']},
+    'Sepsis':{s:['sepsis','septic shock','septicemia','septicaemia','bacteremia','bacteraemia','qsofa','lactate of'],
+      g:[['fever','hypothermia'],['hypotension','blood pressure is 8','blood pressure is 9'],['infection','source of infection'],['lactate','altered mental']],
+      n:3,k:['lactate','hypotension'],
+      w:['sepsis','shock','fever']},
+    'HIV & STI':{s:['hiv','aids','syphilis','chlamydia','gonorrhea','gonorrhoea','herpes simplex','genital ulcer','sexually transmitted','cd4 count','antiretroviral','chancre','condyloma'],
+      w:['hiv','syphilis']},
+    'Meningitis':{s:['meningitis','meningococcal','neck stiffness','kernig','brudzinski','petechial rash with fever','csf shows','cerebrospinal fluid'],
+      g:[['fever'],['headache'],['neck stiffness','photophobia'],['lumbar puncture']],
+      n:3,k:['neck stiffness'],
+      w:['meningitis','fever']},
+    'Depression & Anxiety':{s:['depression','depressive','anxiety disorder','generalized anxiety','panic disorder','panic attack','ssri','sertraline','fluoxetine','citalopram','anhedonia','major depressive'],
+      w:['depression','anxiety']},
+    'Psychosis':{s:['schizophrenia','psychosis','psychotic','antipsychotic','hallucination*','delusion*','mania','manic episode','bipolar'],
+      w:['psychosis','hallucination']},
+    'Suicide & Safety':{s:['suicide','suicidal','self-harm','self harm','kill himself','kill herself','end his life','end her life','harm to others','safety plan','involuntary admission','form 1','mental health act'],
+      w:['suicide','capacity']},
+    'Substance Use':{s:['alcohol withdrawal','delirium tremens','opioid use','opioid overdose','naloxone','substance use','cocaine','cannabis use','benzodiazepine withdrawal','methadone','buprenorphine','alcohol use disorder','dependence syndrome'],
+      w:['alcohol','opioid','substance']},
+    'Fever & Infection':{s:['bronchiolitis','croup','otitis media','otitis externa','pneumonia','urinary tract infection','uti','meningitis','febrile seizure','kawasaki','scarlet fever','hand foot and mouth','rsv','respiratory syncytial'],
+      g:[['fever','febrile'],['cough','rash','ear pain','vomiting','diarrhea'],['month-old','year-old','infant','toddler']],
+      n:3,k:['fever','febrile'],
+      w:['fever']},
+    'Growth & Development':{s:['developmental delay','developmental milestone*','milestone*','failure to thrive','growth chart','percentile','short stature','developmental regression','autism','speech delay','gross motor','fine motor'],
+      g:[['growth'],['percentile','below the'],['development','milestone']],
+      n:2,k:['percentile','milestone'],
+      w:['growth','development']},
+    'Newborn':{s:['newborn','neonate','neonatal','day-old','days old','hours old','apgar','meconium','necrotizing enterocolitis','respiratory distress syndrome','surfactant','kernicterus','phototherapy'],
+      g:[['jaundice'],['bilirubin'],['day-old','days old','infant']],
+      n:2,k:['bilirubin'],
+      w:['newborn','jaundice']},
+    'Immunization':{s:['vaccine','vaccination','immunization','immunisation','mmr','dtap','varicella vaccine','influenza vaccine','booster dose'],
+      w:['vaccine']},
+    'Pregnancy Care':{s:['pregnancy','pregnant','prenatal','antenatal','gestational','trimester','last menstrual period','folic acid in pregnancy','group b strep','gbs'],
+      w:['pregnancy','pregnant']},
+    'Labour & Delivery':{s:['labour','labor and delivery','vaginal delivery','cesarean','caesarean','postpartum','cervical dilation','cervical dilatation','fetal heart rate','uterine contraction*','oxytocin','shoulder dystocia','placenta previa','placental abruption','cord prolapse'],
+      w:['delivery','postpartum','labour']},
+    'Preeclampsia':{s:['preeclampsia','pre-eclampsia','eclampsia','hellp','magnesium sulfate in pregnancy'],
+      g:[['pregnant','pregnancy','weeks gestation'],['blood pressure is 1','blood pressure is 2','hypertension'],['proteinuria','headache','visual changes','epigastric pain']],
+      n:3,k:['proteinuria','epigastric pain'],
+      w:['preeclampsia']},
+    'Bleeding & Menses':{s:['menorrhagia','amenorrhea','amenorrhoea','dysmenorrhea','dysmenorrhoea','oligomenorrhea','metrorrhagia','menstrual','heavy menstrual','intermenstrual','postmenopausal bleeding','endometriosis','fibroid*','leiomyoma'],
+      w:['menstrual','bleeding']},
+    'Contraception':{s:['contraception','contraceptive','oral contraceptive','iud','intrauterine','implant contraceptive','depo-provera','emergency contraception','levonorgestrel','tubal ligation','vasectomy'],
+      w:['contraception']},
+    'Cervical Screening':{s:['pap smear','pap test','cervical screening','cervical dysplasia','cervical cancer','hpv','human papillomavirus','colposcopy','cin 2','cin 3','hsil','lsil'],
+      w:['pap','cervical']},
+    'Acute Abdomen':{s:['appendicitis','peritonitis','bowel obstruction','acute abdomen','perforated','volvulus','intussusception','incarcerated hernia','strangulated','mesenteric ischemia','mesenteric ischaemia','ruptured ectopic','ruptured aneurysm'],
+      g:[['abdominal pain'],['guarding','rebound tenderness','rigidity'],['vomiting','distension','absent bowel sounds']],
+      n:2,k:['guarding','rebound tenderness','rigidity'],
+      w:['abdominal pain','obstruction']},
+    'Trauma':{s:['trauma','fracture','hemorrhagic shock','haemorrhagic shock','pneumothorax','hemothorax','haemothorax','splenic rupture','liver laceration','head injury','traumatic brain','spinal cord injury','burn injury','burns covering','compartment syndrome','open fracture','dislocation'],
+      g:[['motor vehicle collision','fall from','stab wound','gunshot'],['hemorrhage','haemorrhage','blood loss'],['hypotension','tachycardia']],
+      n:2,k:['motor vehicle collision','fall from','stab wound','gunshot'],
+      w:['trauma','fracture','hemorrhage']},
+    'Perioperative Care':{s:['perioperative','postoperative','preoperative','post-operative','pre-operative','anesthesia','anaesthesia','general anesthetic','general anaesthetic','surgical site infection','postoperative fever','anastomotic leak'],
+      w:['postoperative','anesthesia']},
+    'Resuscitation':{s:['cardiac arrest','cpr','resuscitation','defibrillation','pulseless','asystole','ventricular fibrillation','advanced cardiac life support','acls','epinephrine 1 mg','return of spontaneous circulation','rosc'],
+      g:[['shock'],['hypotension'],['lactate','altered mental','cool extremities','mottled']],
+      n:3,k:['shock'],
+      w:['shock','arrest']},
+    'Chest Pain':{s:['chest pain','chest pressure','chest tightness','retrosternal pain','pleuritic chest'],
+      w:['chest pain']},
+    'Toxicology':{s:['overdose','toxicity','poisoning','antidote','acetaminophen overdose','opioid overdose','naloxone','activated charcoal','n-acetylcysteine','organophosphate','carbon monoxide','salicylate','lithium toxicity','digoxin toxicity','toxidrome'],
+      w:['overdose','toxicity']},
+    'Consent & Capacity':{s:['informed consent','consent','capacity assessment','decision-making capacity','substitute decision','power of attorney','advance directive','refuses treatment','refusal of treatment','competent to'],
+      w:['consent','capacity']},
+    'Confidentiality':{s:['confidentiality','breach of confidentiality','disclose* to','disclosure','privacy','without consent','duty to warn','mandatory reporting','reportable'],
+      w:['confidentiality','privacy']},
+    'End of Life':{s:['maid','medical assistance in dying','palliative','advance directive','hospice','end of life','do not resuscitate','dnr','withdrawal of life support','brain death'],
+      w:['palliative','maid']},
+    'Screening & Prevention':{s:['screening','mammography','colonoscopy screening','fecal immunochemical','fit test','pap smear','vaccination','immunization','smoking cessation','counselling on','counseling on','preventive'],
+      w:['screening','prevention']},
+    'Diabetes & Hypertension':{s:['diabetes','diabetic','hypertension','hypertensive','hba1c','antihypertensive'],
+      w:['diabetes','hypertension']},
+    'Mental Health':{s:['depression','depressive','anxiety','panic attack','ssri','suicidal','insomnia with'],
+      w:['depression','anxiety']},
+    'Diagnosis':{s:['most likely diagnosis','most likely cause','diagnosis is','most probable diagnosis'],
+      w:['diagnosis','most likely']},
+    'Management':{s:['next step in management','most appropriate management','next best step','most appropriate next step','initial management','management is'],
+      w:['management','next step','treatment']},
+    'Emergency Care':{s:['cardiac arrest','resuscitation','anaphylaxis','status epilepticus','tension pneumothorax','septic shock','emergency department','brought to the emergency'],
+      w:['emergency','shock']},
+    'Pharmacology':{s:['adverse effect','side effect','contraindication','drug interaction','mechanism of action','black box'],
+      w:['adverse effect','side effect']}
+  };
+  function mvEsc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+  function mvHit(stem,term){
+    var prefix=false;
+    if(term.charAt(term.length-1)==='*'){prefix=true;term=term.slice(0,-1);}
+    var re=new RegExp('(^|[^a-z0-9])'+mvEsc(term)+(prefix?'[a-z]*':'s?')+'([^a-z0-9]|$)','g');
+    var m,found=false;
+    while((m=re.exec(stem))!==null){
+      // Negation guard: "no history of heart failure" is not a topic match.
+      var before=stem.slice(Math.max(0,m.index-28),m.index+m[1].length);
+      if(!/\b(no|not|without|denies|denied|absent|negative for|never)\b[^.]*$/.test(before)){found=true;break;}
+      if(re.lastIndex===m.index) re.lastIndex++;
+    }
+    return found;
+  }
+  // Returns {strict:boolean, score:number}. Stem only, never rationale.
+  function mvTopicScore(q,label){
+    var def=MV_TOPICS[label];
+    if(!def) return {strict:true,score:1};
+    var stem=' '+(q.text||'').toLowerCase()+' ';
+    var score=0,strong=0;
+    (def.s||[]).forEach(function(t){ if(mvHit(stem,t)){strong++;score+=10;} });
+    var groups=0,keyHit=false;
+    (def.g||[]).forEach(function(group){
+      var hit=group.some(function(t){return mvHit(stem,t);});
+      if(hit){groups++;score+=3;}
+    });
+    if(def.k) keyHit=def.k.some(function(t){return mvHit(stem,t);});
+    var combo=def.g&&groups>=(def.n||3)&&(!def.k||keyHit);
+    if(combo) score+=6;
+    var weak=0;
+    (def.w||[]).forEach(function(t){ if(mvHit(stem,t)) weak++; });
+    return {strict:(strong>0||combo),score:score+weak,strong:strong,groups:groups};
+  }
+/*/MVCORE*/
+
+  function filters(){
+    return {
+      mode:(document.getElementById('ct-mode')||{}).value||'all',
+      subj:(document.getElementById('ct-subject')||{}).value||'All',
+      sys:(document.getElementById('ct-system')||{}).value||'All',
+      topicSel:document.getElementById('mv-topic')
+    };
+  }
+  function topicLabel(){
+    var sel=document.getElementById('mv-topic');
+    if(!sel||!sel.value) return '';
+    return ((sel.options[sel.selectedIndex]||{}).text||'').trim();
+  }
+  function basePool(){
+    var f=filters();
+    var flagged=[]; try{flagged=JSON.parse(localStorage.getItem('bank_flags')||'[]');}catch(e){}
+    var incorrect={};
+    if(typeof answered!=='undefined') answered.forEach(function(a){
+      if(typeof a==='string'&&a.indexOf(':')>0){var p=a.split(':');
+        var q=bank.find(function(x){return x.id===p[0];});
+        if(q&&parseInt(p[1])!==q.correct) incorrect[p[0]]=1;}
+    });
+    return bank.filter(function(q){
+      if(f.subj!=='All'&&q.cat!==f.subj) return false;
+      if(f.sys!=='All'&&(q.sub||'General')!==f.sys) return false;
+      if(f.mode==='unanswered'&&answered.indexOf(q.id)>=0) return false;
+      if(f.mode==='answered'&&answered.indexOf(q.id)<0) return false;
+      if(f.mode==='incorrect'&&!incorrect[q.id]) return false;
+      if(f.mode==='flagged'&&flagged.indexOf(q.id)<0) return false;
+      if(f.mode==='bookmarked'&&bookmarks.indexOf(q.id)<0) return false;
+      return true;
+    });
+  }
+  function scoredPool(){
+    var label=topicLabel();
+    var pool=basePool();
+    if(!label) return {strict:pool.map(function(q){return {q:q,s:1};}),fill:[]};
+    var strict=[],fill=[];
+    pool.forEach(function(q){
+      var r=mvTopicScore(q,label);
+      if(r.strict) strict.push({q:q,s:r.score});
+      else if(r.score>0) fill.push({q:q,s:r.score});
+    });
+    // Strongest first, deterministic tie-break by id: Q1 is clearly on-topic.
+    var byScore=function(a,b){return (b.s-a.s)||String(a.q.id).localeCompare(String(b.q.id));};
+    strict.sort(byScore); fill.sort(byScore);
+    return {strict:strict,fill:fill};
+  }
+  function recount(){
+    var el=document.getElementById('ct-count');
+    if(!el||typeof bank==='undefined'||!bank.length) return;
+    var n=scoredPool().strict.length;
+    el.textContent=n.toLocaleString()+' questions match your choices';
+    var btn=document.querySelector('#mv-slot .ct-create')||document.querySelector('.ct-create');
+    if(btn) btn.disabled=(n===0);
+  }
+  function startTest(){
+    var n=parseInt((document.getElementById('ct-num')||{}).value)||10;
+    var sp=scoredPool();
+    var picked=sp.strict.slice(0,n);
+    if(picked.length<n) picked=picked.concat(sp.fill.slice(0,n-picked.length));
+    var qs=picked.map(function(x){return x.q;});
+    if(!qs.length){alert('No questions match. Change the filters.');return;}
+    filteredQuestions=qs; currentIdx=0; userSels={};
+    currentCategory=(document.getElementById('ct-subject')||{}).value||'All';
+    currentSubcategory=(document.getElementById('ct-system')||{}).value||'All';
+    activeMainTab='questions';
+    hideAll();
+    document.getElementById('view-area').style.display='block';
+    document.getElementById('mode-panel').style.display='flex';
+    document.getElementById('progress-section').style.display='block';
+    document.body.classList.add('mv-started');
+    setModeUI(examMode?'exam':'study'); showQ();
+    document.querySelectorAll('#content-container .card-header span').forEach(function(sp){
+      if(/^\s*ID:/.test(sp.textContent)) sp.style.display='none';
+    });
+    document.getElementById('view-area').scrollIntoView({behavior:'smooth'});
+  }
+  // Earlier injections race to own bankCreateTest/count; this final override
+  // re-asserts itself until the panel exists, then keeps the count honest
+  // whenever the filter signature changes.
+  var attached=false,lastSig='';
+  var iv=setInterval(function(){
+    if(typeof bank==='undefined') return;
+    window.bankCreateTest=startTest;
+    if(!attached&&document.getElementById('ct-count')&&document.getElementById('mv-topic')){
+      attached=true;
+      ['ct-mode','ct-subject','ct-system','mv-topic'].forEach(function(id){
+        var el=document.getElementById(id);
+        if(el) el.addEventListener('change',function(){setTimeout(recount,80);});
+      });
+    }
+    if(attached&&bank.length){
+      var f=filters();
+      var sig=[f.mode,f.subj,f.sys,topicLabel(),bank.length].join('|');
+      if(sig!==lastSig){lastSig=sig;recount();}
+    }
+  },400);
+  setTimeout(function(){clearInterval(iv);window.bankCreateTest=startTest;recount();},120000);
+})();
+</script>
 </body>
 </html>
