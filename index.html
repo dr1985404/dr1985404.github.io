@@ -392,6 +392,21 @@
   <style>
     main>section[aria-label="MCCQE1 study sections"]{order:10!important;width:100%;}
   </style>
+
+  <!-- Question bank display upgrade, 2026-12-18: letters, mode clarity, nothing removed -->
+  <style>
+    .card-body{counter-reset:opt;}
+    .option{counter-increment:opt;display:flex;gap:12px;align-items:flex-start;}
+    .option::before{content:counter(opt,upper-alpha);flex:0 0 30px;width:30px;height:30px;border-radius:50%;background:#eff6ff;color:var(--blue);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:.85rem;}
+    .option.correct::before{background:#059669;color:#fff;}
+    .option.wrong::before{background:#dc2626;color:#fff;}
+    .option.selected::before{background:var(--blue);color:#fff;}
+    .rationale{background:#f0fdf4;border-left-color:#059669;}
+    #mode-panel{border:1px solid var(--line);background:#fff!important;}
+    #nav-btns .btn{flex:1;padding:14px 18px;}
+    .q-count-badge{background:rgba(255,255,255,.18);border-radius:999px;padding:3px 10px;font-size:.78rem;font-weight:800;margin-left:10px;}
+    .mode-hint{font-size:.8rem;opacity:.72;margin:0 0 14px;text-align:center;}
+  </style>
 </head>
 <body>
   <div id="loading-screen" class="loading-screen">
@@ -545,6 +560,9 @@
         <a href="/pediatrics-mccqe1-practice-questions.html" style="display:block;text-decoration:none;color:#831843;background:#fce7f3;border:2px solid #ec4899;border-radius:16px;padding:18px;"><strong style="font-size:1.05rem;">Pediatrics Practice Questions</strong><br><span>15 explained vignettes on common childhood presentations.</span></a>
         <a href="/obgyn-mccqe1-practice-questions.html" style="display:block;text-decoration:none;color:#701a75;background:#fae8ff;border:2px solid #d946ef;border-radius:16px;padding:18px;"><strong style="font-size:1.05rem;">OB-GYN Practice Questions</strong><br><span>15 explained vignettes on pregnancy and women's health.</span></a>
         <a href="/psychiatry-mccqe1-practice-questions.html" style="display:block;text-decoration:none;color:#312e81;background:#e0e7ff;border:2px solid #6366f1;border-radius:16px;padding:18px;"><strong style="font-size:1.05rem;">Psychiatry Practice Questions</strong><br><span>15 explained vignettes on mental health and safety.</span></a>
+        <a href="/surgery-mccqe1-practice-questions.html" style="display:block;text-decoration:none;color:#7c2d12;background:#ffedd5;border:2px solid #f97316;border-radius:16px;padding:18px;"><strong style="font-size:1.05rem;">Surgery Practice Questions</strong><br><span>15 explained vignettes on surgical decision-making.</span></a>
+        <a href="/internal-medicine-mccqe1-practice-questions.html" style="display:block;text-decoration:none;color:#164e63;background:#cffafe;border:2px solid #06b6d4;border-radius:16px;padding:18px;"><strong style="font-size:1.05rem;">Internal Medicine Practice Questions</strong><br><span>15 explained vignettes on complex adult medicine.</span></a>
+        <a href="/emergency-medicine-mccqe1-practice-questions.html" style="display:block;text-decoration:none;color:#881337;background:#ffe4e6;border:2px solid #f43f5e;border-radius:16px;padding:18px;"><strong style="font-size:1.05rem;">Emergency Medicine Practice Questions</strong><br><span>15 explained vignettes on urgent presentations.</span></a>
       </div>
     </section>
   </main>
@@ -880,5 +898,27 @@
 
   <!-- Professional polish step 14, 2026-12-18: refresh cached homepage, nothing removed -->
   <script>if('serviceWorker' in navigator){navigator.serviceWorker.getRegistration().then(function(r){if(r)r.update();}).catch(function(){});}</script>
+
+  <!-- Question bank display upgrade script, 2026-12-18: labels only, questions untouched -->
+  <script>
+  (function(){
+    function enhance(){
+      var mp=document.getElementById('mode-panel');
+      if(mp && !document.getElementById('mode-hint')){
+        var h=document.createElement('p'); h.id='mode-hint'; h.className='mode-hint';
+        h.textContent='Study mode: answer and see the explanation right away. Exam mode: timed, answers at the end.';
+        mp.parentNode.insertBefore(h, mp.nextSibling);
+      }
+      var head=document.querySelector('#content-container .card-header span');
+      if(head && !head.querySelector('.q-count-badge') && typeof currentIdx!=='undefined' && typeof filteredQuestions!=='undefined' && filteredQuestions.length){
+        var b=document.createElement('span'); b.className='q-count-badge';
+        b.textContent='Question '+(currentIdx+1)+' of '+filteredQuestions.length;
+        head.appendChild(b);
+      }
+    }
+    new MutationObserver(enhance).observe(document.getElementById('content-container'),{childList:true});
+    enhance();
+  })();
+  </script>
 </body>
 </html>
