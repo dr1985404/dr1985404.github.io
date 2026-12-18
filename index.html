@@ -1403,5 +1403,14 @@
     });
   })();
   </script>
+
+  <!-- Study Easy Plan batch 4 links, 2026-12-18 -->
+  <script>
+  (function(){
+    var links=[['Consent & Capacity','consent-capacity-chapter-mccqe1.html'],['Confidentiality','confidentiality-chapter-mccqe1.html'],['Trauma Surgery','trauma-surgery-chapter-mccqe1.html'],['Toxicology','toxicology-chapter-mccqe1.html'],['Psychopharmacology','psychopharmacology-chapter-mccqe1.html'],['Screening & Prevention','screening-prevention-chapter-mccqe1.html']];
+    var box=[].slice.call(document.querySelectorAll('div')).filter(function(d){return d.textContent.indexOf('Study Easy Plan')>=0 && d.querySelectorAll('a').length>=6;})[0];
+    if(box){ var h=box.querySelector('h3'); links.forEach(function(c){ var a=document.createElement('a'); a.href=c[1]; a.textContent=c[0]; a.style.cssText='display:inline-block;margin:4px;padding:9px 14px;background:#fff;border:1px solid #93c5fd;border-radius:999px;color:#1d4ed8;font-weight:800;text-decoration:none;'; box.insertBefore(a,h); }); }
+  })();
+  </script>
 </body>
 </html>
