@@ -444,6 +444,12 @@
     .review-score{background:#123a6d;color:#fff;border-radius:14px;padding:22px;text-align:center;margin-bottom:18px;}
     .review-score strong{font-size:2rem;display:block;}
   </style>
+
+  <!-- Mode fix, 2026-12-18: tabs no overlap, nothing removed -->
+  <style>
+    .main-tabs{z-index:900;background:#fff;}
+    #view-area{scroll-margin-top:90px;}
+  </style>
 </head>
 <body>
   <div id="loading-screen" class="loading-screen">
@@ -1068,6 +1074,26 @@
     }
     new MutationObserver(addBlockBtn).observe(document.getElementById('mode-panel'),{attributes:true,childList:true});
     addBlockBtn();
+  })();
+  </script>
+
+  <!-- Mode fix script, 2026-12-18: switching Study/Exam keeps the 40-question block -->
+  <script>
+  (function(){
+    window.setMode=function(m){
+      setModeUI(m);
+      if(typeof filteredQuestions!=='undefined' && filteredQuestions.length){ showQ(); }
+    };
+    var oldProgress=window.updateProgress;
+    window.updateProgress=function(){
+      if(typeof examMode!=='undefined' && examMode){
+        var total=filteredQuestions.length;
+        var done=Object.keys(userSels).length;
+        var pct=total?Math.round(done/total*100):0;
+        var bar=document.getElementById('prog-bar'); if(bar) bar.style.width=pct+'%';
+        var lab=document.getElementById('prog-label'); if(lab) lab.innerText=done+' / '+total+' Answered';
+      } else if(oldProgress) oldProgress();
+    };
   })();
   </script>
 </body>
