@@ -484,6 +484,14 @@
     body.bank-full #view-area{max-width:1200px!important;width:98vw;}
     body.bank-full header,body.bank-full .hero-section,body.bank-full .main-tabs{display:none!important;}
   </style>
+
+  <!-- Final touches, 2026-12-18: true fullscreen overlay for iPhone, chapter counts -->
+  <style>
+    body.bank-full #view-area{position:fixed!important;inset:0!important;z-index:9999!important;background:#f8fafc!important;overflow-y:auto!important;padding:14px!important;max-width:none!important;width:100vw!important;height:100dvh!important;}
+    body.bank-full{overflow:hidden!important;}
+    .bank-exit-fs{display:none;position:fixed;top:12px;right:12px;z-index:10000;background:#dc2626;color:#fff;border:none;padding:12px 16px;border-radius:999px;font-weight:900;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.25);}
+    body.bank-full .bank-exit-fs{display:block;}
+  </style>
 </head>
 <body>
   <div id="loading-screen" class="loading-screen">
@@ -1299,6 +1307,39 @@
       }
     }
     new MutationObserver(addFs).observe(document.getElementById('content-container'),{childList:true,subtree:true});
+  })();
+  </script>
+
+  <!-- Final touches script, 2026-12-18 -->
+  <script>
+  (function(){
+    var exit=document.createElement('button'); exit.className='bank-exit-fs'; exit.textContent='✕ Exit Full Screen';
+    exit.onclick=function(){ if(window.bankFullscreen) bankFullscreen(); };
+    document.body.appendChild(exit);
+    // Honest count text
+    function fixCounts(){
+      document.querySelectorAll('body *').forEach(function(el){
+        if(el.children.length===0 && el.textContent){
+          if(el.textContent.indexOf('6,090')>=0) el.textContent=el.textContent.replace(/6,090\+?/g,'5,594');
+          if(el.textContent.indexOf('6,000+ free questions')>=0) el.textContent=el.textContent.replace('6,000+ free questions','5,594 unique free questions');
+        }
+      });
+    }
+    setTimeout(fixCounts,1500); setTimeout(fixCounts,4000);
+    // Chapter cards with counts, sorted biggest first
+    var oldOpen=window.openCat;
+    window.openCat=function(c){
+      if(activeMainTab!=='questions'){ if(oldOpen) oldOpen(c); return; }
+      hideAll(); currentCategory=c;
+      var counts={}; bank.filter(function(q){return q.cat===c;}).forEach(function(q){var s=q.sub||'General'; counts[s]=(counts[s]||0)+1;});
+      var subs=Object.keys(counts).sort(function(a,b){return counts[b]-counts[a];});
+      var total=bank.filter(function(q){return q.cat===c;}).length;
+      var sdb=document.getElementById('sub-dashboard'); sdb.style.display='grid';
+      sdb.innerHTML='<div class="sub-card" onclick="start(\'All\')"><i>📂</i><h2>All Items</h2><p>'+total+' questions</p></div>'
+        + subs.map(function(s){return '<div class="sub-card" onclick="start(\''+s.replace(/'/g,"\\'")+'\')"><i>🧩</i><h2>'+s+'</h2><p>'+counts[s]+' questions</p></div>';}).join('')
+        + '<div class="sub-card" onclick="renderMain()" style="background:#fff1f2;border-color:#fecdd3;"><i>↩️</i><h2>Back</h2></div>';
+      sdb.scrollIntoView({behavior:'smooth'});
+    };
   })();
   </script>
 </body>
