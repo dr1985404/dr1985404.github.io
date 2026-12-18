@@ -2475,5 +2475,111 @@
   tick();
 })();
 </script>
+<!-- Homepage specialty cards hidden 2026-12-18: menu selection only; nothing removed -->
+<style>
+  /* Specialty cards grid + heading hidden on Q-BANK home list only.
+     Notes/CDM/Tricks/Articles/Saved reuse #main-dashboard and stay visible
+     (body class is removed when those tabs are active). */
+  body.mv-hide-spec #main-dashboard{display:none!important;}
+  body.mv-hide-spec .section-label{display:none!important;}
+  /* No blank gap: tighten flow to next section */
+  body.mv-hide-spec main section[aria-label="MCCQE1 study sections"]{margin-top:18px!important;}
+
+  /* Fullscreen definitive compact + reserved bar (option C never cut) */
+  body.mv-fullscreen #view-area.mv-fs-target > #mv-exit-fs{
+    padding:6px 12px!important;font-size:.82rem!important;
+    margin:calc(4px + env(safe-area-inset-top)) calc(8px + env(safe-area-inset-right)) 2px auto!important;
+  }
+  body.mv-fullscreen #view-area.mv-fs-target > #mode-panel{
+    padding:3px calc(10px + env(safe-area-inset-right)) 3px calc(10px + env(safe-area-inset-left))!important;
+  }
+  body.mv-fullscreen #view-area.mv-fs-target > #progress-section{
+    padding:3px calc(14px + env(safe-area-inset-right)) 0 calc(14px + env(safe-area-inset-left))!important;
+  }
+  body.mv-fullscreen #view-area.mv-fs-target .card-header{
+    padding:5px 12px!important;font-size:.85rem!important;
+  }
+  body.mv-fullscreen #view-area.mv-fs-target .card-body{
+    padding:8px calc(14px + env(safe-area-inset-right)) 10px calc(14px + env(safe-area-inset-left))!important;
+    font-size:.95rem!important;line-height:1.45!important;
+  }
+  body.mv-fullscreen #view-area.mv-fs-target .option{
+    padding:8px 12px!important;margin-bottom:7px!important;
+    font-size:.95rem!important;line-height:1.35!important;
+  }
+  body.mv-fullscreen #view-area.mv-fs-target > #nav-btns{
+    padding:7px calc(10px + env(safe-area-inset-right)) calc(7px + env(safe-area-inset-bottom)) calc(10px + env(safe-area-inset-left))!important;
+    gap:8px!important;
+  }
+  body.mv-fullscreen #view-area.mv-fs-target > #nav-btns button{
+    padding:9px 10px!important;font-size:.88rem!important;
+  }
+  /* Extra-compact stage, added by JS only if option C is still cut */
+  body.mv-fullscreen.mv-fs-tight #view-area.mv-fs-target .card-body{
+    padding-top:6px!important;font-size:.9rem!important;line-height:1.38!important;
+  }
+  body.mv-fullscreen.mv-fs-tight #view-area.mv-fs-target .option{
+    padding:6px 10px!important;margin-bottom:5px!important;font-size:.9rem!important;
+  }
+  body.mv-fullscreen.mv-fs-tight #view-area.mv-fs-target > #progress-section{display:none!important;}
+</style>
+<script>
+(function(){
+  // Hide specialty cards only on Q-BANK tab; other tabs keep their cards.
+  function syncCards(){
+    var q=document.getElementById('tab-questions');
+    var onQ=!q||q.classList.contains('active');
+    document.body.classList.toggle('mv-hide-spec',!!onQ);
+  }
+  setInterval(syncCards,200);
+  document.addEventListener('click',function(){ setTimeout(syncCards,30); },true);
+  syncCards();
+
+  // Fullscreen: guarantee option C box is fully above the bottom bar at rest.
+  // Scroll area is explicitly sized to end where the bar begins, spacing is
+  // compacted, and if C is still cut an extra-compact stage is applied; as a
+  // final guard the content is scrolled the minimum amount so C is whole.
+  var lastQ='';
+  function fsTick(){
+    var va=document.getElementById('view-area');
+    var content=document.getElementById('content-container');
+    var nav=document.getElementById('nav-btns');
+    if(!document.body.classList.contains('mv-fullscreen')||!va||!content||!nav||
+       !va.classList.contains('mv-fs-target')){
+      document.body.classList.remove('mv-fs-tight'); lastQ=''; return;
+    }
+    // Explicit reserved height: content ends exactly where nav begins.
+    var navH=nav.offsetHeight||0;
+    var vaH=va.clientHeight||0;
+    if(vaH&&navH){
+      var top=content.getBoundingClientRect().top-va.getBoundingClientRect().top;
+      var h=Math.max(140,vaH-top-navH);
+      content.style.setProperty('height',h+'px','important');
+      content.style.setProperty('max-height',h+'px','important');
+      content.style.setProperty('flex','0 0 auto','important');
+    }
+    var opts=content.querySelectorAll('.option');
+    if(opts.length<3) return;
+    var c=opts[2];
+    var cRect=c.getBoundingClientRect();
+    var boxRect=content.getBoundingClientRect();
+    var navRect=nav.getBoundingClientRect();
+    var limit=Math.min(boxRect.bottom,navRect.top);
+    if(cRect.bottom>limit+1){
+      if(!document.body.classList.contains('mv-fs-tight')){
+        document.body.classList.add('mv-fs-tight');
+        return; // re-measure next tick with compact spacing
+      }
+      // Final guard: minimum scroll so C's whole box is above the bar.
+      var need=cRect.bottom-limit+8;
+      if(need>0) content.scrollTop+=need;
+    }
+  }
+  setInterval(fsTick,200);
+  window.addEventListener('resize',fsTick);
+  if(window.visualViewport) window.visualViewport.addEventListener('resize',fsTick);
+  fsTick();
+})();
+</script>
 </body>
 </html>
