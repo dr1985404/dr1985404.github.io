@@ -326,6 +326,18 @@
     body.dark .sub-card i{background:#0f172a;}
     @media(max-width:640px){.dashboard{grid-template-columns:repeat(2,1fr);gap:10px;padding:6px 14px}.sub-card{padding:16px 14px}.sub-card i{width:44px;height:44px;font-size:1.4rem}.sub-card h2{font-size:.92rem}}
   </style>
+
+  <!-- Professional polish step 8, 2026-12-18: question view like known banks, CSS only, nothing removed -->
+  <style>
+    #view-area{max-width:880px;margin:0 auto;padding:8px 20px 20px;}
+    .card{border-radius:18px;box-shadow:0 4px 20px rgba(15,23,42,.06);}
+    .option{border-width:1.5px;border-radius:14px;padding:14px 18px;line-height:1.55;transition:border-color .2s,background .2s,transform .15s;}
+    .option:hover{border-color:#93c5fd;background:#f8fbff;}
+    .option:active{transform:scale(.995);}
+    .rationale{border-radius:14px;line-height:1.65;}
+    header{backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(15,23,42,.06);}
+    @media(max-width:640px){#view-area{padding:8px 14px 16px}.option{padding:13px 15px}}
+  </style>
 </head>
 <body>
   <div id="loading-screen" class="loading-screen">
