@@ -36,12 +36,12 @@
   "text": "A 25-year-old primigravida at 34 weeks gestation is thought to be small for dates by her physician and is sent for a\nsonographic evaluation. The ultrasound shows the biparietal diameter to be appropriate for 30 weeks gestation. The\nabdominal circumference is appropriate for 26 weeks gestation. The head:abdominal circumference ratio is > 1. The\nestimated fetal weight is < 10th percentile for 34 weeks gestation. The amniotic fluid is decreased. Which of the\nfollowing is the most likely diagnosis?",
   "options": [
    "Congenital anomaly",
+   "Asymmetrical IUGR",
    "Symmetrical IUGR",
    "Congenital infection",
-   "Unknown gestational age",
-   "Asymmetrical IUGR"
+   "Unknown gestational age"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "Asymmetrical intrauterine growth restriction is shown by relatively preserved head size with a markedly small abdominal circumference, head-to-abdomen ratio above one, estimated weight below the tenth percentile, and reduced amniotic fluid, reflecting placental insufficiency with fetal brain sparing. Symmetrical restriction affects head and abdomen proportionally and more often suggests early insult such as congenital infection, chromosomal anomaly, or severe early placental disease. A congenital anomaly or infection would usually produce symmetrical findings or structural markers. Unknown dates would not explain discordant head-abdomen growth and oligohydramnios. Doppler assessment and delivery planning are the next concerns."
  },
  {
@@ -80,13 +80,13 @@
   "sub": "Labour & Delivery",
   "text": "A 25-year-old woman, gravida 2, para 1, with chronic hypertension, is at 38 weeks gestation. Ultrasound examination\nshows an amniotic fluid index of 4 cm and an estimated fetal weight below the 10th percentile. A nonstress test (NST) is\nnonreactive with absent variability, and a subsequent contraction stress test (CST) is positive. Her Bishop score is 4.\nWhich of the following should be the next step in managing this patient?",
   "options": [
+   "Immediate delivery",
    "Cordocentesis for fetal blood pH",
    "Repeat contraction stress test in 1 week",
    "Cordocentesis for fetal karyotype",
-   "Immediate delivery",
    "Biophysical profile"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "Late decelerations as a rule generally indicate uteroplacental insufficiency. A positive CST indicates that late\ndecelerations are present on at least 50% of the contractions. This, along with the absence of variability, as well as other\nmeasures consistent with chronic growth restriction (oligohydramnios and weight <10th percentile), is an indication for\nimmediate delivery. Since the Bishop score indicates an unripe cervix, this would be best done by performing a cesarean\nsection.→ Fetal karyotype is important for the workup of a symmetrical IUGR fetus. This is the picture of uteroplacental\ninsufficiency.\n→ Fetal blood pH will not aid in the management of this patient. Immediate delivery is the answer.\n→ A positive CST with an unripe cervix and IUGR at 38 weeks is managed by immediate delivery. Further fetal testing\nis not warranted.\n→ This fetus needs delivery today. Further delay may lead to stillbirth or other serious sequelae."
  },
  {
@@ -125,13 +125,13 @@
   "sub": "Gynecologic Oncology",
   "text": "A 32-year-old sexually active female has a Pap smear that shows Atypical Glandular Cells. What is the next step?",
   "options": [
-   "Colposcopic examination",
    "Repeat Pap in 4-6 months",
    "HPV testing",
    "Laser ablation of the cervix",
+   "Colposcopic examination",
    "Cone biopsy"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "All women who have a pap smear that shows Atypical Glandular Cells (AGC), Atypical Endocervical Cells, or Atypical\nEndometrial Cells should have a colposcopy and/or endometrial sampling."
  },
  {
@@ -142,11 +142,11 @@
   "options": [
    "Advise the patient that her partner should use condoms for contraception and repeat the Pap smear in 3 months",
    "Reassure the patient and repeat the Pap smear in 3 months",
-   "Do colposcopic examination of the cervix after application of 5% acetic acid solution",
    "Treat the patient with metronidazole for 2 weeks and repeat the Pap smear in 3 months",
+   "Do colposcopic examination of the cervix after application of 5% acetic acid solution",
    "Do conization of the cervix"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "The Papanicolaou smear is a screening test for precancerous cells. Any cervical dysplasia (formerly cervical\nintraepithelial neoplasia IIII, now low-grade and high-grade squamous intraepithelial lesion) necessitates colposcopy for\ndefinitive diagnosis. The diaphragm has not been associated with abnormal Pap smears, so changing the method of\ncontraception would not be of any use. Conization of the cervix is always preceded by a colposcopy, and is indicated for\nunsatisfactory colposcopy, inconsistency of colposcopic findings with Pap smear findings, an endocervical curettage\nwith abnormal cells, or a lesion on colposcopy extending into the endocervix. Reassurance and repeating the Pap smear\nin three months can be used for ASCUS (atypical squamous cells of undetermined significance); two serial ASCUS Pap\nsmears necessitate colposcopy."
  },
  {
@@ -185,13 +185,13 @@
   "sub": "Gynecologic Oncology",
   "text": "You see a 17-year-old female for a routine visit. She tells you she has been sexually active for 3 years and that her\npartners have used condoms, but not consistently. She has never had a Papanicolaou (Pap) test. You provide counseling\nregarding contraception and sexually transmitted diseases, and perform a gynecologic examination, including a Pap test\n(as insisted by the patient). The results of the test are reported as atypical squamous cells of undetermined significance\n(ASC-US).\nAccording to the guidelines for Colposcopy and Cervical Pathology, which one of the following would be most\nappropriate with regard to the abnormal smear if HPV testing is unavailable?",
   "options": [
+   "A repeat Pap test in 6 months",
    "Colposcopy",
    "A repeat Pap test in 12 months",
-   "A repeat Pap test in 6 months",
    "HPV DNA testing",
    "Loop electrical excisional procedure (LEEP)"
   ],
-  "correct": 2,
+  "correct": 0,
   "rationale": "The risk associated with abnormal results on cytologic testing vary with the age of the patient. Adolescents have a high\nprevalence of human papillomavirus (HPV) infection, but a very low risk for invasive cervical cancer. The vast majority\nof HPV infections will clear within 2 years after the initial infection, and have little clinical significance."
  },
  {
@@ -201,12 +201,12 @@
   "text": "You see a pregnant woman at 14 weeks gestation. She has a history of preterm labour in a previous pregnancy at 33\nweeks. You perform a vaginal swab and it is positive for bacterial vaginosis, but she is asymptomatic. What is the\nappropriate management?",
   "options": [
    "Oral tinidazole",
-   "Oral metronidazole",
    "IV ceftriaxone",
    "No treatment",
-   "Vaginal clindamycin"
+   "Vaginal clindamycin",
+   "Oral metronidazole"
   ],
-  "correct": 1,
+  "correct": 4,
   "rationale": "There is significant evidence that links Bacterial Vaginosis with preterm labor. There have been many recent studies\nthat have been conducted to verify this information and find a method of prevention. Other studies have also shown a\npossible link to miscarriages, low birth weight and premature rupture of membranes.\nTreatment is highly recommended to avoid any chance of preterm labor. There are various treatments which include:\n- Oral medications - Clindamycin 300 mg or Metronidazole 500 mg twice daily for 7 days\n- Topical medications - Clindamycin 5 g or Metronidazole at bedtime for 5 days (this treatment may give\nsymptomatic relief but is insufficient in preventing pregnancy complications).\nTinidazole is not recommended for use during pregnancy.\nNote: Clindamycin cream should be avoided during the second half of pregnancy because it can increase the risk of\npremature birth and other adverse outcomes. Use of Metronidazole is contraindicated in first trimester of pregnancy (1-\n12 weeks)."
  },
  {
@@ -217,11 +217,11 @@
   "options": [
    "Due to Gardnerella vaginalis overgrowth",
    "Vaginal pH is higher than 4.5",
-   "May see hyphae or spores with addition of KOH",
    "Is rarely associated with inflamed or itchy vulva",
-   "Can be treated with metronidazole or clindamycin"
+   "Can be treated with metronidazole or clindamycin",
+   "May see hyphae or spores with addition of KOH"
   ],
-  "correct": 2,
+  "correct": 4,
   "rationale": "Bacterial vaginosis (BV) shows clue cells on a wet mount (which are epithelial cells of the vagina that get their\ndistinctive stippled appearance by being covered with bacteria). Gardnerella vaginalis has been reported to occur in up\nto 100% of women with signs and symptoms of BV and in up to 70% of women with no signs or symptoms of\nBV. Vaginal odor is the most common, and often initial, symptom of bacterial vaginosis. Increased vaginal discharge is\ntypically mild to moderate. Vulvar irritation is less common. Dysuria or dyspareunia occur rarely.\nThe normal vaginal pH is 3.8 to 4.5. Bacterial vaginosis, trichomoniasis, and atrophic vaginitis often cause a vaginal pH\nhigher than 4.5.\nAntibiotics are the mainstay of therapy for bacterial vaginosis. Medications include metronidazole, clindamycin oral or\nvaginal suppositories, and metronidazole vaginal gel. Asymptomatic women with Gardnerella vaginalis colonization do\nnot need treatment.→ Candida infection would present as thick, white, cottage cheese-like, non-odorous discharge. Diagnostic exam would\nshow the yeast (hyphae and pseudo spores of Candida are visible) on the KOH prep."
  },
  {
@@ -247,11 +247,11 @@
   "options": [
    "UTI",
    "Cystitis",
-   "Pyelonephritis",
    "Cervicitis",
+   "Pyelonephritis",
    "Back pain"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "Acute pyelonephritis is a leading cause of admission for pregnant women. It is an ascending infection involving the\nkidney causing symptoms of fever, nausea, vomiting, and chills. Physical exam will show flank pain. Initial labs should\ninclude urinalysis and urine culture. Most women with acute pyelonephritis have marked pyuria or a positive leukocyte\nesterase test, which often is accompanied by microscopic hematuria or a positive heme dipstick test. In contrast, gross\nhematuria is rare in patients with acute pyelonephritis and is more common in patients with acute uncomplicated\ncystitis. The presence of white blood cell casts indicates renal-origin pyuria, supporting the diagnosis of acute\npyelonephritis, but casts are not often seen.\nIV antibiotics are the mainstay of treatment."
  },
  {
@@ -275,13 +275,13 @@
   "sub": "Benign Gynecology",
   "text": "A 24-year-old gravida 3 para 1 is admitted to the hospital at 29 weeks gestation with a high fever, flank pain, and an\nabnormal urinalysis. You order blood and urine cultures, a CBC, electrolyte levels, and a serum creatinine level. You\nalso start her on intravenous fluids and intravenous cefazolin. After 24 hours of antibiotic treatment she is clinically\nimproved but continues to have fever spikes. What would be the most appropriate management at this time?",
   "options": [
-   "Continue current management",
    "Order a plain abdominal radiograph to rule out a renal stone",
+   "Continue current management",
    "Change her antibiotics, as her infection is likely due to a resistant organism",
    "Order modified intravenous pyelography to rule out urinary tract obstruction",
    "Order renal ultrasonography to rule out a perinephric abscess"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "A pregnant patient with pyelonephritis who is clinically improving after twenty-four hours of intravenous fluids and cefazolin should generally continue current management while awaiting cultures, because fever may persist for forty-eight to seventy-two hours despite appropriate therapy. Changing antibiotics immediately is premature without deterioration, resistance data, or lack of response beyond the expected window. Plain abdominal radiography exposes the fetus to radiation and poorly detects stones. Intravenous pyelography is avoided in pregnancy. Renal ultrasound is indicated if she fails to improve, worsens, or obstruction or abscess is suspected. Clinical trajectory matters more than fever alone at one day."
  },
  {
@@ -336,12 +336,12 @@
   "text": "A 28-year-old gravida 2 para 2 notes bilateral milky discharge from her breasts. She delivered her last child 2 years ago,\nand breastfed exclusively for 8 months and at night for a few more months. She totally stopped breastfeeding several\nmonths ago, but she can still express milk from both breasts daily. She takes no medications, and uses a diaphragm for\ncontraception. The physical examination is unremarkable except that a milky discharge is easily expressible from both\nnipples. The most likely diagnosis is:",
   "options": [
    "Empty sella syndrome",
-   "Physiologic galactorrhea",
    "Mammary duct ectasia",
+   "Physiologic galactorrhea",
    "Intraductal papillomatosis",
    "Illicit drug ingestion"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "The causes of galactorrhea are multiple, including intraductal papillomatosis, mammary duct ectasia, empty sella\nsyndrome, hyperprolactinemia, hypothyroidism, and illicit drug ingestion.\nHowever, bilateral galactorrhea, or milk production, can be physiologic for up to 2 years after breastfeeding an infant. It\nis also more likely if there continues to be breast stimulation, such as this woman’s daily expression of milk."
  },
  {
@@ -395,13 +395,13 @@
   "sub": "Pregnancy Complications",
   "text": "Uterine rupture is a potential complication of attempted vaginal birth after Cesarean (VBAC). The most reliable\nindication that uterine rupture may have occurred is:",
   "options": [
+   "Fetal bradycardia",
    "Vaginal bleeding",
    "Sudden lower abdominal pain",
-   "Fetal bradycardia",
    "Cessation of uterine contractions during active labor",
    "Maternal hypotension"
   ],
-  "correct": 2,
+  "correct": 0,
   "rationale": "Uterine rupture occurs in 0.2%-1.0% of women in labor after one previous low transverse cesarean section. Obviously,\nthis can have devastating consequences for the mother and baby, so vigilance during labor is paramount. Uterine pain,\ncessation of contractions, vaginal bleeding, failure of labor to progress, or fetal regression may occur, but none of these\nare as consistent as fetal bradycardia in cases of uterine rupture during labor for VBAC patients."
  },
  {
@@ -441,12 +441,12 @@
   "text": "Oligohydramnios is associated with which of the following fetal conditions?",
   "options": [
    "Anencephaly",
-   "Talipes equinovarus (club foot)",
    "Down syndrome",
    "Tracheo-esophageal fistula",
+   "Talipes equinovarus (club foot)",
    "Fetal erythoblastosis"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "Potter syndrome is a term used to describe the typical physical appearances of a fetus or neonate due to a dramatically\ndecreased amniotic fluid volume oligohydramnios, or absent amniotic fluid anhydramnios, secondary to renal diseases\nsuch as bilateral renal agenesis. Other causes of Potter syndrome can be obstruction of the urinary tract, polycystic or\nmulticystic kidney diseases, renal hypoplasia and rupture of the amniotic sac.\nThe decreased volume of amniotic fluid causes the growing fetus to become compressed by the mother's uterus. This\ncompression can cause many physical deformities of the fetus, most common of which is Potter facies. Lower extremity\nanomalies are frequent in these cases, which often presents with clubbed feet and/or bowing of the legs."
  },
  {
@@ -546,12 +546,12 @@
   "text": "A 28-year-old woman has a 3-year-history of primary infertility. She presents with increasing symptoms of steady,\naching lower abdominal pain at the time of menses. The pain persists throughout menstruation and often after, and\nradiates into the rectum. Tender nodules in the uterosacral ligaments are noted on pelvic examination. Which one of the\nfollowing would be the most contributory investigation?",
   "options": [
    "Basal body temperature charting",
-   "Postcoital test",
    "Diagnostic laparoscopy",
+   "Postcoital test",
    "Hysterosalpingogram on day 9 of her cycle",
    "Endometrial biopsy on day 26 of her cycle"
   ],
-  "correct": 2,
+  "correct": 1,
   "rationale": "Endometriosis is a noncancerous disorder in which functioning endometrial tissue is implanted outside the uterine\ncavity. Symptoms depend on location of the implants and may include dysmenorrhea, dyspareunia, infertility, dysuria,\nand pain during defecation.\nEndometriosis is usually confined to the peritoneal or serosal surfaces of pelvic organs, commonly the ovaries, broad\nligaments, posterior cul-de-sac, and uterosacral ligaments.\nPelvic pain, pelvic mass, alteration of menses, and infertility are typical. Some women with extensive endometriosis are\nasymptomatic; some with minimal disease have incapacitating pain. Dyspareunia and midline pelvic pain before or\nduring menses may develop. Such dysmenorrhea is an important diagnostic clue, particularly if it begins after several\nyears of pain-free menses.\nDiagnosis is suspected based on typical symptoms but must be confirmed by biopsy, usually via pelvic laparoscopy."
  },
  {
@@ -560,13 +560,13 @@
   "sub": "Benign Gynecology",
   "text": "A patient has episodes of pain associated with menstrual periods. Following appropriate investigations, you diagnose\nendometriosis. Which one of the following is the most common pelvic site of involvement found during laparoscopy?",
   "options": [
-   "Ovary",
    "Posterior cul-de-sac",
    "Rectosigmoid colon",
    "Broad ligament of the uterus",
+   "Ovary",
    "Bladder"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Endometriosis is a noncancerous disorder in which functioning endometrial tissue is implanted outside the uterine\ncavity. Symptoms depend on location of the implants and may include dysmenorrhea, dyspareunia, infertility, dysuria,\nand pain during defecation. Diagnosis is by biopsy, usually via laparoscopy. Treatments include anti-inflammatory\ndrugs, drugs to suppress ovarian function and endometrial tissue growth, surgical ablation and excision of endometriotic\nimplants, and, if disease is severe and no childbearing is planned, hysterectomy plus oophorectomy.\nThe following sites are, in descending order, the most common sites of involvement found during laparoscopy:\n- Ovaries\n- Posterior cul-de-sac\n- Broad ligament\n- Uterosacral ligament\n- Rectosigmoid colon\n- Bladder\n- Distal ureter"
  },
  {
@@ -621,12 +621,12 @@
   "text": "A 34-year-old white female visits your office with a chief complaint of pelvic pain that intensifies with her menstrual\nperiod. She has a history of pain during intercourse, which started in her mid-twenties and has gradually become worse. She reports recently missing some work during her menstrual period due to the pain. She has had two uneventful\ndeliveries and the pain was absent during and after each pregnancy, but gradually returned. She and her husband do not\nwish to have any more children and her husband has had a vasectomy.\nThe patient denies vaginal discharge or fever and a review of systems is negative. A complete physical examination is\nnormal except for moderate non-specific tenderness on pelvic examination. In addition, her uterus is moderately\nretroverted and has decreased mobility.\nWhich one of the following would be the most appropriate initial step in the management of this patient?",
   "options": [
    "A complete hysterectomy and bilateral oophorectomy",
-   "Combination oral contraceptives",
    "Conjugated estrogens",
    "Danazol",
+   "Combination oral contraceptives",
    "Depot medroxyprogesterone acetate"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "This patient has endometriosis. Combination oral contraceptives should be first-line therapy for women with\nendometriosis who do not wish to become pregnant. Conjugated estrogens is not a treatment for endometriosis. Depot\nmedroxyprogesterone acetate and danazol are accepted treatments, but each has undesirable side effects. A complete\nhysterectomy and bilateral oophorectomy is considered a radical surgical approach, and is reserved for more difficult\nendometriosis cases."
  },
  {
@@ -637,11 +637,11 @@
   "options": [
    "Pelvic inflammatory disease",
    "Vaginismus",
-   "Endometriosis",
    "Pelvic congestion syndrome",
-   "Polycystic ovarian syndrome"
+   "Polycystic ovarian syndrome",
+   "Endometriosis"
   ],
-  "correct": 2,
+  "correct": 4,
   "rationale": "Endometriosis best explains progressive dyspareunia, infertility, dysmenorrhea beginning before and extending after menses, an immobile uterus, uterosacral nodularity, and a tender adnexal mass consistent with an endometrioma with homogeneous ultrasound contents. Pelvic inflammatory disease usually causes discharge, cervical motion tenderness, fever, or sexually transmitted infection risk, and would not explain uterosacral nodularity. Polycystic ovary syndrome causes ovulatory dysfunction and hyperandrogenism, not fixed tender nodularity. Pelvic congestion causes dull pain worse with standing, and vaginismus causes penetration difficulty without adnexal mass or infertility pattern. Deep infiltrating disease is the unifying diagnosis."
  },
  {
@@ -695,13 +695,13 @@
   "sub": "General Obstetrics & Gynecology",
   "text": "A 31-year-old married white female complains of vaginal discharge, odor, and itching. Speculum examination reveals a\nhomogenous yellow discharge, vulvar and vaginal erythema, and a “strawberry” cervix. The most likely diagnosis is:",
   "options": [
-   "Trichomonal vaginitis",
    "Herpes simplex type 2",
+   "Trichomonal vaginitis",
    "Candidal vaginitis",
    "Bacterial vaginosis",
    "Chlamydial infection"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Trichomonal vaginitis usually causes a yellowish discharge which sometimes has a frothy appearance. Colpitis\nmacularis (strawberry cervix) is often present. Monilial vaginitis classically causes a cheesy, whitish exudates with\nassociated vaginal itching and burning. There may be a vaginal and vulvar erythema and edema, but colpitis macularis\nis not a feature. Bacterial vaginosis is characterized by a grayish discharge with few other physical signs or symptoms,\nif any. Chlamydia may cause a yellowish cervical discharge and symptoms of pelvic inflammatory disease, or\nalternatively, may be totally asymptomatic. Herpes simplex type 2 causes ulcerations on the vulva and vaginal mucosa\nwhich are exquisitely tender, often with marked surrounding erythema and edema."
  },
  {
@@ -713,10 +713,10 @@
    "No improvement with 24 hours of outpatient antibiotics",
    "Laboratory confirmation of gonorrhea or chlamydial infection",
    "An elevated erythrocyte sedimentation rate and WBC count",
-   "Pregnancy",
-   "A previous history of pelvic inflammatory disease"
+   "A previous history of pelvic inflammatory disease",
+   "Pregnancy"
   ],
-  "correct": 3,
+  "correct": 4,
   "rationale": "The criteria for hospitalizing patients with pelvic inflammatory disease include failure to improve after 3 days of oral\ntherapy, inability to tolerate antibiotics, suspicion that the patient will not comply with therapy, tubo-ovarian abscess,\nsevere illness with high fever, vomiting, pain, pregnancy, and the underlying possibility of a surgical problem such as\nappendicitis."
  },
  {
@@ -725,13 +725,13 @@
   "sub": "Sexually Transmitted Infections",
   "text": "Pelvic inflammatory disease is characterized by all of the following, except:",
   "options": [
+   "Anemia",
    "Cervical motion tenderness",
    "Pelvic pain",
    "Leukocytosis",
-   "Fever",
-   "Anemia"
+   "Fever"
   ],
-  "correct": 4,
+  "correct": 0,
   "rationale": "Pelvic inflammatory disease (PID) has a high association with gonorrhea and Chlamydia. After several days of\ninflammation, the bacterial flora is often polymicrobial. Pain, cervical motion tenderness, leucorrhea from the cervical\nos, fever, and leukocytosis are all common signs found when a patient presents with PID.\nA. This is one of the criteria that is often used in making the diagnosis of pelvic inflammatory disease.\nB. See answer to A.C. See answer to A.\nE. See answer to A. This is due to the inflammation of the tubes and peritoneum; moving the cervix from side to side\nwill result in significant pain from the stretching of the inflamed peritoneum."
  },
  {
@@ -785,13 +785,13 @@
   "sub": "General Obstetrics & Gynecology",
   "text": "A 28-year-old pregnant female presents with nocturnal numbness in her hands. Which have woke her up from sleep for\nthe past three months. She also has difficulty grasping objects. What is the most likely etiology?",
   "options": [
-   "Carpal tunnel syndrome",
    "Hyperventilation syndrome",
+   "Carpal tunnel syndrome",
    "Dermatomyositis",
    "Multiple sclerosis",
    "Wrist fracture"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Carpal tunnel syndrome is compression of the median nerve as it passes through the carpal tunnel in the wrist.\nSymptoms include pain and paresthesias in the median nerve distribution. Diagnosis is suggested by symptoms and\nsigns and confirmed by nerve conduction velocity testing. Treatments include ergonomic improvements, analgesia, splinting, and sometimes corticosteroid injection or surgery.\nCarpal tunnel syndrome is very common and most often occurs in women aged 30 to 50. Risk factors include RA or\nother wrist arthritis (sometimes the presenting manifestation), diabetes mellitus, hypothyroidism, acromegaly,\namyloidosis, and pregnancy-induced edema in the carpal tunnel. Activities or jobs that require repetitive flexion and\nextension of the wrist may contribute. Most cases are idiopathic."
  },
  {
@@ -830,13 +830,13 @@
   "sub": "Pregnancy Complications",
   "text": "A 20-year-old woman who is 35 weeks pregnant with her first child is admitted to the hospital because of persistent\nhypertension and 1+ protein on urinalysis obtained 36 hours ago. She is confined to bed awaiting further diagnostic\nstudies for preeclampsia. Her blood pressure is now 160/100 mm Hg. She is complaining of headaches, blurred vision\nand epigastric pain. At this time it is most appropriate to conclude that this patient has which of the following?",
   "options": [
-   "Severe preeclampsia and requires immediate medical management and delivery",
    "Chronic hypertension and requires antihypertensive therapy",
+   "Severe preeclampsia and requires immediate medical management and delivery",
    "Severe preeclampsia and should continue bed rest pending further diagnostic studies",
    "Chronic hypertension, but no antihypertensive therapy is necessary",
    "Mild preeclampsia and should continue bed rest pending further diagnostic studies"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "This patient has severe preeclampsia. Preeclampsia is diagnosed on the basis of her elevated blood pressure and\nproteinuria occurring after 20 weeks’ gestation. She has severe preeclampsia on the basis of her headaches, blurred\nvision, and epigastric pain. This patient requires magnesium sulfate to prevent eclampsia (seizures occurring in the\nsetting of preeclampsia). Magnesium sulfate has been shown to be the most effective agent to use for the prevention of\nseizures in women with preeclampsia. She also requires delivery to arrest the disease process. Delivery is the only\n“cure” for preeclampsia. Bed rest pending further diagnostic studies is inappropriate because delivery is necessary to\nprevent a worsening of the disease process that can be fatal for mother and fetus."
  },
  {
@@ -860,13 +860,13 @@
   "sub": "Pregnancy Complications",
   "text": "A 20-year-old female is seen for follow-up 6 weeks after delivery. Her pregnancy was complicated by preeclampsia.\nHer examination is unremarkable. This patient will be at increased risk for which one of the following in midlife?",
   "options": [
+   "Hypertension",
    "Breast cancer",
    "Diabetes mellitus",
    "Kidney disease",
-   "Hypothyroidism",
-   "Hypertension"
+   "Hypothyroidism"
   ],
-  "correct": 4,
+  "correct": 0,
   "rationale": "Preeclampsia affects as many as 5% of first pregnancies and is manifested as hypertension, proteinuria, edema, and\nrapid weight gain after 20 weeks gestation. Very young mothers and those over age 35 have a higher risk. Patients who\nhave had preeclampsia have a fourfold increased risk of hypertension and a twofold increased risk of ischemic heart\ndisease, stroke, and venous thromboembolism. There does not appear to be an association between preeclampsia and\ncancer, breast cancer in particular."
  },
  {
@@ -937,11 +937,11 @@
   "options": [
    "Twin gestation",
    "Noncephalic presentation",
+   "Previous vertical uterine incision",
    "Previous transverse uterine incision",
-   "Patient's age > 40 years",
-   "Previous vertical uterine incision"
+   "Patient's age > 40 years"
   ],
-  "correct": 4,
+  "correct": 2,
   "rationale": "Vaginal birth after Cesarean (VBAC) is possible only if conditions are favorable. Absolute contraindication to VBAC\ninclude a prior low vertical uterine incision.\nThe medical and obstetrical benefits of successful vaginal delivery after Cesarean delivery derive from avoidance of the\nrisks associated with repeat cesarean delivery, and especially multiple cesarean deliveries. The highest rate of maternal\nand neonatal morbidity occurs with uterine rupture, which can be fatal."
  },
  {
@@ -981,12 +981,12 @@
   "text": "In a patient whose blood type is O-Rh negative and whose husband has O-Rh positive blood, Rh immune globulin\n(RhoGam) should be given in all the following cases, except:",
   "options": [
    "Molar pregnancy",
-   "Full term delivery of a baby with O-Rh positive blood type",
    "Prior to 25 wk gestation in normal pregnancy",
+   "Full term delivery of a baby with O-Rh positive blood type",
    "Abortion",
    "Amniocentesis"
   ],
-  "correct": 2,
+  "correct": 1,
   "rationale": "If the father of the baby or donor is Rh positive or unknown, the RH negative patient is a candidate for RhoGAM\nprophylaxis in the following cases:\n-between 28 and 32 wk gestation\n-Threatened abortion at any stage with confirmed pregnancy.\n-Abortion, ectopic, or molar pregnancy at or beyond 13 weeks.\n-Genetic amniocentesis.\n-Unexplained first, second or third trimester bleeding.\n-Abdominal trauma 2nd or 3rd trimester.\n-Third trimester amniocentesis."
  },
  {
@@ -996,12 +996,12 @@
   "text": "A 24-year-old with 6 weeks' amenorrhea develops continuous lower abdominal pain and minimal vaginal bleeding. The\nuterus is slightly enlarged, the cervix is soft and tender on motion. There is adnexal tenderness. The history and clinical\nfindings are most suggestive of:",
   "options": [
    "Twisted ovarian cyst",
-   "Ectopic pregnancy",
    "Ruptured ovarian cyst",
    "Threatened abortion",
-   "Salpingitis"
+   "Salpingitis",
+   "Ectopic pregnancy"
   ],
-  "correct": 1,
+  "correct": 4,
   "rationale": "In ectopic pregnancy, implantation occurs in a site other than the endometrial lining of the uterine cavity, in the\nfallopian tube, uterine interstitium, cervix, ovary, or abdominal or pelvic cavity. Ectopic pregnancies cannot be carried\nto term and eventually rupture or involute. Early symptoms and signs include pelvic pain, vaginal bleeding, and cervical\nmotion tenderness. Syncope or hemorrhagic shock can occur with rupture.Diagnosis is by beta-human chorionic gonadotropin measurement and ultrasonography. Treatment is with laparoscopic\nor open surgical resection or with IM methotrexate."
  },
  {
@@ -1012,11 +1012,11 @@
   "options": [
    "Use of fertility drugs or assisted reproductive technology",
    "History of tubal surgery and conception after tubal ligation",
-   "Three successive episodes of PID",
    "Intrauterine device (IUD) in place",
-   "History of prior normal pregnancy and OCP use"
+   "History of prior normal pregnancy and OCP use",
+   "Three successive episodes of PID"
   ],
-  "correct": 2,
+  "correct": 4,
   "rationale": "Risk factors for ectopic pregnancy include previous ectopic pregnancy, history of a sexually transmitted disease or\npelvic inflammatory disease, current use of an intrauterine device, prior pelvic (particularly tubal) surgery, and smoking.\n(In theory, anything that hampers the migration of the embryo to the endometrial cavity could predispose women to\nectopic gestation.)\nSome organisms causing PID, such as Neisseria gonorrhoeae, increase the risk of ectopic pregnancy. A history of\nsalpingitis increases the risk of ectopic pregnancy 4-fold. The incidence of tubal damage increases after successive\nepisodes of PID (ie, 13% after 1 episode, 35% after 2 episodes, 75% after 3 episodes).\nAfter one ectopic pregnancy, a patient incurs a 7- to 13-fold increase in the likelihood of another ectopic pregnancy.\nOverall, a patient with prior ectopic pregnancy has a 50-80% chance of having a subsequent intrauterine gestation, and a\n10-25% chance of a future tubal pregnancy.\nEctopic Pregnancy"
  },
  {
@@ -1057,11 +1057,11 @@
   "options": [
    "Amniocentesis for fetal lung maturity",
    "Serial biparietal diameter estimations",
-   "Control of maternal glucose levels",
    "Intrapartum fetal monitoring",
+   "Control of maternal glucose levels",
    "The use of nonstress tests"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "Poor control of preexisting or gestational diabetes that occurs during organogenesis (up to about 10 weeks gestation)\nincreases risk of major congenital malformations. Gestational diabetes can result in fetal macrosomia (fetal weight >\n4500 g at birth) even if plasma glucose is kept nearly normal.\nPreconception counseling and optimal control of diabetes before, during, and after pregnancy minimize maternal and\nfetal risks, including congenital malformations. Because malformations may develop before pregnancy is diagnosed, the\nneed for constant, strict control of glucose levels is stressed to women who have diabetes and who are considering\npregnancy (or not using contraception)."
  },
  {
@@ -1085,13 +1085,13 @@
   "sub": "Gynecologic Oncology",
   "text": "A 48-year-old female who recently relocated to your area presents as a new patient. A review of her medical records\nreveals that she underwent a right mastectomy 1 year ago for a 1.5 cm invasive ductal carcinoma. The procedure\nincluded axillary lymph node dissection and all nodes studied were reported as negative for tumor. She received a\ncourse of radiation therapy and chemotherapy and has been advised to continue a tamoxifen (Nolvadex) regimen for a\ntotal of 5 years. She had a negative mammogram, physical examination, and Papanicolaou (Pap) test just prior to\nmoving last month, and has been faithfully performing monthly self-examination of her surgical site and left breast.\nAccording to current recommendations, which one of the following surveillance methods would be most appropriate in\naddition to mammography for this patient?",
   "options": [
+   "A history and physical examination every 6 months",
    "A chest radiograph every 6 months",
    "Blood tests for tumor markers",
    "Liver function tests every 4 months",
-   "A history and physical examination every 6 months",
    "Annual bone scans"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "Breast cancer survivors have an increased chance of developing a second malignancy, compounding their risk of\nrecurrence and metastatic spread of the treated malignancy. Currently accepted recommendations for routine\nsurveillance after breast cancer surgery include physical examinations every 3 to 6 months for the first 3 years, every 6\nto 12 months for years 4 and 5, and annually thereafter. For women who have undergone breast-conserving surgery, a\npost-treatment mammogram should be obtained 1 year after the initial mammogram and at least 6 months after\ncompletion of radiation therapy. Thereafter, unless otherwise indicated, a yearly mammographic evaluation should be\nperformed. The use of complete blood counts, chemistry panels, bone scans, chest radiographs, liver ultrasounds, pelvic\nultrasounds, computed tomography scans, fluorodeoxyglucose–positron emission tomogra- phy scans, magnetic\nresonance imaging, and/or tumor markers is not recommended for routine follow-up in an otherwise asymptomatic\npatient with no specific findings on clinical examination."
  },
  {
@@ -1115,13 +1115,13 @@
   "sub": "General Obstetrics & Gynecology",
   "text": "What is the commonest type of bleeding encountered with uterine leiomyomas?",
   "options": [
-   "Oligomenorrhea",
    "Hypermenorrhea",
+   "Oligomenorrhea",
    "Post-coital spotting",
    "Mid-cycle bleeding",
    "Post-coital staining"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "Uterine fibroids are benign uterine tumors of smooth muscle origin. Fibroids frequently cause abnormal vaginal\nbleeding (eg, menorrhagia, menometrorrhagia), pelvic pain and pressure, urinary and intestinal symptoms, and\npregnancy complications. Diagnosis is by pelvic examination and imaging.\nFibroids can cause hypermenorrhea, menorrhagia or menometrorrhagia. If fibroids grow, degenerate, or hemorrhage, or\nif pedunculated fibroids twist, severe acute or chronic pressure or pain can result. Urinary symptoms (eg, urinary\nfrequency or urgency) can result from bladder compression, and intestinal symptoms (eg, constipation) can result from\nintestinal compression."
  },
  {
@@ -1145,13 +1145,13 @@
   "sub": "Benign Gynecology",
   "text": "A 40-year-old multiparous patient presents with a 10-day history of heavy vaginal bleeding and lower abdominal\ncramping that began at the expected time of her menses. Pelvic examination reveals a 6-cm mass judged to be a\nprolapsed submucosal myoma protruding from the cervix on a 1.5 cm stalk. The uterus is enlarged to twice normal size\nand is mobile. Active bleeding is present, and the patient’s hematocrit is 26%. Which of the following is optimal\nmanagement at this time?",
   "options": [
+   "Transvaginal myomectomy and transfusion if necessary",
    "Transfusion and vaginal hysterectomy",
    "High dose birth control pills",
    "Transfusion and abdominal hysterectomy",
-   "Biopsy of the mass and transfusion is necessary",
-   "Transvaginal myomectomy and transfusion if necessary"
+   "Biopsy of the mass and transfusion is necessary"
   ],
-  "correct": 4,
+  "correct": 0,
   "rationale": "A prolapsed submucosal myoma on a stalk with active heavy bleeding and hematocrit of twenty-six percent is optimally managed by transvaginal myomectomy, removing the bleeding source, with transfusion if clinically necessary and resuscitation. Vaginal or abdominal hysterectomy is more morbid and unnecessary as the immediate step when the lesion is accessible and removable, especially before pathology and patient preference are addressed. Biopsy alone does not control hemorrhage. High-dose oral contraceptives will not stop bleeding from a prolapsed necrotic or ulcerated myoma. Stabilize, type and crossmatch, remove the prolapsed mass, and send tissue for pathology."
  },
  {
@@ -1162,11 +1162,11 @@
   "options": [
    "Endometrial biopsy",
    "Hysterectomy",
-   "Abdominal Ultrasound and reexamination in 6 months",
    "Gonadotropin releasing hormone agonist therapy",
-   "Fractional dilation and curettage"
+   "Fractional dilation and curettage",
+   "Abdominal Ultrasound and reexamination in 6 months"
   ],
-  "correct": 2,
+  "correct": 4,
   "rationale": "Management of an asymptomatic 40-year-old with leiomyomata: abdominal ultrasound at this time for diagnosis and\nreexamine in 6 months. Leiomyomas are a frequent finding in a reproductive age woman. If they are asympatomic\n(absence of pain, menorrhagia, urinary symptoms, gastrointestinal symptoms), and if they are small and not rapidly\nchanging in size, then they can be followed. Since her last exam 1 year ago was reportedly normal, reexamination in\nless than 1 year would be appropriate.\nA. Indicated for symptomatic fibroid uterus in a woman who does not desire fertility.\nB. Necessary only if the woman is having abnormal uterine bleeding.\nD. See answer to B.\nE. Can be used for symptomatic leiomyomas in a reproductive age woman, but no more than 6 months of continuous\ntherapy. This woman is without symptoms."
  },
  {
@@ -1206,12 +1206,12 @@
   "text": "A 28-year-old pregnant woman develops sudden onset of dyspnea and tachycardia. Which one of the following is the\nmost likely explanation for her symptoms?",
   "options": [
    "Acute mitral valve regurgitation",
-   "Pulmonary embolism",
    "Acute respiratory distress syndrome",
+   "Pulmonary embolism",
    "Myocardial infarction",
    "Lobar pneumonia"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "Thromboembolic disease is the leading cause of death in pregnant women. In thromboembolic disease, blood clots form\nin blood vessels. They may travel through the bloodstream and block an artery. The risk of developing thromboembolic\ndisease is increased for about 6 to 8 weeks after delivery. Most complications due to blood clots result from injuries that\noccur during delivery. The risk is much greater after a cesarean section than after vaginal delivery.\nBlood clots usually form in the superficial veins of the legs as thrombophlebitis or in the deep veins as deep vein\nthrombosis. Symptoms include swelling, pain in the calves, and tenderness. The severity of the symptoms does not\ncorrelate with the severity of the disease. A clot can move from the legs to the lungs, where it may block one or more\narteries in the lungs. This blockage, called pulmonary embolism, can be life threatening.\nIf pulmonary embolism is suspected, a lung ventilation and perfusion scan may be performed to confirm the diagnosis."
  },
  {
@@ -1221,12 +1221,12 @@
   "text": "A 24-year-old woman appears at 8 weeks of pregnancy and reveals a history of pulmonary embolism 7 years ago during\nher first pregnancy. She was treated with intravenous heparin followed by several months of oral warfarin and has had\nno further evidence of thromboembolic disease for over 6 years. Which of the following statements about her current\ncondition is true?",
   "options": [
    "Having no evidence of disease for over 5 years means that her risk of thromboembolism is not greater than normal",
-   "The patient should be placed on low molecular weight heparin therapy throughout her pregnancy and the\npuerperium",
    "Doppler ultrasonography is not a useful technique to evaluate her for deep venous thrombosis in pregnancy",
    "Impedance plethysmography (IPG) is not a useful study to evaluate her for deep venous thrombosis in pregnancy",
+   "The patient should be placed on low molecular weight heparin therapy throughout her pregnancy and the\npuerperium",
    "She is at highest risk for recurrent thromboembolism during the second trimester of pregnancy"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "A prior pregnancy-associated pulmonary embolism places this woman at increased recurrence risk, so low-molecular-weight heparin prophylaxis or treatment-dose planning throughout pregnancy and the postpartum period, with hematology and obstetric input, is the true statement among the options. A long symptom-free interval does not return risk to normal, especially with pregnancy hypercoagulability. Doppler ultrasonography is useful for suspected deep vein thrombosis in pregnancy, and impedance plethysmography is largely historical. Recurrence risk is high postpartum as well as antepartum, not confined to the second trimester. Warfarin is avoided in pregnancy because of teratogenicity."
  },
  {
@@ -1235,13 +1235,13 @@
   "sub": "Benign Gynecology",
   "text": "A 28-year-old gravida 2 para 1 presents to the emergency department at 16 weeks gestation. She has noted the sudden\nonset of dyspnea, pleuritic chest pain, and mild hemoptysis. Both calves are mildly edematous and somewhat tender. A\nlung scan shows a high probability of pulmonary emboli. Which one of the following would be appropriate management\nat this time?",
   "options": [
+   "Intravenous heparin for 5-10 days followed by subcutaneous heparin for the duration of the pregnancy",
    "Aspirin, 81 mg/day throughout the pregnancy",
    "Placement of an inferior venous umbrella filter",
    "Intravenous heparin for 5-10 days followed by warfarin anticoagulation",
-   "Warfarin therapy only, with the prothrombin time maintained at 18-20 seconds (INR 2.0-3.0)",
-   "Intravenous heparin for 5-10 days followed by subcutaneous heparin for the duration of the pregnancy"
+   "Warfarin therapy only, with the prothrombin time maintained at 18-20 seconds (INR 2.0-3.0)"
   ],
-  "correct": 4,
+  "correct": 0,
   "rationale": "The risk of pulmonary embolism is five times higher in pregnant women than in nonpregnant women of similar age, and\nvenous thromboembolism is a leading cause of illness and death during pregnancy. Warfarin, which readily crosses the\nplacenta, should be avoided throughout pregnancy. It is definitely teratogenic during the first trimester, and extensive\nfetal abnormalities have been associated with exposure to warfarin in any trimester.\nBecause heparin does not cross the placenta, it is considered the safest anticoagulant to use during pregnancy. Initially,\npatients with venous thromboembolism during pregnancy should be managed with heparin given according to the\nrecommendations for nonpregnant patients. These women should receive intravenous heparin for 5-10 days followed by\nsubcutaneous heparin for the duration of the pregnancy. Warfarin can be given after delivery, since it is not present in\nbreast milk.\nThe indications for placement of an inferior vena cava filter are not changed by pregnancy, and include any\ncontraindication to anticoagulant therapy, the occurrence of heparin-induced thrombocytopenia, and recurrence of pulmonary embolism in a patient receiving adequate anticoagulant therapy.\nThere are no data to support the use of aspirin for treatment or prophylaxis of pulmonary embolism either during or after\npregnancy."
  },
  {
@@ -1268,10 +1268,10 @@
    "Subsequent rupture of the uterine scar",
    "Infection",
    "Hemorrhage",
-   "Inversion of the uterus",
-   "Laceration of the fetus"
+   "Laceration of the fetus",
+   "Inversion of the uterus"
   ],
-  "correct": 3,
+  "correct": 4,
   "rationale": "Cesarean complications, although rare, include infections, blood clots, and abdominal adhesions. While bleeding after c-section is normal, uncontrollable bleeding is not, and needs immediate treatment. An infection after cesarean section\noccurs in about 1 to 2 out of every 20 surgeries. Fetal injury during a c-section is rare but possible, such as nerve\ndamage or lacerations. Although rare, uterine rupture after cesarean section can occur, especially if a scar is already\npresent."
  },
  {
@@ -1297,11 +1297,11 @@
   "options": [
    "Her blood pressure is 135/88 mm Hg",
    "Negative pregnancy test",
+   "She smokes a pack of cigarettes a day",
    "Her LDL/HDL ratio is 2.8",
-   "Her 42-year-old sister has breast cancer",
-   "She smokes a pack of cigarettes a day"
+   "Her 42-year-old sister has breast cancer"
   ],
-  "correct": 4,
+  "correct": 2,
   "rationale": "Oral contraceptives increase the risk of venous thromboembolic phenomena. The combination of oral contraceptives\nand smoking substantially increases the risk of cardiovascular disease. In general, oral contraceptive use is considered\nabsolutely contraindicated in women older than 35 who are heavy smokers. Women who smoke fewer than 15 cigarettes\na day and patients with mildly elevated blood pressure and elevated lipid levels are not at increased risk for\ncardiovascular disease when oral contraceptives are used."
  },
  {
@@ -1311,12 +1311,12 @@
   "text": "A 33-year-old female requests combined oral contraceptive pills (OCPs) for birth control. Which one of the following\nwould be a contraindication to prescribing OCPs for this patient?",
   "options": [
    "A current history of smoking",
+   "A history of thromboembolic disease",
    "A history of controlled hypertension",
    "A family history of ovarian cancer",
-   "A history of hepatitis C infection with no liver disease",
-   "A history of thromboembolic disease"
+   "A history of hepatitis C infection with no liver disease"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "Contraindications to the use of oral contraceptive pills (OCPs) include previous thrombosis, preexisting vascular\ndisease, coronary artery disease, congestive heart failure, active liver disease, estrogen-dependent cancers, breast cancer,\nand untreated hypertension. Patients whose hypertension is well controlled can take OCPs. Current smoking would be a\ncontraindication in a patient over 35 years of age. There is some evidence that OCPs may protect against ovarian cancer."
  },
  {
@@ -1328,10 +1328,10 @@
    "Pap test",
    "Blood pressure determination",
    "Blood glucose determination",
-   "BMI",
-   "Endometrial sampling"
+   "Endometrial sampling",
+   "BMI"
   ],
-  "correct": 4,
+  "correct": 3,
   "rationale": "Routine health care screening is still necessary in this patient. This will include a regular Pap smear, fasting blood\nglucose, routine vital signs, height, weight, BMI. Endometrial sampling is not required.\n→ Reguar Pap tests are indicated.\n→ In female patients > 40 or earlier if risk factors present, fasting blood glucose is indicated.\n→ Routine vital signs are part of the necessary yearly health care screening."
  },
  {
@@ -1356,12 +1356,12 @@
   "text": "A 19-year-old comes to see you because she found a tear in her diaphragm contraceptive device. She had intercourse\nwith her boyfriend only once (the previous day) since the diaphragm insertion. She is worried about unwanted\npregnancy. What is an appropriate action?",
   "options": [
    "Call for Ob/Gyn consult",
-   "Levonorgestrel, one pill now and another in 12 hours",
    "Reassurance",
    "Oral contraceptive pills, daily for 2 weeks",
-   "Do pregnancy test"
+   "Do pregnancy test",
+   "Levonorgestrel, one pill now and another in 12 hours"
   ],
-  "correct": 1,
+  "correct": 4,
   "rationale": "Emergency contraception, the so-called morning-after pill, consists of hormones or drugs that affect hormones. It is\nused within 72 hours after one act of unprotected sexual intercourse or after one occasion when a contraceptive method\nfails (for example, when a condom breaks).\nEmergency contraception decreases the chance of pregnancy after one act of unprotected intercourse, including when\nthe act occurs near the time the egg is released (ovulation) - when conception is most likely. Near ovulation, the chance\nof pregnancy is about 8% without contraception. The sooner emergency contraception is taken, the more likely it is to\nbe effective.\nLevonorgestrel is a progestin often taken in lower doses for contraception, is most commonly used. Usually, one dose is\ntaken by mouth, followed by another dose 12 hours later. If the first dose is taken within 72 hours of intercourse, the\nchance of pregnancy decreases by almost 90%. If the first dose is taken within 24 hours of intercourse, the chance\ndecreases by about 95%."
  },
  {
@@ -1416,12 +1416,12 @@
   "text": "Amniocentesis is used in all of the following conditions, except:",
   "options": [
    "Detection of metabolic errors",
+   "Identification of genitourinary anomalies",
    "Identification of Trisomy 21 (Down syndrome)",
    "Identification of Trisomy 18",
-   "Evaluate for neural tube defects",
-   "Identification of genitourinary anomalies"
+   "Evaluate for neural tube defects"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "In amniocentesis, a needle is inserted transabdominally into the amniotic sac to withdraw amniotic fluid and fetal cells\nfor testing, including measurement of chemical markers (eg, alpha-fetoprotein, acetylcholinesterase). The safest time for\namniocentesis is after 14 weeks gestation. Immediately before amniocentesis, ultrasonography is done to assess fetal\ncardiac motion and determine gestational age, placental position, amniotic fluid location, and fetal number.\nAmniocentesis has traditionally been offered to pregnant women > 35 because their risk of having an infant with\nchromosomal abnormalities (eg Trisomy), neural tube defects and metabolic errors are increased. Amniocentesis is not a\nmethod used to diagnose genitourinary anomalies."
  },
  {
@@ -1446,12 +1446,12 @@
   "text": "A 25-year-old woman who is pregnant with her third child comes to the office for a regular prenatal visit. Medical\nhistory shows that she developed deep vein thrombosis of the left calf in the 22nd week of her last pregnancy 2 years\nago. She is now 26 weeks pregnant, and she complains of left calf tenderness during the examination. Deep vein\nthrombosis is confirmed by Doppler ultrasonography. The most appropriate management is to:",
   "options": [
    "Prescribe warfarin until delivery",
+   "Prescribe heparin until delivery",
    "Administer intravenous heparin initially, followed by warfarin until delivery",
    "Do venous ligation proximal to the point of obstruction",
-   "Prescribe heparin and indomethacin therapy until delivery",
-   "Prescribe heparin until delivery"
+   "Prescribe heparin and indomethacin therapy until delivery"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "The occurrence of deep venous thrombosis during pregnancy is of concern because 5-20% of patients will experience\npulmonary embolism, a potential fatal complication. In the early stages of thrombosis, the clot may be loosely adherent\nto the vessel wall, and amenable to pharmacologic intervention.\nThe preferred agent is heparin. It is a potent inhibitor of thrombin, and thus prevents the conversion of fibrinogen to\nfibrin. Because of its large molecular size and negative charge, it does not cross the placenta, and does not appear in\nbreast milk. The dosage of heparin is monitored by measuring the partial prothrombin time, which should be two to\nthree times the control value. Intravenous administration of protamine sulfate counteracts the effects of heparin quickly\non a milligram-for-milligram basis."
  },
  {
@@ -1463,10 +1463,10 @@
    "Chorioamnionitis",
    "HELLP syndrome",
    "Uterine scar dehiscence",
-   "Abruptio placentae",
-   "Complete placenta previa"
+   "Complete placenta previa",
+   "Abruptio placentae"
   ],
-  "correct": 3,
+  "correct": 4,
   "rationale": "Although this patient has had a prior cesarean section, the possibility of a uterine scar separation is low. With the\npresence of ruptured membranes (ROM), a complete previa is unlikely. Although the uterus is tender, the patient is\nafebrile. There is literature to suggest that prolonged preterm ROM is associated with an increased risk of abruptio\nplacentae.\n→ Ruptured membranes with a complete previa is very unlikely.\n→ Chorioamnionitis can be a complication of prolonged preterm rupture of membranes. It can be associated with\ncontractions and uterine pain, but is usually not associated with vaginal bleeding.\n→ Uterine scar separation can occur with a prior cesarean, but usually occurs in active labor. This patient is showing\nsigns of early uterine activity at 32 weeks’ gestation, making this diagnosis unlikely.\n→ HELLP syndrome is hemolysis, elevated liver enzymes, and low platelets."
  },
  {
@@ -1490,13 +1490,13 @@
   "sub": "Labour & Delivery",
   "text": "A 24-year-old white gravida 2 para 1 at 39 weeks gestation who is currently not in active labor is seen in the labor and\ndelivery suite for evaluation of decreased fetal movement. Her blood pressure is 120/74 mmHg and she has a\ntemperature of 36.80C (98.4 F). A representative portion of her nonstress test is shown here. The best management at\nthis time is",
   "options": [
+   "A biophysical profile",
    "Urinary estriol determination",
    "Immediate cesarean section",
-   "A biophysical profile",
    "Human placental lactogen determination",
    "A repeat nonstress test in 2 days"
   ],
-  "correct": 2,
+  "correct": 0,
   "rationale": "A reactive (negative; normal) nonstress test (NST) is characterized by the presence of 2 or more accelerations of the\nfetal heart rate in 20 minutes or less. The accelerations must be at least 15 beats per minute above the baseline. Reactive\nNST is reassuring for fetal well being for 3-4 days.\nA nonreactive NST is characterized by fewer than 2 accelerations in a 40-minute interval. This patient's NST does not\nyield adequate accelerations. If NST is abnormal, a complete biophysical profile (BPP) or a contraction stress test (CST)\nis performed.\n→ NSTs are commonly nonreactive and most CSTs and BPPs subsequently show normal results; therefore, an\nimmediate cesarean section is unwarranted.\n→ Estriol and human placental lactogen levels take time to complete and are difficult to interpret."
  },
  {
@@ -1522,11 +1522,11 @@
   "options": [
    "Administration of estrogen",
    "LH and FSH assays",
-   "Cyclic administration of progesterone for 3 months",
    "Dilatation and curettage",
-   "Endometrial aspiration"
+   "Endometrial aspiration",
+   "Cyclic administration of progesterone for 3 months"
   ],
-  "correct": 2,
+  "correct": 4,
   "rationale": "Abnormal uterine bleeding is a relatively common disorder which may be due to functional disorders of the\nhypothalamus, pituitary, or ovary, as well as uterine lesions. However, the patient who is younger than 30 years of age\nwill rarely be found to have a structural uterine defect. Once pregnancy, hematologic disease, and renal impairment are\nexcluded, administration of intramuscular or oral progesterone will usually produce definitive flow and control the\nbleeding. No further evaluation should be necessary unless the bleeding recurs.\nEndometrial aspiration, dilatation and curettage, and other diagnostic procedures are appropriate for recurrent problem\nor for older women. Estrogen would only increase the problem, which is usually due to anovulation with prolonged\nestrogen secretion, producing a hypertrophic endometrium."
  },
  {
@@ -1536,12 +1536,12 @@
   "text": "When performed during pregnancy, which one of the following imaging procedures would expose the fetus to the\nhighest radiation dose?",
   "options": [
    "A chest radiograph, with two views",
-   "Ventilation-perfusion lung scan",
    "Fluoroscopic barium enema",
+   "Ventilation-perfusion lung scan",
    "Sinus radiographs",
    "Radiographs of both knees"
   ],
-  "correct": 2,
+  "correct": 1,
   "rationale": "While no single diagnostic imaging procedure would result in a radiation dose that would threaten the well-being of a\ndeveloping embryo or fetus, and fetal risk is considered negligible at 5 rad or less, certain imaging procedures do carry a\nhigher radiation dose than others.\nFluoroscopic barium enema: 3.986 rad\nIntravenous pyelogram: 1.395 rad\nLumbrosacral spine films: 0.359 radV/Q lung scan: 0.215 rad\nChest film, two views: 0.00007 rad"
  },
  {
@@ -1582,11 +1582,11 @@
   "options": [
    "A cervical biopsy",
    "Human papillomavirus testing",
-   "Endocervical curettage",
    "Cervical staining",
-   "Colposcopy"
+   "Colposcopy",
+   "Endocervical curettage"
   ],
-  "correct": 2,
+  "correct": 4,
   "rationale": "Of the choices listed, only endocervical curettage is contraindicated in pregnancy. Colposcopy, cervical biopsy, cervical\nstaining, and HPV testing can all be safely performed during pregnancy."
  },
  {
@@ -1627,11 +1627,11 @@
   "options": [
    "Repeat Pap smear",
    "Repeat colposcopy and biopsy",
+   "Perform conization of cervix",
    "Repeat endocervical curettage",
-   "Perform total abdominal hysterectomy",
-   "Perform conization of cervix"
+   "Perform total abdominal hysterectomy"
   ],
-  "correct": 4,
+  "correct": 2,
   "rationale": "Conization of the cervix should be performed because the transformation zone or the lesion cannot be visualized\nentirely (unsatisfactory colposcopy). The procedure is done to rule out occult invasive disease.\nA. A biopsy is positive for CIN III. Excision of the transformation zone is required (cone biopsy).\nB. Even if the repeat ECC is negative, there is still the indication for cervical conization with the CIN biopsy result.\nC. See answer to A.\nE. The purpose of the cervical conization is to rule out an occult malignancy. If a hysterectomy is done, and an invasive\ncarcinoma is found, the wrong procedure may have been done, and the patient’s final prognosis may be worse."
  },
  {
@@ -1671,12 +1671,12 @@
   "text": "An otherwise healthy 21-year-old primigravida comes to your office for a routine visit at 16 weeks gestation. She has\nhad a normal pregnancy to date, and her only medication is a multivitamin with 0.4 mg folic acid. You order a maternal\nserum alpha-fetoprotein level. Adjusted for gestational age, maternal weight, and race, the results are significantly\nelevated. Which one of the following would you now recommend?",
   "options": [
    "Amniocentesis",
-   "Fetal ultrasonography",
    "A maternal serum hCG level",
+   "Fetal ultrasonography",
    "Chorionic villus sampling",
    "No further testing"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "A 16-week visit is advised for all pregnant women to offer an alpha-fetoprotein (AFP) screening for neural tube defects\nand Down syndrome. An AFP level 2-5 times the median value for normal controls at the same gestational age is\nconsidered elevated. Approximately 5%-10% of patients who undergo AFP screening will have an elevated level, and most of these women will have normal fetuses. Fetal ultrasonography should be performed to detect multiple gestation,\nfetal demise, or fetal anomalies (neural tube defects, ventral abdominal wall defects, and urinary tract anomalies) as well\nas to confirm gestational age, as all of these factors are associated with elevated AFP levels. Amniocentesis is offered if\nthe ultrasonography does not indicate the reason for the elevated AFP. Chorionic villus sampling is offered in the\nevaluation of suspected chromosomal anomalies as an adjunct to amniocentesis. Serum hCG would be indicated in the\nworkup of suspected Down syndrome, where the AFP would be low, not elevated. The hCG level would be expected to\nbe over 2-5 multiples of the mean (MoM) with Down syndrome."
  },
  {
@@ -1688,10 +1688,10 @@
    "Fetal cerebrospinal fluid",
    "Fetal urine",
    "Amniotic fluid",
-   "Fetal serum",
-   "Maternal serum"
+   "Maternal serum",
+   "Fetal serum"
   ],
-  "correct": 3,
+  "correct": 4,
   "rationale": "Produced primarily in the fetal liver, alpha fetoprotein is the major oncotic protein in the fetus. It reaches a peak value in\nfetal serum at 12-14 weeks, at a level of about 3 mg/ml. The peak value in fetal amniotic fluid is around 40 ng/ml and\noccurs at or just after that in fetal serum. The maternal serum reaches its peak of 200 ng/ml at the end of the second\ntrimester and begins to gradually decrease after 30 weeks. Thus, the concentration of AFP in the fetal serum is 10,000-\nfold greater than that in maternal serum.\nA. The concentration of AFP in the amniotic fluid is less than that in fetal blood.\nB. The concentration of AFP in the cerebrospinal fluid is less than that in fetal blood.\nC. The concentration of AFP in the maternal serum is 10,000-fold less than that in fetal blood.\nE. The concentration of AFP in the fetal urine is less than that of fetal blood. In cases of severe fetal nephritic syndrome,\nfetal urine will have a high AFP concentration, and the MSAFP will often be significantly elevated (sometimes well\nbeyond that found with a neural tube defect)."
  },
  {
@@ -1715,13 +1715,13 @@
   "sub": "Labour & Delivery",
   "text": "A patient at 17 weeks' gestation is diagnosed as having an intrauterine fetal demise. She returns to your office 5 weeks\nlater and has not had a miscarriage, although she has had some occasional spotting. This patient is at increased risk for\nwhich of the following?",
   "options": [
+   "Consumptive coagulopathy with hypofibrinogenemia",
    "Ectopic pregnancies",
    "Recurrent abortions",
    "Future infertility",
-   "Consumptive coagulopathy with hypofibrinogenemia",
    "Septic abortion"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "Disseminated intravascular coagulation (DIC) begins with excessive clotting. The excessive clotting is usually\nstimulated by a substance that enters the blood as part of a disease (such as an infection or certain cancers) or as a\ncomplication of childbirth, retention of a dead fetus, or surgery. As the clotting factors and platelets are depleted,\nexcessive bleeding occurs.\nDIC may appear to develop suddenly and usually causes bleeding, which may be very severe. If the condition follows\nsurgery or childbirth, bleeding may be uncontrollable. Bleeding may occur at the site of an intravenous injection or in\nthe brain, digestive tract, skin, muscles, or cavities of the body. If DIC develops more slowly, as in people with cancer,\nthen clots in veins are more common than bleeding.\nBlood tests may show that the number of platelets in a blood sample has dropped and that the blood is taking a long\ntime to clot. The diagnosis of DIC is confirmed if test results show diminished amounts of clotting factors and large\nquantities of proteins that are produced when clots are broken up by the body (fibrin degradation products)."
  },
  {
@@ -1746,12 +1746,12 @@
   "text": "Which of the following physiologic changes occurs during a normal pregnancy?",
   "options": [
    "Hypertension",
-   "Hyperuricemia",
    "A 40% increase in the glomerular filtration rate",
+   "Hyperuricemia",
    "Proteinuria",
    "Metabolic alkalosis"
   ],
-  "correct": 2,
+  "correct": 1,
   "rationale": "Compared with pre-pregnancy values uric acid concentrations decreased significantly by 8 weeks gestation and this\nreduced level was maintained until about 24 weeks. Proteinuria changes little during pregnancy and if more than\n500mg/24h is lost, a disease process should be suspected. Normally, the patient's blood pressure will not rise in\npregnancy.\nGlucosuria during pregnancy is not necessarily abnormal, may be explained by the increase in GFR with impairment of\ntubular reabsortion capacity for filtered glucose. Increased levels of urinary glucose also contribute to increased susceptibility of pregnant women to urinary tract infection. With increased minute ventilation, the gravida will have\nincreased alveolar ventilation, leading to respiratory alkalosis."
  },
  {
@@ -1776,12 +1776,12 @@
   "text": "A 25-year-old female at 36 weeks gestation presents for a routine prenatal visit. Her blood pressure is 118/78 mm Hg\nand her urine has no signs of protein or glucose. Her fundal height shows appropriate fetal size and she says that she\nfeels well. On palpation of her legs, you note 2 + pitting edema bilaterally.\nWhich one of the following is true regarding this patient’s condition?",
   "options": [
    "You should order a 24-hr urine for protein",
-   "Her leg swelling requires no further evaluation",
    "She most likely has preeclampsia",
+   "Her leg swelling requires no further evaluation",
    "A workup for possible cardiac abnormalities is necessary",
    "She most likely has deep venous thrombosis"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "Lower-extremity edema is common in the last trimester of normal pregnancies and can be treated symptomatically with\ncompression stockings. Edema has been associated with preeclampsia, but the majority of women who have lower-extremity edema with no signs of elevated blood pressure will not develop preeclampsia or eclampsia. For this reason,\nedema has recently been removed from the diagnostic criteria for preeclampsia. Disproportionate swelling in one leg\nversus another, especially associated with leg pain, should prompt a workup for deep venous thrombosis but is unlikely\ngiven this patient’s presentation, as are cardiac or renal conditions."
  },
  {
@@ -1790,13 +1790,13 @@
   "sub": "Normal Pregnancy & Prenatal Care",
   "text": "A 24-year-old primiparous female at 8 weeks gestation presents to your office for her initial prenatal visit. She has no\nidentifiable risks for the pregnancy. You counsel her regarding her lifestyle choices modifications for healthy\npregnancy.\nWhich one of the following would be appropriate advice?",
   "options": [
+   "Consume 1000-1300 mg of calcium daily",
    "Consume 4-5 servings of fish such as swordfish or mackerel per week",
    "Avoid aspartame and sucralose in the first trimester",
    "Abstain from sexual intercourse in the last trimester",
-   "Consume 1000-1300 mg of calcium daily",
    "Avoid intercontinental air travel after the first trimester"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "The recommended intake of calcium during pregnancy is 1000-1300 mg daily.\n→ Air travel is discouraged in the 4 weeks prior to a patient’s due date, but no recommendations restrict intercontinental\nflights for the entire pregnancy.\n→ Sexual intercourse is deemed safe during pregnancy (assuming a normal pregnancy).\n→ Aspartame and sucralose are also generally considered safe.\n→ Exposure to high levels of mercury in fish can lead to neurologic abnormalities in women and their infants.\nTherefore, pregnant women should avoid shark, swordfish, king mackerel, and tuna steak, and limit intake of other fish\n(including canned tuna) to 12 oz (2-3 meals) per week."
  },
  {
@@ -1822,11 +1822,11 @@
   "options": [
    "Human placental lactogen",
    "Insulin",
-   "Estrogen",
    "Thyroid hormone (T4)",
+   "Estrogen",
    "Inhibin"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "The high level of estrogen is inhibitory to the production of milk by the breast despite the extremely high level of\nprolactin. After delivery of the fetus and placenta, the level of estriol decreases until the inhibitory effect is removed, at\nwhich time significant milk production begins (2-3 days).\nA. Insulin levels elevate in pregnancy. This hormone, however, does not suppress lactation.\nC. Total T4 levels rise in pregnancy due to an increase in thyroid hormone binding globulin. Free T4 levels stay\nessentially unchanged.\nD. HPL increases free fatty acids, allowing glucose and amino acids to be conserved for use by the fetus.\nE. Inhibin is produced by the placenta. Levels rise during pregnancy, causing a suppression of maternal gonadotropins."
  },
  {
@@ -1880,13 +1880,13 @@
   "sub": "Normal Pregnancy & Prenatal Care",
   "text": "During a routine urinalysis in pregnancy, which of the following is most likely to be a normal finding?",
   "options": [
-   "Glucosuria",
    "Hematuria",
    "Bacteriuria",
    "Proteinuria",
-   "Pyuria"
+   "Pyuria",
+   "Glucosuria"
   ],
-  "correct": 0,
+  "correct": 4,
   "rationale": "Due to the increase in glomerular filtration rate by 50%, the transport maximum for glucose can be reached at a much\nlower serum concentration. Occasional spillage of glucose in the urine is a normal finding in pregnancy.\nB. Routine urinalysis should not have the presence of blood.\nC. Routine urinalysis should not show evidence of infection.\nD. Routine urinalysis should not show evidence of infection.\nE. True proteinuria is abnormal in pregnancy and may either represent preeclampsia or an underlying renal abnormality."
  },
  {
@@ -1911,12 +1911,12 @@
   "text": "All of the following may occur as a result of postpartum pituitary necrosis (Sheehan syndrome), except:",
   "options": [
    "Pallor",
-   "Galactorrhea",
    "Bradycardia",
+   "Galactorrhea",
    "Asthenia",
    "Amenorrhea"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "Prolactin deficiency reduces or eliminates a woman's ability to produce breast milk after childbirth. One cause of low\nprolactin levels and deficiency of other pituitary hormones is Sheehan's syndrome, a rare complication of childbirth.\nSheehan's syndrome typically develops because of excessive blood loss and shock during childbirth, which results in\npartial destruction of the pituitary gland. Symptoms include fatigue, loss of pubic and underarm hair, and inability to\nproduce breast milk. Prolactin deficiency has no known ill effects in men."
  },
  {
@@ -1925,13 +1925,13 @@
   "sub": "Postpartum Care",
   "text": "Which one of the following intravenous antibiotic regimens is most appropriate for the treatment of postpartum\nendometritis?",
   "options": [
+   "Gentamycin plus Clindamycin",
    "Ciprofloxacin plus Nafcillin",
    "Gentamycin plus Methicillin",
    "Ciprofloxacin plus Doxycycline",
-   "Clindamycin plus Metronidazole",
-   "Gentamycin plus Clindamycin"
+   "Clindamycin plus Metronidazole"
   ],
-  "correct": 4,
+  "correct": 0,
   "rationale": "The usual recommendation is to treat postpartum endometritis with clindamycin and gentamycin. This combination\ncovers anaerobes, group B Streptococcus, and gram-negative organisms. Extended-spectrum cephalosporins or\nimipenem-cilastatin or ampicillin-sulbactam are frequently used; however, the clindamycin/gentamycin regimen\nremains the gold standard when endometritis is suspected."
  },
  {
@@ -2018,10 +2018,10 @@
    "All pregnant women should be screened for chlamydial infection",
    "All pregnant women should be screened for bacterial vaginosis",
    "Only at-risk women should be tested for HIV infection",
-   "All pregnant women should be screened serologically for herpes simplex virus infection",
-   "All pregnant women should be screened for asymptomatic bacteriuria by urine culture"
+   "All pregnant women should be screened for asymptomatic bacteriuria by urine culture",
+   "All pregnant women should be screened serologically for herpes simplex virus infection"
   ],
-  "correct": 4,
+  "correct": 3,
   "rationale": "All pregnant women should be screened for asymptomatic bacteriuria due to the increased risk for pyelonephritis and\npreterm labor. All pregnant women should also be screened for active hepatitis B, syphilis, and HIV infection. Only at-risk women (those 25 years of age or younger and those at risk of STDs) need to be screened for Chlamydia. Routine\nscreening for bacterial vaginosis is not recommended."
  },
  {
@@ -2031,12 +2031,12 @@
   "text": "A young couple undergo a postcoital test as part of an infertility evaluation. Several hours after coitus, the cervical\nmucus is thick and tenacious. No sperm are seen in the mucus, although they are present in the vagina. Semen analysis\nis normal. Eight days later, the patient menstruates. Her basal body temperature (BBT) record for that cycle indicates\novulation and a normal luteal phase. The most appropriate management of this patient is to:",
   "options": [
    "Prescribe low dose estrogen for days 7-14 of the cycle",
-   "Repeat the postcoital test 6-7 days earlier in the next cycle",
    "Attempt intrauterine insemination with washed sperm",
    "Start clomiphene citrate therapy on days 5-9 of the cycle",
-   "Perform antisperm antibody studies"
+   "Perform antisperm antibody studies",
+   "Repeat the postcoital test 6-7 days earlier in the next cycle"
   ],
-  "correct": 1,
+  "correct": 4,
   "rationale": "The luteal phase of the menstrual cycle is about 14 days in most women. Differences in cycle length are due to\ndifferences in the proliferative phase length. The reason that the cervical mucus is progestational is that the test was\ndone 6 days too late (A postcoital test is done at ovulation, which occurs 14 days prior to the NEXT menstrual period).\nThe correct thing to do is to repeat the test 6 or 7 days earlier on the next cycle.\n→ Since the test was done at the wrong time of the cycle, no assessment of male factor can be made at this time.\n→ See answer to A.\n→ Although estrogen may change the nature of the cervical mucus, the test was done at the wrong time in the cycle.\n→ The basal body temperature chart indicates ovulation (biphasic); so there is no benefit at this time for clomiphene\ncitrate therapy.Infertility"
  },
  {
@@ -2046,12 +2046,12 @@
   "text": "A 35-year-old woman presents to your office. She and her 32-year-old husband have been unsuccessful in their attempts\nto get pregnant for the last 6 years. He has fathered two children in a prior marriage and has a normal semen analysis.\nHer basal body temperature chart is biphasic. Her past history notes multiple episodes of chlamydia and gonorrhea. A\nhysterosalpingogram demonstrates blocked fallopian tubes bilaterally, and a laparoscope notes dense and profuse\nperitubal and pelvic adhesions, along with bilateral clubbed tubes. The most appropriate fertility treatment would be:",
   "options": [
    "Intrauterine insemination with husband’s sperm (IUI)",
-   "In vitro fertilization (IVF)",
    "Gonadotropin induction of ovulation",
+   "In vitro fertilization (IVF)",
    "Gamete intrafallopian transfer (GIFT)",
    "Intracytoplasmic sperm injection with husband’s sperm (ICSI)"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "With extensive tubal disease on both the HSG and laparoscopy, operative assistance will be needed in order for an egg\nto reach the uterine cavity. Due to the tubal disease, GIFT is not possible. ICSI is the treatment of choice for\nazoospermia and severe oligospermia. The patient is ovulatory based on her basal body temperature chart, so ovulation\ninduction alone is not necessary. IVF with transcervical transfer of the embryo is the optimal treatment for this couple.\nWith blastocyst transfer, the current success rates are above 50%.\n→ The two tests of tubal function both demonstrate that it is highly unlikely for the egg to successfully transport down\nthe tube. Thus, IUI will be of no benefit, since the sperm and egg will not meet.\n→ ICSI is used for oligospermic and even some azospermic males to achieve fertilization.\n→ Again, ovulation induction alone will not be successful if the tubes are blocked bilaterally.\n→ This technique can only be used if there is tubal patency. The egg and sperm mixture is placed in the distal fallopian\ntube via laparoscopy. The tubes here are blocked.\nInfertility"
  },
  {
@@ -2121,12 +2121,12 @@
   "text": "A 21-year-old primigravida at 39 weeks gestation presents to the hospital complaining of labor. Membranes are intact.\nThe cervix is dilated to 2 cm, 90% effaced and the vertex at 0 station. Contractions occur every 5-15 minutes and last\nabout 15-25 seconds each. Two hours later, both her cervical exam and her contraction pattern remain unchanged. The\nfetal heart tracing is reassuring. What is the most appropriate next step in management?",
   "options": [
    "Radiographic pelvimetry",
+   "Reexamine in 1 hour",
    "Cesarean section",
    "Augmentation of labor with oxytocin",
-   "Amniotomy an placement of internal monitors",
-   "Reexamine in 1 hour"
+   "Amniotomy an placement of internal monitors"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "This is a patient in the latent phase of the 1st stage of labor. For a primigravid, this can last up to 20 hours before it is\nconsidered prolonged. At this point in time, there is no need for any intervention, since everything is normal. Often,\nthese patients are even sent home and told to return when more active labor occurs.\nA. The patient is in the latent phase of labor and the fetal condition is fine. No indication for cesarean exists at this point\nin time.\nB. The patient is in the latent phase of labor and the fetal condition is fine. No indication for augmentation exists at this\npoint in time.\nC. The patient is in the latent phase of labor and fetal condition is fine. There is no concern about the adequacy of the\nmaternal pelvis.\nE. The patient is in the latent phase of labor and the fetal condition is fine. No indication for amniotomy nor intervention\nexists at this point in time."
  },
  {
@@ -2273,10 +2273,10 @@
    "Hepatotoxicity",
    "Nephrotoxicity",
    "Spinal cord deformities",
-   "Microcephaly",
-   "Limb reduction defect"
+   "Limb reduction defect",
+   "Microcephaly"
   ],
-  "correct": 3,
+  "correct": 4,
   "rationale": "Accutane (isotretinoin) is a powerful drug used to combat the most serious and complicated cases of acne. One of the\nmost serious complications of accutane is its effect on pregnant women and their unborn fetuses. Birth defects that have\nbeen documented following isotretinoin exposure include abnormalities of the face, eyes, ears, skull, CNS,\ncardiovascular system, and thymus and parathyroid glands.\nCardiovascular abnormalities observed have included interrupted aortic arch, ventricular septal defect, atrial septal\ndefect, transposition of the great vessels, and Tetralogy of Fallot.\nEar abnormalities have included anotia, micropinna, and small or absent external auditory canals.\nCentral nervous system abnormalities have included cerebral abnormalities, cerebellar malformation, hydrocephalus,\nmicrocephaly, and cranial nerve deficit.\nCraniofacial abnormalities have frequently included occipital vaulting, and/or a sharply sloping, narrow forehead, wide-spaced eyes, small chin, and flat, depressed nasal bridge."
  },
  {
@@ -2318,10 +2318,10 @@
    "Diuretics",
    "Bromocriptine administration",
    "Oxytocin nasal spray",
-   "Frequent nursing",
-   "Tight binder until condition relieved"
+   "Tight binder until condition relieved",
+   "Frequent nursing"
   ],
-  "correct": 3,
+  "correct": 4,
   "rationale": "Breastmilk usually \"comes in\" sometime during the first week after delivery. This means the milk changes from\ncolostrum, or early milk, to mature milk. The body may make more than a baby needs during this period and it is easy to\nbecome overly full.\nIt is important to tell patients that to prevent engorgement: nurse frequently, about 8-12 times per day. Make sure the\nbaby latches-on well so he/she will empty the breasts effectively. Do not skip feedings or give formula feedings during\nthe first several weeks."
  },
  {
@@ -2332,11 +2332,11 @@
   "options": [
    "Breast milk in a refrigerator at work is a health hazard",
    "Separation of breast milk indicates spoilage",
+   "Refreezing breast milk destroys some proteins",
    "Breast milk should never be stored in glass bottles",
-   "Breast milk should be thawed in boiling water",
-   "Refreezing breast milk destroys some proteins"
+   "Breast milk should be thawed in boiling water"
   ],
-  "correct": 4,
+  "correct": 2,
   "rationale": "Physicians commonly counsel women on how to continue breastfeeding after maternity leave. Breastfeeding should be\nwell established by 4 weeks postpartum. Pumping may allow a woman to continue to provide breast milk while not\nphysically available. Refreezing breast milk destroys valuable proteins and is not recommended. Separation of breast\nmilk, in the refrigerator or at room temperature, is normal; the milk just needs to be shaken to re-emulsify the fat. The\nOccupational Safety and Health Administration (OHSA) states that exposure to breast milk does not constitute an\noccupational hazard. Breast milk should never be thawed in boiling water or in the microwave; this destroys valuable proteins. Breast milk may be stored in either glass or plastic bags or bottles. In addition, transparent plastic containers or\nbottles that contain bisphenol A should be avoided because exposure to bisphenol A may be associated with impairment\nof infant development. These containers often are marked with the recycling number 7 or the letters PC, which stand for\n\"polycarbonate\" plastic."
  },
  {
@@ -2346,12 +2346,12 @@
   "text": "A previously healthy 22-year-old female presents for her regular prenatal checkup at 38 weeks gestation. She has a\nblood pressure of 145/95 mm Hg today and this is unchanged 1 hour later. Her blood pressure was normal before\npregnancy. She is otherwise feeling well. She has moderate edema at the ankles and 3+ reflexes at the knees and ankles.\nA urinalysis for protein is normal.\nGiven this presentation, which one of the following is the most likely diagnosis?",
   "options": [
    "Hemolysis, elevated liver enzymes, low platelets (HELLP) syndrome",
-   "Preeclampsia",
    "Gestational hypertension",
+   "Preeclampsia",
    "Unmasked chronic hypertension",
    "Essential hypertension"
   ],
-  "correct": 2,
+  "correct": 1,
   "rationale": "This patient has gestational hypertension. This condition is diagnosed when elevated blood pressure without proteinuria\ndevelops after 20 weeks gestation and blood pressure returns to normal within 12 weeks of delivery.\nThe new criteria for preeclampsia specify a new onset of hypertension (systolic blood pressure > 140 mm Hg or\ndiastolic pressure > 90 mm Hg) after 20 weeks gestation, along with 300 mg protein in a 24-hour urine specimen. A\ncertain amount of increase in blood pressure is no longer a criterion. Edema is also no longer a criterion. Elevated uric\nacid levels are no longer considered necessary for the diagnosis of preeclampsia.\nChronic hypertension can only be diagnosed if present before pregnancy, or if it does not resolve by 12 weeks post\npartum. Essential hypertension is the most common cause of chronic hypertension. HELLP syndrome is a serious, but\nrelatively rare, form of pregnancy-related hypertension associated with hemolysis, elevated liver enzymes, and low\nplatelets."
  },
  {
@@ -2376,12 +2376,12 @@
   "text": "What is the criterion standard for identifying both complete and partial molar pregnancies?",
   "options": [
    "Elevated beta sub-units of human chorionic gonadotropin",
-   "Ultrasound",
    "Urinary human chorionic gonadotropin in excess of 50,000 IU/24 hour",
+   "Ultrasound",
    "Magnetic resonance imaging",
    "Computed tomography"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "A molar pregnancy is a mass of abnormal tissue (hydatidiform mole) that comes from the placenta inside the uterus,\nwhich triggers symptoms of pregnancy. About 1 out of 1,000 women with early pregnancy symptoms has a molar\npregnancy.There are two types of molar pregnancy: complete and partial.\nComplete molar pregnancy - in place of a normal placenta and embryo, the hydatidiform mole is abnormal placental\ntissue that grows into a grapelike cluster that can fill the uterus.\nPartial molar pregnancy - the placenta grows abnormally into molar tissue. Any fetal tissue that develops is likely to\nhave severe defects.\nIf there are symptoms that suggest a molar pregnancy, one should do a pelvic exam, an hCG level, and a pelvic\nultrasound, which can confirm a molar pregnancy. Molar pregnancy may also be found during a routine ultrasound in\nearly pregnancy.\nUltrasonography is the criterion standard for identifying both complete and partial molar pregnancies. The classic\nimage, using older ultrasonographic technology, is of a snowstorm pattern representing the hydropic chorionic villi.\nHigh-resolution ultrasonography shows a complex intrauterine mass containing many small cysts."
  },
  {
@@ -2436,12 +2436,12 @@
   "text": "During a routine physical examination of a 35-year-old Asian female, you note a right adnexal fullness. She has had no\nsymptoms of pain or bloating and has been menstruating normally. Her menses occur approximately every 30 days and\nher next period is expected to occur in 1 week. Pelvic ultrasonography reveals a thin-walled simple cyst 5 cm in\ndiameter. No other abnormalities are seen in the pelvic structures. Which one of the following is the best course of\nmanagement for this condition?",
   "options": [
    "Checking for any increase in adnexal fullness at her next annual physical examination",
+   "Repeat ultrasonography in 2-3 months to confirm resolution of the cyst",
    "Referral for laparoscopic removal of the cyst",
    "Reassurance only",
-   "Repeat ultrasonography in 2-3 months to confirm resolution of the cyst",
    "Referral for ultrasound guided aspiration of the cyst"
   ],
-  "correct": 3,
+  "correct": 1,
   "rationale": "Adnexal masses in women under 45 years of age are benign in 80%-85% of cases. The specific findings of this case also\nstrongly suggest a benign etiology, namely a thin-walled, simple cyst, a lesion that is less than 8 cm in size, and a\npatient of relatively young age. No aggressive means are indicated in these situations unless there are significant clinical\nsymptoms such as pain, abdominal pressure, urinary symptoms, or gastrointestinal symptoms. Most experts currently\nrecommend a conservative approach with repeat ultrasonography in at least 2 months, during which time the vast\nmajority of benign cysts resolve spontaneously.\nAdnexal Torsion"
  },
  {
@@ -2451,12 +2451,12 @@
   "text": "Which of the following statements concerning the diagnosis of an adnexal mass is false?",
   "options": [
    "The diagnosis varies with the age of the patient",
-   "In patients in the reproductive age period, a cystic mass of 5cm or less should be explored immediately",
    "In postmenopausal women, an adnexal mass should be considered malignant until proven otherwise",
+   "In patients in the reproductive age period, a cystic mass of 5cm or less should be explored immediately",
    "In premenarchal patients, most neoplasms are germ cell in origin and require surgical exploration",
    "In patients in the reproductive age period, a solid mass larger than 8 cm should be explored"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "Adnexal masses can be found in all age groups, though there are differences in the prevalence of certain conditions\nbased on the patient’s age. After menopause, the ovaries become nonpalpable, so any enlargement should make one\nsuspicious for cancer. In the reproductive age, functional cysts are common. These can be up to 6 cm or more, so any\nsimple cyst less than 6 cm can be observed for several cycles. If still present, a workup is indicated.\nA. Various etiologies for adnexal masses have different incidences depending on the patient’s age. Germ cell neoplasms\nare more likely to be found in younger women. Ectopics will be found only in reproductive age women. Epithelial\nmalignancies are more common in postmenopausal women.\nC. See answer to A.\nD. In postmenopausal women, an adnexal mass should be considered malignant until proven otherwise, Any adnexal\nmass, cystic or solid, in a postmenopausal woman requires immediate preparation and surgical removal.\nE. Any solid mass of the ovary needs to be evaluated to rule out a malignancy.\nAdnexal Torsion"
  },
  {
@@ -2465,13 +2465,13 @@
   "sub": "General Obstetrics & Gynecology",
   "text": "The antiphospholipid syndrome in women is commonly associated with:",
   "options": [
-   "Recurrent abortion",
    "Metrorrhagia",
    "Dysmenorrhea",
    "Congenital syphilis in infants born to affected mothers",
-   "Secondary amenorrhea"
+   "Secondary amenorrhea",
+   "Recurrent abortion"
   ],
-  "correct": 0,
+  "correct": 4,
   "rationale": "Women with antiphospholipid antibodies, including lupus anticoagulant and anticardiolipin antibodies, are at significant\nrisk for adverse pregnancy outcome. In primary antiphospholipid syndrome (APS), fetal loss is reported to be between\n50% and 75%. Recurrent spontaneous abortion, particularly in the second trimester, is one of the most consistent\nfeatures of this syndrome. Other pregnancy-related complications include intrauterine growth retardation, placental\nabruption, preeclampsia, and premature delivery. Dysmenorrhea, metrorrhagia, and amenorrhea are not commonly\nassociated with this condition. A false-positive test for syphilis does not fulfil the laboratory criteria for the diagnosis of\nAPS, and patients with APS are not known to be at increased risk for syphilis."
  },
  {
@@ -2498,10 +2498,10 @@
    "Gestational diabetes",
    "Preeclampsia",
    "Placenta previa",
-   "Placental abruption",
-   "Chorioamnionitis"
+   "Chorioamnionitis",
+   "Placental abruption"
   ],
-  "correct": 3,
+  "correct": 4,
   "rationale": "Cocaine toxicity results from its intensive activation of the sympathetic nervous system, producing vasoconstriction and\nhypertension. Vasoconstriction produces decreased placental perfusion and placental insufficiency. Hypertension may\nresult in placental abruption. There may be coexisting factors contributing to placental abruption in cocaine addicts. In\naddition to an increased risk of abruption, there is an increased incidence of congenital anomalies, particularly of the\ngastrointestinal and urinary tracts, when cocaine has been abused during pregnancy. This fact may also be used in a\npersuasive manner to convince the patient to discontinue her abuse of cocaine.\nOther potential risks to the cocaine-abusing gravida include premature labor, premature delivery, and intrauterine\ngrowth retardation. If a patient refuses treatment, continued visits and inquiries about substance abuse are appropriate.\nAny positive efforts by the patient to discontinue use should be encouraged. Documentation of referral efforts and the\nfact that the patient was informed about the effects of illicit drugs on the pregnancy should be made. There is no\neffective chemical detoxification or replacement therapy for cocaine addicts. Treatment emphasizes abstinence and\npsychosocial counseling."
  },
  {
@@ -2526,12 +2526,12 @@
   "text": "A 6-year-old female presents with vaginal bleeding. Vaginal inspection reveals the presence of a multicystic grape-like\nlesion. What is the most likely diagnosis?",
   "options": [
    "Sexual abuse",
+   "Sarcoma botryoides",
    "Clear cell adenocarcinoma",
    "Exposure to exogenous estrogen",
-   "DES syndrome",
-   "Sarcoma botryoides"
+   "DES syndrome"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "Sarcoma botryoides, also known as embryonal rhabdomyosarcoma, is a rare vaginal cancer. It occurs in the vagina of\nfemale infants and children, typically younger than age 8. The name comes from the gross appearance of \"grape\nbunches.\" The most common clinical finding is vaginal bleeding but vaginal bleeding is not specific for sarcoma\nbotryoides: other vaginal cancers are possible."
  },
  {
@@ -2542,11 +2542,11 @@
   "options": [
    "Previous history of elective abortion",
    "Recent sexual activity",
-   "Chromosomal abnormality",
    "Caffeine use",
+   "Chromosomal abnormality",
    "Advanced maternal age"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "Although heavy caffeine use, advanced maternal age, and a previous history of multiple elective abortions are all\nconsidered risk factors for spontaneous abortion, the most common cause, which accounts for nearly 50% of\nspontaneous abortions, is chromosomal abnormalities. Most chromosomal abnormalities are random events, such as\nmaternal and paternal gametogenesis errors, dispermy, and nondisjunction. Sexual activity does not raise the risk of\nspontaneous abortion in women with uncomplicated pregnancies."
  },
  {
@@ -2558,10 +2558,10 @@
    "Haploid of paternal origin",
    "Triploidy",
    "Diploid of paternal origin",
-   "Tetraploidy",
-   "Autosomal trisomy"
+   "Autosomal trisomy",
+   "Tetraploidy"
   ],
-  "correct": 4,
+  "correct": 3,
   "rationale": "Overall, trisomy as a group accounts for 50% of all first trimester abortuses (of which trisomy 16 is the most common). Monosomy X is the most frequent single anomaly found. Diploid of androgenetic origin is associated with gestational\ntrophoblastic neoplasias such as complete and partial molar pregnancy.\n→ An uncommon finding in abortuses.\n→ An uncommon finding in abortuses.\n→ Haploid of paternal origin will be a 23X or a 23Y.\n→ Diploid of paternal origin is associated with complete molar pregnancy."
  },
  {
@@ -2571,12 +2571,12 @@
   "text": "A 24-year-old female G1P0 is admitted to hospital at 34 weeks gestation. The patient describes passing a large volume\nof clear fluid per vagina for 36 hours. Examination reveals the following: temp 38.5°C, no uterine contractions, vague\nlower abdominal tenderness, fetal heart rate 185 bpm. Lab investigations reveal: Hb 120 g/L, WBC 19 x10^9/L, +\nnitrazine test of vaginal fluid, + ferning of vaginal fluid. Which of the following is the most likely diagnosis?",
   "options": [
    "Premature rupture of membranes",
+   "Premature rupture of membranes and chorioamnionitis",
    "Acute vaginitis of pregnancy",
    "Acute pyelonephritis",
-   "Premature labour",
-   "Premature rupture of membranes and chorioamnionitis"
+   "Premature labour"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "Rupture of the membranes before onset of labor is considered premature; it sometimes results in infection. Diagnosis is\nclinical. If fetal lungs are immature and infection is absent, treatment is bed rest plus delay of delivery with Mg sulfate\nand other tocolytic drugs as needed. If fetal lungs are mature or if fetal compromise or infection is present, treatment is\nexpedited delivery (eg, by inducing labor).\nChorioamnionitis is infection of the chorion and amnion, usually occurring near term. Chorioamnionitis may result from\nan infection that ascends through the genital tract. Risk factors include premature rupture of membranes and prolonged\nlabor. Consequences of chorioamnionitis include premature rupture of membranes and premature labor, and increased\nrisk of neonatal pneumonia, bacteremia, meningitis, and death.\nDiagnosis is suggested by fever occurring late in pregnancy. Fetal heart rate monitoring is required. Fetal heart rate\nincreases during fever but, in the absence of chorioamnionitis, returns to baseline as fever resolves. Fetal tachycardia out\nof proportion to or in the absence of fever suggests chorioamnionitis."
  },
  {
@@ -2588,10 +2588,10 @@
    "Maternal obesity",
    "Operative vaginal delivery",
    "Maternal diabetes",
-   "Fetal macrosomia",
-   "Preterm pregnancy"
+   "Preterm pregnancy",
+   "Fetal macrosomia"
   ],
-  "correct": 4,
+  "correct": 3,
   "rationale": "Antepartum risk factors for shoulder dystocia are listed below in order of importance:\n•History of shoulder dystocia in a prior vaginal delivery\n•Fetal macrosomia (having a disproportionately large body compared to head)\n•Diabetes/impaired glucose tolerance (false positive glucose challenge test)\n•Excessive weight gain (> 35 lb) during pregnancy\n•Obesity (body mass index > 25)\n•Postterm pregnancy\nIntrapartum risk factors are as follows:\n•Precipitous second stage (< 20 min)\n•Operative vaginal delivery (vacuum, forceps, or both)•Prolonged second stage\n•Without regional anesthesia (> 2 h for nulliparous patients, or > 1h for multiparous patients)\n•With regional anesthesia (> 3 h for nulliparous patient, > 2 h for others)\n•Induction of labor for impending macrosomia"
  },
  {
@@ -2600,13 +2600,13 @@
   "sub": "Labour & Delivery",
   "text": "You are attending the delivery of a 34-year-old gravida 2 para 1 with no prenatal complications who entered\nspontaneous labor at full term several hours ago. All fetal heart tones have been reassuring. The head delivers in the\nocciput anterior position over a posterior midline episiotomy without problems. However, the delivery stalls with the\ninfant’s chin pressing against the perineum. When there is a contraction or the mother attempts to push, the head\ndescends slightly and then returns to the same position. After you call for additional assistance, which one of the\nfollowing should you do to facilitate delivery?",
   "options": [
+   "Place the mother’s knees and hips into extreme flexion onto the abdomen (McRoberts maneuver)",
    "Abdominal incision and shoulder disimpaction via hysterotomy",
    "Deliberately fracture the infant’s anterior clavicle to free it from behind the mother’s pubis",
    "Replace the infant’s head back inside the birth canal and prepare for immediate cesarean section (Zavanelli\nmaneuver)",
-   "Ask an assistant to apply strong fundal pressure on the mother’s abdomen",
-   "Place the mother’s knees and hips into extreme flexion onto the abdomen (McRoberts maneuver)"
+   "Ask an assistant to apply strong fundal pressure on the mother’s abdomen"
   ],
-  "correct": 4,
+  "correct": 0,
   "rationale": "The scenario described represents a case of shoulder dystocia. Applying fundal pressure without other maneuvers has\nbeen shown to cause a 77% complication rate and should be avoided.\nApproach to the Management of Shoulder Dystocia:\n-apply suprapubic pressure and ask for help\n-legs in full flexion (McRobert's maneuver)\n-anterior shoulder disimpaction (suprapubic pressure)\n-release posterior shoulder by rotating in anteriorly with hand in the vagina under adequate anesthesia\n-manual corckscrew i.e. rotate the fetus by the posterior shoulder until the anterior shoulder emerges from behind the\nmaternal symphysis\n-episiotomy\n-rollover (on hands and knees)\n-other options\ncleidotomy (deliberate fracture of neonatal clavicle)\nZavanelli maneuver: replacement of fetus into uterine cavity and emegent C/S\nsymphysiotomy\nabdominal incision and shoulder disimpaction via hysterotomy - subsequent vaginal delivery"
  },
  {
@@ -2618,10 +2618,10 @@
    "Rotation of the fetal head",
    "Suprapubic pressure",
    "Delivery of the posterior arm",
-   "Rolling the mother to an “all-fours” position",
-   "Maximal flexion and abduction of the maternal hips"
+   "Maximal flexion and abduction of the maternal hips",
+   "Rolling the mother to an “all-fours” position"
   ],
-  "correct": 4,
+  "correct": 3,
   "rationale": "When the just-delivered fetal head retracts firmly against the perineum, shoulder dystocia is apparent. This is an\nobstetric emergency that requires appropriate assistance and a calm but timely approach to ensure a safe delivery. While\nall of the maneuvers described are steps in managing shoulder dystocia, the McRoberts maneuver by itself (maximal\nflexion and abduction of the maternal hips) relieves the impaction of the anterior shoulder against the maternal\nsymphysis in a large percentage of cases, especially when combined with suprapubic pressure."
  },
  {
@@ -2631,12 +2631,12 @@
   "text": "A 32-year-old gravida 3 para 2 is in labor at term following an uncomplicated prenatal course. As you deliver the fetal\nhead it retracts against the perineum. Downward traction fails to free the anterior shoulder.\nThe most appropriate course of action would be to:",
   "options": [
    "Deliberately fracture the clavicle of the fetus",
-   "Place the mother’s thighs on her abdomen",
    "Apply increasingly strong downward traction to the fetal head",
+   "Place the mother’s thighs on her abdomen",
    "Have an assistant apply fundal pressure",
    "Begin an intravenous nitroglycerin drip"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "While there are several risk factors for shoulder dystocia, most cases occur in fetuses of normal birth weight and are not\nanticipated. Once it does occur, excessive force should not be applied to the fetal head or neck and fundal pressure\nshould be avoided, as these maneuvers are unlikely to free the fetus and can injure both mother and infant.\nUp to 40% of shoulder dysotica cases can be successfully treated with the McRoberts maneuver, in which the maternal\nhips are flexed and abducted, placing the thighs up on the abdomen. Adding suprapubic pressure can resolve about half\nof all shoulder dysoticas. Additional maneuvers include internal rotation, removal of the posterior arm, and rolling the\npatient over into the all-fours position. As a last resort, one can deliberately fracture the fetal clavicle, perform a\ncesarean section with the vertex being pushed back into the birth canal, or have the surgeon rotate the infant\ntransabdominally with vaginal extraction performed by another physician. General anesthesia or nitroglycerin, orally or intravenously, may be used to achieve musculoskeletal or uterine relaxation. Intentional division of the cartilage of the\nsympysis under local anesthesia has been used in developing countries, but should be used only if all other maneuvers\nhave failed and a cesarean delivery is not feasible."
  },
  {
@@ -2722,11 +2722,11 @@
   "options": [
    "Cervical cytologic screening should be done yearly prior to the age of 30, with either a conventional Pap smear or\nliquid-based cytology",
    "Cervical cytologic screening should routinely cease at age 80",
+   "Screening with vaginal cytology is not indicated in women who have had a total hysterectomy for benign\ngynecologic disease",
    "Cervical cancer screening should begin no later than 18 years of age in all women",
-   "Immunocompromised women should receive screening twice a year",
-   "Screening with vaginal cytology is not indicated in women who have had a total hysterectomy for benign\ngynecologic disease"
+   "Immunocompromised women should receive screening twice a year"
   ],
-  "correct": 4,
+  "correct": 2,
   "rationale": "Cervical cancer screening is recommended every three years for all women starting at age 21 who are or ever have been\nsexually active.\n Sexual activity includes intercourse, as well as digital or oral sexual activity involving the genital area with a\npartner of either gender.\n Women who are not sexually active by 21 years of age should delay cervical cancer screening until sexually\nactive.\n Regardless of sexual history, there is no evidence to support screening women under 21 years of age.\n Based on the latest clinical evidence, cervical cancer screening every three years is effective.\n Pap tests can stop at age 70 in women who have had three or more normal tests in the prior 10 years.\n Immunocompromised women should receive annual screening. Women who have undergone subtotal hysterectomy and retained their cervix should continue screening\naccording to the guidelines."
  },
  {
@@ -2751,12 +2751,12 @@
   "text": "If the woman is not breast-feeding, menstruation could return soon after delivery. After what period of time, 70-90% of\nwomen menstruate?",
   "options": [
    "4 weeks",
-   "3 months",
    "> 8 months",
    "6 months",
-   "2 months"
+   "2 months",
+   "3 months"
   ],
-  "correct": 1,
+  "correct": 4,
   "rationale": "If the woman is not breast-feeding, menstruation could return within 6 weeks of delivery. After 3 months, 70-90% of\nwomen menstruate; 6 months later, almost all have resumed menstruation (average time for resumption is 8 weeks).\nThis timeline varies widely if the mother is breast-feeding. Restoration of normal menses can be interfered with by\ninjectable contraceptives, stress/depression or sometimes even sleep deprivation with a new baby."
  },
  {
@@ -2768,10 +2768,10 @@
    "Do you menstruate every month?",
    "How often do you menstruate?",
    "How many days are there between your periods?",
-   "How many days are there from the end of one period to the beginning of the next?",
-   "How many days are there from the beginning of one period to the beginning of the next?"
+   "How many days are there from the beginning of one period to the beginning of the next?",
+   "How many days are there from the end of one period to the beginning of the next?"
   ],
-  "correct": 4,
+  "correct": 3,
   "rationale": "The first day of the cycle is the first day of the menses. The length of the cycle is from the first day of one menses to the\nfirst day of the next menses. Many patients think that the length of the cycle is from the end of the menses to the\nbeginning of the next. Thus, a number of women think that they have 21- to 23-day cycles.\n→ Many patients count the days between periods as their cycle length. This will falsely shorten the length of their true\ncycle.\n→ Even if the answer to this question is yes, there is no way to ascertain the actual length of their cycle.\n→ See answer to A.\n→ The last few days of a menses can be variable in length and degree of bleeding/spotting. It is less accurate to count\nthis way than to count from the beginning of one cycle to the beginning of the next."
  },
  {
@@ -2826,12 +2826,12 @@
   "text": "Which one of the following vaccines is contraindicated in pregnancy?",
   "options": [
    "Rabies",
+   "MMR",
    "Influenza",
    "Tetanus and diphtheria (Td)",
-   "Hepatitis B",
-   "MMR"
+   "Hepatitis B"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "Although the risk of transmitting a virus to a developing fetus is primarily theoretic, live-virus vaccines are generally\ncontraindicated in pregnancy. MMR is a live attenuated vaccine and thus should be avoided in pregnancy. If it is\ninadvertently given, or a woman becomes pregnant within 4 weeks of administration, the woman should be counseled\nregarding potential adverse effects on the fetus, but should not be advised that it is an indication for termination.\nTetanus and diphtheria vaccine (Td) should be routinely recommended for pregnant women who have not received Td\nin the past 10 years, or who have never been immunized. The influenza vaccine is a killed-virus preparation and is\nrecommended for all women who will be pregnant during the influenza season.\nRabies vaccination has not been associated with any fetal abnormalities. Due to the potential severe consequences of\nrabies exposure to the mother and fetus, the guidelines for postexposure prophylaxis in pregnancy are similar to those\nfor the nonpregnant patient. Hepatitis B vaccine is composed of a viral surface antigen made through recombinant DNA\ntechnology and poses no risk to the mother or fetus. It should be routinely recommended to women who have risk\nfactors including multiple sexual partners, a history of intravenous drug use or a partner with a history of intravenous\ndrug use, occupational exposure, or household contact with a chronic carrier or acutely infected person."
  },
  {
@@ -2855,13 +2855,13 @@
   "sub": "Normal Pregnancy & Prenatal Care",
   "text": "Which one of the following vaccinations is contraindicated in pregnancy?",
   "options": [
-   "Diphtheria",
    "Varicella",
+   "Diphtheria",
    "Influenza",
    "Hepatitis B",
    "Tetanus"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "The varicella vaccine contains live attenuated varicella-zoster virus. Immunization during pregnancy is contraindicated\nbecause the effects on the fetus are unknown. Diphtheria, hepatitis B, influenza, and tetanus vaccines are not\ncontraindicated during pregnancy."
  },
  {
@@ -2873,10 +2873,10 @@
    "Recommend immunization of household contacts to reduce maternal risk, but no immunization of the patient",
    "Recommend nasal vaccine because the patient is under age 50 and needle-averse",
    "Recommend vaccine only if the patient has a coexistent chronic illness",
-   "Recommend that vaccination be delayed until the second trimester to reduce fetal risk",
-   "Recommend intramuscular vaccine and tell her that evidence indicates some protection for the baby up to 6 months\nof age"
+   "Recommend intramuscular vaccine and tell her that evidence indicates some protection for the baby up to 6 months\nof age",
+   "Recommend that vaccination be delayed until the second trimester to reduce fetal risk"
   ],
-  "correct": 4,
+  "correct": 3,
   "rationale": "Women who will be pregnant during the influenza season should receive the inactivated vaccine. The live nasal vaccine\nis not approved for use in pregnancy. The vaccine can be given in any trimester. Coexistent illness is not required for\nthis indication. There appears to be some protective effect for the infant up to the age of 6 months. Immunization of\nfamily members is sometimes recommended for immunocompromised patients. In the absence of other indications,\nhowever, it has not been recommended for family members of pregnant patients."
  },
  {
@@ -2900,13 +2900,13 @@
   "sub": "General Obstetrics & Gynecology",
   "text": "A 42-year-old white female has a 2-month history of vaginal itching. Another physician prescribed three courses of\nantifungal therapy, but the condition persists. The patient says there has been no discharge, and there are no skin lesions\nanywhere else. The physical examination is remarkable only for a lacy white rash on the labia minora. Which one of the\nfollowing is the most likely diagnosis?",
   "options": [
-   "Lichen planus",
    "Atrophic vaginitis",
    "Contact dermatitis",
    "Vaginal adenosis",
-   "Chronic candidiasis"
+   "Chronic candidiasis",
+   "Lichen planus"
   ],
-  "correct": 0,
+  "correct": 4,
   "rationale": "This lesion fits best with the diagnosis of vulvar lichen planus, analogous to oral lichen planus. The genitals are a\ncommon site, and when mucous membranes are involved, there will be a lacy white or light gray reticulate pattern like\nthat seen on the buccal mucosa with oral lesions. The cause of the condition is unknown, and it typically resolves\nspontaneously after 6-24 months. There is no treatment that shortens the disease, but topical corticosteroids may relieve\nthe itching and improve cosmetic appearance. This woman is a little too young for atrophic vaginitis and a little too old\nfor vaginal adenosis. Contact dermatitis is a nonspecific erythema without white patches. Chronic candidiasis in an\notherwise healthy woman would be expected to respond to conventional therapy."
  },
  {
@@ -2931,12 +2931,12 @@
   "text": "A 27-year-old patient complains of 6 months of amenorrhea. A pregnancy test is negative. Which of the following is the\nmost likely associated with secondary amenorrhea in this patient?",
   "options": [
    "Low prolactin level",
-   "Low or normal follicle-stimulating hormone level",
    "High prolactin level",
    "High follicle-stimulating hormone level",
-   "Hyperandrogenic state"
+   "Hyperandrogenic state",
+   "Low or normal follicle-stimulating hormone level"
   ],
-  "correct": 1,
+  "correct": 4,
   "rationale": "After excluding pregnancy, the most common causes of secondary amenorrhea are:\nDisorders associated with a low or normal FSH, which account for 66% of cases of secondary amenorrhea, include the\nfollowing:\n• Weight loss/anorexia\n• Nonspecific hypothalamic\n• Chronic anovulation including PCOS\n• Hypothyroidism\n• Cushing syndrome\n• Pituitary tumor, empty sella, Sheehan syndrome\nDisorders in which the FSH is high (12%) include the following:\n• 46XX, spontaneous primary ovarian insufficiency\n• Premature ovarian failure due to abnormal karyotype (45,XO)\n• Pure gonadal dysgenesis\nDisorders associated with a high prolactin level comprise 13% of cases. Anatomic disorders (ie, Asherman syndrome)\naccount for 7%.\nHyperandrogenic states as a cause of secondary amenorrhea (2%) include the following:\n• Polycystic ovarian syndrome (PCOS)\n• Ovarian tumor\n• Nonclassic congenital adrenal hyperplasia\n• UndiagnosedAfter pregnancy testing, all women who present with 3 months of secondary amenorrhea should have a diagnostic\nevaluation initiated at that visit. A complete blood cell count, urinalysis, and serum chemistries should be evaluated to\nhelp rule out systemic disease. Serum prolactin, FSH, estradiol, and thyrotropin levels should also be measured\nroutinely in the initial evaluation of amenorrhea once pregnancy has been excluded.\nAmenorrhea"
  },
  {
@@ -2978,10 +2978,10 @@
    "Hirsutism",
    "Acne",
    "Acanthosis nigricans",
-   "Androgenic alopecia",
-   "Easy bruising"
+   "Easy bruising",
+   "Androgenic alopecia"
   ],
-  "correct": 4,
+  "correct": 3,
   "rationale": "Easy bruising, moon facies, buffalo hump, abdominal striae, hypertension, and proximal myopathy suggest Cushing’s\nsyndrome. Because this syndrome is very rare compared to polycystic ovarian syndrome, routine screening is not\nindicated in women with hyperandrogenic anovulation.\nCushing Syndrome"
  },
  {
@@ -3080,13 +3080,13 @@
   "sub": "Pregnancy Complications",
   "text": "You see a 29-year-old white gravida 2 para 1 at 18 weeks gestation. She had routine prenatal laboratory tests 2 weeks\nago, and her platelet count was 100 x 10^9/L. She is on no medications except prenatal vitamins, her past medical\nhistory is negative, and she denies drug use. On the review of systems, she denies easy bruising or bleeding. Her\nprevious pregnancy was normal.\nYou order test for antinuclear antibody, antiphospholipid antibody, anticardiolipin antibody, lupus anticoagulant, and\nHIV. All results are normal. A peripheral smear is normal except for a low platelet count. Appropriate management of\nthis condition would include which one of the following?",
   "options": [
+   "No intervention except periodic monitoring of maternal platelet counts",
    "Platelet transfusion if the maternal platelet count drops below 75 x 10^9/L",
    "Cesarean delivery",
    "Prednisone to maintain a maternal platelet count above 150 x 10^9/L",
-   "No intervention except periodic monitoring of maternal platelet counts",
    "Obtaining a fetal platelet count at 20 weeks gestation"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "The most likely diagnosis is gestational thrombocytopenia, which accounts for 75% of all cases of thrombocytopenia in\npregnancy. Characteristic findings include an asymptomatic patient with a platelet count less than 150 x 10^9/L but\nusually above 70 x 10^9/L, no prior history of bleeding, no preconception history of thrombocytopenia, normal first-trimester or preconception platelet counts, and a platelet count that returns to normal 2-12 weeks post partum. no\ninterventions such as cesarean section or fetal platelet count monitoring are necessary. Periodic monitoring of maternal\nplatelet counts is recommended. These patients are not at risk for fetal thrombocytopenia or maternal bleeding\ncomplications."
  },
  {
@@ -3155,13 +3155,13 @@
   "sub": "General Obstetrics & Gynecology",
   "text": "Which one of the following is recommended for the treatment of intravaginal genital warts in pregnant women?",
   "options": [
-   "Imiquimod 5% cream",
    "Cryotherapy with liquid nitrogen",
+   "Imiquimod 5% cream",
    "Interferon",
    "Podofilox 0.5% solution",
    "Podophyllin 10%-25% in tincture of benzoin"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "Genital warts can proliferate and fragment during pregnancy, and many specialists recommend that they be eliminated.\nImiquimod, podophyllin, and podofilox are not recommended for use during pregnancy. For the treatment of vaginal\nwarts, the Centers for Disease Control and Prevention (CDC) recommends the use of cryotherapy. Liquid nitrogen,\nrather than a cryoprobe, should be used to avoid possible vaginal perforation and subsequent fistula formation. An\nalternative is the use of trichloroacetic acid or bichloroacetic acid carefully applied to the lesions to avoid damage to\nadjacent tissue. Interferon is no longer recommended for routine use in treating genital warts, due to a high frequency of\nsystemic adverse effects.\nGenital Warts (Condylomata Acuminata)"
  },
  {
@@ -3230,13 +3230,13 @@
   "sub": "General Obstetrics & Gynecology",
   "text": "A 27-year-old white female has a 10 year history of significant premenstrual dysphoria. Her condition has significantly\nworsened in the past 3 years, to the point that it is endangering her marriage of 5 year. Her symptoms are worse for the\n10 days prior to her menstrual period and are gone by day 2 of her period. She has tried several measures without\nsuccess, including birth control pills, various herbal preparations, and counseling at a woman’s health center. You\nrecommend:",
   "options": [
-   "Fluoxetine",
    "Bupropion",
+   "Fluoxetine",
    "Progesterone",
    "Alprazolam",
    "Reduction of caffeine and refined sugar intake"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "SSRIs are considered first-line treatment for premenstrual dysphoric disorder. Several randomized trials have shown\nthat they are superior to placebo for this condition. Fluoxetine and sertraline have been studied the most.\n→ There have been no controlled trials to support anecdotal reports of benefit from the reduction of caffeine or refined\nsugar.\n→ Studies using alprazolam have shown it to be effective for premenstrual anxiety only.\n→ Progesterone has not been proven more effective than placebo in clinical trials, and bupropion is less effective than\nagents that primarily boost serotonergic activity."
  },
  {
@@ -3245,13 +3245,13 @@
   "sub": "Postpartum Care",
   "text": "At a routine 6 week postpartum visit, a tearful, despondent-appearing patient reports depressed mood, poor appetite,\ndecreased sexual drive, fatigue, and loss of interest in her usual activities. She denies suicidal ideation. Which one of the\nfollowing should you do now?",
   "options": [
-   "Prescribe daily sertraline (Zoloft)",
    "Reassure the patient that her “postpartum blues” should resolve in the next few weeks",
    "Prescribe a 10-day per month regimen of medroxyprogesterone (Provera)",
    "Prescribe no medications and see the patient back in the office in 2 weeks",
+   "Prescribe daily sertraline (Zoloft)",
    "Hospitalize the patient"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Postpartum depression is a highly prevalent disorder with consequences that can be profound. The “postpartum blues”\naffect up to 85% of women and typically resolve by the tenth postpartum day, whereas the onset of postpartum\ndepression may not occur until 6 months following delivery. Evidence regarding the benefit of hormonal therapy for\npatients with postpartum depression is lacking. Generally, postpartum depression can be managed on an outpatient basis\nunless the illness is severe. SSRIs are ideal first-line agents and should be used for similar periods of time and in\ndosages comparable to those prescribed to patients who suffer from nonpuerperal illness."
  },
  {
@@ -3276,12 +3276,12 @@
   "text": "The probability of pregnancy after unprotected intercourse is the highest at which one of the following times?",
   "options": [
    "3 days before ovulation",
-   "1 day before ovulation",
    "The day of ovulation",
    "1 day after ovulation",
-   "3 days after ovulation"
+   "3 days after ovulation",
+   "1 day before ovulation"
   ],
-  "correct": 1,
+  "correct": 4,
   "rationale": "There is a 30% probability of pregnancy resulting from unprotected intercourse 1 or 2 days before ovulation, 15% 3\ndays before, 12% the day of ovulation, and essentially 0% 1-2 days after ovulation. Knowing the time of ovulation\ntherefore has implications not only for “natural” family planning, but also for decisions regarding postcoital\ncontraception."
  },
  {
@@ -3306,12 +3306,12 @@
   "text": "A 30-year-old gravida 3 para 2 at 28 weeks gestation is a restrained passenger in a high-speed motor vehicle accident.\nAfter initial stabilization in the field with supplemental oxygen and intravenous fluids, she is brought into the\nemergency department on a backboard and wearing a cervical collar.\nUntil you are able to rule out a spinal injury, in what position should the patient be kept?",
   "options": [
    "Prone",
-   "Supine, with the uterus manually deflected laterally",
    "Trendelenburg’s position",
    "Supine",
-   "Left lateral decubitus"
+   "Left lateral decubitus",
+   "Supine, with the uterus manually deflected laterally"
   ],
-  "correct": 1,
+  "correct": 4,
   "rationale": "In general, it is best to place a woman who is greater than 20 weeks pregnant in the left lateral decubitus position\nbecause the uterus can compress the great vessels, resulting in decreased systolic blood pressure and uterine blood flow.\nHowever, in the case of trauma where a spinal cord injury cannot be ruled out, the woman needs to be kept supine on a\nbackboard. The weight of the uterus can be shifted off the great vessels by either manual deflection laterally or by elevating the right hip 4-6 inches by placing towels under the backboard. The Trendelenburg position does not relieve\nthe weight of the uterus on the great vessels. The prone position does not provide adequate spinal cord protection, and\nwould be extremely awkward in a large pregnant woman."
  },
  {
@@ -3320,13 +3320,13 @@
   "sub": "Normal Pregnancy & Prenatal Care",
   "text": "A 26-year-old gravida 2 para 1 at 36 weeks gestation fell off her bicycle 2 hours ago. She says that she has not felt any\nfetal movement since the fall. She has abrasions on the left forearm and left leg and otherwise appears uninjured.\nWhich one of the following would be the most sensitive indicator of fetal compromise in this patient?",
   "options": [
-   "Uterine tenderness",
    "Continuous electronic fetal monitoring",
+   "Uterine tenderness",
    "Vaginal bleeding",
    "Uterine ultrasonography",
    "Frequent uterine contractions"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "Trauma complicates 6%-7% of pregnancies. Risk factors associated with significant risk for fetal deaths include\nmotorcycle and pedestrian collisions, maternal tachycardia, abnormal fetal heart rate, lack of restraint use, serious\nmaternal injury, and vehicle ejections.\nElectronic fetal monitoring is the most sensitive indicator of fetal compromise. There is some controversy as to the\nlength of monitoring needed, with reports of delayed fetal death or placental abruption after short monitoring periods (<\n6 hours), leading most experts to recommend continuous monitoring for 24 hours. Clinical signs and symptoms such as\nvaginal bleeding, uterine tenderness, and the presence of frequent uterine contractions are not reliable indicators of fetal\nwell being. Likewise, uterine ultrasonography is not sensitive for predicting placental abruption, and therefore, fetal\ncompromise."
  },
  {
@@ -3413,10 +3413,10 @@
    "Incision and packing with iodoform gauze",
    "Surgical excision",
    "Surgical gland removal",
-   "Incision and insertion of a word catheter",
-   "Marsupialization of the lesion"
+   "Marsupialization of the lesion",
+   "Incision and insertion of a word catheter"
   ],
-  "correct": 3,
+  "correct": 4,
   "rationale": "The patient has a Bartholin’s abscess. Abscesses may present spontaneously or after a painless cyst with the following\nsymptoms:\n•Acute, painful unilateral labial swelling•Dyspareunia\n•Pain with walking and sitting\n•Sudden relief of pain followed by discharge (highly suggestive of spontaneous rupture)\nIncision of the lesion, followed by insertion of a Word catheter, creates a long-lasting drainage tract and usually cures\nthe problem permanently.\n→ Marsupialization can be used for a Bartholin’s cyst, but is not appropriate for an acutely infection lesion like the one\npresented. This procedure is reserved for recurrent abscesses.\n→ Surgical excision is used for recurrent, but not acutely infected, cysts.\n→ Incision and drainage alone relieves the immediate pain, but is associated with a very high recurrence rate.\n→ Surgical gland removal is rarely used."
  },
  {
@@ -3426,12 +3426,12 @@
   "text": "The most common cause of jaundice in pregnancy is:",
   "options": [
    "Acute cholelithiasis",
+   "Acute viral hepatitis",
    "Intrahepatic cholestasis of pregnancy",
    "Acute fatty liver of pregnancy",
-   "HELLP syndrome",
-   "Acute viral hepatitis"
+   "HELLP syndrome"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "Viral hepatitis is the most common cause of jaundice in pregnancy, accounting for 50% of all cases. This is important to\nrecognize, as it should be considered first in the differential diagnosis of jaundice and elevated transaminase levels, in\nparticular ALT. In this situation, the diagnosis can be made or excluded by ordering serologic tests for hepatitis. If these\nare negative, further evaluation for more infrequent causes of jaundice in pregnancy should be pursued.\nHELLP syndrome is associated with preeclampsia and is rare, occurring in 0.1% of all pregnancies. It presents with\nhemolysis, elevated liver enzymes, and low platelets. Acute fatty liver of pregnancy presents as a complication of\npreeclampsia and occurs in 1 in 13,000 pregnancies. Acute cholelithiasis usually does not present with jaundice, but\nwith right upper quadrant pain. Jaundice does occur, however, if choledocholithiasis is present. Intrahepatic cholestasis\nof pregnancy is also rare, occurring in 0.01% of all pregnancies. This presents with pruritis and/or jaundice."
  },
  {
@@ -3440,13 +3440,13 @@
   "sub": "General Obstetrics & Gynecology",
   "text": "It would be appropriate to empirically treat asymptomatic bacteriuria in which one of the following patients?",
   "options": [
-   "A 30-year-old gravida 2 para 1 in the first trimester",
    "A 4-year-old female",
    "A 40-year-old paraplegic with a neurogenic bladder",
    "A 95-year-old male",
+   "A 30-year-old gravida 2 para 1 in the first trimester",
    "A 95-year-old female"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "The treatment of asymptomatic bacteriuria in pregnancy reduces symptomatic urinary tract infections, pyelonephritis,\nlow birth weight, and preterm delivery.\nThe guidelines recommend against the routine screening of men and nonpregnant women for asymptomatic bateriuria.\nNo benefit has been shown and there are potential harms associated with the overuse of antibiotics to treat\nasymptomatic patients with positive urine culture results.\nStudies have not demonstrated that either age or underlying medical condition (other than pregnancy) are indications for\ntreating asymptomatic bacteriuria."
  },
  {
@@ -3488,10 +3488,10 @@
    "Send her home to use ice packs and reschedule the examination for the next day",
    "Have her mother restrain her during the examination",
    "Perform a laparotomy to evaluate for penetrating trauma",
-   "Have a medical assistant restrain her during the examination",
-   "Perform the examination under anesthesia"
+   "Perform the examination under anesthesia",
+   "Have a medical assistant restrain her during the examination"
   ],
-  "correct": 4,
+  "correct": 3,
   "rationale": "In a young child, if the straddle injury is nonpenetrating and associated with a nonexpanding small vulvar hematoma,\nthen ice packs and conservative therapy are preferred. In the presence of vaginal bleeding, an examination under\nanesthesia is required. The depth of many lacerations is greater than initially suspected and can involve neighboring\norgans and structures. Although a fall is the usual cause of a straddle injury in a young child, sexual abuse must always\nbe considered in the differential diagnosis.\nB. Having anyone, including the patient’s mother, attempting to restrain the girl while she is being examined will often\nresult in an unsatisfactory exam as well as emotional trauma.\nC. See answer to B.\nD. With the presence of vaginal bleeding, penetrating trauma must be ruled out.\nE. If peritoneal contents are seen spilling into the vagina during the exam under anesthesia, then a laparotomy may be\nnecessary."
  },
  {
@@ -3530,13 +3530,13 @@
   "sub": "General Obstetrics & Gynecology",
   "text": "A 25-year-old multiparous patient at 28 weeks’ gestation has condyloma lata. Six hours after receiving her first\nintramuscular dose of penicillin G benzathine, 2.4 mIU, she experiences fever, chills, malaise, headache, and myalgia.\nShe also states that her lesions have become acutely painful. Her temperature is 38.3˚C (100.9˚F), pulse is 110 bpm,\nblood pressure in 90/60 mm Hg, and respirations are 24/min. The most likely diagnosis is:",
   "options": [
+   "Jarisch-Herxheimer reaction",
    "Disseminated HPV viremia",
    "Allergic reaction to penicillin",
-   "Jarisch-Herxheimer reaction",
    "Secondary bacteremia",
    "Waterhouse-Friderichsen syndrome"
   ],
-  "correct": 2,
+  "correct": 0,
   "rationale": "The Jarisch-Herxheimer reaction resembles bacterial sepsis and can occur after initiation antibacterials such as penicillin\nor tetracycline, or treatment of tick-borne relapsing fever. This is the transient febrile reaction that occurs within the first\nfew hours and peaks at 6-8 hours. The Jarisch-Herxheimer reaction follows a self-limited course.\nThe Jarisch-Herxheimer reaction is often associated with fever, myalgia, headache, chills, tachycardia, increased\nrespiratory rate, hemodynamic instability, exacerbation of skin lesions, and malaise. The circulating neutrophil count is\nelevated.\n→ This is seen in meningococcemia.\n→ Allergic reactions do not appear 6 hours after administration of the medication.\n→ Secondary bacteremia will not make the lesions painful. Chills, malaise, and fever can be seen with bacteremia.\n→ Condyloma lata is one of the lesions of secondary syphilis, not human papillomavirus."
  },
  {
@@ -3547,11 +3547,11 @@
   "options": [
    "Diamniotic, monochorionic placentation",
    "Diamniotic, dichorionic placentation",
-   "Conjoined twins",
    "Velamentous cord insertion",
-   "Acardia"
+   "Acardia",
+   "Conjoined twins"
   ],
-  "correct": 2,
+  "correct": 4,
   "rationale": "Division before day 4: diamniotic, dichorionic. Division during day 4-8: diamniotic monochorionic. Division during day\n8-12: monoamniotic, monochorionic. Division after day 12: conjoined. Acardiac twins only occur in monochorionic\nwith delayed cardiac function in one twin, with arterial anastomosis leading to reversed arterial perfusion and absence of\ndevelopment of the heart tube. (TRAP: twin reversed arterial perfusion syndrome).\n→ Occurs before day 4.\n→ Occurs between day 4 and 8.\n→ This is where the cord inserts into the membrane away from the placental disc. It is more common in twin gestation\nthat in singleton.\n→ Acardiac twins are monochorionic twins, where the heart of one twin does not develop. This is a very rare condition."
  },
  {
@@ -3592,11 +3592,11 @@
   "options": [
    "Endometriosis",
    "Pelvic inflammatory disease",
+   "Inadequate vaginal lubrication",
    "Retroverted uterus",
-   "Vaginismus",
-   "Inadequate vaginal lubrication"
+   "Vaginismus"
   ],
-  "correct": 4,
+  "correct": 2,
   "rationale": "All of these conditions are associated with dyspareunia. Inadequate vaginal lubrication, however, is the most common\ncause of pain with intercourse and can be due to a wide variety of causes.\n→ Although a cause, it is not the most common.\n→ When the uterosacral ligaments and cul-de-sac are involved, or due to pelvic adhesive disease, then intercourse can\nbecome painful. It is not the most common cause.\n→ Has been associated with dyspareuina. Not a common cause.\n→ See answer to B."
  },
  {
@@ -3635,13 +3635,13 @@
   "sub": "Reproductive Endocrinology & Infertility",
   "text": "A 19-year-old woman with regular menses and a 28-day cycle now presents with 8 weeks of amenorrhea. If her last\nmenstrual period was April 17, using Naegele’s rule, you would anticipate that her estimated date of confinement\n(EDC) is:",
   "options": [
-   "January 24",
    "February 17",
    "January 17",
    "January 10",
-   "July 24"
+   "July 24",
+   "January 24"
   ],
-  "correct": 0,
+  "correct": 4,
   "rationale": "Naegele’s rule is used to estimate when 40 completed weeks of pregnancy have occurred. Add 7 days and subtract 3\nmonths from the LMP will result in the EDC. This rule requires the woman to have regular cycles of normal length.\nA. For this date to be her EDC, her LMP would have been April 10.\nC. For this date to be her EDC, her LMP would have been October 17.\nD. For this date to be her EDC, her LMP would have been May 10.\nE. For this date to be her EDC, her LMP would have been April 3."
  },
  {
@@ -3652,11 +3652,11 @@
   "options": [
    "1/3",
    "39/45",
-   "31/33",
    "6/11",
+   "31/33",
    "16/18"
   ],
-  "correct": 3,
+  "correct": 2,
   "rationale": "Over 60 types of HPV have been identified. Types 6/11 are associated with genital condylomata and the minor CIN\ngroups. When HPV 6/11 are found with CIN, the regression rate is high. Types 16/18 have a high association with\ncervical carcinoma and advanced cervical dysplasia.\nB. These are the HPV serotypes that are commonly associated with cervical neoplasia, with 16 having the greatest association with invasive squamous cell carcinoma.\nC. These have also been associated with cervical neoplasia.\nD. Not associated.\nE. Not associated with genital lesions."
  },
  {
@@ -3696,12 +3696,12 @@
   "text": "A 21-year-old patient comes to you for a pelvic examination and contraceptive counseling. She tells you she has never\nhad intercourse and fears her vagina may be too small, even though she has used tampons for 3 years. You reassure her\nthat her examination is normal. Which of the following approaches is the next step?",
   "options": [
    "Demonstrate perineal sensory reflex",
-   "Explain the normal physiology of the female sexual response",
    "Explain surgical procedures to enlarge the hymenal opening",
    "Prescribe dilators of progressive size",
-   "Gently dilate her hymen"
+   "Gently dilate her hymen",
+   "Explain the normal physiology of the female sexual response"
   ],
-  "correct": 1,
+  "correct": 4,
   "rationale": "During intercourse, the vagina can significantly expand and elongate. After surgical reconstruction of the vagina or with\ncreation of a neovagina, intercourse is the best technique to maintain normal caliber and size of the vagina when\ncompared with dilators.\nA. Dilation of the hymen is unnecessary.\nB. With the normal exam, explanation of the normal physiology of the female sexual response is the appropriate next step.\nD. No surgical procedures are indicated.\nE. See above explanation."
  },
  {
@@ -3725,13 +3725,13 @@
   "sub": "General Obstetrics & Gynecology",
   "text": "A 25-year-old female is concerned about recurrent psychological and physical symptoms that occur during the luteal\nphase of her menstrual cycle and resolve by the end of menstruation. She wants help managing these symptoms, but\ndoes not want to take additional estrogen or progesterone.\nWhich one of the following management options is supported by the best clinical evidence?",
   "options": [
-   "Fluoxetine",
    "Alprazolam",
    "Black cohosh",
    "Spironolactone",
+   "Fluoxetine",
    "Celecoxib"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Premenstrual syndrome (PMS) is a recurrent luteal phase condition characterized by physical, psychological, and\nbehavioral changes of sufficient severity to result in deterioration of interpersonal relationships and normal activity. No\nsingle treatment is universally effective, and studies with all therapies have not produced consistent results. The\nselective serotonin reuptake inhibitors (SSRIs) fluoxetine and sertraline are the first-line drugs for severe emotional\nsymptoms.\n→ NSAIDs are useful for managing the general aches, pains, and dysmenorrhea associated with PMS. A warning has\nbeen issued regarding the increased risk of serious cardiovascular thrombotic events, myocardial infarction, and\ncerebrovascular events associated with cyclooxygenase-2 selective NSAIDs (eg, celecoxib, valdecoxib, and rofecoxib).\n→ Diuretics are used for edema, bloating, weight fluctuations, and mastalgia of PMS.\n→ Alprazolam and buspirone have been effective in helping the anxiety-related symptoms of PMS.\n→ Research shows that taking some black cohosh products can reduce some symptoms of menopause. But the benefits\nare only modest. However, there is insufficient evidence for the treatment of premenstrual syndrome.\nPremenstrual Syndrome (PMS)"
  },
  {
@@ -3755,13 +3755,13 @@
   "sub": "Postpartum Care",
   "text": "Which one of the following screening tests is recommended as part of the routine postpartum visit?",
   "options": [
-   "Screening for depression",
    "Glucose tolerance testing",
    "A urine dipstick",
    "Thyroid function tests",
+   "Screening for depression",
    "A Complete Blood Count"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Screening for postpartum depression is recommended as part of the routine postpartum visit. The use of a screening tool\nfor depression is recommended, such as the Edinburgh Postnatal Depression Scale. This scale has been shown to\nincrease the identification of women at high risk for depression.→ A CBC or urine dipstick is recommended only for patients who have an indication for them, and should not be\nroutinely ordered.\n→ Thyroid function tests and glucose tolerance testing are recommended for patients who are either symptomatic or at\nhigh risk for disease."
  },
  {
@@ -3815,13 +3815,13 @@
   "sub": "Pregnancy Complications",
   "text": "A 21-year-old primigravida at 28 weeks gestation complains of the recent onset of itching. On examination she has no\nobvious rash. The pruritus started on her palms and soles and spread to the rest of her body. Laboratory evaluation\nreveals elevated serum bile acids and mildly elevated bilirubin and liver enzymes.\nThe treatment of choice for this patient's condition is:",
   "options": [
+   "Ursodeoxycholic acid",
    "Doxylamine succinate",
    "Phenobarbital",
    "Triamcinolone cream",
-   "Ursodeoxycholic acid",
    "Diphenhydramine"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "This patient’s symptoms and laboratory values are most consistent with intrahepatic cholestasis of pregnancy.\nUrsodeoxycholic acid has been shown to be highly effective in controlling the pruritus and decreased liver function and\nis safe for mother and fetus.\n→ Topical antipruritics and oral antihistamines are not very effective.\n→ Some researches showed that phenobarbital relieved pruritus in 50% of patients but showed no reduction of liver\nenzymes or bile salts."
  },
  {
@@ -3830,13 +3830,13 @@
   "sub": "Gynecologic Oncology",
   "text": "Most individuals with polycystic ovarian syndrome have:",
   "options": [
+   "Insulin resistance",
    "Decreased androgen levels",
    "Elevated FSH levels",
    "Decreased estrogen levels",
-   "Elevated TSH levels",
-   "Insulin resistance"
+   "Elevated TSH levels"
   ],
-  "correct": 4,
+  "correct": 0,
   "rationale": "Polycystic ovarian syndrome, one of the most common endocrine disorders, is associated with insulin resistance and a\nhigher risk for development of glucose intolerance and type 2 diabetes mellitus.\nPatients may have abnormal hormone levels, such as higher androgen and estrogen levels and lower levels of\nprogesterone. FSH levels are within the reference range or low. LH levels are elevated for Tanner stage, sex, and age.\nThe LH:FSH ratio is usually greater than 3. Thyroid function tests are within the reference range."
  },
  {
@@ -3936,12 +3936,12 @@
   "text": "A 54-year-old female presents with a 2-month history of intense vulvar itching that has not improved with topical\nantifungal treatment. On examination you note areas of white, thickened, excoriated skin. Concerned about malignancy\nyou perform punch biopsies, which reveal lichen sclerosus.\nThe treatment of choice for this condition is topical application of:",
   "options": [
    "Conjugated estrogens",
-   "Fluorinated corticosteroids",
    "Fluorouracil",
    "Petrolatum",
-   "2% testosterone"
+   "2% testosterone",
+   "Fluorinated corticosteroids"
   ],
-  "correct": 1,
+  "correct": 4,
   "rationale": "Lichen sclerosus is a chronic, progressive, inflammatory skin condition found in the anogenital region. It is\ncharacterized by intense vulvar itching. The treatment of choice is high-potency topical corticosteroids.\nTestosterone has been found to be no more effective than petrolatum. Fluorouracil is an antineoplastic agent most\nfrequently used to treat actinic skin changes or superficial basal cell carcinomas."
  },
  {
@@ -3951,12 +3951,12 @@
   "text": "A 40-year-old white female lawyer sees you for the first time. When providing a history, she describes several\nproblems, including anxiety, sleep disorders, fatigue, persistent depressed mood, and decreased libido. These symptoms\nhave been present for several years and are worse prior to menses, although they also occur to some degree during\nmenses and throughout the month. Her menstrual periods are regular for the most part.\nThe most likely diagnosis at this time is:",
   "options": [
    "Dementia",
+   "Dysthymia",
    "Premenstrual syndrome",
    "Menopause",
-   "Anorexia nervosa",
-   "Dysthymia"
+   "Anorexia nervosa"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "Psychological disorders, including anxiety, depression, and dysthymia, are frequently confused with premenstrual\nsyndrome (PMS), and must be ruled out before initiating therapy. Symptoms are cyclic in true PMS. The most accurate\nway to make the diagnosis is to have the patient keep a menstrual calendar for at least two cycles, carefully recording\ndaily symptoms. Dysthymia consists of a pattern of ongoing, mild depressive symptoms that have been present for 2\nyears or more and are less severe than those of major depression. This diagnosis is consistent with the findings in the\npatient described here."
  },
  {
@@ -3980,13 +3980,13 @@
   "sub": "Normal Pregnancy & Prenatal Care",
   "text": "A 29-year-old woman, who gave birth to her first baby 2 months ago, comes to request injectable contraceptive\nmedication. While her and her husband want to have more children, she wants to avoid pregnancy for the next year.\nYou discuss using medroxyprogesterone injection. Which of the following is the most important point this patient\nshould be aware of?",
   "options": [
-   "There is a risk of permanent infertility even after discontinuation",
    "She should consume plenty of foods that are rich in calcium and vitamin D while taking this medication",
+   "There is a risk of permanent infertility even after discontinuation",
    "She will need to be injected every 4 weeks",
    "Patients with liver disease need lower dose",
    "She cannot breastfeed, the baby should be on formula"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "Medroxyprogesterone is a progestin that can be given as intramuscular injection for contraception. It may also be used\nfor endometriosis and irregular menstruation. It works to prevent pregnancy by preventing ovulation.\nMedroxyprogesterone also thins the lining of the uterus. It is a very effective method of birth control and the intramuscular injection is given once every 3 months (12 weeks). Medroxyprogesterone is associated with decreased\ncalcium stores and reduced bone mass density. Patients should be advised to consume plenty of foods rich in calcium\nand vitamin D (choiceB) to reduce risks of osteoporosis.\n→ Medroxyprogesterone injection may be used in breastfeeding women as long as the baby is 6 weeks old by the first\ninjection. While a certain amount of medroxyprogesterone may be passed to the baby through breast milk it has not\nbeen shown to be harmful.\n→ Risks of permanent infertility even after discontinuation (choiceC) is incorrect. While there’s delayed fertility after\ndiscontinuation (sometimes lasting 10 months), permanent infertility is unlikely to be caused by this medication.\n→ Liver disease is an absolute contraindication to medroxyprogesterone injection and it should not be given in those\npatients.\n→ Medroxyprogesterone is injected every 3 months, it is not necessary to give monthly injections."
  },
  {
@@ -4086,12 +4086,12 @@
   "text": "A patient presents with a painful, fluctuant mass at the vaginal introitus and fever.\nWhich one of the following is the best next step in management?",
   "options": [
    "Antibiotics only",
+   "Incision and drainage with Word catheter placement",
    "Excision",
    "Observation",
-   "Marsupialization",
-   "Incision and drainage with Word catheter placement"
+   "Marsupialization"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "A painful, fluctuant mass at the vaginal introitus with fever is a Bartholin gland abscess, not a simple asymptomatic cyst. Observation or antibiotics alone will not reliably drain a formed abscess, and excision is unnecessarily morbid during acute inflammation. Incision and drainage with Word catheter placement evacuates pus and keeps the tract open long enough to epithelialize, reducing recurrence. Marsupialization is an alternative definitive drainage procedure, often for recurrent disease or when a Word catheter is unsuitable. The MCCQE distinction is abscess versus cyst: pain, fluctuance, and fever mandate drainage, not reassurance."
  },
  {
@@ -4100,13 +4100,13 @@
   "sub": "General Obstetrics & Gynecology",
   "text": "A woman at 34 weeks gestation presents with painless vaginal bleeding. What is the most\nappropriate next step?",
   "options": [
-   "Transvaginal ultrasound",
    "Immediate delivery",
    "Digital vaginal exam",
    "Administer misoprostol",
-   "Foley catheter insertion"
+   "Foley catheter insertion",
+   "Transvaginal ultrasound"
   ],
-  "correct": 0,
+  "correct": 4,
   "rationale": "Painless vaginal bleeding at 34 weeks is placenta previa until proven otherwise. A digital vaginal examination can disrupt a low-lying placenta and provoke catastrophic hemorrhage, so placental location must be established first with ultrasound; transvaginal ultrasound is safe and more accurate than transabdominal imaging for previa. Immediate delivery is not automatically required if mother and fetus are stable, and misoprostol would be dangerous before excluding previa. Foley insertion does not diagnose the source. Canadian MCCQE questions repeatedly test this safety sequence: resuscitate, assess fetus, image the placenta, and avoid digital examination."
  },
  {
@@ -4130,13 +4130,13 @@
   "sub": "Normal Pregnancy & Prenatal Care",
   "text": "What is the most appropriate treatment for a stable patient with confirmed ectopic pregnancy and\nβ-hCG <5000 IU/L?",
   "options": [
+   "Methotrexate",
    "Expectant management",
    "Laparotomy",
    "Progesterone injection",
-   "Methotrexate",
    "Emergency D&C"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "In a hemodynamically stable patient with confirmed ectopic pregnancy, no rupture, suitable follow-up, and beta-hCG below 5000 IU/L, methotrexate is an appropriate fertility-preserving treatment when mass size, cardiac activity, laboratory values, and contraindications also permit. Laparotomy is for instability, rupture, or failed medical therapy, not the default in a stable patient. Emergency curettage does not treat a tubal implantation, progesterone has no role, and expectant management is generally reserved for very low, declining beta-hCG in carefully selected asymptomatic patients. MCCQE traps include forgetting follow-up beta-hCG surveillance after methotrexate."
  },
  {
@@ -4296,12 +4296,12 @@
   "text": "A 33-year-old has had two nonconsecutive pregnancy losses before 12 weeks and asks whether assessment must wait for a third loss. Which response is most appropriate?",
   "options": [
    "Reassure that assessment is never indicated until three consecutive losses occur",
-   "Recognize recurrent pregnancy loss now and begin individualized assessment and supportive care; losses do not need to be consecutive",
    "Advise pregnancy immediately without discussion of the losses",
    "Delay any assessment until menopause",
-   "State that psychological support is inappropriate until a cause is proven"
+   "State that psychological support is inappropriate until a cause is proven",
+   "Recognize recurrent pregnancy loss now and begin individualized assessment and supportive care; losses do not need to be consecutive"
   ],
-  "correct": 1,
+  "correct": 4,
   "rationale": "The current Canadian SOGC guidance recognizes recurrent pregnancy loss after two or more losses, which do not need to be consecutive. This threshold allows earlier individualized evaluation and compassionate, trauma-informed support rather than requiring another loss before care begins."
  },
  {
@@ -4325,13 +4325,13 @@
   "sub": "Normal Pregnancy & Prenatal Care",
   "text": "A patient is 10 weeks pregnant during influenza season and asks whether they must wait until late pregnancy for vaccination. What is the best answer?",
   "options": [
-   "Use a live intranasal influenza vaccine in pregnancy",
    "Offer the non-live influenza vaccine during pregnancy; it can be given at any stage",
+   "Use a live intranasal influenza vaccine in pregnancy",
    "Avoid discussing vaccination because the season will end before delivery",
    "Offer influenza vaccination only if the patient is breastfeeding",
    "Defer influenza vaccination until after delivery in every pregnancy"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "Influenza vaccination is recommended during pregnancy, and non-live influenza vaccine can be administered at any gestational age. Vaccine selection matters: pregnancy is not a reason to defer all vaccines."
  },
  {
@@ -4356,12 +4356,12 @@
   "text": "A patient at 24 weeks' gestation has a confirmed proximal DVT and stable renal function. What is the preferred treatment?",
   "options": [
    "Aspirin alone",
+   "Therapeutic low-molecular-weight heparin",
    "Apixaban throughout pregnancy",
    "Warfarin throughout pregnancy",
-   "Therapeutic low-molecular-weight heparin",
    "No treatment until delivery"
   ],
-  "correct": 3,
+  "correct": 1,
   "rationale": "LMWH is the preferred anticoagulant for VTE during pregnancy because it is effective and does not cross the placenta. Warfarin and DOACs should be avoided during pregnancy."
  },
  {
@@ -4370,13 +4370,13 @@
   "sub": "Postpartum Care",
   "text": "A breastfeeding patient requires ongoing anticoagulation for a pregnancy-associated PE. Which oral option is compatible with breastfeeding?",
   "options": [
-   "Warfarin",
    "Dabigatran",
    "Apixaban",
+   "Warfarin",
    "Edoxaban",
    "Rivaroxaban"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Warfarin is compatible with breastfeeding, as are UFH and LMWH. DOACs are generally avoided during breastfeeding because safety data are inadequate."
  },
  {
@@ -4401,12 +4401,12 @@
   "text": "At an initial prenatal visit at 9 weeks, which action is recommended for every pregnant patient at minimum?",
   "options": [
    "Prescribe bed rest",
-   "Screen for clinical risk markers for preeclampsia",
    "Start magnesium sulphate",
+   "Screen for clinical risk markers for preeclampsia",
    "Arrange delivery at 37 weeks",
    "Order daily urine protein for the rest of pregnancy"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "SOGC recommends screening all pregnant patients in early pregnancy, at minimum, for clinical risk markers that increase preeclampsia risk."
  },
  {
@@ -4417,11 +4417,11 @@
   "options": [
    "Begin low-dose ASA only after 34 weeks",
    "Avoid all preventive therapy",
-   "Begin low-dose ASA before 16 weeks, commonly 162 mg at bedtime",
    "Use ibuprofen daily",
+   "Begin low-dose ASA before 16 weeks, commonly 162 mg at bedtime",
    "Use magnesium sulphate throughout pregnancy"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "For patients at increased preeclampsia risk, Canadian SOGC patient guidance describes two 81 mg ASA tablets at bedtime, started before 16 weeks for best preventive effect."
  },
  {
@@ -4476,12 +4476,12 @@
   "text": "At 32 weeks, a patient has persistent blood pressure of 164/112 mm Hg. What is the most important immediate blood-pressure action?",
   "options": [
    "Begin an ACE inhibitor",
-   "Urgently administer an appropriate oral or parenteral antihypertensive",
    "Bed rest without medication",
    "Wait for proteinuria",
-   "Routine review in one week"
+   "Routine review in one week",
+   "Urgently administer an appropriate oral or parenteral antihypertensive"
   ],
-  "correct": 1,
+  "correct": 4,
   "rationale": "Severe hypertension in pregnancy or postpartum is systolic pressure at least 160 or diastolic pressure at least 110 mm Hg and requires urgent antihypertensive treatment."
  },
  {
@@ -4520,13 +4520,13 @@
   "sub": "Pregnancy Complications",
   "text": "At 35 weeks, a patient with preeclampsia develops a generalized tonic-clonic seizure. Airway and immediate safety measures are underway. Which medication is first-line to treat the eclampsia?",
   "options": [
-   "Magnesium sulphate",
    "Calcium carbonate",
+   "Magnesium sulphate",
    "Oral ASA",
    "Levetiracetam as routine first choice",
    "Phenytoin"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Magnesium sulphate is first-line treatment for eclamptic seizures. Maternal stabilization and prevention of recurrence precede the delivery plan."
  },
  {
@@ -4535,13 +4535,13 @@
   "sub": "Pregnancy Complications",
   "text": "A patient at 30 weeks has preeclampsia, severe hypertension, and rising creatinine. Which care setting is most appropriate?",
   "options": [
-   "Inpatient care",
    "Routine community follow-up",
    "Unsupervised home bed rest",
+   "Inpatient care",
    "Discharge after one normal pressure",
    "Telephone reassessment in one week"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "SOGC advises inpatient care for severe hypertension or preeclampsia with one or more adverse maternal conditions because deterioration can be rapid."
  },
  {
@@ -4550,13 +4550,13 @@
   "sub": "Pregnancy Complications",
   "text": "A stable outpatient with non-severe preeclampsia asks whether strict bed rest is an evidence-based treatment. What is the best response?",
   "options": [
+   "Bed rest is not suggested as routine preeclampsia therapy",
    "Bed rest eliminates the need for fetal surveillance",
    "Bed rest replaces blood-pressure monitoring",
    "Bed rest prevents all progression",
-   "Strict bed rest is mandatory",
-   "Bed rest is not suggested as routine preeclampsia therapy"
+   "Strict bed rest is mandatory"
   ],
-  "correct": 4,
+  "correct": 0,
   "rationale": "SOGC does not suggest bed rest for preeclampsia. Monitoring and indicated medical or obstetric management should not be replaced by inactivity."
  },
  {
@@ -4583,10 +4583,10 @@
    "In any walk-in clinic",
    "After stopping all antihypertensives",
    "Only after 37 weeks",
-   "At home without monitoring",
-   "Only in a perinatal centre able to care for very preterm infants"
+   "Only in a perinatal centre able to care for very preterm infants",
+   "At home without monitoring"
   ],
-  "correct": 4,
+  "correct": 3,
   "rationale": "From fetal viability to before 34 weeks, selected stable preeclampsia may be managed expectantly only in a perinatal centre capable of caring for very preterm infants."
  },
  {
@@ -4610,13 +4610,13 @@
   "sub": "Pregnancy Complications",
   "text": "A patient with preeclampsia is stable at 36 weeks and 3 days. Which approach best reflects Canadian guidance?",
   "options": [
-   "Consider initiation of delivery",
    "Prescribe an ARB",
    "Discharge without follow-up",
+   "Consider initiation of delivery",
    "Use magnesium as the only definitive treatment",
    "Automatically wait until 41 weeks"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "At 36 weeks through 36 weeks and 6 days, initiation of delivery should be considered, with maternal and fetal status guiding the plan."
  },
  {
@@ -4625,13 +4625,13 @@
   "sub": "Pregnancy Complications",
   "text": "A patient with preeclampsia reaches 37 weeks with no contraindication to delivery. What is recommended?",
   "options": [
-   "Initiate delivery",
    "Stop blood-pressure treatment",
    "Continue pregnancy routinely to 41 weeks",
    "Begin an ACE inhibitor",
-   "Use strict bed rest"
+   "Use strict bed rest",
+   "Initiate delivery"
   ],
-  "correct": 0,
+  "correct": 4,
   "rationale": "At 37 weeks or later, SOGC recommends initiation of delivery for preeclampsia because maternal risk continues while neonatal prematurity risk is substantially lower."
  },
  {
@@ -4640,13 +4640,13 @@
   "sub": "Postpartum Care",
   "text": "A patient had hypertension during pregnancy and is now discharged after delivery. What blood-pressure follow-up is recommended in the first two postpartum weeks?",
   "options": [
-   "Regular measurement on at least two occasions",
    "One measurement at six months",
    "Annual measurement only",
+   "Regular measurement on at least two occasions",
    "Measurement only before breastfeeding",
    "No measurement if asymptomatic"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Blood pressure should be checked regularly, at least twice, in the first two weeks after delivery in patients who had hypertension."
  },
  {
@@ -4655,13 +4655,13 @@
   "sub": "Pregnancy Complications",
   "text": "Seven days after an uncomplicated delivery, a patient develops a severe headache, visual disturbance, and new blood pressure of 166/108 mm Hg. What is the best next step?",
   "options": [
+   "Urgently evaluate for postpartum preeclampsia and severe hypertension",
    "Treat as migraine without measuring labs",
    "Reassure because preeclampsia cannot start after delivery",
-   "Urgently evaluate for postpartum preeclampsia and severe hypertension",
    "Recommend bed rest at home",
    "Wait for the six-week visit"
   ],
-  "correct": 2,
+  "correct": 0,
   "rationale": "Preeclampsia can first appear postpartum. New or worsening hypertension with compatible symptoms requires urgent assessment and management; delivery does not end immediate risk."
  },
  {
@@ -4670,13 +4670,13 @@
   "sub": "Postpartum Care",
   "text": "A breastfeeding patient needs oral treatment for persistent postpartum hypertension. Which medication is among the SOGC-suggested options during lactation?",
   "options": [
-   "Enalapril",
    "Spironolactone as the routine first choice",
    "Losartan",
    "Aliskiren",
+   "Enalapril",
    "No antihypertensive can be used while breastfeeding"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Suggested antihypertensives during lactation include labetalol, methyldopa, nifedipine, enalapril, and captopril. Selection depends on the patient and clinical context."
  }
 ]

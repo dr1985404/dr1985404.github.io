@@ -178,15 +178,15 @@
   "caseText": "A 38-year-old man has 6 weeks of depressed mood, anhedonia, insomnia, weight loss, poor concentration, and passive suicidal ideation. No prior episodes. What is first-line treatment?",
   "options": [
    "Benzodiazepine",
-   "SSRI",
    "Antipsychotic",
+   "SSRI",
    "Lithium"
   ],
-  "correctAnswer": 1,
+  "correctAnswer": 2,
   "rationale": "MDD first-line: SSRI (e.g., sertraline, fluoxetine). Also refer for CBT. Assess suicide risk at every visit. Benzodiazepines are not antidepressants.",
   "cat": "Psychiatry",
   "sub": "Mood Disorders",
   "text": "A 38-year-old man has 6 weeks of depressed mood, anhedonia, insomnia, weight loss, poor concentration, and passive suicidal ideation. No prior episodes. What is first-line treatment?",
-  "correct": 1
+  "correct": 2
  }
 ]

@@ -5,12 +5,12 @@
   "sub": "Mandatory Reporting & Public Safety",
   "text": "A 45-year-old commercial truck driver is diagnosed with uncontrolled tonic-clonic seizures. He pleads with you not to report his condition to the provincial Ministry of Transportation, fearing he will lose his livelihood. What is your legal obligation in most Canadian provinces?",
   "options": [
+   "Report the condition to the Ministry of Transportation immediately",
    "Wait for the patient's consent before reporting",
    "Respect patient confidentiality and do not report",
-   "Report the condition to the Ministry of Transportation immediately",
    "Advise the patient to stop driving and review in 3 months"
   ],
-  "correct": 2,
+  "correct": 0,
   "rationale": "In Canada, public safety overrides patient confidentiality in specific scenarios. Physicians have a 'Mandatory Reporting' obligation to notify authorities when a patient has a medical condition (like uncontrolled epilepsy) that makes it dangerous for them to operate a motor vehicle."
  },
  {
@@ -33,12 +33,12 @@
   "sub": "Consent & Capacity",
   "text": "During an informed consent discussion for an elective cholecystectomy, the surgeon explains the benefits and the common risks of the procedure. To meet the Canadian legal standard for 'Informed Consent', what else MUST be disclosed?",
   "options": [
+   "The alternatives to surgery and risks of no treatment",
    "The cost of the hospital stay to the healthcare system",
    "The exact brand of surgical instruments used",
-   "The surgeon's total years of experience",
-   "The alternatives to surgery and risks of no treatment"
+   "The surgeon's total years of experience"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "The Canadian standard for informed consent (Reibl v. Hughes) requires that a patient be informed of: 1. Nature of the treatment, 2. Material risks, 3. Special or unusual risks, 4. Alternatives to the treatment, and 5. Consequences of refusing treatment."
  },
  {

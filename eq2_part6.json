@@ -3981,12 +3981,12 @@
   "text": "A patient taking dabigatran for prior PE presents with life-threatening intracranial bleeding and clinically significant drug effect. Which specific reversal agent is indicated?",
   "options": [
    "Protamine",
-   "Idarucizumab",
    "Andexanet alfa",
+   "Idarucizumab",
    "Vitamin K",
    "Tranexamic acid as the specific antidote"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "Idarucizumab is the specific reversal agent for life-threatening or uncontrolled bleeding due to dabigatran. Stabilization, source control, laboratory assessment, and supportive care occur in parallel."
  },
  {

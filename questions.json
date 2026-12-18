@@ -47,12 +47,12 @@
   "sub": "Confidentiality & Privacy",
   "text": "Surgeon performs elective cholecystectomy. Minor liver laceration repaired without harm. Disclosure obligation?",
   "options": [
-   "Disclose + empathic apology",
    "Legal team discloses",
    "Disclose only if complications",
+   "Disclose + empathic apology",
    "No disclosure needed"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Canadian ethics: Disclose adverse events + apology (not legal admission)."
  },
  {
@@ -75,12 +75,12 @@
   "sub": "Mandatory Reporting & Public Safety",
   "text": "A 6-year-old child is brought to the emergency department in hemorrhagic shock following a severe motor vehicle collision. The trauma team determines that an immediate, life-saving blood transfusion is required. The child's parents, who are devout Jehovah's Witnesses, firmly refuse the blood transfusion on religious grounds. According to Canadian medical ethics and legal standards, what is the most appropriate next step for the physician?",
   "options": [
+   "Administer the life-saving blood transfusion, as the physician has a strong obligation to act in the child's best interests.",
    "Ask the 6-year-old child for their assent before proceeding with the transfusion.",
    "Delay the transfusion until a court order can be obtained from a judge.",
-   "Respect the parents' autonomy and withhold the blood transfusion, providing alternative volume expanders only.",
-   "Administer the life-saving blood transfusion, as the physician has a strong obligation to act in the child's best interests."
+   "Respect the parents' autonomy and withhold the blood transfusion, providing alternative volume expanders only."
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "SDMs (parents) must act in the child's BEST INTERESTS, not based on religious beliefs. In life-threatening emergencies, physicians must administer life-saving treatment even against parental refusal. Child welfare authorities are notified concurrently."
  },
  {
@@ -287,10 +287,10 @@
   "options": [
    "Request emergency psychiatric assessment to force life-saving treatment.",
    "Intubate the patient under beneficence, as refusal leads to death.",
-   "Respect the patient's autonomy and withhold intubation, providing palliative symptom management.",
-   "Contact his SDM to override the patient's refusal."
+   "Contact his SDM to override the patient's refusal.",
+   "Respect the patient's autonomy and withhold intubation, providing palliative symptom management."
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "Capable patient has the right to refuse any treatment, even life-saving. Provide palliative care and document the capacity assessment."
  },
  {
@@ -327,12 +327,12 @@
   "sub": "General Ethics & Legal",
   "text": "A family physician is invited to a pharmaceutical company-sponsored 'lunch and learn' about a new antihypertensive. The company offers to pay travel expenses and provides a free lunch. According to Canadian ethical guidelines, what is the most appropriate action?",
   "options": [
-   "Accept travel and lunch if the physician agrees to prescribe the medication to appropriate patients.",
    "Decline the sponsorship for travel expenses, as it is inappropriate unless the physician is a presenter.",
+   "Accept travel and lunch if the physician agrees to prescribe the medication to appropriate patients.",
    "Allow the company to review prescribing data in exchange for the benefits.",
    "Accept the lunch and travel but disclose this to all patients receiving the medication."
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "Travel sponsorship to attend industry events is inappropriate unless the physician is participating in a legitimate professional role such as presenter."
  },
  {
@@ -384,11 +384,11 @@
   "text": "A woman is found unconscious in her car in a closed garage. Her PaO2 is normal, but pulse oximetry shows low oxygen saturation. What explains this discrepancy?",
   "options": [
    "Acetaminophen toxicity",
+   "Carbon monoxide poisoning",
    "Hypoventilation",
-   "Alcohol intoxication",
-   "Carbon monoxide poisoning"
+   "Alcohol intoxication"
   ],
-  "correct": 3,
+  "correct": 1,
   "rationale": "Carbon monoxide poisoning can present with normal PaO2 because dissolved oxygen is unaffected, while hemoglobin is occupied by carbon monoxide."
  },
  {
@@ -413,10 +413,10 @@
   "options": [
    "Family history of epilepsy",
    "Vomiting",
-   "Exposure to allergens",
-   "Academic performance"
+   "Academic performance",
+   "Exposure to allergens"
   ],
-  "correct": 3,
+  "correct": 2,
   "rationale": "Tourette syndrome commonly coexists with ADHD and learning issues, so the effect on school and academic performance is important."
  },
  {
@@ -425,12 +425,12 @@
   "sub": "Confidentiality & Privacy",
   "text": "A woman reports physical abuse by her husband. A police officer requests medical information for the investigation. What is the best next step?",
   "options": [
+   "Contact the patient to discuss the request",
    "Send a medical report to police",
    "Refuse to speak with police",
-   "Review the patient's file and speak with police",
-   "Contact the patient to discuss the request"
+   "Review the patient's file and speak with police"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "Patient consent should be sought before releasing information to police unless a specific legal exception applies."
  },
  {
@@ -439,12 +439,12 @@
   "sub": "Normal Pregnancy & Prenatal Care",
   "text": "A pregnant woman with BMI 58 asks how much weight she should gain during pregnancy. What is the best advice?",
   "options": [
+   "Weight gain should be based on prepregnancy BMI",
    "Gain 11-16 kg",
    "Begin a calorie-restricted diet",
-   "Gain 12-18 kg",
-   "Weight gain should be based on prepregnancy BMI"
+   "Gain 12-18 kg"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "Recommended gestational weight gain depends on prepregnancy BMI, and patients with obesity should generally gain less than those with normal BMI."
  },
  {
@@ -467,12 +467,12 @@
   "sub": "General Psychiatry",
   "text": "A patient reports: unstable relationships, fear of abandonment, emotional instability, and chronic feelings of emptiness. What is the most likely diagnosis?",
   "options": [
+   "Borderline personality disorder",
    "Antisocial personality disorder",
    "Narcissistic personality disorder",
-   "Schizotypal personality disorder",
-   "Borderline personality disorder"
+   "Schizotypal personality disorder"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "Borderline personality disorder features unstable relationships, abandonment fear, affective instability, and chronic emptiness."
  },
  {
@@ -538,11 +538,11 @@
   "text": "A patient is found unconscious in a car inside a closed garage. Arterial oxygen pressure (PaO2) is normal, but pulse oximetry shows low oxygen saturation. Most likely cause?",
   "options": [
    "Hypoventilation",
-   "Metabolic acidosis",
    "Carbon monoxide poisoning",
+   "Metabolic acidosis",
    "Alcohol intoxication"
   ],
-  "correct": 2,
+  "correct": 1,
   "rationale": "Carbon monoxide poisoning should be suspected when exposure history is typical and oxygen measurements appear discordant."
  },
  {
@@ -565,12 +565,12 @@
   "sub": "General Pediatrics",
   "text": "An 8-year-old boy has frequent blinking, head shaking, and repeated coughing sounds for several months. Which condition is most likely?",
   "options": [
-   "Tourette syndrome",
    "Autism spectrum disorder",
    "Epilepsy",
+   "Tourette syndrome",
    "ADHD"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Tourette syndrome requires both motor and vocal tics with onset before age 18."
  },
  {
@@ -581,10 +581,10 @@
   "options": [
    "Provide the records immediately",
    "Transfer the case to social services",
-   "Refuse communication with police",
-   "Contact the patient for consent"
+   "Contact the patient for consent",
+   "Refuse communication with police"
   ],
-  "correct": 3,
+  "correct": 2,
   "rationale": "Confidentiality generally requires patient consent before disclosure unless there is a defined legal exception."
  },
  {
@@ -609,10 +609,10 @@
   "options": [
    "Clomipramine",
    "Venlafaxine",
-   "Bupropion",
-   "Fluoxetine"
+   "Fluoxetine",
+   "Bupropion"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "Bupropion is among the antidepressants least associated with sexual side effects."
  },
  {
@@ -803,12 +803,12 @@
   "sub": "General Pediatrics",
   "text": "A 5-year-old boy repeatedly passes stool in his clothes. Examination shows a firm mass in the left lower quadrant. Most appropriate management?",
   "options": [
-   "Laxatives",
    "Surgery",
+   "Laxatives",
    "Psychiatric referral",
    "MRI spine"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Encopresis from constipation is treated with disimpaction and maintenance laxatives plus bowel routine."
  },
  {
@@ -831,12 +831,12 @@
   "sub": "General Pediatrics",
   "text": "A child is extremely aggressive, steals, lies, and harms animals. What medication may help control aggression?",
   "options": [
-   "Risperidone",
    "Methylphenidate",
    "Lorazepam",
+   "Risperidone",
    "Lithium"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Risperidone may help severe aggression in disruptive behavior disorders when indicated."
  },
  {

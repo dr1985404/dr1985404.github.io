@@ -36,12 +36,12 @@
   "text": "A 40 year old male is brought to the emergency department in a confused state.\nHis past medical history is unremarkable. He is not taking any medications. He is complaining of severe, weakness and\nlightheadedness that began an hour ago.\nA STAT glucometer reveals a value of 2.5 mmol/L. The patient improved dramatically upon Dextrose 50% infusion.\nAfter careful history and physical exam, you ordered some lab tests that return abnormal for an elevated insulin levels\nand decreased C-Peptide. Which of the following is the most likely diagnosis?",
   "options": [
    "Chronic pancreatitis",
+   "Factitious disorder",
    "Insulinoma",
    "Sulphonylurea overdose",
-   "Glucagonoma",
-   "Factitious disorder"
+   "Glucagonoma"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "Our patient has classic symptoms of hypoglycemia (confusion, weakness, lightheadedness…), documented by lab test,\nthen improved dramatically with glucose administration (Whipple’s triad).\nThis patient is likely injecting insulin surreptitiously for a primary gain (factitious disorder or Munchausen syndrome).\nThe exogenous industrial insulin is purified and does not have the C-peptide as a component; thus in a person who is\ninjecting insulin, expect low glucose, high insulin and low C-peptide.\nInsulinoma would give high levels of both insulin and C-peptide (endogenous insulin).\nSulphonylurea drugs make the Beta cells of the pancreas secrete insulin thus the lab tests will be similar to insulinoma; a\nurine toxicology screen for sulphonylurea drugs will clench the diagnosis.\nGlucagonoma presents with hyperglycemia and a characteristic rash (Necrolytic migratory erythema).Chronic pancreatitis may present with hyperglycemia and diabetes because of insulin deficiency.\nPlease remember that the C-peptide is an endogenous substance which is not present in pharmaceutical insulin and you\nwill answer all the tricky questions around this issue correct."
  },
  {
@@ -65,13 +65,13 @@
   "sub": "General Psychiatry",
   "text": "A woman brings in her son to your office saying that he is an alcoholic who denies it. Among the questions you could ask him, what question is least relevant?",
   "options": [
+   "Do you drink only on social occasions",
    "Do you need a drink when you first get up in the morning",
    "Do you drink and then feel guilty about it",
    "Have you ever tried to cut down on your drinking",
-   "Do you drink only on social occasions",
    "Do you hate criticism about your drinking"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "The C.A.G.E. questionnaire is an important tool in evaluating potential alcoholics. The questions are as follows:\nC: Have you ever tried to Cut down on drinking?\nA: Have you ever felt Annoyed at criticism of your drinking?\nG: Have you ever felt Guilty about your drinking?\nE: Have you ever needed a drink first thing in morning? ‘Eye opener”"
  },
  {
@@ -126,12 +126,12 @@
   "text": "Which one of the following benzodiazepines has the shortest elimination half-life in the body?",
   "options": [
    "Chlordiazepoxide",
-   "Triazolam",
    "Nitrazepam",
    "Diazepam",
+   "Triazolam",
    "Clorazepate"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "Triazolam has the shortest half-life of any benzodiazepine at 3 hours. Alprazolam (Xanax) has a half life of 12 hours.\nLorazepam (Ativan) has a half-life 14 hours. Diazepam (Valium) has a half life of 43 hours."
  },
  {
@@ -143,10 +143,10 @@
    "Add anticholinergic drug",
    "No treatment available, this is irreversible",
    "Add diazepam",
-   "Increase dose of drug",
-   "Decrease dose of drug"
+   "Decrease dose of drug",
+   "Increase dose of drug"
   ],
-  "correct": 4,
+  "correct": 3,
   "rationale": "The following table lists the side effects of antipsychotic drugs:\nThis patient likely has developed akathisia. Patients with akathisia will be very restless, constantly getting up and then\nsitting back down, inability to sit still and anxious feelings. This has been caused because of increasing her dose and her\ndose should be lowered. Initially reduce the dose or the potency of the drug, perhaps considering a newer (atypical)\nantipsychotic.Additional pharmacologic interventions found to have anti-akathisia effects include beta-adrenergic\nantagonists (e.g., propranolol), benzodiazepines (e.g., lorazepam), anticholinergics (e.g., benztropine) as well as\nserotonin antagonists (e.g., cyproheptadine) as an alternative."
  },
  {
@@ -156,12 +156,12 @@
   "text": "A patient was diagnosed by a psychiatrist as a case of depression and was prescribed an antidepressant for 8 months.\nNow, you are the family physician to see him and the symptoms have already been subsided completely. Which of the\nfollowing should you not do?",
   "options": [
    "Avoid withdrawal side effects by decreasing the medication dose gradually",
+   "Stop therapy abruptly",
    "If there is a recurrence of depression or severe discontinuation symptoms, patient should go back to a higher dose\nand withdraw more slowly",
    "Reduce therapy slowly and stop",
-   "Continue treatment for another 4 months",
-   "Stop therapy abruptly"
+   "Continue treatment for another 4 months"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "In order to avoid antidepressant withdrawal symptoms, never stop the medication “cold turkey.” Instead, gradually taper\nthe dose, allowing for at least 1-2 weeks between each dosage reduction. This tapering process may take up to several\nmonths, and should be monitored.\nIf there is a recurrence of depression or severe discontinuation symptoms, patient should go back to a higher dose and\nwithdraw more slowly."
  },
  {
@@ -200,13 +200,13 @@
   "sub": "Mood Disorders",
   "text": "A 72-year-old woman enters the hospital having lost 7 kg and saying she has no interest in eating. Her physical\nexamination and laboratory findings are normal. She has been awakening at 5 a.m. for several months and cannot fall\nback to sleep. She says she has been feeling anxious and helpless since her husband died 3 years ago. Which one of the\nfollowing is a reasonable medication to prescribe for her?",
   "options": [
-   "Sertraline",
    "Clonazepam",
    "Risperidone",
    "Quetiapine",
-   "Olanzapine"
+   "Olanzapine",
+   "Sertraline"
   ],
-  "correct": 0,
+  "correct": 4,
   "rationale": "Many people with depression cannot experience emotions, including grief, joy, and pleasure, in a normal way; in the\nextreme, the world appears to have become colorless and lifeless. Thinking, speech, and general activity may slow\ndown so much that all voluntary activities stop. Depressed people may be preoccupied with intense feelings of guilt and\nself-denigration and may not be able to concentrate. They may experience feelings of despair, loneliness, and low self-esteem. They can be withdrawn, speak little, stop eating, and sleep little. They are often indecisive and withdrawn, feel\nprogressively helpless and hopeless, and think about death and suicide.\nSelective serotonin reuptake inhibitors (SSRIs) (eg Fluoxetine (Prozac), Sertraline (Zoloft), Paroxetine (Paxil),\nEscitalopram (Lexapro), Citalopram (Celexa))) are now the most commonly used class of antidepressants. SSRIs are\neffective in treating depression and dysthymia as well as other mental health disorders that often coexist with\ndepression. Although SSRIs can cause nausea, diarrhea, tremor, weight loss, and headache, these side effects are usually\nmild or go away with continued use. Most people tolerate the side effects of SSRIs better than the side effects of\ntricyclics. SSRIs are safer than the tricyclics in their side effects on the heart."
  },
  {
@@ -232,11 +232,11 @@
   "options": [
    "Lithium carbonate",
    "Valproic acid",
-   "Fluoxetine",
    "Haloperidol",
+   "Fluoxetine",
    "Bupropion"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "This patient appears to have symptoms of major depression in the context of bulimia. She should therefore be treated\nwith an antidepressant medication, and a selective serotonin reuptake inhibitor (SSRI), such as fluoxetine, would be\nmost appropriate.\n→ Bupropion is contraindicated in patients with a current or prior diagnosis of bulimia or anorexia nervosa because of a\nhigher incidence of seizures.\n→ Haloperidol is a typical antipsychotic agent, which is used primarily to treat schizophrenia.\n→ Lithium is prescribed for bipolar disorder.\n→ Valproic acid is an anticonvulsant and mood stabilizer, and is used to treat epilepsy, bipolar disorder, migraine\nheadaches, mania, and behavioral problems associated with Alzheimer's disease or dementia."
  },
  {
@@ -261,12 +261,12 @@
   "text": "A 53 year old housewife presents with depression marked by early morning wakening, diminished energy and poor\nconcentration. She is treated with supportive psychotherapy and Celexa (Citalopram) 20 mg. After two weeks she says\nshe feels more energetic with no change in her mood. You would next:",
   "options": [
    "Increase the dose to 60 mg",
+   "Reassure her that antidepressants take 4-6 weeks to be effective",
    "Add a TCA to current management",
    "Switch to a different SSRI",
-   "Begin intensive psychotherapy",
-   "Reassure her that antidepressants take 4-6 weeks to be effective"
+   "Begin intensive psychotherapy"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "Depressive disorders are characterized by sadness severe enough or persistent enough to interfere with function and\nsometimes by decreased interest or pleasure in activities.\nTreatment usually consists of drugs, psychotherapy, or both, and sometimes electroconvulsive therapy. Some people\nrespond to antidepressant medication after about two weeks, but for most, the full effect is not seen until four to six\nweeks or longer.\nBy six to eight weeks after starting an antidepressant medication, it is usually possible to determine if the medication is\neffective. If the symptoms have improved somewhat during this time, the dose of the medication may be increased, or a\nsecond medication may be started. If there has been no improvement in symptoms, an alternate antidepressant\nmedication may be recommended.\nCelexa should be administered at an initial dose of 20 mg once daily, generally with an increase to a dose of 40 mg/day.\nDose increases should usually occur in increments of 20 mg at intervals of no less than one week. Although certain\npatients may require a dose of 60 mg/day, the only study pertinent to dose response for effectiveness did not\ndemonstrate an advantage for the 60 mg/day dose over the 40 mg/day dose; doses above 40 mg/day are not\nrecommended because of risk for QT prolongation."
  },
  {
@@ -290,13 +290,13 @@
   "sub": "Mood Disorders",
   "text": "An 82-year-old male resident of a nursing home has developed symptoms of depression including withdrawal and\nsadness. The staff also reports that he doesn’t want to leave his room, and often expresses a desire to stay in bed all day.\nAfter performing an appropriate evaluation and recommending nonpharmacologic interventions, you also decide that\npharmacologic treatment is indicated. Which one of the following would be the most appropriate antidepressant for this\npatient?",
   "options": [
-   "Sertraline (Zoloft)",
    "Trazodone (Desyrel)",
    "Olanzapine (Zyprexa)",
    "Amitriptyline (Elavil)",
-   "Doxepin (Sinequan)"
+   "Doxepin (Sinequan)",
+   "Sertraline (Zoloft)"
   ],
-  "correct": 0,
+  "correct": 4,
   "rationale": "Amitriptyline, doxepin, MAO inhibitors, and clomipramine should be avoided in nursing-home patients. SSRIs are the\nmost appropriate first-line pharmacologic treatment for depression in nursing-home residents. Other classes of non-tricyclic antidepressant may be effective and appropriate, but the evidence for this is not as good as the evidence for\nSSRIs."
  },
  {
@@ -308,10 +308,10 @@
    "Dementia",
    "Myocardial infarction",
    "A brain tumor",
-   "Depression",
-   "Hypoglycemia"
+   "Hypoglycemia",
+   "Depression"
   ],
-  "correct": 3,
+  "correct": 4,
   "rationale": "The diagnosis of depression requires the presence of at least five of the following: depressed mood, sleep disturbance,\nlack of interest or pleasure in activities, guilt and feelings of worthlessness, lack of energy, loss of concentration and\ndifficulty making decisions, anorexia or weight loss, psychomotor agitation or retardation, and suicidal ideation. The\nsymptoms must be present nearly every day during a 2-week period. Because dementia may cause similar symptoms,\ndistinguishing between the two is important. Dementia is insidious, with a long duration of symptoms including\nfluctuating mood and memory impairment for recent events. Memory loss often precedes mood changes. Organic\nproblems such as brain tumor, hypoglycemia, and myocardial infarction may cause similar symptoms, but are far less\nlikely to be the cause."
  },
  {
@@ -335,13 +335,13 @@
   "sub": "Mood Disorders",
   "text": "A 25 year old male visits your office for follow-up 3 weeks after beginning fluoxetine (Prozac) for newly diagnosed\nmajor depression. He has experienced gastrointestinal discomfort, increased agitation, worsening insomnia, and sexual\ndysfunction since beginning the drug. Together you agree to discontinue fluoxetine and begin a different medication.\nWhich one of the following would be the best choice to avoid agitation and sexual dysfunction?",
   "options": [
-   "Mirtazapine (Remeron)",
    "Venlafaxine (Effexor)",
+   "Mirtazapine (Remeron)",
    "Bupropion (Wellbutrin)",
    "Sertraline (Zoloft)",
    "Clonazepam (Klonopin)"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "Many patients stop taking antidepressants within the first month of therapy, often citing side effects as the reason.\nFluoxetine, an SSRI, is frequently associated with gastrointestinal irritation, sexual side effects, and agitation. Sertraline\nis an SSRI with a similar side-effect profile. Bupropion does not have the sexual side effects of the SSRIs but can cause\nsignificant agitation. Clonazepam is a benzodiazepine and likely would not cause many of this patient’s side effects, but\nis not appropriate as the primary treatment for major depression. The mechanism of action for venlafaxine includes both\nserotonin and epinephrine reuptake inhibition, and it can cause some of the same symptoms as the SSRIs. Mirtazapine,\nhowever, would help this patient sleep, usually does not cause appetite suppression, and infrequently causes sexual\ndisturbance."
  },
  {
@@ -352,11 +352,11 @@
   "options": [
    "There is evidence of risk to the human fetus",
    "Controlled studies in women fail to demonstrate risk to the fetus; it is safe to continue it",
-   "Animal studies demonstrate some risk to the fetus; there are no studies in women",
    "There is evidence of harm to the human fetus, and she should discontinue it",
-   "Animal studies do not indicate any risk to the fetus; there are no studies in women"
+   "Animal studies do not indicate any risk to the fetus; there are no studies in women",
+   "Animal studies demonstrate some risk to the fetus; there are no studies in women"
   ],
-  "correct": 2,
+  "correct": 4,
   "rationale": "Physicians are often asked to advise women on the use of medicines during pregnancy, even if they are not providing\nthe primary obstetrical care. FDA category C means that animal studies demonstrated teratogenic or embryocidal\neffects, but there are not controlled studies in women. Fluoxetine caused a higher incidence of stillbirths in rat\nreproductive studies, but the surviving litter mates showed no evidence of neurotoxicity. There are no controlled studies\nin humans, although there are no reports of major malformations in babies born to mothers who took fluoxetine in the\nfirst trimester.\nCategory A medications are those for which controlled studies in women show no risk to the fetus. Category B indicates\nthat animal studies have shown no risk but there are no controlled human studies. Category D agents have “positive\nevidence” of human fetal risk but their use is allowed in situations where the benefit outweighs that risk. Category X\nmedicines are those which have evidence of harm to human fetuses and should not be used at all during pregnancy."
  },
  {
@@ -366,12 +366,12 @@
   "text": "Which one of the following antidepressants is least likely to cause sexual dysfunction?",
   "options": [
    "Trazodone (Desyrel)",
-   "Bupropion (Wellbutrin)",
    "Fluoxetine (Prozac)",
    "Imipramine (Tofranil)",
-   "Sertraline (Zoloft)"
+   "Sertraline (Zoloft)",
+   "Bupropion (Wellbutrin)"
   ],
-  "correct": 1,
+  "correct": 4,
   "rationale": "Sexual dysfunction, including decreased libido, ejaculatory disturbance, and anorgasmia, is common with the SSRIs\n(e.g. sertraline and fluoxetine). Tricyclic antidepressants such as imipramine also cause sexual dysfunction. Trazodone\ncan cause priapism. Only bupropion is relatively free of sexual side effects."
  },
  {
@@ -380,13 +380,13 @@
   "sub": "Mood Disorders",
   "text": "A 23-year-old black female visits your office because a home pregnancy test was positive. You confirm that she is\npregnant, at 6 weeks gestation.\nShe has a several-year history of moderate to severe depression which is well controlled with fluoxetine (Prozac), and is\nconcerned about the drug’s effect on her pregnancy. You advise her that she should:",
   "options": [
+   "Continue fluoxetine",
    "Add bupropion (Wellbutrin) to the fluoxetine",
    "Discontinue fluoxetine and substitute a tricyclic antidepressant",
    "Discontinue fluoxetine and substitute lithium",
-   "Discontinue fluoxetine and substitute valproic acid (Depakene)",
-   "Continue fluoxetine"
+   "Discontinue fluoxetine and substitute valproic acid (Depakene)"
   ],
-  "correct": 4,
+  "correct": 0,
   "rationale": "Fluoxetine has been shown to be safe and effective throughout pregnancy. Tricyclic antidepressants are not safer.\nValproic acid and lithium can cause significant teratogenic effects in the first trimester. There is limited data on\nbupropion, and its use is therefore not recommended during pregnancy."
  },
  {
@@ -395,13 +395,13 @@
   "sub": "Mood Disorders",
   "text": "A 36-year-old female with moderate depression desires treatment, but prefers a plan that does not include pharmacologic therapy. She asks about cognitive therapy.\nWhich one of the following statements is true about cognitive treatment for depression?",
   "options": [
-   "It is a valid alternative to antidepressants in treating moderate depression",
    "It is not effective in preventing relapse",
    "It provides little benefit in treating severe depression",
    "It is effective in adults but not in adolescents",
-   "It is not effective in patients who have not responded to pharmacologic therapy"
+   "It is not effective in patients who have not responded to pharmacologic therapy",
+   "It is a valid alternative to antidepressants in treating moderate depression"
   ],
-  "correct": 0,
+  "correct": 4,
   "rationale": "Numerous studies and meta-analyses convincingly demonstrate that cognitive therapy effectively treats patients with\nunipolar major depression. The evidence suggests that it is a valid alternative to antidepressants for patients with mild to\nmoderate depression and in combination with antidepressants for patients with more severe depression. Cognitive\ntherapy is recommended for patients who do not respond appropriately to medication, and should be considered for\nadolescents with mild to moderate depression. Cognitive therapy can decrease the risk of relapse."
  },
  {
@@ -441,12 +441,12 @@
   "text": "A 23-year-old unemployed female who is four months pregnant is brought to an emergency room by police after they\nhad found her standing on a bridge over a freeway threatening to jump. She tells the doctor that for the last six weeks\nshe has felt severely anxious and depressed, waking in the early hours of the morning. She has not eaten or drunk for\nfour days because she is extremely worried that demons have poisoned her food and water. She admits to frequent use\nof IV heroin and cocaine until four weeks ago. She is dehydrated and disheveled, wearing soiled clothing and displays\nconsiderable psychomotor retardation. Which of the following is the most appropriate treatment option to initiate at this\ntime?",
   "options": [
    "Intensive cognitive-behavioral therapy",
-   "Electroconvulsive therapy",
    "Carbamazepine, 200 mg bid",
+   "Electroconvulsive therapy",
    "Intensive chemical-dependency treatment",
    "Clonazepam, 0.5 mg tid"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "This pregnant patient has severe psychotic depression with suicidal behaviour, nihilistic or persecutory delusions about poisoned food, refusal to eat or drink, dehydration, and psychomotor retardation. Electroconvulsive therapy is the most appropriate rapid treatment because it is highly effective in psychotic, life-threatening depression and avoids prolonged fetal medication exposure, while anesthesia and obstetric monitoring can be provided. Clonazepam does not treat psychotic depression, carbamazepine is inappropriate and teratogenic, and psychotherapy or addiction treatment alone cannot address immediate suicide and starvation risk. The trap is avoiding ECT in pregnancy when severity makes it the safest effective option."
  },
  {
@@ -470,13 +470,13 @@
   "sub": "Mood Disorders",
   "text": "You have decided that in addition to the counseling she has been receiving for depression, a 12-year-old female in your\npractice might benefit from an antidepressant medication. Which one of the following has shown the most favorable\nrisk-to-benefit ratio in children and adolescents?",
   "options": [
-   "Fluoxetine (Prozac)",
    "Amitriptyline",
+   "Fluoxetine (Prozac)",
    "Venlafaxine (Effexor)",
    "Lithium",
    "St. John’s wort"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "SSRIs have been shown to benefit children and adolescents with depression, but there are concerns regarding their\nassociation with suicidal behavior. Fluoxetine seems to be the most favorable SSRI, and is the only one recommended\nby the FDA for treatment of depression in children 8-17 years old. There is limited or no evidence to support the use of lithium, venlafaxine, or St. John’s wort in children and adolescents. Amitriptyline and other tricyclic antidepressants are\nineffective in children and have limited effectiveness in adolescents, and safety is an issue in both of these groups."
  },
  {
@@ -488,10 +488,10 @@
    "Psychoanalysis",
    "Limbic stimulation",
    "Goal-directed psychotherapy",
-   "Electroconvulsive therapy",
-   "Cognitive-behavioral therapy"
+   "Cognitive-behavioral therapy",
+   "Electroconvulsive therapy"
   ],
-  "correct": 3,
+  "correct": 4,
   "rationale": "Electroconvulsive therapy has been shown to be more effective than psychiatric therapy, pharmacologic therapy, and\nother interventions in depressed older patients. It would be particularly appropriate in this case given the patient’s age,\nhis failure to respond to medications, and the need for rapid improvement to decrease the risk of further suicide\nattempts."
  },
  {
@@ -501,12 +501,12 @@
   "text": "Which of the following drugs would be the best to use in a patient with obsessive compulsive disorder?",
   "options": [
    "Amitriptyline",
-   "Fluvoxamine",
    "Buspirone",
    "Imipramine",
+   "Fluvoxamine",
    "Clonazepam"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "Obsessive-compulsive disorder is characterized by recurring, unwanted, anxiety-provoking, intrusive ideas, images, or\nimpulses (obsessions) that may even seem silly, weird, nasty, or horrible to the person experiencing them. The person\nalso has urges (compulsions) to do something that will relieve the discomfort caused by the obsessions.\nRituals used to control an obsession include the following:\nWashing or cleaning to be rid of contamination\nChecking to eliminate doubt (for example, checking to make sure a door is locked)\nHoarding to prevent loss\nAvoiding the people who might become objects of aggressionMainstay of treatment for OCD is with a Selective serotonin reuptake inhibitors such as fluoxetine and fluvoxamine,\nand with clomipramine which is a tricyclic antidepressant. Many experts believe that a combination of exposure therapy\nand drug therapy is the best treatment.\nOCD"
  },
  {
@@ -516,12 +516,12 @@
   "text": "A 41-year-old man reports that he washes his hands 50 times a day. In the evening, he will check the doors, windows,\nand stove at least a dozen times before retiring for the night. Which one of the following is the most likely diagnosis?",
   "options": [
    "Presenile dementia",
-   "Obsessive-compulsive disorder",
    "Paranoid schizophrenia",
    "Schizotypal personality disorder",
+   "Obsessive-compulsive disorder",
    "Paranoid disorder"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "Obsessive-compulsive disorder (OCD) is characterized by anxiety-provoking ideas, images, or impulses (obsessions)\nand by urges (compulsions) to do something that will lessen that anxiety. The cause is unknown.\nTypically, affected people feel compelled to perform repetitive, purposeful rituals to balance their obsessions, as in the\nfollowing:\nWashing balances contamination, checking balances doubt, hoarding balances loss, avoiding people who may provoke\nthem balances fear of behaving aggressively.\nMost rituals, such as hand washing or checking locks, are observable, but some rituals, such as repetitive counting or\nstatements muttered under the breath, are not.\nDiagnosis is based on history. Treatment consists of psychotherapy, drug therapy, or, especially in severe cases, both.\nOCD"
  },
  {
@@ -607,11 +607,11 @@
   "options": [
    "Establish a token economy for the patient as a behavioral treatment",
    "Call a meeting for the nurses and invite a professional conflict mediator to help resolve their dispute",
-   "Call a meeting for the nurses and explain the concept of splitting",
    "Tell the patient that next time she overdoses she will have to go to another hospital",
+   "Call a meeting for the nurses and explain the concept of splitting",
    "Report to the head of nursing that the ICU nursing team is unprofessional and unable to work together"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "Splitting, a primitive defense mechanism where external objects are divided into categories of “all good” or “all bad”, is\ncharacteristically employed by patients with borderline personality disorder. When hospital staff are unwittingly co-opted into these patients’ defensive strategies, they may become divided against each other. The ICU nurses should be\nadvised regarding the psychological dynamics of the patient, and on how to manage the countertransference (i.e., the\nfeelings toward her) she provokes.\nA. Most nurses do not receive much training regarding psychological defense mechanisms; thus, this situation does not\nreflect on their professionalism.\nB. Refusing emergency treatment would be inappropriate and would violate federal EMTALA regulations.\nC & E. These more elaborate options might be appropriate if the dispute still continued after full education regarding the\npsychological dynamics of the patient and advice on how to manage transference and countertransference.\nDefense Mechanisms"
  },
  {
@@ -622,11 +622,11 @@
   "options": [
    "Reduce dose of lithium to 50%",
    "Monitor and check TSH/FT4 in 3 months",
-   "Order thyroid ultrasound",
    "Start levothyroxine",
+   "Order thyroid ultrasound",
    "Stop lithium"
   ],
-  "correct": 3,
+  "correct": 2,
   "rationale": "It is well established that lithium therapy can cause hypothyroidism in about 2-3 % of patients. Once hypothyroidism is\ndiagnosed, treatment of the condition should be initiated with thyroxine.\n→ Development of hypothyroidism is not a contraindication to continuing lithium\n→ Once treatment is begun, regular monitoring of TSH and FT4 will be required.\n→ Suspicion of goiter upon physical examination may prompt you to order ultrasonography. In this case, unknown\ninformation should not be assumed."
  },
  {
@@ -651,12 +651,12 @@
   "text": "A 62-year-old male recently moved and presents to your office for an initial examination. He has bipolar disorder that\nhas been treated with lithium for many years. Which one of the following should be monitored at regular intervals in\npatients taking lithium?",
   "options": [
    "Liver and thyroid function",
-   "Renal and thyroid function",
    "Liver and adrenal function",
+   "Renal and thyroid function",
    "Adrenal and thyroid function",
    "Renal and liver function"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "Lithium is a mood-stabilizing agent that is used to treat acute manic episodes of bipolar disorder. Long-term\ncomplications include the potential for renal impairment and hypothyroidism. It is recommended that renal function be\ntested every 2-3 months for 6 months and every 6-12 months thereafter. Thyroid function should be evaluated once or\ntwice during the first 6 months of treatment and every 6-12 months thereafter."
  },
  {
@@ -667,11 +667,11 @@
   "options": [
    "Baseline EKG",
    "TSH",
-   "BUN and creatinine level",
    "Liver enzyme panel",
+   "BUN and creatinine level",
    "CBC"
   ],
-  "correct": 3,
+  "correct": 2,
   "rationale": "Liver enzymes should be monitored in individuals who are taking valproic acid or carbamazepine, but not lithium,\nwhich is excreted primarily through the kidney.\nA. Lithium may cause EKG changes such as flattening or inversion of T waves or, more seriously, sinus node\ndysfunction.\nB. Elevation of white blood count is possible while taking lithium.\nD. Hypothyroidism secondary to lithium can be detected by elevation of TSH.\nE. Renal function should be monitored every 3 months"
  },
  {
@@ -712,11 +712,11 @@
   "options": [
    "Persons with a recent suicide attempt are at less risk for eventually killing themselves",
    "Persons with schizophrenia do not usually communicate their intentions",
-   "Depressed persons who commit suicide can do so as they begin to improve",
    "Persons with schizophrenia are at less risk for suicide",
-   "Discussing suicide with persons suspected of feeling suicidal may increase their risk of suicide"
+   "Discussing suicide with persons suspected of feeling suicidal may increase their risk of suicide",
+   "Depressed persons who commit suicide can do so as they begin to improve"
   ],
-  "correct": 2,
+  "correct": 4,
   "rationale": "In the assessment of suicide it is important to assess the following indicators:\nPrevious attempts: 50% to 80% of those who commit suicide have previously attempted it.\nDepression: This symptom combined with problems sleeping and eating increases the risk approximately 500 times.\nPeople are more likely to be at risk when they are coming out of a depression rather than when they are profoundly\ndepressed.\nThe presence of psychotic thinking: Often severely disturbed people believe death to be a temporary rather than\npermanent state. They fully expect to return tomorrow after committing suicide today. Confusion and disorientation also\nadds significantly to the risk factors."
  },
  {
@@ -726,12 +726,12 @@
   "text": "A previously-healthy 70-year-old man made a nearly successful attempt at suicide by hanging. His depression has been\neffectively treated with a tricyclic antidepressant. On examination, he has an impairment of short and long-term\nmemory. He is well-nourished, and routine hematologic and biochemical tests are normal. The most likely cause of his\nmemory deficit is:",
   "options": [
    "Thiamine deficiency",
-   "Psychogenic amnesia",
    "Cerebral anoxia",
+   "Psychogenic amnesia",
    "Posttraumatic stress disorder",
    "Alzheimer disease"
   ],
-  "correct": 2,
+  "correct": 1,
   "rationale": "Hanging or strangulation account for 15% of all suicides yearly with hanging being the most common method of suicide\namongst inmates. The male to female ratio is 4:1. Death is caused by cerebral anoxia caused by compression of the\nnerves and vessels in the neck. Occlusion of the upper airway by constriction of the neck is thought to be rare, however\nclosure of the airway is caused by upward displacement of the tongue and epiglottis. Cardiac arrest may ensue from\npressure on the vagus nerve or carotid sinus.\nMost survivors of the initial trauma later die of pulmonary edema, aspiration pneumonia, or ARDS. Delayed airway\nobstruction has been observed secondary to hemorrhage or edema formation or to fracture of the hyoid bone. Survivors\noften exhibit memory loss, restlessness, and confusion."
  },
  {
@@ -742,11 +742,11 @@
   "options": [
    "The patient fails to come in for regular follow-up",
    "The patient is exposed to occupational stresses or abusive relationships",
+   "The patient is starting to recover from the depression",
    "The patient has completed a 6-month-course of psychiatric medication",
-   "The patient gets disappointed with him/herself",
-   "The patient is starting to recover from the depression"
+   "The patient gets disappointed with him/herself"
   ],
-  "correct": 4,
+  "correct": 2,
   "rationale": "Experts believe there’s an association between early recovery and increased likelihood of suicide. As depression begins\nto lift, a person's energy and planning capabilities may return before the suicidal thoughts disappear, increasing the\nchances of a suicide attempt. Studies show that the period six to twelve months after hospitalization is when patients are\nmost likely to consider, or reconsider, suicide."
  },
  {
@@ -830,13 +830,13 @@
   "sub": "Mood Disorders",
   "text": "The development of a bipolar mood disorder is frequently associated with a history of:",
   "options": [
+   "Dysthymic or mood disorder",
    "Loss of a parent before age 11",
    "Repetitive experiences of \"learned helplessness\"",
    "Sibling suffering from hypothyroidism",
-   "Night terrors",
-   "Dysthymic or mood disorder"
+   "Night terrors"
   ],
-  "correct": 4,
+  "correct": 0,
   "rationale": "Bipolar disorders are characterized by mania and depression, which usually alternate. Exact cause is unknown. Heredity\nplays some role. There is also evidence of dysregulation of serotonin and norepinephrine. The development of a bipolar\nmood disorder is frequently associated with a history of dysthymic or mood disorder. Psychosocial factors may also be\ninvolved. Stressful life events are often associated with initial development of symptoms and later exacerbations,\nalthough cause and effect have not been established."
  },
  {
@@ -845,13 +845,13 @@
   "sub": "Mood Disorders",
   "text": "Which of the following management options would be least likely involved in the initial management of a nonpregnant\nbipolar patient in the manic phase?",
   "options": [
+   "Electroconvulsive therapy",
    "Low-stimulation environment",
    "Valproate",
    "Lithium carbonate",
-   "Electroconvulsive therapy",
    "Aripiprazole"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "Bipolar disorders are characterized by mania and depression, which usually alternate. Exact cause is unknown, but\nheredity, changes in the level of brain neurotransmitters, and psychosocial factors may be involved. Diagnosis is based\non history. Treatment consists of drugs (eg lithium, neuroleptics), sometimes with psychotherapy. The first-line drugs\nfor treating a manic episode during the acute phase are lithium and valproate.\nSeverely ill patients with acute mania typically require treatment with a medication combination. Lithium plus an\nantipsychotic (aripiprazole, haloperidol (or another first-generation antipsychotic), olanzapine, quetiapine, or\nrisperidone) is recommended; however, valproate plus an antipsychotic is a reasonable alternative.\nECT is not indicated in the initial management of bipolar disorder. The severity of the symptoms, the lack of response to\nmedications, or the presence of contraindications to certain medications necessitates the use of ECT."
  },
  {
@@ -905,13 +905,13 @@
   "sub": "Mood Disorders",
   "text": "A 23-year-old female was recently diagnosed with bipolar disorder after experiencing her first episode of acute severe\nmania. After excluding the need for hospitalization, which of the following should be administered?",
   "options": [
+   "Valproate",
    "Haloperidol",
    "Carbamazepine",
-   "Valproate",
    "Clozapine",
    "Risperidone"
   ],
-  "correct": 2,
+  "correct": 0,
   "rationale": "Initiation of a mood-stabilizing drug is the critical first step. It may take several weeks for a mood stabilizer to take\neffect, and other drugs may be needed. Either valproate or lithium is the standard first drug for most manic episodes.\nLithium is effective for most hypomanic and manic episodes.\n→ Carbamazepine may be used in place of valproate to treat patients with multiple manic episodes, mixed episodes, and\nrapid cycling.\n→ If the patient does not respond fully within a week and symptoms are more severe, antipsychotics may be added to mood stabilizers. Atypicals antipsychotics are more likely to be used first. Include olanzapine (Zyprexa), risperidone\n(Risperdal), quetiapine (Seroquel), apriprazole (Abilify), and ziprasidone (Geodon).\n→ Clozapine (Clozaril) is not generally used because of its potential for severe side effects.\n→ Older antipsychotic drugs (also called typical antipsychotics), such as haloperidol (Haldol), may be used for acute\nmania. They may be more likely to cause extrapyramidal effects, which disrupt motor control and are not generally used\non a long-term basis."
  },
  {
@@ -965,13 +965,13 @@
   "sub": "Psychotic Disorders",
   "text": "A 19-year-old female patient used to be an A student in high school. Now that she's in college (past 8 months) she has\nmanifestations of irritability, paranoia, declining grades, and not desiring to go out with friends and preferring to stay\nhome in her room. Her parents don't think that she's taking any drugs and her drug screen is negative. Her mother,\nhowever, tells you that, on multiple occasions, her daughter has answered her questions with \"mom, I had to do it\nbecause the voices said so.\"\nWhich of the following is the most likely cause of her behaviour?",
   "options": [
+   "Schizophrenia",
    "Cannabis abuse",
    "Lead poisoning",
    "Cocaine withdrawal",
-   "Normal teenager",
-   "Schizophrenia"
+   "Normal teenager"
   ],
-  "correct": 4,
+  "correct": 0,
   "rationale": "Schizophrenia is characterized by psychosis, hallucinations, delusions (false beliefs), disorganized speech and behavior,\nflattened affect, cognitive deficits, and occupational and social dysfunction.\nDSM-V: Diagnostic criteria for schizophrenia:\nCriterion A.\nCharacteristic symptoms: two (or more) of the following, each present for a significant portion of time during a 1-month\nperiod (or less if successfully treated).\nAt least one of these should include 1-3:\n1. Delusions\n2. Hallucinations\n3. Disorganized speech\n4. Grossly disorganized or catatonic behavior\n5. Negative symptoms (i.e., diminished emotional expression or avolition)\nCriterion B.\nSocial/occupational dysfunction: for a significant portion of the time since the onset of the disturbance, one or more\nmajor areas of functioning, such as work, interpersonal relations, or self-care, are markedly below the level achieved\nprior to the onset (or when the onset is in childhood or adolescence, failure to achieve expected level of interpersonal,\nacademic, or occupational achievement).\nCriterion C.\nDuration: continuous signs of the disturbance persist for at least 6 months. This 6-month period must include at least 1\nmonth of symptoms (or less if successfully treated) that meet Criterion A (i.e., active-phase symptoms) and may include\nperiods of prodromal or residual symptoms. During these prodromal or residual periods, the signs of the disturbance\nmay be manifested by only negative symptoms or by two or more symptoms listed in Criterion A present in an\nattenuated form (e.g., odd beliefs, unusual perceptual experiences).Criterion D.\nSchizoaffective and major mood disorder exclusion\nSchizoaffective disorder and depressive or bipolar disorder with psychotic features have been ruled out because either\n(1) no major depressive or manic episodes have occurred concurrently with the active phase symptoms; or (2) if mood\nepisodes have occurred during active-phase symptoms, their total duration has been brief relative to the duration of the\nactive and residual periods.\nCriterion E.\nSubstance/general mood condition exclusion\nSubstance/general medical condition exclusion: The disturbance is not attributed to the direct physiological effects of a\nsubstance (e.g., a drug of abuse, a medication) or another medical condition.\nCriterion F.\nRelationship to Global Developmental Delay or Autism Spectrum Disorder\nIf there is a history of autism spectrum disorder or other communication disorder of childhood onset, the additional\ndiagnosis of schizophrenia is made only if prominent delusions or hallucinations are also present for at least 1 month (or\nless if successfully treated).\nThe average age at onset is 18 years in men and 25 years in women. Onset is rare in childhood, but early adolescent or\nlate-life onset (when it is sometimes called paraphrenia) may occur."
  },
  {
@@ -1087,11 +1087,11 @@
   "options": [
    "Bradycardia",
    "Lanugo hair",
-   "Hypotension",
    "Hyperthermia",
+   "Hypotension",
    "Cachetic appearance"
   ],
-  "correct": 3,
+  "correct": 2,
   "rationale": "Anorexia nervosa is characterized by a relentless pursuit of thinness, a morbid fear of obesity, a refusal to maintain a\nminimally normal body weight, and, in women, amenorrhea.\nCommon physical findings include bradycardia, low BP, hypothermia, lanugo hair or slight hirsutism, and edema. Even\npatients who appear cachectic tend to remain very active (including pursuing vigorous exercise programs), are free of\nsymptoms of nutritional deficiencies, and have no unusual susceptibility to infections.\nDiagnosis is clinical. Treatment is with cognitive-behavioral therapy; olanzapine may help with weight gain, and SSRIs,\nespecially fluoxetine, may help prevent relapse.Anorexia Nervosa"
  },
  {
@@ -1100,13 +1100,13 @@
   "sub": "Child & Adolescent Psychiatry",
   "text": "Each of the following statements about anorexia nervosa is true, except:",
   "options": [
-   "Patients who are older at the time of onset of the disorder have a better prognosis.",
    "Depression is a frequent comorbid illness",
    "Amenorrhea may precede significant weight loss",
+   "Patients who are older at the time of onset of the disorder have a better prognosis.",
    "The rate of anorexia nervosa is higher in women than men",
    "Lack of insight is frequent"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "Anorexia nervosa (AN) has been observed in both the very young and very old, but the disorder is primarily a\nphenomenon of puberty and early adulthood. 85% of patients have onset of the disorder between the ages of 13 and 18\nyears. Patients who are older at the time of onset of the disorder have a worse prognosis.\n→ AN is much more common in women, especially in social and vocational environments demanding thinness, such as\ndancing, modeling, and athletics.\n→ Typically reluctant or secretive about their illness, the presence of amenorrhea may be a suspicious clue for the\nprimary care physician to pursue other associated symptoms and behaviors.\n→ Obsessive-compulsive traits and depression are common comorbid conditions.\n→ It is not unusual for family or friends to bring the anorectic for evaluation due to family concerns rather than the\npatient’s concern."
  },
  {
@@ -1146,12 +1146,12 @@
   "text": "A patient is convinced that an intravenous injection he received has made him immortal. This is an example of which one of the following?",
   "options": [
    "An illusion",
-   "A delusion",
    "A derealization",
    "A hallucination",
-   "A perseveration"
+   "A perseveration",
+   "A delusion"
   ],
-  "correct": 1,
+  "correct": 4,
   "rationale": "Delusion is a fixed false belief based on incorrect inference about external reality that persist despite the evidence to the\ncontrary and these beliefs are not ordinarily accepted by other members of the person's culture or subculture\n→ Illusion is a misperception of a real external stimulus.\n→ Hallucination is a sensory perception in the absence of external stimuli that is similar in quality to a true perception,\nauditory (most common), visual, gustatory, olfactory, tactile.\n→ Perseveration - uncontrollable repetition of a particular response, such as a word, phrase, or gesture, despite the\nabsence or cessation of a stimulus, usually caused by brain injury or other organic disorder.\n→ Derealization - feeling that the world/outer environment is unreal"
  },
  {
@@ -1162,11 +1162,11 @@
   "options": [
    "Organophosphate poisoning",
    "Opiate intoxication",
-   "Heroin overdose",
    "Opioid withdrawal",
+   "Heroin overdose",
    "Barbiturate overdose"
   ],
-  "correct": 3,
+  "correct": 2,
   "rationale": "The following table lists the symptoms associated with each drug:\nOrganophosphate poisoning causes pinpoint pupils.\nOf the answer choices, d) fits the question stem the best."
  },
  {
@@ -1193,10 +1193,10 @@
    "Anal phase",
    "Genital phase",
    "Oral phase",
-   "Phallic phase",
-   "Latency phase"
+   "Latency phase",
+   "Phallic phase"
   ],
-  "correct": 3,
+  "correct": 4,
   "rationale": "The concept of psychosexual development, developed by Sigmund Freud at the end of the nineteenth century, consists\nof five separate phases: oral, anal, phallic, latency, and genital. Here is an explanation of each phase:\nOral phase: occurs at age 0-18 months, involves an obsession with stimulating the mouth. A child in this age category\nwill likely want to put anything in their mouth.\nAnal phase: occurs at age 18-36 months, in which a child's pleasure and conflict centers are in the anal area. This stage\nis exemplified by a toddler's pleasure in controlling his or her bowels.\nPhallic phase: occurs at age 3-6 years, when awareness of and manipulation of the genitals is supposed to be a primary\nsource of pleasure.\nLatency phase: occurs at 6 years-puberty, the child begins to make connections to siblings, other children, and adults.\nGenital phase: occurs at puberty and beyond, allowing the child to develop opposite sex relationships with the libidinal\nenergy again focused on the genital area."
  },
  {
@@ -1220,13 +1220,13 @@
   "sub": "Child & Adolescent Psychiatry",
   "text": "In a bulimia nervosa patient who admits to binge-purge behavior and denies abusing laxatives all of the following can\noccur, except:",
   "options": [
-   "Metabolic acidosis",
    "GI reflux",
    "Dental caries",
    "Parotid enlargement",
-   "Stomach rupture"
+   "Stomach rupture",
+   "Metabolic acidosis"
   ],
-  "correct": 0,
+  "correct": 4,
   "rationale": "Bulimia nervosa is recurrent episodes of binge eating followed by self-induced vomiting, laxative or diuretic abuse,\nvigorous exercise, or fasting.\nPatients typically describe binge-purge behavior. Binges involve rapid consumption of food, especially high-calorie\nfoods, such as ice cream and cake. Binges vary in amount of food consumed, sometimes involving thousands of\ncalories. They tend to be episodic, are often triggered by psychosocial stress, may occur as often as several times a day,\nand are carried out in secret.Most symptoms and physical complications result from purging. Self-induced vomiting leads to erosion of dental\nenamel of the front teeth and to painless salivary gland enlargement. Serious fluid and electrolyte disturbances,\nespecially hypokalemia and metabolic alkalosis, occur occasionally due to vomiting potassium and protons.\nBulimia"
  },
  {
@@ -1251,12 +1251,12 @@
   "text": "A male patient comes to you for follow-up. His depression is well controlled with his medications, however, now he\ntells you that he sees aliens just when he is about to sleep. What is the problem?",
   "options": [
    "Illusion",
-   "Hypnagogic hallucinations",
    "Deja-vu",
+   "Hypnagogic hallucinations",
    "Schizophrenia",
    "Hypnopompic hallucinations"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "The hypnagogic experience occurs as one is falling asleep, while the hypnopompic experience occurs as one is waking\nup.\nExperienced qualities vary and include fear, awareness of a \"presence,\" chest or back pressure, an inability to breathe, a\nfalling sensation or a feeling of tripping, and sometimes joy."
  },
  {
@@ -1296,12 +1296,12 @@
   "text": "A 52-year-old woman who has had low back pain for several years is admitted to the hospital because the pain has\nsuddenly worsened. Her current medications include oxycodone, amitriptyline, perphenazine, fluoxetine and trazodone.\nOn physical examination, the patient is 10% below her ideal body weight, pupils are constricted and skin turgor is poor.\nShe seems sluggish and her speech is slow. Results of neurologic examination and x-ray films of the lumbosacral spine\nare normal. If a medication is responsible for her mental condition, the medication is most likely to be which of the\nfollowing?",
   "options": [
    "Amitriptyline",
+   "Oxycodone",
    "Trazodone",
    "Perphenazine",
-   "Fluoxetine",
-   "Oxycodone"
+   "Fluoxetine"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "The question gives you the classic sign of opiate use: constricted pupils. Prolonged use of opiates may also induce\ndepression.\n→ Amitriptyline can cause weight gain, and does not cause pupil constriction.\n→ Fluoxetine may result in mild weight loss of two to five pounds, but does not cause pupil constriction.\n→ Neither perphenazine nor trazodone cause pupillary constriction."
  },
  {
@@ -1311,12 +1311,12 @@
   "text": "Side effects of methylphenidate (Ritalin) therapy for hyperactivity include each of the following, except:",
   "options": [
    "Insomnia",
+   "Weight gain",
    "Hypertension",
    "Growth suppression",
-   "Tachycardia",
-   "Weight gain"
+   "Tachycardia"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "Ritalin is the most frequently prescribed stimulant drug for Attention Deficit Disorder. Possible side effects of Ritalin\ninclude reduced appetite, headache, sleep difficulty, anxiety, increased blood pressure and heart\npalpitations. Furthermore, growth suppression represents a common long-term side effect of Ritalin use."
  },
  {
@@ -1370,13 +1370,13 @@
   "sub": "Psychopharmacology",
   "text": "A 26-year-old man with schizophrenia comes to the emergency department with a 2 hour history of involuntary contractions of the muscles in his neck. He states that he was watching television and \"all of a sudden I turned my head\nand my neck locked\". He began taking a high-potency antipsychotic agent 3 days earlier. Examination shows no\nabnormalities except torticollis. Which of the following is the most appropriate pharmacotherapy?",
   "options": [
+   "Benztropine",
    "Clonidine",
    "Propranolol",
    "Bromocriptine",
-   "Benztropine",
    "Amantadine"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "This patient has acute dystonia. Dystonia is characterized by involuntary muscle spasms, which in this patient, are due\nto a high potency antipsychotic agent. Dystonia is most common in young men, and often begins within days of starting\nthe drug therapy. It usually involves the muscles of the head and neck, leading to torticollis and blepharospasm. It can\nproduce a life-threatening laryngospasm requiring intubation. The treatment of acute dystonia is with anticholinergic\nmedications, such as benztropine or diphenhydramine."
  },
  {
@@ -1401,12 +1401,12 @@
   "text": "The following are common side effects of SSRIs, except:",
   "options": [
    "Headache",
-   "Orthostatic hypotension",
    "Sexual dysfunction",
    "Vomiting",
+   "Orthostatic hypotension",
    "Anorexia"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "The most common side effects when taking SSRIs include headache, nausea, somnolence (drowsiness), weight/appetite\nfluctuations, changes in sexual behavior and increased feelings of anxiety or depression. These side effects are mostly\npresent during the initial 1-4 weeks while the body adapts to the drug.\nIt is well documented that SSRIs can cause various sexual dysfunctions such as anorgasmia (inability to reach orgasm),\ndiminished libido (sex drive) and erectile dysfunction or difficult/premature ejaculation in men. Such side effects have\nbeen found present in between 41% and 83% of patients responding to physician inquiry. These side effects\noccasionally disappear spontaneously without discontinuing use of the drug, and in most cases resolve themselves after\nstopping taking the SSRI."
  },
  {
@@ -1430,13 +1430,13 @@
   "sub": "Psychopharmacology",
   "text": "An anxious and agitated 18 year old white male presents to your office with a 2 hour history of severe muscle spasms in\nthe neck and back. He was seen 2 days ago in a local emergency department with symptoms of gastroenteritis, treated\nwith intravenous fluids, and sent home with a prescription for prochlorperazine /Compazine suppositories. The best\ntherapy for this problem is intravenous administration of:",
   "options": [
+   "Benztropine",
    "Succinylcholine",
    "Carbamazepine (Tegretol)",
    "Haloperidol (Haldol)",
-   "Hydroxyzine",
-   "Benztropine"
+   "Hydroxyzine"
   ],
-  "correct": 4,
+  "correct": 0,
   "rationale": "While rarely life threatening, an acute dystonic reaction can be frightening and painful to the patient and confusing to\nthe treating physician who may be unaware of what medications the patient is taking. Dystonia can be caused by any\nagent that blocks dopamine, including prochlorperazine, metoclopramide, and typical neuroleptic agents such as\nhaloperidol.\nThe treatment is to discontinue the offending agent. For the relief of an acute dystonic reaction, 1-2 mg of benztropine\nmesylate may be given IV, followed by 1-2 mg orally twice daily to prevent recurrence."
  },
  {
@@ -1447,11 +1447,11 @@
   "options": [
    "Constipation",
    "Orthostatic hypotension",
-   "Loss of appetite",
    "Atrioventricular block",
-   "Seizures"
+   "Seizures",
+   "Loss of appetite"
   ],
-  "correct": 2,
+  "correct": 4,
   "rationale": "Fluoxetine, a selective serontonin reuptake inhibitor, has no effect on the norepinephrine system; therefore, it does not\nproduce the side effects common to the tricyclic antidepressants. These include anticholinergic side effects (dry mouth,\nconstipation), orthostatic hypotension, cardiac conduction disturbances, and drowsiness.\nLoss of appetite is often seen in patients who take fluoxetine, and can be especially troublesome in the elderly. Skin rash\nis uncommon."
  },
  {
@@ -1477,11 +1477,11 @@
   "options": [
    "Simpler dosing schedules",
    "Lower cost",
+   "Less tardive dyskinesia",
    "Less monitoring for major side effects",
-   "The availability of deport (intramuscular) formulations",
-   "Less tardive dyskinesia"
+   "The availability of deport (intramuscular) formulations"
   ],
-  "correct": 4,
+  "correct": 2,
   "rationale": "A recent expert consensus panel endorsed the use of second-generation antipsychotics rather than first-generation drugs.\nTardive dyskinesia is much less common with the use of second-generation antipsychotics. Several of the second-generation drugs require monitoring for major side effects, however. For example, clozapine, shown by studies to be the\nmost efficacious of the new class, causes granulocytopenia or agranulocytosis, requiring weekly and later biweekly\nmonitoring of blood counts. Both classes have depot formulations for intramuscular administration every 2-4 weeks.\nOral dosing of drugs from both classes varies from 1 to 3 times daily. First-generation antipsychotics cost less than\nsecond-generation drugs."
  },
  {
@@ -1492,11 +1492,11 @@
   "options": [
    "Haloperidol (Haldol)",
    "Fluphenazine (Prolixin)",
+   "Clozapine (Clozaril)",
    "Risperidone (Risperdal)",
-   "Olanzapine (Zyprexa)",
-   "Clozapine (Clozaril)"
+   "Olanzapine (Zyprexa)"
   ],
-  "correct": 4,
+  "correct": 2,
   "rationale": "Clozapine is one of the so-called second-generation antipsychotics, which are believed to be less likely to cause\nextrapyramidal side effects than the first-generation drugs such as haloperidol or the phenotiazines (e.g., fluphenazine).\nA 2003 meta-analysis concluded that clozapine was the most efficacious second-generation antipsychotic, followed by\nrisperidone and olanzapine. However, clozapine use is associated with an approximately 1% incidence of\ngranulocytopenia or agranulocytosis. Early detection by monitoring blood counts every 1-2 weeks has led to a reduction\nin agranulocytosis-related death, but clozapine is generally considered second-line therapy, to be used in cases\nunresponsive to other drugs."
  },
  {
@@ -1523,10 +1523,10 @@
    "Alprazolam",
    "Chlorpromazine",
    "Thiothixene",
-   "Olanzapine",
-   "Haloperidol"
+   "Haloperidol",
+   "Olanzapine"
   ],
-  "correct": 3,
+  "correct": 4,
   "rationale": "The atypical antipsychotics include clozapine, olanzapine, risperidone, ziprasidone, quetiapine, and aripiprazole. As a\nclass, they have fewer extrapyramidal side effects than the classical antipsychotics haloperidol, thiothixene,\nchlorpromazine, and others. Some of the atypical agents, notably olanzapine and clozapine, have been associated with\nhyperglycemia and the development of type 2 diabetes mellitus. Neither benzodiazepines like alprazolam nor the\nclassical antipsychotics have been associated with hyperglycemia."
  },
  {
@@ -1538,10 +1538,10 @@
    "Fludrocortisone (Florinef)",
    "Pseudoephedrine",
    "Acetaminophen",
-   "Atorvastatin (Lipitor)",
-   "Sertraline (Zoloft)"
+   "Sertraline (Zoloft)",
+   "Atorvastatin (Lipitor)"
   ],
-  "correct": 4,
+  "correct": 3,
   "rationale": "Most falls result from interactions between predisposing factors and precipitating factors in a person’s environment. The\nuse of four or more prescription medications increases fall risk, as does the use of certain individual classes of\nmedications, including SSRIs (such as sertraline), tricyclic antidepressants, neuroleptics, benzodiazepines,\nanticonvulsants, and class IA antiarrhythmic agents.\nThe other agents listed have not been associated with falls in the elderly. Fludrocortisone causes salt and water retention\nand may reduce the risk of orthostatic hypotension, a cause of falls in the elderly. Pseudoephedrine stimulates\nadrenergic receptors and tends to raise blood pressure as well. Statin drugs have no known association with falls."
  },
  {
@@ -1550,13 +1550,13 @@
   "sub": "Psychopharmacology",
   "text": "A 43-year-old female seeks treatment for depression, which has begun to seriously interfere with her ability to function.\nHer only other medical condition is mild hypertension.\nWhich one of the following antidepressants would be most likely to exacerbate her hypertension?",
   "options": [
-   "Venlafaxine",
    "Duloxetine",
    "Mirtazapine",
    "Escitalopram",
-   "Bupropion"
+   "Bupropion",
+   "Venlafaxine"
   ],
-  "correct": 0,
+  "correct": 4,
   "rationale": "Out of all of the antidepressants, only venlafaxine is known to exacerbate hypertension, and would therefore be a poor\nchoice for this patient."
  },
  {
@@ -1580,13 +1580,13 @@
   "sub": "Psychopharmacology",
   "text": "A 43 year old male patient presenting with hallucinations and delusions was prescribed chlorpromazine, a phenothizine\nderivative for reduction of the positive symptoms of schizophrenia. Identify one of the extrapyramidal side effects\ncaused by this medication that involves torticollis and retrocollis:",
   "options": [
+   "Acute dystonias",
    "Neuroleptic malignant syndrome",
    "Akathisia",
    "Pseudoparkinsonism",
-   "Acute dystonias",
    "Tardive dyskinesia"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "Answer: A - Acute dystonias is marked by sudden muscle spasms in the form of torticollis and retrocollis and trismus.\nThese symptoms would be very distressing to the patient. This is most common in the young patients and especially in\nmen receiving high doses of chlorpromazine. The best medication for the control of acute dystonias is anti-cholinergic\ndrugs, which reduce the symptoms for large extent if given through IV route. Acute dystonias can also be controlled by\nswitching the medication to atyptical medication.\nB. Akathesia is marked by restlessness, agitation and inner tension.\nC. Pseudoparkinsonism is the side effect of the antipsychotic drugs, like pehothizine derivatives.\nD. Tardive dykinesia is marked by abnormal movements of the body, which can occur in any part of the body.\nE. Neuroleptic malignant syndrome is characterized by hyperthermia, altered consciousness and autonomic changes."
  },
  {
@@ -1625,13 +1625,13 @@
   "sub": "Mood Disorders",
   "text": "A 34-year-old female presents to the emergency department with a severe migraine headache unresponsive to tramadol\n(Ultram) and sumatriptan (Imitrex) at home. She takes fluoxetine (Prozac) for depression. Soon after being given an\ninjection of meperidine (Demerol), she develops agitation, diaphoresis, tremor, diarrhea, fever and incoordination.\nThe most likely cause of the patient’s symptoms is:",
   "options": [
-   "Serotonin syndrome",
    "Sepsis",
    "Thyrotoxic storm",
    "Panic attack",
+   "Serotonin syndrome",
    "Viral encephalitis"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Physicians who prescribe SSRIs such as fluoxetine should be aware of potential drug interactions. Several of the SSRIs\nmay increase the effects of warfarin and raise tricyclic antidepressant levels. Combination of an SSRI with a drug\nthat increases serotonin concentrations may induce the potentially life-threatening serotonin syndrome, with mental\nstatus changes, agitation, myoclonus, hyperreflexia, diaphoresis, shivering, tremor, diarrhea, incoordination, and fever.\nThese drugs include monoamine oxidase inhibitors, tramadol, sibutramine, meperidine, sumatriptan, lithium, St. John’s\nwort, ginkgo biloa, and atypical antipsychotic agents."
  },
  {
@@ -1715,13 +1715,13 @@
   "sub": "Substance Use Disorders",
   "text": "A 38-year-old alcoholic male has successfully completed outpatient alcohol detoxification and has plans to participate\nin Alcoholics Anonymous. Which one of the following pharmacologic agents can aid in relapse prevention?",
   "options": [
-   "Naltrexone (ReVia)",
    "Mirtazapine (Remeron)",
    "Naloxone (Narcan)",
    "Bupropion (Wellbutrin)",
-   "Flumazenil (Romazicon)"
+   "Flumazenil (Romazicon)",
+   "Naltrexone (ReVia)"
   ],
-  "correct": 0,
+  "correct": 4,
   "rationale": "After alcohol detoxification, naltrexone can reduce craving and heavy-drinking relapse by blocking opioid-mediated reward from alcohol, provided the patient is not using opioids and liver function permits. Naloxone is a short-acting opioid antagonist for overdose reversal, not relapse prevention, despite the similar name. Bupropion and mirtazapine treat depression or smoking cessation in selected contexts but are not standard alcohol relapse-prevention drugs. Flumazenil reverses benzodiazepines and can precipitate seizures in dependence. The MCCQE trap is naltrexone versus naloxone: chronic oral or depot naltrexone prevents relapse, naloxone rescues overdose."
  },
  {
@@ -1731,12 +1731,12 @@
   "text": "You are treating an 89-year-old white male who has lived alone since his wife died 5 years ago. His niece found him\nhelpless in his apartment. The patient is filthy, listless, and weak, and complains of thirst. He is orientated to self, but he\nis sure that you are his pastor and that Nixon is president. His general physical examination reveals cardiomegaly and\nperipheral edema. Findings on neurologic examination include horizontal and vertical nystagmus, weakness of lateral\nrecti, ataxia, and peripheral areflexia. Plantar responses are downpointing. A CBC is pending; electrolyte, BUN, and\nglucose levels obtained in the emergency department reveal hypertonic dehydration for which 5% dextrose in 1/2-\nnormal saline is running at 200 cc/hr. The patient’s drowsiness increases during your examination. You order which one\nof the following?",
   "options": [
    "Cyanocobalamin (vitamin B12)",
-   "Thiamine",
    "A stat carboxyhemoglobin determination",
    "Methylprednisolone sodium succinate (Solu-Medrol)",
-   "Dextrose infusion"
+   "Dextrose infusion",
+   "Thiamine"
   ],
-  "correct": 1,
+  "correct": 4,
   "rationale": "Alcoholism, while less frequent in the elderly, is often masked by isolation. Elderly widowers are in the highest risk\ngroup. Several features of this case, including the long-term inattention to self, gaze disturbance, cerebellar signs,\nconfabulation (confidence in the face of confusion), and better past that present memory, all suggest Wernicke’s\nencephalopathy. The presence of signs of wet beriberi related to the same nutritional deficiency support the diagnosis.\nThe patient is at immediate risk and thiamine should be administered right away.\nOther diagnosis are less likely. Pernicious anemia causes no prominent eye motor signs; temporal arteritis, lupus, and\nTakayasu’s vasculitis causes lateralizating signs; lead poisoning doesn’t generally cause cardiomegaly; and carbon\nmonoxide intoxication is more acute, causing headache and nonselective confusion."
  },
  {
@@ -1775,13 +1775,13 @@
   "sub": "Anxiety & Trauma Disorders",
   "text": "Which one of the following is more characteristic of anxiety disorder than of depressive disorder?",
   "options": [
+   "Feelings of dread and apprehensive expectations",
    "Loss of interest in usual activities",
    "Difficulty in making decisions",
    "Slowed speech and thought process",
-   "Early morning awakening",
-   "Feelings of dread and apprehensive expectations"
+   "Early morning awakening"
   ],
-  "correct": 4,
+  "correct": 0,
   "rationale": "Trying to distinguish between anxiety and depression can be difficult because there is a high incidence of depressive\nsymptoms in patients with anxiety disorders, and a significant number of individuals with major depression have\nanxiety symptoms. A number of symptoms are characteristic of both disorders, such as sleep disturbance, appetite\nchanges, difficulty concentrating, irritability, fatigue, thoughts of suicide or death, and nonspecific gastrointestinal or\ncardiac complaints.\nFeatures that are more characteristic of anxiety include difficulty falling asleep, apprehensive expectations or feelings of\ndread, tremors or palpitations, phobic avoidance behavior, rapid pulse and other autonomic hyperactivity, breathing\ndisturbances, sweating spells, feeling faint or dizzy, depersonalization (feelings of detachment from one’s body), or\nderealization (a sensation that the immediate environment is unreal or unfamiliar). Findings more characteristic of\ndepression include early morning awakening, diurnal variation (feeling worse in the mornings), sad and downcast facial\nexpressions, psychomotor retardation (slowed speech, slowed thought processes), chronic unexplained pain, sadness, feeling guilty, hopelessness, feelings of worthlessness, despair, loss of interest in usual activities, anhedonia (inability to\nexperience pleasure), and difficulty in making decisions."
  },
  {
@@ -1806,12 +1806,12 @@
   "text": "A 28-year-old unemployed white female presents to a psychiatrist for the treatment of anxiety. She states that for the\nlast ten years, she has felt anxious in social situations because other women stare at her. When asked why they stare at\nher, she states “I’m not sure, but they might be jealous of my beautiful hair.” She denies auditory or visual\nhallucinations, thought broadcasting, insertion, or withdrawal, but admits that she has “a sixth sense” about people, and\nthat she can sometimes make events happen by thinking about them. She has no friends, though she wishes she did, and\nin fact has no social contacts other than her mother. As she relates this, she is smiling. She speaks with a British accent,\nthough she states she grew up in Ohio and has never been outside the Midwest. Her speech is organized and coherent,\nhowever. What is the likely diagnosis?",
   "options": [
    "Social phobia, generalized type",
+   "Schizotypal personality disorder",
    "Paranoid personality disorder",
    "Schizophrenia, undifferentiated type",
-   "Schizoid personality disorder",
-   "Schizotypal personality disorder"
+   "Schizoid personality disorder"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "Long-standing social anxiety with ideas of reference, magical thinking, a claimed sixth sense, odd speech mannerisms, eccentric self-presentation, and social isolation without frank hallucinations or disorganization fits schizotypal personality disorder. Schizophrenia requires sustained psychosis and functional deterioration with clearer delusions or hallucinations. Paranoid personality disorder centres on pervasive mistrust without magical thinking or eccentricity. Schizoid personality disorder involves detachment and limited desire for relationships, whereas she wishes for friends. Social anxiety alone does not explain referential and magical beliefs. The discrimination is odd beliefs and behaviour below the threshold of psychosis."
  },
  {
@@ -1880,13 +1880,13 @@
   "sub": "Anxiety & Trauma Disorders",
   "text": "A 32-year-old married woman describes experiencing panic attacks every time she goes to the local store. These have\nbeen getting more frequent and she is finding it increasingly difficult to leave her home. Which one of the following\nshould form part of her treatment?",
   "options": [
-   "Cognitive behavioral therapy",
    "Interpersonal psychotherapy",
+   "Cognitive behavioral therapy",
    "Family therapy",
    "Psychodynamic therapy",
    "Crisis intervention"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "A panic attack is the sudden onset of a discrete, brief period of intense discomfort, anxiety, or fear accompanied by\nsomatic or cognitive symptoms. Panic disorder is occurrence of repeated panic attacks typically accompanied by fears\nabout future attacks or changes in behavior to avoid situations that might predispose to attacks.\nDiagnosis is clinical. Isolated panic attacks may not require treatment. Panic disorder is treated with drug therapy,\npsychotherapy (eg, exposure therapy, cognitive-behavioral therapy), or both.\nCognitive-behavioral therapy involves teaching patients to recognize and control their distorted thinking and false\nbeliefs and to modify their behavior so that it is more adaptive. For example, if patients describe acceleration of their\nheart rate or shortness of breath in certain situations or places and fear that they are having a heart attack, they are taught\nthe following: not to avoid those situations, to understand that their worries are unfounded and to respond instead with\nslow, controlled breathing or other methods that promote relaxation."
  },
  {
@@ -1927,11 +1927,11 @@
   "options": [
    "Clomipramine (Anafranil)",
    "Fluoxetine (Prozac)",
+   "Alprazolam (Xanax)",
    "Imipramine (Tofranil)",
-   "Phenelzine (Nardil)",
-   "Alprazolam (Xanax)"
+   "Phenelzine (Nardil)"
   ],
-  "correct": 4,
+  "correct": 2,
   "rationale": "All the agents listed are effective in the management of panic disorder. However, only alprazolam has an onset of action\nmeasured in hours instead of weeks, making it the most appropriate choice for managing acutely distressed patients.\nBecause of the difficulty in discontinuing benzodiazepines, their most common use is to stabilize severe initial\nsymptoms until another treatment becomes effective."
  },
  {
@@ -1940,13 +1940,13 @@
   "sub": "Anxiety & Trauma Disorders",
   "text": "A 50-year-old white male with mildly symptomatic benign prostatic hyperplasia has been diagnosed with panic\ndisorder. Of the following, which one would be most appropriate as pharmacotherapy for this individual?",
   "options": [
+   "Fluoxetine (Prozac)",
    "Imipramine (Tofranil)",
    "Carbamazepine (Tegretol)",
-   "Fluoxetine (Prozac)",
    "Haloperidol (Haldol)",
    "Lithium"
   ],
-  "correct": 2,
+  "correct": 0,
   "rationale": "SSRIs have been shown to be very effective in the treatment of panic attacks. For a number of years, imipramine was\nused to treat panic attacks. However, a patient with prostatic hyperplasia is likely to become more symptomatic if given\na tricyclic antidepressant. Haloperidol is not indicated for this problem. Lithium and carbamazepine have not been\nshown to be effective in the treatment of panic disorder."
  },
  {
@@ -1986,12 +1986,12 @@
   "text": "A 23-year-old, otherwise healthy, single woman presents to the emergency center complaining of an episode of\nlightheadedness, chest discomfort, shortness of breath, and trembling, which occurred earlier that morning and lasted\nnearly 10 minutes. This is the first episode of these symptoms, but she is very fearful that it will happen again. Each of\nthe following psychiatric conditions are commonly associated with her symptoms, except:",
   "options": [
    "Agoraphobia",
-   "Depression",
    "Mania",
+   "Depression",
    "Avoidant personality",
    "Substance abuse"
   ],
-  "correct": 2,
+  "correct": 1,
   "rationale": "Mania. Comorbid psychiatric conditions exist in the majority of patients with panic disorders. The most frequent is\nagoraphobia. Depression may precede or follow the onset of a panic disorder, but mania and bipolar disorder has no\nparticular association. A variety of “cluster C” personality disorders, including avoidant, dependent, and obsessive-compulsive personality, are associated with panic disorder. A variety of drugs, including stimulants, can precipitate a\npanic episode."
  },
  {
@@ -2016,12 +2016,12 @@
   "text": "A 28-year-old married mother of one presents to her family physician with a history of sudden onset of palpitations,\nfeelings she can not get enough air and that she is going to die. She has had several of these episodes in the last two\nmonths. She has been to the emergency department on three occasions and was told that her blood pressure, ECG, and\nchest x-ray are normal. Which one of the following is the most likely diagnosis?",
   "options": [
    "Hyperthyroidism",
-   "Panic disorder",
    "Premature atrial contractions",
    "Recurrent major depression",
-   "Pheochromocytoma"
+   "Pheochromocytoma",
+   "Panic disorder"
   ],
-  "correct": 1,
+  "correct": 4,
   "rationale": "A panic attack is the sudden onset of a discrete, brief period of intense discomfort, anxiety, or fear accompanied by\nsomatic or cognitive symptoms. Panic disorder is occurrence of repeated panic attacks typically accompanied by fears about future attacks or changes in behavior to avoid situations that might predispose to attacks.\nDiagnosis is clinical. Isolated panic attacks may not require treatment. Panic disorder is treated with drug therapy,\npsychotherapy (eg, exposure therapy, cognitive-behavioral therapy), or both."
  },
  {
@@ -2045,13 +2045,13 @@
   "sub": "Anxiety & Trauma Disorders",
   "text": "A 25-year-old surgical nurse is concerned that she is losing her mind. For the past 6 months she has been preoccupied\nwith contamination on her ward. She has not been touching any doorknobs washing her hands excessively. Which of the\nfollowing is the most appropriate treatment of her disorder?",
   "options": [
-   "Fluoxetine",
    "Neurosurgical treatment",
    "Alprazolam",
    "Lithium",
-   "Lorazepam"
+   "Lorazepam",
+   "Fluoxetine"
   ],
-  "correct": 0,
+  "correct": 4,
   "rationale": "Obsessive-compulsive disorder (OCD) is characterized by anxiety-provoking ideas, images, or impulses (obsessions)\nand by urges (compulsions) to do something that will lessen that anxiety. The cause is unknown. Diagnosis is based on\nhistory. Treatment consists of psychotherapy, drug therapy, or, especially in severe cases, both.\nMany experts believe that combining psychotherapy and drug therapy is best, especially for severe cases. Medications\nused are selective serotonin reuptake inhibitors (eg fluoxetine) and clomipramine.\nNeurosurgical treatment of OCD is performed at a limited number of centers and is reserved for patients with severe and\nrefractory symptoms. The most common small series use a specific small lesion (eg, cingulotomy) or deep brain\nstimulation."
  },
  {
@@ -2093,10 +2093,10 @@
    "Nortriptyline",
    "Bupropion",
    "Desipramine",
-   "Nefazodone",
-   "Fluvoxamine"
+   "Fluvoxamine",
+   "Nefazodone"
   ],
-  "correct": 4,
+  "correct": 3,
   "rationale": "The patient exhibits symptoms of obsessive-compulsive disorder and would benefit from treatment with an\nantidepressant with serotonergic properties. Fluvoxamine is a selective serotonin reuptake inhibitor that has been FDA\napproved for treatment of OCD.\nA. Bupropion is an antidepressant with dopaminergic and noradrenergic properties and has not been shown to be\neffective in treatment of OCD.\nB. Desipramine is a tricyclic antidepressant with highly noradrenergic properties. Clomipramine is an alternative\ntricyclic antidepressant with serotonergic properties shown to be effective for OCD.\nC. Nefazodone antagonizes the 5-HT2 receptor but shows modest blockade of 5-HT reuptake. Studies are lacking that\nshow its effectiveness for treatment of OCD.\nE. Nortriptyline is another noradrenergic tricyclic antidepressant."
  },
  {
@@ -2196,12 +2196,12 @@
   "text": "The predominant symptom associated with dysthymic disorder is:",
   "options": [
    "Loosening of associations",
-   "Depressed mood",
    "Delusions",
    "Incoherence",
+   "Depressed mood",
    "Tendency to spend time engaged in leisure activities"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "The predominant symptom associated with dysthymic disorder is depressed mood. Other names commonly used for this\ndisorder are depressive neurosis, characterological depression, and minor depression. The depression associated with\ndysthymic disorder lacks the severity of major depression is sustained over a 2-year period. Delusions, loosening of\nassociations, and incoherence are not associated with dysthymic disorder.\nThe most common symptoms of dysthymia include the following:\n A negative, pessimistic, or gloomy outlook\n Depressed mood\n Restlessness Anxiety\n Neurovegetative symptoms - (eg, disturbed sleeping and feeding behaviors, lethargy); usually less marked than\nthose seen in a major depressive episode\n Loss of pleasurable feelings (anhedonia)\n Tendency to spend little time engaged in leisure activities\n Tendency to anticipate that future events and future affective experiences will be negative."
  },
  {
@@ -2211,12 +2211,12 @@
   "text": "Patients with disorders of gender identity often have a history of:",
   "options": [
    "Previous homosexual behavior",
-   "Cross-dressing in childhood",
    "Biologic disorder",
+   "Cross-dressing in childhood",
    "Genetic disturbances",
    "Late onset of puberty"
   ],
-  "correct": 1,
+  "correct": 2,
   "rationale": "Gender identity disorder is a strong, persistent cross-gender identification condition in which people believe they are\nvictims of a biologic accident and are cruelly imprisoned in a body incompatible with their subjective gender identity.\nThose with the most extreme form of gender identity disorder are called transsexuals.\nChildhood gender identity problems are usually present by age 2. For some people, however, gender identity disorder\ndoes not manifest until adulthood. Children experiencing difficulty with gender identity commonly prefer cross-dressing, insist that they are of the other sex, intensely and persistently desire to participate in the stereotypical games\nand activities of the other sex, and have negative feelings toward their genitals."
  },
  {
@@ -2377,11 +2377,11 @@
   "options": [
    "Schizophrenia",
    "Hypothyroidism",
-   "Major depressive disorder",
    "Hypomania",
+   "Major depressive disorder",
    "Antisocial personality disorder"
   ],
-  "correct": 3,
+  "correct": 2,
   "rationale": "Mania is characterized by excessive physical activity and feelings of extreme elation that are grossly out of proportion\nto any positive event. Hypomania is a less severe form of mania. Manic symptoms typically develop rapidly over a few\ndays. In the early (milder) stages of mania, the person feels better than normal, exuberant, and energetic.\nA person who is manic may be irritable, cantankerous, or hostile. He typically believes he is quite well. A lack of\ninsight into his condition, along with a huge capacity for activity, can make the person impatient, intrusive,\nmeddlesome, and aggressively irritable when crossed. Mental activity speeds up (a condition called flight of ideas). The\nperson is easily distracted and constantly shifts from one theme or endeavor to another.\nThe person may believe he is being assisted or persecuted by others or have hallucinations, hearing and seeing things\nthat are not there. The need for sleep decreases. A manic person is inexhaustibly, excessively, and impulsively involved\nin various activities (such as risky business endeavors, gambling, or perilous sexual behavior) without recognizing the\ninherent social dangers. In less severe mania, hospitalization may be needed during periods of overactivity to protect the\nperson and his family from ruinous financial or sexual behavior."
  },
  {
@@ -2435,13 +2435,13 @@
   "sub": "Suicide & Emergency Psychiatry",
   "text": "Which one of the following would justify a patient's being declared incompetent with respect to self care?",
   "options": [
+   "The patient is unable to understand the consequences of his/her decisions",
    "The patient has been admitted to hospital",
    "The patient has a major mental disorder",
    "The patient is unable to work because of a mental disorder",
-   "The patient is undergoing psychotherapy",
-   "The patient is unable to understand the consequences of his/her decisions"
+   "The patient is undergoing psychotherapy"
   ],
-  "correct": 4,
+  "correct": 0,
   "rationale": "Incompetence is determined by establishing the inability to understand the risks, benefits, and alternatives of particular\nactivities.\nThe diagnosis of mental illness lies in the hands of medical and psychiatric personnel. On the other hand, the\ndetermination of mental incompetence lies with a court of law."
  },
  {
@@ -2465,13 +2465,13 @@
   "sub": "Psychotic Disorders",
   "text": "A 38-year-old man is taking medications for psychosis. You would like to change his treatment from his current\nantipsychotic agent to risperidone. What is the best way to do it?",
   "options": [
-   "Gradually reduce the dose of his current antipsychotic agent before initiating risperidone (with overlap)",
    "Increase the dose of the current antipsychotic agent, initiate risperidone and then adjust the dosage of both.",
    "Use both his current antipsychotic agent and risperidone for better control",
+   "Gradually reduce the dose of his current antipsychotic agent before initiating risperidone (with overlap)",
    "Discontinue his current antipsychotic agent abruptly and start risperidone",
    "Start risperidone at full dose and then gradually reduce the dose of his current antipsychotic agent until discontinued."
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "When treating patients with psychosis, you must often consider changing their treatment from one antipsychotic agent\nto another. A principal problem in changing antipsychotic agents is the potential for withdrawal symptoms resulting\nfrom discontinuation of the existing therapy. These syndromes can manifest as reemergence or worsening of psychosis,\nrebound or unmasked dyskinesia, and cholinergic-rebound symptoms. Withdrawal signs and symptoms may include\ninsomnia, nausea, vomiting, anxiety, and agitation.\nWhen switching a patient to the new antipsychotic agent risperidone, you can keep withdrawal symptoms to a\nminimum. Usually, the dose of the previous medication must be gradually reduced before risperidone is initiated.\nHowever, in many cases, the transition is best made by overlapping the existing therapy and risperidone."
  },
  {
@@ -2495,13 +2495,13 @@
   "sub": "General Psychiatry",
   "text": "The wife of a 45-year-old executive says that over the past 6 months her husband has been accusing her of having an\nextramarital affair. He has been phoning her work place, checking her mail and phone calls. She says that there is\nabsolutely no truth to the allegation, but despite the efforts of herself and his family to reassure him, he continues to\naccuse her. Which one of the following is the likely cause?",
   "options": [
-   "Delusional disorder",
    "Anxiety disorder",
    "Paranoid schizophrenia",
    "Schizoid personality disorder",
+   "Delusional disorder",
    "Antisocial personality disorder"
   ],
-  "correct": 0,
+  "correct": 3,
   "rationale": "Delusional Disorder is relatively uncommon in clinical settings, with most studies suggesting that the disorder accounts\nfor 1%-2% of admissions to inpatient mental health facilities.\nThe essential feature of Delusional Disorder is the presence of one or more nonbizarre delusions that persist for at least\n1 month . Auditory or visual hallucinations, if present, are not prominent. Tactile or olfactory hallucinations may be\npresent (and prominent) if they are related to the delusional theme Apart from the direct impact of the delusions,\npsychosocial functioning is not markedly impaired, and behavior is neither obviously odd nor bizarre. If mood episodes\noccur concurrently with the delusions, the total duration of these mood episodes is relatively brief compared to the total\nduration of the delusional periods. The delusions are not due to the direct physiological effects of a substance (e.g.,\ncocaine) or a general medical condition (e.g., Alzheimer's disease, systemic lupus erythematosus).\nPsychosocial functioning is variable. Some individuals may appear to be relatively unimpaired in their interpersonal and\noccupational roles. In others, the impairment may be substantial and include low or absent occupational functioning and\nsocial isolation. When poor psychosocial functioning is present in Delusional Disorder, it arises directly from the\ndelusional beliefs themselves."
  },
  {
@@ -2585,13 +2585,13 @@
   "sub": "Mood Disorders",
   "text": "Patients with which one of the following conditions are at increased risk for complications from electroconvulsive\ntherapy for depression?",
   "options": [
+   "Recent cerebral hemorrhage",
    "Seizure disorder",
    "Depression unresponsive to oral medications",
-   "Recent cerebral hemorrhage",
    "Cardiac pacemaker implantation",
    "Pregnancy"
   ],
-  "correct": 2,
+  "correct": 0,
   "rationale": "There are no absolute contraindications to electroconvulsive therapy (ECT), but more complications are seen in patients\nwith a history of recent cerebral hemorrhage, stroke, or increased intracranial pressure. The efficacy of ECT may be\nreduced in patients who have not responded to oral antidepressants."
  },
  {
@@ -2645,13 +2645,13 @@
   "sub": "Neurocognitive Disorders",
   "text": "A 75-year-old male is brought in by his family due to concerns about memory loss. Which one of the following is best\nfor determining whether or not he has dementia?",
   "options": [
-   "A Mini-Mental State Examination (MMSE)",
    "Non-contrast-enhanced CT of the head",
    "An electroencephalogram",
+   "A Mini-Mental State Examination (MMSE)",
    "A lumbar puncture",
    "MRI of the head"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "There are no biologic markers for Alzheimer’s disease or most other dementias; the diagnostic criteria include elements\nobtained only from a history and physical examination, including results from a Mini-Mental State Examination\n(MMSE) or other cognitive testing. Brain imaging is recommended for evaluation, but cannot confirm the diagnosis of\ndementia. An EEG should be ordered if there is history to suggest seizures, and a lumbar puncture is indicated is\ninfection or cancer is a concern."
  },
  {
@@ -2692,11 +2692,11 @@
   "options": [
    "Schizophreniform reaction",
    "Post-operative delirium",
-   "Delirium tremens",
    "Mania",
-   "Paranoid reaction"
+   "Paranoid reaction",
+   "Delirium tremens"
   ],
-  "correct": 2,
+  "correct": 4,
   "rationale": "Delirium tremens (DTs), a very serious set of symptoms, may result if alcohol withdrawal is left untreated. Delirium\ntremens usually does not begin immediately; rather, it appears about 2 to 10 days after the drinking stops. In delirium\ntremens, the person is initially anxious and later develops increasing confusion, sleeplessness, nightmares, excessive\nsweating, and profound depression. The pulse rate tends to speed up. Fever typically develops.\nThe episode may escalate to include fleeting hallucinations, illusions that arouse fear and restlessness, and disorientation\nwith visual hallucinations that may incite terror. Objects seen in dim light may be particularly terrifying, and the person\nbecomes extremely confused. The floor may seem to move, the walls fall, or the room rotates. As the delirium\nprogresses, the hands develop a persistent tremor that sometimes extends to the head and body, and most people become\nseverely uncoordinated. Delirium tremens can be fatal, particularly when untreated."
  },
  {
@@ -2705,13 +2705,13 @@
   "sub": "General Psychiatry",
   "text": "A pattern of unstable but intense interpersonal relationships, impulsivity, inappropriately intense anger, identity\ndisturbance, affective instability, and problems with being alone suggest a diagnosis of:",
   "options": [
+   "Borderline personality disorder",
    "Schizoid personality disorder",
    "Histrionic personality disorder",
    "Antisocial personality disorder",
-   "Borderline personality disorder",
    "Narcissistic personality disorder"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "Borderline personality is marked by unstable self-image, mood, behavior, and relationships. Affected people tend to\nbelieve they were deprived of adequate care during childhood and consequently feel empty, angry, and entitled to\nnurturance. As a result, they relentlessly seek care and are sensitive to its perceived absence. Their relationships tend to\nbe intense and dramatic. When feeling cared for, they appear like lonely waifs who seek help for depression, substance\nabuse, eating disorders, and past mistreatments. When they fear the loss of the caring person, they frequently express\ninappropriate and intense anger.\nThese mood shifts are typically accompanied by extreme changes in their view of the world, themselves, and other\npeople—eg, from bad to good, from hated to loved. When they feel abandoned, they dissociate or become desperately\nimpulsive. Their concept of reality is sometimes so poor that they have brief episodes of psychotic thinking, such as\nparanoid delusions and hallucinations. They often become self-destructive and may cut themselves (self-mutilate) or\nattempt suicide. They initially tend to evoke intense, nurturing responses in caretakers, but after repeated crises, vague\nunfounded complaints, and failures to comply with therapeutic recommendations, they are viewed as help-rejecting\ncomplainers.\nborderline pd"
  },
  {
@@ -2841,12 +2841,12 @@
   "text": "Which one of the following is a clinical feature of somatization disorder?",
   "options": [
    "Onset in middle age",
-   "An organized, precise presentation of the medical history",
    "A history of multiple surgical operations",
+   "An organized, precise presentation of the medical history",
    "A generally well-adjusted individual",
    "An organic etiology for most complaints"
   ],
-  "correct": 2,
+  "correct": 1,
   "rationale": "The clinical features of somatization disorder include an onset in the teens or 20s, multiple unexplained symptoms, frequent concurrent psychiatric symptoms, drug and alcohol abuse, dramatic and emotional presentations, a history of\nmultiple surgical operations, and providing imprecise and often inaccurate medical histories."
  },
  {
@@ -2887,11 +2887,11 @@
   "options": [
    "\"Do you have a special mission to accomplish?\"",
    "\"Who do you think is following you?\"",
+   "\"How do you feel others are treating you?\"",
    "\"Do you think you are being persecuted?\"",
-   "\"Are you hearing voices?\"",
-   "\"How do you feel others are treating you?\""
+   "\"Are you hearing voices?\""
   ],
-  "correct": 4,
+  "correct": 2,
   "rationale": "Rapport is defined as an empathic and trusting working relationship between a psychiatrist and patient. Rapport is\nusually best established by addressing the feelings of the patient. Most patients respond best to a doctor who first\nattempts to understand a person’s emotional state and clarifies symptoms afterwards.\nAsking about symptoms may give you information, but it does not establish rapport. Similarly, asking about specific\nthoughts the patient is having will give you information, but will not establish a collaborative relationship."
  },
  {
@@ -2916,12 +2916,12 @@
   "text": "Each of the following statements about cannabis use is true, except:",
   "options": [
    "Decreased libido is associated with regular usage",
-   "Regular use will not lead to dependence",
    "Cannabis-induced anxiety is a common effect",
    "Delta-9-tetrahydrocannabinol causes the psychoactive effects",
+   "Regular use will not lead to dependence",
    "Delirium can occur with long-lasting usage"
   ],
-  "correct": 1,
+  "correct": 3,
   "rationale": "Cannabis or marijuana used regularly can lead to dependence and withdrawal. Persistent use despite psychological and\nphysical impairment as well as developing tolerance are hallmarks of such. The delirium seen with cannabis is similar to\nwhat is seen with the hallucinogens and psychomimetics and can last up to 10 days. Decreased libido, ataxia, increased\nreaction time, perceptual distortion, and restlessness are also associated with cannabis usage. Anxiety is common during\nacute intoxication, especially for inexperienced users, and is often provoked by paranoid thoughts. Although there are\napproximately 60 active substances in cannabis, THC is thought to be the key chemical responsible for the psychoactive effect."
  },
  {
@@ -2932,11 +2932,11 @@
   "options": [
    "Sporadic episodes of symptoms",
    "Affective lability with frequent mood swings",
-   "Symptoms present since childhood",
    "Impulsivity and hyperactivity",
+   "Symptoms present since childhood",
    "Difficulty with maintaining attention and focus"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "Of the criteria listed, the feature most critical to the diagnosis of adult attention-deficit/hyperactivity disorder (ADHD)\nis the presence of symptoms since childhood. An extended, consistent pattern of ADHD symptoms, dating back to\nchildhood, should be uncovered during history taking. The recent onset of symptoms or sporadic episodes of symptoms\nshould raise concern about the appropriateness of the diagnosis of ADHD.\nThe other features listed are seen with ADHD, but are also seen with other psychiatric disorders. Difficulty maintaining\nattention and focus is seen with major depression, bipolar disorder, and substance abuse. Affective lability occurs with\nbipolar disorder, substance abuse, and personality disorders (e.g., borderline and antisocial personality). Impulsivity and\nhyperactivity are characteristic of personality disorders and bipolar disorder."
  },
  {
@@ -2990,13 +2990,13 @@
   "sub": "Child & Adolescent Psychiatry",
   "text": "A 15-year-old male is brought in to the Adolescent Clinic by his mother. The mother complains that he had recently\nbeen put on suspension from school for frequent fights he initiated with other peers and vandalism of school property.\nHe frequently takes his mother’s money from her purse without permission and then denies that he has stolen the money. He has been grounded for staying out past curfew, but sneaks out of the home to see friends. The patient states\nhis mother is “overreacting”. The mother feels his behavior has been unmanageable since he was 10 years old. Which\nof the following is the most likely diagnosis?",
   "options": [
+   "Conduct disorder",
    "Autistic disorder",
    "Attention deficit disorder",
-   "Conduct disorder",
    "Antisocial personality disorder",
    "Oppositional defiant disorder"
   ],
-  "correct": 2,
+  "correct": 0,
   "rationale": "There is a persistent pattern of behavior that violates the basic rights of other or societal norms or rules. Behaviors\ninclude either aggression toward others, destruction of property, deceitfulness or theft, and serious violations of rules,\nbeginning in childhood.\nA. ODD consists of a pattern of negativistic, hostile, and defiant behaviors. Opposition toward authority figures is\ndemonstrated by persistent disobedience, argumentativeness and violation of major rules. Legal violations are more\ncharacteristic of conduct disorder.\nB. In autistic disorder, aggressive behavior does not necessarily lead to a violation of the basic rights of other.\nD. Antisocial personality disorder develops in adolescence but is diagnosed when the individual is 18 years or older.\nE. Although attention deficit disorder may be seen in such an individual, impulsive behavior does not necessarily lead to\na violation of rules or the basic rights of others."
  },
  {
@@ -3008,10 +3008,10 @@
    "Lorazepam",
    "Glucose",
    "Valproic acid",
-   "Haloperidol",
-   "Thiamine"
+   "Thiamine",
+   "Haloperidol"
   ],
-  "correct": 4,
+  "correct": 3,
   "rationale": "This patient appears to have Wernicke encephalopathy, which is due to a deficiency of thiamine that is quite common in\nchronic alcoholics. Symptoms of Wernicke encephalopathy include oculomotor disturbances, cerebellar ataxia, and\nmental confusion. Treatment consists of giving thiamine, 100 mg IV or IM, along with magnesium sulfate given prior to\nor concurrently with treatment of glucose. Administering dextrose to an individual in a thiamine-deficient state\nexacerbates the process of cell death."
  },
  {
@@ -3052,11 +3052,11 @@
   "options": [
    "Denial of the seriousness of the current low body weight",
    "Refusal to maintain a body weight greater than normal for age and height",
+   "Recurrent episodes of binge eating",
    "The absence of at least three consecutive menstrual cycles in a postmenarchal nonpregnant female",
-   "Intense fear of weight gain or becoming fat, even though underweight",
-   "Recurrent episodes of binge eating"
+   "Intense fear of weight gain or becoming fat, even though underweight"
   ],
-  "correct": 4,
+  "correct": 2,
   "rationale": "The key clinical finding in bulimia nervosa is not, as is often assumed, vomiting. Binge eating is the sine qua non for\nbulimia. Temporary relief of the associated depressed mood and self-deprecating thoughts is achieved by methods\nintended to rid the body of the effects of calories. More than 80% of patients with bulimia nervosa engage in self-induced vomiting or laxative or diuretic abuse for this purpose. The other options listed are DSM-IV criteria used to\nestablish the diagnosis of anorexia nervosa."
  },
  {
@@ -3066,12 +3066,12 @@
   "text": "A patient with a fear of heights is brought to the top of a tall building and required to remain there as long as necessary\nfor the anxiety to dissipate. This is an example of:",
   "options": [
    "Graded exposure",
+   "Flooding",
    "Relationship therapy",
    "Participant modelling",
-   "Flooding",
    "Positive reinforcement"
   ],
-  "correct": 3,
+  "correct": 1,
   "rationale": "Flooding is a psychotherapeutic technique used to help patients heal their traumatic memories. It works by exposing the\npatient to their painful memories, with the goal of reintegrating their repressed emotions with their current awareness.\n'Flooding' is an effective form of treatment for phobias amongst other psychopathologies. It works on the behaviourist\nprinciples of classical conditioning. According to classical conditioning we learn through associations so if we have a\nphobia it is because we associate the feared object or stimulus with something negative.\nIf we were using flooding to treat a phobia we would expose a person to vast amounts of the feared stimulus. Example,\nif a person was scared of spiders we might lock them in a room full of spiders. The idea is that whilst a person will be\ninitially very anxious, the body cannot stay anxious forever. When nothing bad happens the person will begin to calm\ndown and so from that moment on associate a feeling of calm with the previously feared object."
  },
  {
@@ -3098,10 +3098,10 @@
    "Conduct disorder",
    "Major depressive disorder",
    "Truancy",
-   "School phobia",
-   "Antisocial personality disorder"
+   "Antisocial personality disorder",
+   "School phobia"
   ],
-  "correct": 3,
+  "correct": 4,
   "rationale": "Recurrent Monday-morning stomachaches, headaches, and crying that remit on weekends and afternoons, with good friendships and no discipline problems, suggest school refusal related to separation anxiety or school phobia rather than truancy. Truancy is typically concealed from parents, not accompanied by prominent morning somatic distress and requests to stay home. Major depression would cause pervasive mood, sleep, appetite, or interest changes beyond school mornings. Conduct and antisocial disorders require rule-breaking or aggression, absent here. Management should validate symptoms, exclude medical causes, assess anxiety and bullying, and support gradual return to school."
  },
  {
@@ -3172,11 +3172,11 @@
   "options": [
    "Fatigue",
    "Depression",
-   "Flu-like illness",
    "Headache",
+   "Flu-like illness",
    "Anxiety"
   ],
-  "correct": 3,
+  "correct": 2,
   "rationale": "In a study of patients with low to moderate caffeine intake, discontinuing caffeine resulted in moderate to severe headache in 52%. About 10% had depression or anxiety, and less than 10% had fatigue or flu-like symptoms."
  },
  {
@@ -3187,11 +3187,11 @@
   "options": [
    "Viral infection",
    "Serotonin syndrome",
-   "Paroxetine withdrawal",
    "Stress",
-   "Allergic rhinitis"
+   "Allergic rhinitis",
+   "Paroxetine withdrawal"
   ],
-  "correct": 2,
+  "correct": 4,
   "rationale": "The timing of the symptoms (starting about 2 days after paroxetine was stopped) and the symptoms (headache, light-headedness) are consistent with SSRI discontinuation syndrome. This syndrome is more likely with abrupt withdrawal,\nafter prolonged treatment, at higher doses.\nSelective Serotonin Reuptake Inhibitors"
  },
  {
@@ -3215,13 +3215,13 @@
   "sub": "Anxiety & Trauma Disorders",
   "text": "An 18 year old female visits you because she is having difficulty sleeping, cannot concentrate, and is more irritable. She\nalso says that people around her remark on how overly alert and wary she seems to be and how easy it is to startle her.\nWith gentle probing you discover that 6 months ago she was driving a car that was involved in an accident in which a\nclose friend was killed.\nSince that time she avoids driving and always tries to avoid the intersection where the accident occurred. In spite of\ntrying to put it out of her mind, she still dreams about the event, and even during the day may relieve the accident. Her\nmother is concerned because she has begun to withdraw from participation in school and church activities and just broke\noff a relationship with her long-term boyfriend. The most probable primary diagnosis in this patient is which one of the\nfollowing?",
   "options": [
+   "Post-traumatic stress disorder",
    "Generalized anxiety disorder",
    "Adjustment reaction with depressed mood",
-   "Post-traumatic stress disorder",
    "Acute stress disorder",
    "Major depression"
   ],
-  "correct": 2,
+  "correct": 0,
   "rationale": "This patient’s findings include all four categories of criteria for the diagnosis of post-traumatic stress disorder (PTSD).\nFirst, a traumatic event occurred in which the patient witnessed or experienced actual or threatened death or serious\ninjury and responded with intense fear, horror, or helplessness. Second, on exposure to memory cues, the patient has re-experiencing symptoms such as intrusive recollections, nightmares, flashbacks, or psychological distress. Third, the\npatient avoids trauma-related stimuli and feels emotionally numb. Finally, the patient has increased arousal, manifested by hypervigilance, irritability, or difficulty sleeping. The symptoms must also be persistent for at least 1 month and\nsignificantly disturb the patients social or occupational functioning, or both.\nAcute stress disorder also occurs after exposure to a traumatic event, but symptoms appear within 4 weeks of the trauma\nand last from 2 days to 4 weeks. Patients with this disorder also have more dissociative symptoms, describing\nthemselves as feeling “in a daze” or having temporary amnesia about the event. PTSD increases the risk of later\ndeveloping comorbid psychiatric problems. The most common diseases that occur with PTSD are major depression,\ndysthymia, generalized anxiety disorder, substance abuse, somatization, panic disorder, bipolar disorder and dissociative\ndisorders."
  },
  {
@@ -3232,11 +3232,11 @@
   "options": [
    "Alprazolam (Xanax)",
    "Temazepam (Restoril)",
-   "Quetiapine (Seroquel)",
    "Haloperidol (Haldol)",
-   "Methylphenidate (Ritalin)"
+   "Methylphenidate (Ritalin)",
+   "Quetiapine (Seroquel)"
   ],
-  "correct": 2,
+  "correct": 4,
   "rationale": "PTSD Pharmacotherapy includes:\n- SSRI\n- benzodiazepines (for acute anxiety)\n- first line adjunct - atypical antipsychotics (quetiapine, olanzapine, risperidone)\nThere is insufficient evidence of the effectiveness of tricyclic antidepressants, monoamine oxidase inhibitor, serotonin\nmodulators (eg, trazodone), or atypical antidepressants (eg, mirtazapine) for PTSD."
  },
  {
@@ -3291,12 +3291,12 @@
   "text": "An 83-year-old female is admitted to the hospital with an exacerbation of her COPD. On the second hospital day she is\nclinically improved but is quite disorientated, experiencing visual hallucinations, agitation, and problems with recent\nmemory and attention span. She is noted by the nursing staff to periodically fall asleep during conversation. Her\nprevious medical history is notable for emphysema and hypertension, but there is not history of psychiatric problems.\nHer blood pressure is 140/82 mm Hg, pulse 88 beats/min, and oxygen saturation 98% on 2 L of nasal O2.Which one of the following does this patient most likely have?",
   "options": [
    "Mania",
+   "Delirium",
    "Schizophrenia",
    "Dementia",
-   "Delirium",
    "Acute depression"
   ],
-  "correct": 3,
+  "correct": 1,
   "rationale": "The primary distinguishing feature of delirium is a course that is typically acute, with rapid deterioration over hours or\ndays, rather than months as with dementia. Also, the severity of delirium tends to fluctuate over the course of hours,\nwith patients appearing quite normal at time and wildly agitated with hallucinations at others. Frequently, extreme\nchanges in psychomotor activity are noted with delirium; although this may also be seen with dementia, it is typically\nnot seen until the latter stages. Bipolar disorders are characterized by the occurrence of mania, which is manifested by a\nfull-blown disturbance of mood together with elation and irritability. Its onset is generally in the third or fourth decade\nof life. Schizophrenia, while often including hallucinations and delusions, usually starts in late adolescence or early\nadulthood, with a prodomal phase showing a gradual deterioration in function."
  },
  {
@@ -3382,11 +3382,11 @@
   "options": [
    "This condition is a variation of a depressive disorder",
    "Oral contraceptive pills are consistently effective in the treatment of this condition",
+   "This problem can be effectively treated with serotonergic antidepressants",
    "Neither biologic nor psychological factors play a part in this condition",
-   "Alprazolam (Xanax) is an effective first-line agent for treatment of this condition",
-   "This problem can be effectively treated with serotonergic antidepressants"
+   "Alprazolam (Xanax) is an effective first-line agent for treatment of this condition"
   ],
-  "correct": 4,
+  "correct": 2,
   "rationale": "Women with premenstrual dysphoric disorder (PMDD) experience a cluster of mood, cognitive, and physical symptoms\nthat recur in the luteal phase of the menstrual cycle and remit in the follicular phase. Multiple rigorously conducted,\nplacebo-controlled, randomized trials have consistently shown the value of SSRIs, especially if administered during the\nluteal phase of the menstrual cycle. Among women whose mothers have been affected by PMS, 70% have PMS\nthemselves, compared with 37% of women whose mothers have not been affected. Because many patients with PMDD\ndo not have depressive symptoms, this disorder should not be considered as simply a depressive variant. Some studies\nhave shown that symptoms actually worsen with administration of oral contraceptive pills. Because of the potential for\ndrug dependence, high-potency benzodiazepines such as alprazolam should be used only as second-line drug therapy if\nan optimal response is not achieved with an SSRI."
  },
  {
@@ -3410,13 +3410,13 @@
   "sub": "Mood Disorders",
   "text": "Postpartum depression may be distinguished from the “baby blues” by which one of the following characteristics?",
   "options": [
+   "Duration of symptoms",
    "Anxiety",
    "Episodes of crying",
-   "Duration of symptoms",
    "Irritability",
    "Feelings of sadness"
   ],
-  "correct": 2,
+  "correct": 0,
   "rationale": "Crying, sadness, and confusion are common to both postpartum depression and “baby blues”. “Baby blues” usually lasts\nfor 1-2 weeks post partum, not long enough for antidepressants to work. Postpartum depression lasts for months, and\nmay not be evident for up to a month after delivery."
  },
  {
@@ -3441,12 +3441,12 @@
   "text": "Which one of the following is considered both an effective and safe treatment for seasonal affective disorder?",
   "options": [
    "Fluticasone (Flonase)",
+   "Phototherapy",
    "Melatonin",
    "Electroconvulsive therapy (ECT)",
-   "Lithium",
-   "Phototherapy"
+   "Lithium"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "Seasonal affective disorder is defined as recurrent depressive episodes that occur during the autumn and winter, with\ncessation of symptoms during spring and summer. Typical symptoms include sleep disturbance, loss of interest in daily\nactivities, and decreased libido. It is more common in North America than in Europe. Both SSRIs and tricyclic\nantidepressants are effective; however, phototherapy, with exposure of the eyes, not the skin, it is also effective and has\nless potential for side effects. Melatonin may induce symptoms of winter depression in patients successfully treated with\nphototherapy. Lithium is primarily used in the treatment of bipolar disorder, and has the potential for significant side\neffects. Electroconvulsant therapy is used to treat major depression, often with psychotic features. Fluticasone is used in\nthe treatment of seasonal allergic rhinitis."
  },
  {
@@ -3457,11 +3457,11 @@
   "options": [
    "There are many theories regarding the causes of SAD",
    "Melatonin may be involved",
-   "Diminished appetite seen in winter SAD suggests an endocrine problem",
    "SAD is more common in the northern latitudes",
-   "Serotonin may be involved"
+   "Serotonin may be involved",
+   "Diminished appetite seen in winter SAD suggests an endocrine problem"
   ],
-  "correct": 2,
+  "correct": 4,
   "rationale": "Diminished appetite is not typical of SAD. In fact, carbohydrate craving is common for winter SAD. The theories\nregarding SAD are numerous, emanating from observation, clinical research, and patient intuition. The incidence of\npure SAD is much higher in the northern latitudes, resulting in an interest in the seasonal variations of sunlight exposure\nand temperature as possible causes. The administration of melatonin can cause relapses in patients with SAD. The most\naccepted theory as to the etiology of SAD involves serotonin. The more common successful treatments for SAD affect\nserotonin in some way. These include the selective serotonin reuptake inhibitors (SSRIs) and light therapy."
  },
  {
@@ -3485,13 +3485,13 @@
   "sub": "Psychotic Disorders",
   "text": "A 23-year-old man who is struggling with finishing college is diagnosed with schizophrenia. He eventually drops out of\ncollege and loses contact with his family. He is found 5 years later living in a homeless shelter. This illustrates the\nconcept of:",
   "options": [
-   "Downward drift",
    "Antisocial behavior",
    "Dissociation",
+   "Downward drift",
    "Malingering",
    "Somatization"
   ],
-  "correct": 0,
+  "correct": 2,
   "rationale": "The downward drift hypothesis is based on the belief that persons with mental illness tend to drift into a lower\nsocioeconomic class because their illness interferes with skills needed to maintain a higher socioeconomic status. There\nis a slow drift downward as living skills become more and more impaired."
  },
  {
@@ -3533,10 +3533,10 @@
    "Also known as Korsakoff’s syndrome",
    "May result in permanent psychosis",
    "Related to thiamine deficiency",
-   "Usually picked up with a mental status examination",
-   "Associated with diffuse brain lesions of the prefrontal cortex"
+   "Associated with diffuse brain lesions of the prefrontal cortex",
+   "Usually picked up with a mental status examination"
   ],
-  "correct": 4,
+  "correct": 3,
   "rationale": "At autopsy, patients with Korsakoff's syndrome show hemorrhage and sclerosis of the mammillary bodies and thalamic\nnuclei along with diffuse lesions of the brain stem, cerebellum and limbic system. Thiamine treatment is usually\nsuccessful in treating this condition, which can be diagnosed clinically by the presence of cognitive deficits and\nconfabulation. One-fourth of patients with this condition remain impaired chronically."
  },
  {
@@ -3547,11 +3547,11 @@
   "options": [
    "Abstain from stimulants",
    "Wake up at your usual time",
-   "Go to bed at your usual time",
    "Take a nap during the day",
+   "Go to bed at your usual time",
    "Regular exercise"
   ],
-  "correct": 3,
+  "correct": 2,
   "rationale": "Good sleep hygiene includes following a regular sleep schedule, maintaining a bedtime routine and a proper sleep\nenvironment, and using the bedroom primarily as a place for sleep. Regular exercise, relaxation strategies such as a warm bath, and avoiding any substances that interfere with sleep are important as well. Daytime napping may delay the\nexpected return to sleep later that night, disrupting many of these beneficial patterns."
  },
  {
@@ -3605,13 +3605,13 @@
   "sub": "Mood Disorders",
   "text": "A 32-year-old female singer in a rock group is evaluated for “mood swings”. She says that her mood has gone from the\n“depths of blackness” to “floating on air with happiness” and back several times a day every day for the past twenty\nyears. She also complains of constant anxiety, which is relieved only when she is performing on stage. She denies any\nhistory of substance abuse. She has had an extensive number of relationships with men, none lasting more than a few\nmonths. She brags about her ability to get men to buy her whatever she wants. On examination, she is wearing heavy\nmake-up and a low-cut shirt, and refers to the doctor as “honey”. Her affect is labile, shifting rapidly from tears to\nlaughter and back. What is the most likely diagnosis?",
   "options": [
-   "Borderline personality disorder",
    "Histrionic personality disorder",
+   "Borderline personality disorder",
    "Substance abuse",
    "Bipolar I disorder",
    "Narcissistic personality disorder"
   ],
-  "correct": 1,
+  "correct": 0,
   "rationale": "The attention-seeking behavior of patients with histrionic personality disorder manifests in a number of ways: through\nexaggerated displays of emotion, use of dramatic expressions in speech, use of their physical appearance to draw\nattention to themselves, and inappropriate familiarity and seductiveness. Because they are uncomfortable in situations\nwhere they are not the center of attention, they sometimes gravitate toward the entertainment industry.\nB. Patients with narcissistic personality disorder share histrionic patients’ need for admiration, but their presentation is\ndominated by a grandiose sense of self-importance.\nC. Borderline personality disorder is also notable for affective instability and dramatic, unstable relationships, but\nidentity disturbance is a key feature and the characteristic affect displayed is one of inappropriate anger.\nD. Many psychiatrists would consider this patient to have a bipolar spectrum illness because of her mood lability.\nHowever, the bipolar I diagnosis rests on the presence of a history of a full-blown manic episode, a seven-day period of\nelevated or irritable mood, along with symptoms of neurovegetative disturbance.\nE. Substance abuse is possible despite her denial. However, the history overall is characteristic for histrionic personality\ndisorder, so that remains the most likely diagnosis.\nCluster A, B, C Personality Disorders"
  },
  {
@@ -3637,11 +3637,11 @@
   "options": [
    "Schizophrenia, disorganized type",
    "Schizophrenia, paranoid type",
+   "Schizoaffective disorder",
    "Schizophrenia, residual type",
-   "Major depression with psychotic features",
-   "Schizoaffective disorder"
+   "Major depression with psychotic features"
   ],
-  "correct": 4,
+  "correct": 2,
   "rationale": "Persistent auditory hallucinations and paranoia during long periods without mood symptoms, combined with a history of major manic or depressive episodes, define schizoaffective disorder. Psychosis must occur for at least two weeks without a major mood episode, while mood episodes occupy a substantial portion of illness. Major depression with psychotic features restricts psychosis to depressive episodes. Schizophrenia can include mood symptoms, but they are brief relative to psychosis and do not dominate the course. Residual or paranoid schizophrenia labels do not explain prominent sustained mood episodes. Timeline, not symptom presence alone, discriminates."
  },
  {
@@ -3680,13 +3680,13 @@
   "sub": "Psychotic Disorders",
   "text": "A 43 year old male patient presenting with hallucinations and delusions was prescribed chlorpromazine, a phenothizine\nderivative for reduction of the positive symptoms of schizophrenia. What is its mechanism of action as an\nantipsychotic?",
   "options": [
+   "Blockade of dopamine receptors",
    "Blockade of insulin receptors",
    "Acts as an adrenergic receptors agonist.",
    "Acts as histamine receptors agonist.",
-   "Blockade of dopamine receptors",
    "Blockade of serotonin receptors"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "Chlorpromazine is an aliphatic phenothiazine antipsychotic which blocks postsynaptic mesolimbic dopaminergic\nreceptors in the brain. Basically, it is a dopamine inhibitor, increases dopamine turnover in the brain, and stimulates\nprolactin release.\nChlorpromazine works on a variety of receptors in the central nervous system, producing anticholinergic,\nantidopaminergic, antihistaminic, and weak antiadrenergic effects."
  },
  {
@@ -3695,13 +3695,13 @@
   "sub": "Mood Disorders",
   "text": "A 42-year-old man is admitted to a psychiatric ward and gives a six-month history of severely depressed mood, loss of\nappetite and weight, insomnia, and auditory hallucinations commanding him to hang himself. While on the ward, he\nspends his time joking and socializing with other patients, smoking heavily, eating double portions, and sleeping\nsoundly without hypnotic medication. Despite this, he continues to complain of hallucinations and a severely depressed\nmood, and states he will kill himself if discharged. It is noted that he is homeless, that the weather has been\nunseasonably cold recently, and that he admits he does not care to live in homeless shelters, citing how dangerous they\ncan be. What would be the most appropriate option for management of this patient?",
   "options": [
-   "Order MMPI testing",
    "Restrict smoking privileges until he leaves voluntarily",
+   "Order MMPI testing",
    "Start an MAOI, because he has an atypical depression as evidenced by his reactive and apparently normal affect",
    "Have him arrested for fraud",
    "Supply him with a one-way bus ticket to a warmer state"
   ],
-  "correct": 0,
+  "correct": 1,
   "rationale": "The Minnesota Multiphasic Personality Inventory assesses a wide range of personality variables, and also rates\nresponses on a “lie scale”, an “infrequency scale”, and a “suppressor scale”, which can be useful in identifying\nmalingering. It would not make a final determination of the patient’s degree of truthfulness, but would provide\nsupporting evidence.\nA. Patients taking MAOIs must be reliable in following certain dietary restrictions. Since there is some question as to\nthis patient’s reliability, an MAOI would be inadvisable.\nC, D & E. These would be risky and questionable ethically. Nicotine withdrawal particularly is extremely\nuncomfortable - even genuinely ill patients may leave the hospital if smoking is denied them."
  },
  {
@@ -3727,11 +3727,11 @@
   "options": [
    "Amitriptyline",
    "Digoxin",
-   "Ferrous sulfate",
    "Acetaminophen",
+   "Ferrous sulfate",
    "Enteric-coated aspirin"
   ],
-  "correct": 2,
+  "correct": 3,
   "rationale": "Activated charcoal is widely used for gastrointestinal decontamination following drug overdose. There is no evidence to\nsupport or exclude its use more than 1 hour after the ingestion, however, and potential complications such as aspiration\nshould be weighed against benefits. It is given orally or via nasogastric tube at a recommended dose of 1 g/kg body\nweight. Charcoal absorbs >90% of most toxins in vitro if the amount used is ten times the amount of the toxin. The\ncharcoal-toxin complex is later evacuated in the stool. However, charged (ionized) chemicals and dissociated salts such\nas iron, lithium, fluoride, cyanide, mineral acids, alkalis, and some other inorganic compounds are poorly absorbed by\ncharcoal. Even multiple-dose therapy is not effective in the treatment of poisoning due to these agents. For toxic iron\ningestions useful treatments include gastric evacuation with ipecac or lavage, whole bowel irrigation with polyethylene\nglycol, and chelation with deferoxamine."
  },
  {
@@ -3830,13 +3830,13 @@
   "sub": "General Psychiatry",
   "text": "A patient presents with a case of drug overdose. He has fever, tachycardia, dilated pupils a blood pressure of 220/110.\nThe most likely cause is:",
   "options": [
-   "Cocaine",
    "Heroin",
    "Benzodiazepine",
    "Barbiturates",
-   "Alcohol"
+   "Alcohol",
+   "Cocaine"
   ],
-  "correct": 0,
+  "correct": 4,
   "rationale": "Because cocaine is a very short-acting drug, heavy users may inject it or smoke it q 10 to 15 min. This repetition\nproduces toxic effects, such as tachycardia, hypertension, mydriasis, muscle twitching, sleeplessness, and extreme\nnervousness.\n→ Heroin, barbiturate, benzodiazepine intoxications and alcohol abuse may cause hypotension, sedation or coma and\nnot hypertension."
  },
  {
@@ -3848,10 +3848,10 @@
    "Amlodipine (Norvasc)",
    "Imipramine (Tofranil)",
    "Fluoxetine (Prozac)",
-   "Cognitive therapy",
-   "Bupropion (Wellbutrin)"
+   "Bupropion (Wellbutrin)",
+   "Cognitive therapy"
   ],
-  "correct": 3,
+  "correct": 4,
   "rationale": "Methamphetamine dependence is very difficult to treat. No medications have been approved by the FDA for the\ntreatment of this problem, nor have any studies shown consistent benefit to date. The standard therapy for\nmethamphetamine dependence is outpatient behavioral therapies, especially with case management included. Therapy\nmust be individualized. Support groups and 12-step drug-treatment programs may be helpful."
  },
  {
@@ -3906,12 +3906,12 @@
   "text": "A 58-year-old male presents with recent behavior and personality changes, and you suspect dementia. Which one of the\nfollowing is most likely to present in this manner?",
   "options": [
    "Alzheimer's disease",
+   "Frontotemporal dementia",
    "Vascular dementia",
    "Mixed Alzheimer's disease and vascular dementia",
-   "Progressive supranuclear palsy",
-   "Frontotemporal dementia"
+   "Progressive supranuclear palsy"
   ],
-  "correct": 4,
+  "correct": 1,
   "rationale": "Frontotemporal dementia is the second most common cause of early-onset dementia. It often presents with behavioral\nand personality changes. Examples include disinhibition, impairment of personal conduct, loss of emotional sensitivity,\nloss of insight, and executive dysfunctions. Alzheimer’s disease presents with memory loss and visuospatial problems.\nVascular dementia is associated with risk factors for stroke, or occurs in relation to a stroke, with a stepwise\nprogression. Alzheimer’s disease and vascular dementia can occur together, with features of both. Progressive\nsupranuclear palsy is characterized by early falls, vertical (especially downward) gaze, axial rigidity greater than\nappendicular rigidity, and levodopa resistance."
  },
  {
@@ -4056,12 +4056,12 @@
   "text": "A 30-year-old male is brought to your department because of altered mental status and diaphoresis. He is disoriented\nand claims of seeing an army of soldiers carrying swords. Last week he was started on fluphenazine for schizophrenia\nmanagement. Vital signs are temperature 40°C, BP 165/95 mmHg, heart rate 110/min, and respirations 24/min.\nOn physical examination bilateral hyporeflexia and muscular rigidity are noted. Laboratory tests reveal elevated\ncreatinine kinase. What is the most likely diagnosis?",
   "options": [
    "Delirium tremens",
+   "Neuroleptic malignant syndrome",
    "Malignant hyperthermia",
    "Serotonin syndrome",
-   "Neuroleptic malignant syndrome",
    "Medication-induced dystonic reaction"
   ],
-  "correct": 3,
+  "correct": 1,
   "rationale": "Fever, rigidity, altered mental status, autonomic instability, diaphoresis, and elevated creatine kinase shortly after starting the dopamine antagonist fluphenazine indicate neuroleptic malignant syndrome. Hyporeflexia helps distinguish it from serotonin syndrome, which typically shows hyperreflexia, clonus, mydriasis, and gastrointestinal hyperactivity after serotonergic agents. Malignant hyperthermia follows volatile anesthetics or succinylcholine. Acute dystonia causes focal sustained contractions without this systemic hyperthermic syndrome, and delirium tremens follows alcohol withdrawal with tremor and agitation. Immediate management is stopping the antipsychotic, aggressive cooling, fluids, benzodiazepines, and critical-care support."
  },
  {
@@ -4161,12 +4161,12 @@
   "text": "A 30-year-old man presents with elevated mood, decreased need for sleep, and grandiosity\nlasting 2 weeks. He has impaired occupational functioning.\nWhich one of the following is the most likely diagnosis?",
   "options": [
    "Hypomania",
-   "Bipolar I disorder",
    "Cyclothymia",
    "Schizoaffective disorder",
-   "Bipolar II disorder"
+   "Bipolar II disorder",
+   "Bipolar I disorder"
   ],
-  "correct": 1,
+  "correct": 4,
   "rationale": "Two weeks of elevated mood, decreased need for sleep, and grandiosity with impaired occupational functioning meets criteria for a manic episode, establishing bipolar I disorder. Hypomania lasts at least four days, causes an observable change, but does not cause marked impairment, hospitalization, or psychosis. Bipolar II requires hypomania plus major depression and no lifetime mania. Cyclothymia is chronic subthreshold mood fluctuation, and schizoaffective disorder requires psychosis independent of mood episodes. The MCCQE discriminator is severity and impairment: once mania is present, the diagnosis is bipolar I even without depression."
  },
  {
@@ -4177,11 +4177,11 @@
   "options": [
    "Weekly complete blood count",
    "Daily peak expiratory flow",
-   "Weight and BMI trajectory",
    "Monthly renal ultrasound",
-   "Serum calcium"
+   "Serum calcium",
+   "Weight and BMI trajectory"
   ],
-  "correct": 2,
+  "correct": 4,
   "rationale": "Second-generation antipsychotics can cause weight gain and metabolic abnormalities in children. Canadian CAMESA recommendations support measuring height, weight, BMI, waist circumference, blood pressure, and neurological adverse effects, with drug-specific metabolic laboratory monitoring. For risperidone, weight and BMI are strongly recommended at baseline and at 3, 6, and 12 months. A single normal value does not replace monitoring of the trajectory."
  },
  {
@@ -4190,13 +4190,13 @@
   "sub": "Substance Use Disorders",
   "text": "A person with heavy alcohol use, poor nutrition and alcohol withdrawal develops confusion, gait ataxia and nystagmus. Which intervention is most important to include urgently?",
   "options": [
+   "Parenteral thiamine for high risk of Wernicke encephalopathy",
    "Wait for all symptoms to resolve before giving vitamins",
    "Restrict fluids to treat ataxia",
    "Give glucose alone and discharge",
-   "Parenteral thiamine for high risk of Wernicke encephalopathy",
    "Use an antipsychotic as the only treatment"
   ],
-  "correct": 3,
+  "correct": 0,
   "rationale": "This presentation raises concern for Wernicke encephalopathy in the setting of alcohol use and malnutrition. CAMH guidance notes that people at higher risk should receive intramuscular or intravenous thiamine. Manage alcohol withdrawal and other urgent medical issues concurrently."
  },
  {
@@ -4208,10 +4208,10 @@
    "Reduce the dose to zero over 24 hours and discharge from follow-up",
    "Tell her antidepressants must be lifelong for all patients",
    "Stop sertraline immediately because remission has occurred",
-   "Switch immediately to a benzodiazepine to prevent withdrawal",
-   "Discuss relapse risk, assess stability and recurrence risk, and plan a gradual taper if discontinuation is appropriate"
+   "Discuss relapse risk, assess stability and recurrence risk, and plan a gradual taper if discontinuation is appropriate",
+   "Switch immediately to a benzodiazepine to prevent withdrawal"
   ],
-  "correct": 4,
+  "correct": 3,
   "rationale": "Abrupt antidepressant discontinuation can cause withdrawal symptoms and may increase relapse risk. The safe MCCQE1 answer is shared decision-making, risk assessment, a gradual taper when appropriate, and follow-up. CANMAT guidance supports maintenance treatment based on relapse risk and patient factors."
  },
  {
@@ -4222,11 +4222,11 @@
   "options": [
    "Ask about current symptoms, suicidality, previous episodes and supports",
    "Create a gradual taper plan with follow-up",
-   "Use shared decision-making about benefits and risks",
    "Stop the medication abruptly without a monitoring plan",
+   "Use shared decision-making about benefits and risks",
    "Explain possible discontinuation symptoms and relapse risk"
   ],
-  "correct": 3,
+  "correct": 2,
   "rationale": "Venlafaxine is well known for discontinuation symptoms. In MCCQE1, the unsafe answer is abrupt stopping without education, tapering or follow-up. The correct clinical behavior is to assess risk and taper when stopping is reasonable."
  },
  {
@@ -4235,13 +4235,13 @@
   "sub": "Substance Use Disorders",
   "text": "A patient stopped paroxetine suddenly 5 days ago. He now reports dizziness, nausea, electric-shock sensations, insomnia and anxiety. He denies low mood before stopping and denies suicidal ideation. What is the most likely explanation?",
   "options": [
+   "Antidepressant discontinuation syndrome",
    "Serotonin syndrome",
    "Immediate relapse of major depressive disorder",
-   "Antidepressant discontinuation syndrome",
    "Bipolar mania",
    "Neuroleptic malignant syndrome"
   ],
-  "correct": 2,
+  "correct": 0,
   "rationale": "Symptoms starting within days of abrupt SSRI discontinuation, especially dizziness, flu-like symptoms, insomnia, nausea and electric-shock sensations, fit discontinuation syndrome. Relapse usually has a slower return of depressive syndrome, not abrupt sensory symptoms after stopping."
  },
  {
@@ -4265,13 +4265,13 @@
   "sub": "Psychopharmacology",
   "text": "A patient and physician agree to taper an SSRI after sustained remission and low relapse risk. Which follow-up advice is most appropriate?",
   "options": [
+   "Monitor for discontinuation symptoms, depressive relapse and suicidality, and arrange follow-up during and after the taper",
    "No follow-up is needed if the taper is slow",
    "Use alcohol at night for taper-related insomnia",
    "Return only if symptoms have persisted for more than one year",
-   "Avoid psychotherapy during tapering because it confuses the picture",
-   "Monitor for discontinuation symptoms, depressive relapse and suicidality, and arrange follow-up during and after the taper"
+   "Avoid psychotherapy during tapering because it confuses the picture"
   ],
-  "correct": 4,
+  "correct": 0,
   "rationale": "Tapering is a plan, not a single instruction. MCCQE1 expects safety-netting: monitor withdrawal symptoms, return of depression, suicidality, functioning and supports. Psychotherapy and self-management supports may reduce relapse risk."
  },
  {
