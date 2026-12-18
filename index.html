@@ -450,6 +450,17 @@
     .main-tabs{z-index:900;background:#fff;}
     #view-area{scroll-margin-top:90px;}
   </style>
+
+  <!-- Ace-style navigator, 2026-12-18: question grid and timer, nothing removed -->
+  <style>
+    .bank-navgrid{display:none;flex-wrap:wrap;gap:6px;padding:12px;background:#f8fafc;border-bottom:1px solid #e2e8f0;}
+    .bank-navgrid.open{display:flex;}
+    .bank-navgrid button{width:38px;height:38px;border-radius:8px;border:1px solid #cbd5e1;background:#fff;font-weight:800;cursor:pointer;}
+    .bank-navgrid button.done{background:#dbeafe;border-color:#2563eb;color:#1d4ed8;}
+    .bank-navgrid button.current{background:#123a6d;color:#fff;border-color:#123a6d;}
+    .bank-navgrid button.flagged{box-shadow:inset 0 0 0 2px #f59e0b;}
+    .bank-timer{font-weight:900;color:#fde68a;min-width:64px;text-align:center;}
+  </style>
 </head>
 <body>
   <div id="loading-screen" class="loading-screen">
@@ -1094,6 +1105,44 @@
         var lab=document.getElementById('prog-label'); if(lab) lab.innerText=done+' / '+total+' Answered';
       } else if(oldProgress) oldProgress();
     };
+  })();
+  </script>
+
+  <!-- Ace-style navigator script, 2026-12-18 -->
+  <script>
+  (function(){
+    var startTime=Date.now();
+    function fmt(s){var m=Math.floor(s/60),ss=s%60;return (m<10?'0':'')+m+':'+(ss<10?'0':'')+ss;}
+    function enhance(){
+      var head=document.querySelector('#content-container .card-header');
+      if(head && !head.querySelector('.bank-navbtn')){
+        var tools=head.querySelector('.bank-tools');
+        if(tools){
+          var nb=document.createElement('button'); nb.className='bank-tool bank-navbtn'; nb.textContent='Navigator';
+          nb.onclick=function(){var g=document.querySelector('.bank-navgrid'); if(g) g.classList.toggle('open');};
+          tools.appendChild(nb);
+          var tm=document.createElement('span'); tm.className='bank-timer'; tm.id='bank-timer'; tm.textContent='00:00';
+          tools.appendChild(tm);
+        }
+        var card=head.parentElement;
+        if(card && !card.querySelector('.bank-navgrid')){
+          var grid=document.createElement('div'); grid.className='bank-navgrid';
+          var flagged=[]; try{flagged=JSON.parse(localStorage.getItem('bankFlags')||'[]');}catch(e){}
+          filteredQuestions.slice(0,200).forEach(function(q,i){
+            var b=document.createElement('button'); b.textContent=i+1;
+            if(userSels[i]!==undefined) b.className='done';
+            if(i===currentIdx) b.className=(b.className+' current').trim();
+            if(flagged.indexOf(q.id)>=0) b.className=(b.className+' flagged').trim();
+            b.onclick=function(){currentIdx=i; showQ();};
+            grid.appendChild(b);
+          });
+          if(filteredQuestions.length>200){var note=document.createElement('span'); note.textContent='Showing first 200 — use 40-Question Block for a full navigator.'; note.style.fontSize='.8rem'; grid.appendChild(note);}
+          head.insertAdjacentElement('afterend',grid);
+        }
+      }
+    }
+    new MutationObserver(enhance).observe(document.getElementById('content-container'),{childList:true,subtree:true});
+    setInterval(function(){var el=document.getElementById('bank-timer'); if(el) el.textContent=fmt(Math.floor((Date.now()-startTime)/1000));},1000);
   })();
   </script>
 </body>
