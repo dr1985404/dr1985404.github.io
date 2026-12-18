@@ -1,4 +1,4 @@
-const CACHE_NAME = "medivault-v3.1-createtest";
+const CACHE_NAME = "medivault-v3.2-chapters";
 const ASSETS = [
   "./",
   "./index.html",
