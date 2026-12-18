@@ -349,6 +349,21 @@
     .share-btn-float{width:50px;height:50px;font-size:1.3rem;box-shadow:0 6px 18px rgba(29,78,216,.35);}
     .share-btn-float:hover{transform:translateY(-2px);}
   </style>
+
+  <!-- Professional polish step 10, 2026-12-18: question divisions moved up, CSS order only, nothing removed -->
+  <style>
+    main{display:flex;flex-direction:column;}
+    .hero-section{order:1;}
+    .main-tabs{order:2;position:sticky;top:66px;z-index:998;}
+    main>.container{order:3;width:100%;}
+    .vault-stats{order:4;}
+    .trust-strip{order:5;width:100%;}
+    .progress-label{order:6;width:100%;}
+    .study-dashboard{order:7;width:100%;}
+    #daily-challenge-container{order:8;width:100%;}
+    .ad-wrapper{order:9;}
+    .section-label{margin-top:18px;}
+  </style>
 </head>
 <body>
   <div id="loading-screen" class="loading-screen">
