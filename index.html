@@ -103,7 +103,7 @@
           "name": "What is the best free MCCQE1 question bank for 2026?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "MediVault Pro is the best free MCCQE1 question bank, offering over 6,000 practice questions, high-yield clinical notes, and interactive CDM cases specifically designed for IMGs preparing for the Canadian medical licensing exam."
+            "text": "MediVault Pro is the best free MCCQE1 question bank, offering over 3,900 practice questions (3,949 questions), high-yield clinical notes, and interactive CDM cases specifically designed for IMGs preparing for the Canadian medical licensing exam."
           }
         },
         {
@@ -111,7 +111,7 @@
           "name": "How many questions are in the MediVault Pro MCCQE1 bank?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "MediVault Pro contains over 6,000 high-yield questions covering all major medical specialties including Internal Medicine, Surgery, Pediatrics, Psychiatry, and Ethics."
+            "text": "MediVault Pro contains over 3,900 high-yield questions (3,949 questions) covering all major medical specialties including Internal Medicine, Surgery, Pediatrics, Psychiatry, and Ethics."
           }
         }
       ]
@@ -594,7 +594,7 @@
     <!-- Static Content for Search Engines & AI Crawlers -->
     <div id="static-seo-content" style="display:none;">
       <h2>Comprehensive MCCQE1 Resource Directory</h2>
-      <p>MediVault Pro provides over 6,000 free practice questions and high-yield notes for the Medical Council of Canada Qualifying Examination.</p>
+      <p>MediVault Pro provides over 3,900 free practice questions (3,949 questions) and high-yield notes for the Medical Council of Canada Qualifying Examination.</p>
       <ul>
         <li><a href="/internal-medicine-mccqe1.html">Internal Medicine High-Yield Notes</a></li>
         <li><a href="/surgery-mccqe1.html">Surgery Clinical Pearls</a></li>
@@ -3462,5 +3462,42 @@
 })();
 </script>
 <style>button,select,.option,.main-tab{touch-action:manipulation;-webkit-tap-highlight-color:transparent} #loading-screen{pointer-events:none}</style>
+
+<!-- Small defects fix, 2026-12-18: floating icon clearance, bottom-bar spacer, Flag label sync -->
+<style>
+  /* Floating share/coffee icons sit above the card's right edge zone and
+     never cover the Full Screen button or match-count line */
+  @media(max-width:640px){
+    #mv-card{padding-right:62px!important;}
+    .share-btn-float{bottom:248px!important;right:10px!important;}
+    #bmc-wbtn,.bmc-btn-container{bottom:186px!important;right:10px!important;}
+  }
+  /* Sticky bottom bar: reserve clear space after the options so the last
+     option can always scroll fully above the bar */
+  #content-container{padding-bottom:210px!important;}
+  #content-container .option{scroll-margin-bottom:230px!important;}
+  body.mv-fullscreen #content-container{padding-bottom:120px!important;}
+</style>
+<script>
+(function(){
+  // Flag label: remember the session label per question and restore it
+  // after Study/Exam switches re-render the nav from long-term flags.
+  var labels={};
+  function qid(){ try{ var q=filteredQuestions[currentIdx]; return q?q.id:null; }catch(e){ return null; } }
+  function sync(){
+    var id=qid(); if(!id||!(id in labels)) return;
+    document.querySelectorAll('#nav-btns .bank-flag').forEach(function(b){ b.textContent=labels[id]; });
+  }
+  document.addEventListener('click',function(ev){
+    var b=ev.target&&ev.target.closest?ev.target.closest('#nav-btns .bank-flag'):null;
+    if(!b) return;
+    setTimeout(function(){ var id=qid(); if(id) labels[id]=b.textContent.trim(); },0);
+  });
+  if(typeof window.setMode==='function'){
+    var orig=window.setMode;
+    window.setMode=function(m){ var r=orig.apply(this,arguments); sync(); setTimeout(sync,60); return r; };
+  }
+})();
+</script>
 </body>
 </html>
