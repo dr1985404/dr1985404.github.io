@@ -2581,5 +2581,195 @@
   fsTick();
 })();
 </script>
+<!-- Full Screen transition fix, 2026-12-18: fullscreen follows the active view
+     (first screen -> test -> review -> back/new test); nothing removed.
+     Bug: entering Full Screen on the Create-your-test screen made #mv-first the
+     fullscreen target; Start Test then hid #mv-first (body.mv-started) with the
+     Exit button inside it, while #view-area opened outside the target under the
+     scroll lock, so Next/bottom controls disappeared. -->
+<style>
+  /* The active test view is always the visible fullscreen surface */
+  body.mv-fullscreen #view-area.mv-fs-target{
+    display:flex!important;visibility:visible!important;opacity:1!important;
+  }
+  body.mv-fullscreen #mv-first.mv-fs-target{
+    display:flex!important;visibility:visible!important;opacity:1!important;
+  }
+  /* Bottom controls can never be hidden/lost while a test is fullscreen */
+  body.mv-fullscreen #view-area.mv-fs-target > #nav-btns{
+    display:flex!important;visibility:visible!important;opacity:1!important;
+    pointer-events:auto!important;
+  }
+  /* Review state empties the nav bar: collapse the empty strip, the review's
+     own Back-to-Study button in the scrolling content stays reachable */
+  body.mv-fullscreen #view-area.mv-fs-target > #nav-btns.mv-nav-empty{
+    display:none!important;
+  }
+</style>
+<script>
+(function(){
+  var lastWant=null, lastSig='', exiting=false;
+
+  function setVars(){
+    var vv=window.visualViewport;
+    var h=vv?vv.height:window.innerHeight;
+    var w=vv?vv.width:window.innerWidth;
+    var t=vv?vv.offsetTop:0, l=vv?vv.offsetLeft:0;
+    var root=document.documentElement.style;
+    root.setProperty('--mv-vh',h+'px');
+    root.setProperty('--mv-vw',w+'px');
+    root.setProperty('--mv-vtop',t+'px');
+    root.setProperty('--mv-vleft',l+'px');
+  }
+
+  function clearContentInline(){
+    var content=document.getElementById('content-container');
+    if(!content) return;
+    ['height','max-height','flex'].forEach(function(p){
+      content.style.removeProperty(p);
+    });
+  }
+
+  function cleanupNotFs(){
+    // Original exit() only unmarks the element it entered on; if the target
+    // was transferred mid-session the other view would keep a stale target
+    // class and inline sizing. Clear both so the next entry starts clean.
+    document.querySelectorAll('.mv-fs-target').forEach(function(el){
+      el.classList.remove('mv-fs-target');
+    });
+    clearContentInline();
+    var nav=document.getElementById('nav-btns');
+    if(nav) nav.classList.remove('mv-nav-empty');
+    var exitBtn=document.getElementById('mv-exit-fs');
+    if(exitBtn && exitBtn.parentNode!==document.body){
+      document.body.appendChild(exitBtn);
+    }
+    lastWant=null; lastSig='';
+  }
+
+  function retarget(){
+    if(exiting) return;
+    var body=document.body;
+    if(!body.classList.contains('mv-fullscreen')){ cleanupNotFs(); return; }
+
+    var va=document.getElementById('view-area');
+    var first=document.getElementById('mv-first');
+    var content=document.getElementById('content-container');
+    var started=body.classList.contains('mv-started');
+    var vaActive=!!(va && content && content.children.length &&
+                    va.style.display!=='none' && (started || va.style.display==='block'));
+    var firstActive=!!(first && !started);
+
+    var want=null;
+    if(vaActive) want=va;
+    else if(firstActive) want=first;
+    else {
+      // Neither surface is active (e.g. Back opened a dashboard list):
+      // leave fullscreen cleanly so the normal UI and its controls show,
+      // instead of a locked blank screen.
+      if(window.mvExitFullscreen){
+        exiting=true;
+        try{ window.mvExitFullscreen(); }catch(e){}
+        exiting=false;
+        cleanupNotFs();
+      }
+      return;
+    }
+
+    var changed=(want!==lastWant);
+    // Exactly one fullscreen target: the active view.
+    document.querySelectorAll('.mv-fs-target').forEach(function(el){
+      if(el!==want) el.classList.remove('mv-fs-target');
+    });
+    if(want!==va) clearContentInline();
+    want.classList.add('mv-fs-target');
+
+    if(want===va){
+      if(va.style.display==='none') va.style.display='block';
+      var mode=document.getElementById('mode-panel');
+      var prog=document.getElementById('progress-section');
+      if(mode && mode.style.display==='none') mode.style.display='flex';
+      if(prog && prog.style.display==='none') prog.style.display='block';
+      // Nav bar guaranteed inside the fullscreen test view, last in flow.
+      var nav=document.getElementById('nav-btns');
+      if(nav){
+        if(nav.parentNode!==va) va.appendChild(nav);
+        nav.classList.toggle('mv-nav-empty', nav.children.length===0);
+        if(nav.children.length){
+          if(nav.style.getPropertyValue('display')==='none'){
+            nav.style.removeProperty('display');
+          }
+          [['visibility','visible'],['opacity','1'],['pointer-events','auto']]
+          .forEach(function(kv){
+            if(nav.style.getPropertyValue(kv[0])!==kv[1]){
+              nav.style.setProperty(kv[0],kv[1],'important');
+            }
+          });
+        }
+      }
+      // New question/review starts at the top of the scrolling content
+      // (Next/Previous scroll the window, which is locked in fullscreen).
+      if(content){
+        var head=content.querySelector('.card-header,.review-score');
+        var sig=(head?head.textContent:'')+'|'+content.children.length;
+        if(sig!==lastSig){ lastSig=sig; content.scrollTop=0; }
+      }
+    }
+
+    // Exit button travels with the active surface.
+    var exitBtn=document.getElementById('mv-exit-fs');
+    if(exitBtn && exitBtn.parentNode!==want) want.appendChild(exitBtn);
+
+    setVars();
+
+    // Native fullscreen (where supported) follows the transfer too.
+    if(changed){
+      lastWant=want;
+      var fsEl=document.fullscreenElement||document.webkitFullscreenElement||null;
+      if(fsEl && fsEl!==want){
+        try{
+          var req=want.requestFullscreen||want.webkitRequestFullscreen;
+          if(req){
+            var p=req.call(want);
+            if(p&&p.catch) p.catch(function(){ /* fixed fallback already fills */ });
+          }
+        }catch(e){ /* fixed fallback already fills */ }
+      }
+      setTimeout(setVars,60); setTimeout(setVars,350);
+    }
+  }
+
+  function schedule(){
+    [0,60,250,600].forEach(function(ms){ setTimeout(retarget,ms); });
+  }
+
+  // Start / Back / End / review transitions re-target immediately.
+  document.addEventListener('click',function(ev){
+    var b=ev.target&&ev.target.closest?ev.target.closest(
+      '.ct-create,.bank-end,#mv-fs-first,.bank-fs,'+
+      '[onclick*="bankCreateTest"],[onclick*="goBack"],[onclick*="renderMain"],'+
+      '[onclick*="bankEnd"],[onclick*="finishEx"],[onclick*="start("]'
+    ):null;
+    if(b) schedule();
+  },true);
+
+  // View visibility / class changes (mv-started, mv-fullscreen, display).
+  var mo=new MutationObserver(function(){ retarget(); });
+  mo.observe(document.body,{attributes:true,attributeFilter:['class']});
+  ['view-area','mv-first','content-container','nav-btns'].forEach(function(id){
+    var el=document.getElementById(id);
+    if(el) mo.observe(el,{attributes:true,attributeFilter:['style','class'],childList:true});
+  });
+
+  setInterval(retarget,150);
+  window.addEventListener('resize',retarget);
+  window.addEventListener('orientationchange',schedule);
+  if(window.visualViewport){
+    window.visualViewport.addEventListener('resize',retarget);
+    window.visualViewport.addEventListener('scroll',retarget);
+  }
+  retarget();
+})();
+</script>
 </body>
 </html>
