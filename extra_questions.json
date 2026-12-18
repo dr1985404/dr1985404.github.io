@@ -731,7 +731,7 @@
     "id": "ETH331",
     "cat": "Ethics & Legal",
     "sub": "End of Life & MAiD",
-    "text": "A competent patient with terminal cancer requests Medical Assistance in Dying. What is the physician’s first responsibility?",
+    "text": "A competent patient with terminal cancer requests Medical Assistance in Dying. What is the physician\u2019s first responsibility?",
     "options": [
       "Contact family for permission",
       "Refuse discussion",
@@ -801,7 +801,7 @@
     "id": "ETH341",
     "cat": "Ethics & Legal",
     "sub": "Confidentiality & Privacy",
-    "text": "A patient’s spouse calls asking about test results. The patient has not given permission. What should the physician do?",
+    "text": "A patient\u2019s spouse calls asking about test results. The patient has not given permission. What should the physician do?",
     "options": [
       "Refuse to disclose information",
       "Discuss freely",
@@ -815,7 +815,7 @@
     "id": "ETH342",
     "cat": "Ethics & Legal",
     "sub": "Justice & Resource Allocation",
-    "text": "A physician refuses to treat a patient because of the patient’s ethnicity. Which ethical principle is violated?",
+    "text": "A physician refuses to treat a patient because of the patient\u2019s ethnicity. Which ethical principle is violated?",
     "options": [
       "Justice",
       "Autonomy",
@@ -977,7 +977,7 @@
       "The nurse"
     ],
     "correct": 1,
-    "rationale": "Substitute decision makers represent the patient’s interests."
+    "rationale": "Substitute decision makers represent the patient\u2019s interests."
   },
   {
     "id": "PED001",
@@ -991,7 +991,7 @@
       "Physiologic jaundice"
     ],
     "correct": 3,
-    "rationale": "Physiologic jaundice commonly appears on day 2–3 due to immature bilirubin metabolism."
+    "rationale": "Physiologic jaundice commonly appears on day 2\u20133 due to immature bilirubin metabolism."
   },
   {
     "id": "PED004",
@@ -2817,7 +2817,7 @@
     "id": "EM024",
     "cat": "Emergency Medicine",
     "sub": "Neurologic Emergencies",
-    "text": "A patient collapses during extreme heat with temperature 41°C and confusion. What is the diagnosis?",
+    "text": "A patient collapses during extreme heat with temperature 41\u00b0C and confusion. What is the diagnosis?",
     "options": [
       "Heat stroke",
       "Heat exhaustion",
@@ -2887,7 +2887,7 @@
     "id": "Q_DERM_001",
     "cat": "Internal Medicine",
     "sub": "Infectious Disease",
-    "text": "A 39-year-old man comes to the physician for a follow-up examination. He was treated for a urinary tract infection with trimethoprim-sulfamethoxazole 2 months ago. He is paraplegic as a result of a burst lumbar fracture that occurred after a fall 5 years ago. He has hypertension and type 2 diabetes mellitus. Current medications include enalapril and metformin. He performs clean intermittent catheterization daily. He has smoked one pack of cigarettes daily for 19 years. His temperature is 37.1°C (98.8°F), pulse is 95/min, respirations are 14/min, and blood pressure is 120/80 mm Hg. He appears malnourished. Examination shows palpable pedal pulse. Multiple dilated tortuous veins are present over both lower extremities. There is a 2 cm wound surrounded by partial-thickness loss of skin and a pink wound bed over the right calcaneum. Neurologic examination shows paraparesis. His hemoglobin A1c is 6.5%, and fingerstick blood glucose concentration is 7.5 mmol/L. Which of the following is most likely to have prevented this patient's wound?",
+    "text": "A 39-year-old man comes to the physician for a follow-up examination. He was treated for a urinary tract infection with trimethoprim-sulfamethoxazole 2 months ago. He is paraplegic as a result of a burst lumbar fracture that occurred after a fall 5 years ago. He has hypertension and type 2 diabetes mellitus. Current medications include enalapril and metformin. He performs clean intermittent catheterization daily. He has smoked one pack of cigarettes daily for 19 years. His temperature is 37.1\u00b0C (98.8\u00b0F), pulse is 95/min, respirations are 14/min, and blood pressure is 120/80 mm Hg. He appears malnourished. Examination shows palpable pedal pulse. Multiple dilated tortuous veins are present over both lower extremities. There is a 2 cm wound surrounded by partial-thickness loss of skin and a pink wound bed over the right calcaneum. Neurologic examination shows paraparesis. His hemoglobin A1c is 6.5%, and fingerstick blood glucose concentration is 7.5 mmol/L. Which of the following is most likely to have prevented this patient's wound?",
     "img": "",
     "options": [
       "Optimizing blood sugar control",
@@ -2903,7 +2903,7 @@
     "id": "Q_DERM_002",
     "cat": "Internal Medicine",
     "sub": "Dermatology",
-    "text": "A previously healthy 16-year-old boy comes to the physician because of a pruritic rash on the chest that has become progressively larger over the past 10 days. It is not painful. He is sexually active with two female partners and uses condoms inconsististently. He works part-time as a lifeguard. He has no family history of serious illness. He does not smoke. He drinks 5–6 beers on weekends. His temperature is 36.7°C (98°F), pulse is 66/min, and blood pressure is 110/70 mm Hg. A photograph of the rash shows an annular lesion with central clearing. Which of the following is the most appropriate next step in management?",
+    "text": "A previously healthy 16-year-old boy comes to the physician because of a pruritic rash on the chest that has become progressively larger over the past 10 days. It is not painful. He is sexually active with two female partners and uses condoms inconsististently. He works part-time as a lifeguard. He has no family history of serious illness. He does not smoke. He drinks 5\u20136 beers on weekends. His temperature is 36.7\u00b0C (98\u00b0F), pulse is 66/min, and blood pressure is 110/70 mm Hg. A photograph of the rash shows an annular lesion with central clearing. Which of the following is the most appropriate next step in management?",
     "img": "https://example.com/placeholder_tinea_corporis.jpg",
     "options": [
       "Phototherapy",
@@ -2943,7 +2943,7 @@
       "Abdominal ultrasound for aortic aneurysm"
     ],
     "correct": 0,
-    "rationale": "According to Canadian guidelines, men aged 65-80 who have ever smoked should have a one-time screening ultrasound for abdominal aortic aneurysm (AAA). Additionally, adults aged 55-74 with a ≥30 pack-year smoking history who currently smoke or quit within the past 15 years should be screened annually with low-dose CT for lung cancer for up to three consecutive times."
+    "rationale": "According to Canadian guidelines, men aged 65-80 who have ever smoked should have a one-time screening ultrasound for abdominal aortic aneurysm (AAA). Additionally, adults aged 55-74 with a \u226530 pack-year smoking history who currently smoke or quit within the past 15 years should be screened annually with low-dose CT for lung cancer for up to three consecutive times."
   },
   {
     "id": "NEW_HY_002",
@@ -3046,7 +3046,7 @@
       "Loss of deep tendon reflexes"
     ],
     "correct": 1,
-    "rationale": "In Guillain-Barré syndrome, falling vital capacity, weak cough, bulbar dysfunction, dysautonomia, or rising PaCO2 signals impending respiratory failure and warrants ICU admission with serial spirometry and airway planning. Mild sensory symptoms, reduced appetite, back pain, and areflexia are expected features that do not by themselves require ICU care. Do not wait for hypoxaemia, which is late; elective intubation is safer than emergency intubation after exhaustion."
+    "rationale": "In Guillain-Barr\u00e9 syndrome, falling vital capacity, weak cough, bulbar dysfunction, dysautonomia, or rising PaCO2 signals impending respiratory failure and warrants ICU admission with serial spirometry and airway planning. Mild sensory symptoms, reduced appetite, back pain, and areflexia are expected features that do not by themselves require ICU care. Do not wait for hypoxaemia, which is late; elective intubation is safer than emergency intubation after exhaustion."
   },
   {
     "id": "USER_verified-recall-disclosure-006",
@@ -5157,11 +5157,11 @@
       "Offer surgery because age alone decides nothing",
       "Ask the surgeon to choose without patient input",
       "Follow the family goal automatically",
-      "Discuss prognosis, function, burdens, alternatives, and the patient’s goals before deciding",
+      "Discuss prognosis, function, burdens, alternatives, and the patient\u2019s goals before deciding",
       "Avoid prognosis because it may reduce hope"
     ],
     "correct": 3,
-    "rationale": "Frailty cases often test goals of care and shared decision-making. Decisions should align with the capable patient’s values, prognosis, and treatment burdens."
+    "rationale": "Frailty cases often test goals of care and shared decision-making. Decisions should align with the capable patient\u2019s values, prognosis, and treatment burdens."
   },
   {
     "id": "USER_eth-clinical-trap-174",
@@ -5260,7 +5260,7 @@
     "text": "A patient with mild dementia refuses a cholinesterase inhibitor after explaining the diagnosis, expected benefit, and side effects. The daughter demands treatment. What is best?",
     "options": [
       "Hide the drug in food",
-      "Assess decision-specific capacity and respect the capable patient’s refusal",
+      "Assess decision-specific capacity and respect the capable patient\u2019s refusal",
       "Discharge the patient from practice",
       "Treat because dementia always removes capacity",
       "Follow the daughter automatically"
@@ -5307,7 +5307,7 @@
       "Ask the partner to decide",
       "Refuse screening because anxiety is possible",
       "Order all tests without discussion",
-      "Explain options, limits, false positives, possible next steps, and that screening is the patient’s choice",
+      "Explain options, limits, false positives, possible next steps, and that screening is the patient\u2019s choice",
       "Say screening gives a definite diagnosis"
     ],
     "correct": 3,
@@ -5392,7 +5392,7 @@
     "id": "USER_eth-clinical-trap2-189",
     "cat": "Ethics & Legal",
     "sub": "General Ethics & Legal",
-    "text": "A patient asks for treatment for “simple pink eye,” but has eye pain, photophobia, and reduced vision. What is best?",
+    "text": "A patient asks for treatment for \u201csimple pink eye,\u201d but has eye pain, photophobia, and reduced vision. What is best?",
     "options": [
       "Tell the patient all conjunctivitis is benign",
       "Reassure without exam",
@@ -5422,7 +5422,7 @@
     "id": "USER_eth-clinical-trap2-191",
     "cat": "Ethics & Legal",
     "sub": "General Ethics & Legal",
-    "text": "A patient with acute nonspecific low back pain and no red flags requests MRI “to be safe.” What is best?",
+    "text": "A patient with acute nonspecific low back pain and no red flags requests MRI \u201cto be safe.\u201d What is best?",
     "options": [
       "Refuse discussion and end the visit",
       "Order MRI because reassurance always requires imaging",
@@ -5581,7 +5581,7 @@
       "Complete the form first because it is fastest"
     ],
     "correct": 0,
-    "rationale": "Good communication starts by identifying the patient agenda and negotiating priorities. It avoids missing the patient’s main concern and keeps the visit safe."
+    "rationale": "Good communication starts by identifying the patient agenda and negotiating priorities. It avoids missing the patient\u2019s main concern and keeps the visit safe."
   },
   {
     "id": "USER_comm-mccqe-open-question-002",
@@ -5656,7 +5656,7 @@
       "Tell the family the result and avoid the patient"
     ],
     "correct": 0,
-    "rationale": "A capable patient controls information about their health. Family distress should be addressed, but it does not remove the patient’s right to know or to decline details."
+    "rationale": "A capable patient controls information about their health. Family distress should be addressed, but it does not remove the patient\u2019s right to know or to decline details."
   },
   {
     "id": "USER_comm-mccqe-angry-patient-007",
@@ -5742,7 +5742,7 @@
       "Let the family choose because depression affects judgment",
       "Discuss reasonable options, benefits, harms, access, cost, and patient values before deciding together",
       "Tell the patient to decide alone",
-      "Choose the physician’s favourite treatment",
+      "Choose the physician\u2019s favourite treatment",
       "Delay care until the patient reads every guideline"
     ],
     "correct": 1,
@@ -5919,7 +5919,7 @@
     "sub": "Mandatory Reporting & Public Safety",
     "text": "A parent demands antibiotics for a child with a viral URI and says, \"I know my child.\" What is best?",
     "options": [
-      "Validate the parent’s concern, explain why antibiotics are not helpful, offer symptom care, and give specific return precautions",
+      "Validate the parent\u2019s concern, explain why antibiotics are not helpful, offer symptom care, and give specific return precautions",
       "Tell them to search online",
       "Say the parent is wrong and end the visit",
       "Order broad blood tests to avoid conflict",
@@ -6012,7 +6012,7 @@
       "I am sorry this happened. I want to explain what we know, what we are doing now, and how we will follow up.",
       "Nothing because the patient recovered",
       "You signed consent, so this is not our issue",
-      "This was the nurse’s fault",
+      "This was the nurse\u2019s fault",
       "We will tell you only after legal review in several months"
     ],
     "correct": 0,
@@ -6112,7 +6112,7 @@
     "id": "USER_comm-mccqe-grief-037",
     "cat": "Ethics & Legal",
     "sub": "General Ethics & Legal",
-    "text": "A patient’s spouse died last week. They cry during the visit and say they feel lost. What is best?",
+    "text": "A patient\u2019s spouse died last week. They cry during the visit and say they feel lost. What is best?",
     "options": [
       "Say they should be over it soon",
       "Offer condolences, allow emotion, ask about supports and safety, and arrange follow-up",
@@ -6178,7 +6178,7 @@
       "Write what they request to avoid conflict",
       "Explain you can document findings and functional limits accurately, but cannot exaggerate or certify unsupported claims",
       "Refuse all forms forever",
-      "Document only the patient’s opinion as your conclusion"
+      "Document only the patient\u2019s opinion as your conclusion"
     ],
     "correct": 2,
     "rationale": "Forms are professional communication. They should be accurate, objective, and based on assessment."
@@ -6265,7 +6265,7 @@
     "text": "A patient brings printed online information about a supplement and asks your opinion. What is best?",
     "options": [
       "Replace all prescribed drugs with the supplement",
-      "Review it respectfully, discuss source quality, benefits, harms, interactions, and the patient’s goals",
+      "Review it respectfully, discuss source quality, benefits, harms, interactions, and the patient\u2019s goals",
       "Approve it without checking interactions",
       "Tell them not to read health information",
       "Dismiss it because it came from the internet"
@@ -6322,7 +6322,7 @@
     "id": "USER_comm-mccqe-lab-followup-051",
     "cat": "Ethics & Legal",
     "sub": "Communication",
-    "text": "A patient’s abnormal potassium result returns after the visit. What communication plan is best?",
+    "text": "A patient\u2019s abnormal potassium result returns after the visit. What communication plan is best?",
     "options": [
       "Assume no news is good news",
       "Wait until the next annual checkup",
@@ -6371,7 +6371,7 @@
     "options": [
       "Avoid discussing false positives",
       "Say all pregnant patients must be screened",
-      "Explain the purpose, options, benefits, limits, possible outcomes, and support the patient’s informed choice",
+      "Explain the purpose, options, benefits, limits, possible outcomes, and support the patient\u2019s informed choice",
       "Let the partner decide",
       "Order screening without consent"
     ],
@@ -6400,7 +6400,7 @@
     "text": "A patient asks for contraception but worries about side effects and future fertility. What is best?",
     "options": [
       "Ask the partner to choose",
-      "Ask priorities, explain effective options and side effects, correct myths, and support the patient’s choice",
+      "Ask priorities, explain effective options and side effects, correct myths, and support the patient\u2019s choice",
       "Say side effects are impossible",
       "Provide no contraception until the patient is certain forever",
       "Choose the most effective method without discussion"
@@ -6472,13 +6472,13 @@
     "id": "USER_psych-mdd-discontinuation-counselling-004",
     "cat": "Ethics & Legal",
     "sub": "General Ethics & Legal",
-    "text": "A patient says, “I do not want to be dependent on antidepressants. I want to quit today.” Which response is best?",
+    "text": "A patient says, \u201cI do not want to be dependent on antidepressants. I want to quit today.\u201d Which response is best?",
     "options": [
-      "“If you stop, you will definitely relapse.”",
-      "“I hear that you want to stop. Let us review why you want to stop, your relapse risk, and make a safe taper plan together.”",
-      "“You are wrong. These medications are not addictive, so keep taking them.”",
-      "“Stop today and call only if symptoms become unbearable.”",
-      "“I cannot discuss stopping medication because it is against guidelines.”"
+      "\u201cIf you stop, you will definitely relapse.\u201d",
+      "\u201cI hear that you want to stop. Let us review why you want to stop, your relapse risk, and make a safe taper plan together.\u201d",
+      "\u201cYou are wrong. These medications are not addictive, so keep taking them.\u201d",
+      "\u201cStop today and call only if symptoms become unbearable.\u201d",
+      "\u201cI cannot discuss stopping medication because it is against guidelines.\u201d"
     ],
     "correct": 1,
     "rationale": "The best communication answer validates the concern, avoids arguing, explains risk, and invites shared planning. This is both communication and management. The exam often rewards the sentence that keeps the patient engaged while protecting safety."
@@ -6487,7 +6487,7 @@
     "id": "USER_comm-complete-angry-wait-001",
     "cat": "Ethics & Legal",
     "sub": "General Ethics & Legal",
-    "text": "A patient says, “This clinic does not care. I waited two hours and nobody listened.” Vitals are stable. What is the best first response?",
+    "text": "A patient says, \u201cThis clinic does not care. I waited two hours and nobody listened.\u201d Vitals are stable. What is the best first response?",
     "options": [
       "The schedule is not my responsibility",
       "I can see this has been frustrating, and I want to understand what worries you most right now",
@@ -6532,7 +6532,7 @@
     "id": "USER_comm-complete-bad-news-004",
     "cat": "Ethics & Legal",
     "sub": "Communication",
-    "text": "A CT scan strongly suggests metastatic cancer. The patient asks, “Is it bad?” What should the physician say next?",
+    "text": "A CT scan strongly suggests metastatic cancer. The patient asks, \u201cIs it bad?\u201d What should the physician say next?",
     "options": [
       "I am afraid the scan shows something serious, and I would like to go through it with you step by step",
       "Your family asked me not to tell you",
@@ -6552,7 +6552,7 @@
       "Follow the family request because they know the patient best",
       "Tell the patient only if the family leaves the room",
       "Document that the diagnosis is confidential from the patient",
-      "Explore the family’s concern, then speak with the patient according to the patient’s expressed wish for information",
+      "Explore the family\u2019s concern, then speak with the patient according to the patient\u2019s expressed wish for information",
       "Ask the family to sign consent for treatment"
     ],
     "correct": 3,
@@ -6565,7 +6565,7 @@
     "text": "A patient with limited English nods during a surgical consent discussion while the adult child translates. What is the safest next step?",
     "options": [
       "Ask the child to decide for the patient",
-      "Accept the child’s translation because the patient nodded",
+      "Accept the child\u2019s translation because the patient nodded",
       "Arrange a qualified medical interpreter and confirm understanding with teach-back",
       "Proceed because the consent form is signed",
       "Speak louder in English"
@@ -6586,7 +6586,7 @@
       "Come back only if something goes wrong"
     ],
     "correct": 0,
-    "rationale": "Teach-back checks the clinician’s explanation, not the patient’s intelligence. It improves safety for medications and discharge plans."
+    "rationale": "Teach-back checks the clinician\u2019s explanation, not the patient\u2019s intelligence. It improves safety for medications and discharge plans."
   },
   {
     "id": "USER_comm-complete-sexual-assault-008",
@@ -6611,7 +6611,7 @@
     "options": [
       "Tell the patient to leave today or you cannot help",
       "Prescribe sedatives to reduce conflict at home",
-      "Validate the disclosure, assess immediate safety, discuss a safety plan and resources, and respect the patient’s pace unless mandatory reporting applies",
+      "Validate the disclosure, assess immediate safety, discuss a safety plan and resources, and respect the patient\u2019s pace unless mandatory reporting applies",
       "Call the partner into the room to discuss it",
       "Document nothing because it is private"
     ],
@@ -6622,7 +6622,7 @@
     "id": "USER_comm-complete-suicide-010",
     "cat": "Ethics & Legal",
     "sub": "General Ethics & Legal",
-    "text": "A depressed patient says, “Everyone would be better without me.” What should the physician ask?",
+    "text": "A depressed patient says, \u201cEveryone would be better without me.\u201d What should the physician ask?",
     "options": [
       "You do not really mean that, right?",
       "Are you thinking about killing yourself?",
@@ -6772,7 +6772,7 @@
     "id": "USER_comm-complete-end-of-life-020",
     "cat": "Ethics & Legal",
     "sub": "End of Life & MAiD",
-    "text": "A patient with advanced illness asks, “Am I dying?” What is the best response?",
+    "text": "A patient with advanced illness asks, \u201cAm I dying?\u201d What is the best response?",
     "options": [
       "I worry time may be limited. Can we talk about what matters most to you if things get worse?",
       "We should continue every treatment until the end",
@@ -6817,7 +6817,7 @@
     "id": "USER_comm-complete-doorknob-concern-023",
     "cat": "Ethics & Legal",
     "sub": "General Ethics & Legal",
-    "text": "At the end of a visit, a patient says, “One more thing, I had chest pressure yesterday.” What is best?",
+    "text": "At the end of a visit, a patient says, \u201cOne more thing, I had chest pressure yesterday.\u201d What is best?",
     "options": [
       "Tell the patient to search symptoms online",
       "Reassure because it happened yesterday",
@@ -6841,7 +6841,7 @@
       "Tell them all patients are treated the same"
     ],
     "correct": 2,
-    "rationale": "Cultural safety requires acknowledging the patient’s experience and adapting care to reduce harm."
+    "rationale": "Cultural safety requires acknowledging the patient\u2019s experience and adapting care to reduce harm."
   },
   {
     "id": "USER_comm-complete-cost-barrier-025",
@@ -6952,16 +6952,16 @@
     "id": "USER_eth-final-sdm-best-interests-057",
     "cat": "Ethics & Legal",
     "sub": "Consent & Capacity",
-    "text": "A substitute decision-maker asks for treatment that the team believes is outside the patient’s values and interests. What is best?",
+    "text": "A substitute decision-maker asks for treatment that the team believes is outside the patient\u2019s values and interests. What is best?",
     "options": [
       "Ask the hospital lawyer to decide at the bedside",
       "Ignore the substitute and proceed secretly",
-      "Clarify the patient’s prior wishes and values, explain medical options, and use the conflict-resolution process if disagreement remains",
+      "Clarify the patient\u2019s prior wishes and values, explain medical options, and use the conflict-resolution process if disagreement remains",
       "Transfer care immediately without discussion",
       "Do whatever the substitute asks"
     ],
     "correct": 2,
-    "rationale": "Substitute decisions should reflect prior capable wishes or best interests, not the substitute’s personal preference."
+    "rationale": "Substitute decisions should reflect prior capable wishes or best interests, not the substitute\u2019s personal preference."
   },
   {
     "id": "USER_eth-final-privacy-minimum-058",
@@ -6970,7 +6970,7 @@
     "text": "A mandatory report is required for a safety issue. What privacy principle still applies?",
     "options": [
       "Disclose only the information necessary to the appropriate authority and document the reason",
-      "Tell the patient’s employer as a courtesy",
+      "Tell the patient\u2019s employer as a courtesy",
       "Post the concern in the team chat broadly",
       "Send the entire lifetime chart automatically",
       "Delete the chart after reporting"
@@ -6985,7 +6985,7 @@
     "text": "A physician starts a virtual visit and learns the patient is currently in another province. What is best?",
     "options": [
       "Prescribe controlled medication without assessment",
-      "Confirm the patient’s location, assess urgency, and follow applicable licensing, privacy, and emergency-care requirements",
+      "Confirm the patient\u2019s location, assess urgency, and follow applicable licensing, privacy, and emergency-care requirements",
       "Continue without documenting location",
       "End the call even if there is an emergency",
       "Tell the patient to pretend they are local"
@@ -7111,7 +7111,7 @@
       "Ask the family to rewrite it"
     ],
     "correct": 2,
-    "rationale": "Prior capable wishes guide substitute decisions when applicable. Family distress should be supported but does not erase the patient’s values."
+    "rationale": "Prior capable wishes guide substitute decisions when applicable. Family distress should be supported but does not erase the patient\u2019s values."
   },
   {
     "id": "USER_eth-final-truthful-certificate-068",
@@ -7134,10 +7134,10 @@
     "sub": "General Ethics & Legal",
     "text": "A medical learner will perform part of a procedure. What should occur?",
     "options": [
-      "The patient should know the learner’s role and consent to their involvement according to the care context",
+      "The patient should know the learner\u2019s role and consent to their involvement according to the care context",
       "Learner status should be hidden to reduce anxiety",
       "Consent is unnecessary because learners need experience",
-      "Only the supervisor’s consent is needed",
+      "Only the supervisor\u2019s consent is needed",
       "The learner should proceed if the patient is sedated"
     ],
     "correct": 0,
@@ -7162,7 +7162,7 @@
     "id": "USER_cu-ethics-capacity-001",
     "cat": "Ethics & Legal",
     "sub": "Consent & Capacity",
-    "text": "A 47-year-old with schizophrenia refuses an elective operation. They accurately explain the diagnosis, the proposed operation, the important alternatives, and the likely consequences of declining it. Their decision differs from the surgical team’s recommendation. What is the best next step?",
+    "text": "A 47-year-old with schizophrenia refuses an elective operation. They accurately explain the diagnosis, the proposed operation, the important alternatives, and the likely consequences of declining it. Their decision differs from the surgical team\u2019s recommendation. What is the best next step?",
     "options": [
       "Declare the patient incapable because schizophrenia is present",
       "Ask the family to consent because the decision appears unwise",
@@ -7201,7 +7201,7 @@
       "Disclose the visit to family before assessing the young person"
     ],
     "correct": 3,
-    "rationale": "In most Canadian provinces and territories, a minor’s ability to consent depends on capacity rather than age alone. The clinician should assess whether the young person can understand and appreciate the proposed care and its consequences, while applying applicable provincial rules and mandatory-reporting obligations."
+    "rationale": "In most Canadian provinces and territories, a minor\u2019s ability to consent depends on capacity rather than age alone. The clinician should assess whether the young person can understand and appreciate the proposed care and its consequences, while applying applicable provincial rules and mandatory-reporting obligations."
   },
   {
     "id": "USER_cu-ethics-minor-incapable-004",
@@ -7213,22 +7213,22 @@
       "Treat the child as capable because they can state a preference",
       "Delay indefinitely because minors can never receive elective care",
       "Ask any accompanying adult to sign the consent",
-      "Obtain consent from the authorized parent or guardian, guided by the child’s best interests, and involve the child as much as possible"
+      "Obtain consent from the authorized parent or guardian, guided by the child\u2019s best interests, and involve the child as much as possible"
     ],
     "correct": 4,
-    "rationale": "When a minor lacks the capacity to consent, the authorized parent or guardian generally provides consent, guided by the child’s best interests. The child should still receive an age-appropriate explanation and be involved whenever possible."
+    "rationale": "When a minor lacks the capacity to consent, the authorized parent or guardian generally provides consent, guided by the child\u2019s best interests. The child should still receive an age-appropriate explanation and be involved whenever possible."
   },
   {
     "id": "USER_cu-ethics-family-confidentiality-005",
     "cat": "Ethics & Legal",
     "sub": "Confidentiality & Privacy",
-    "text": "A capable adult’s parent calls the clinic and asks whether the patient attended an appointment and what was discussed. The patient has not consented to any disclosure. What is the best response?",
+    "text": "A capable adult\u2019s parent calls the clinic and asks whether the patient attended an appointment and what was discussed. The patient has not consented to any disclosure. What is the best response?",
     "options": [
       "Provide a short summary because the caller is family",
       "Discuss the case if the parent promises not to tell anyone",
       "Confirm the appointment but withhold only the diagnosis",
       "Send the parent a copy of the chart after verifying identity",
-      "Maintain confidentiality and do not disclose information without the patient’s consent or a valid exception"
+      "Maintain confidentiality and do not disclose information without the patient\u2019s consent or a valid exception"
     ],
     "correct": 4,
     "rationale": "Confidentiality applies to the fact of a clinical relationship as well as to diagnosis and treatment details. Family relationship alone does not create authority to receive information about a capable adult."
@@ -7237,7 +7237,7 @@
     "id": "USER_cu-ethics-police-confidentiality-006",
     "cat": "Ethics & Legal",
     "sub": "Mandatory Reporting & Public Safety",
-    "text": "Police ask an emergency physician to provide a patient’s medical record after an assault. The patient is capable, refuses consent, and no legal authority requiring disclosure has been presented. What is the most appropriate action?",
+    "text": "Police ask an emergency physician to provide a patient\u2019s medical record after an assault. The patient is capable, refuses consent, and no legal authority requiring disclosure has been presented. What is the most appropriate action?",
     "options": [
       "Give only the laboratory results without consent",
       "Give the record because the investigation involves a serious offence",
@@ -7267,7 +7267,7 @@
     "id": "USER_cu-ethics-duty-report-008",
     "cat": "Ethics & Legal",
     "sub": "Mandatory Reporting & Public Safety",
-    "text": "A physician identifies a possible duty to report a patient’s fitness to drive. The exact requirement differs by province. Which approach is best?",
+    "text": "A physician identifies a possible duty to report a patient\u2019s fitness to drive. The exact requirement differs by province. Which approach is best?",
     "options": [
       "Ignore the concern because reporting rules differ between provinces",
       "Review the applicable provincial law and College guidance, act on reasonable grounds in good faith, and document the rationale, recipient, and information disclosed",
@@ -7285,13 +7285,13 @@
     "text": "A medication administration error caused symptomatic hypoglycemia, which was promptly treated without lasting harm. The patient is now stable. What is the most appropriate communication plan?",
     "options": [
       "Provide necessary care and disclose the poor clinical outcome openly and honestly as soon as reasonably possible, including known facts and the follow-up plan",
-      "Ask another clinician to disclose without first addressing the patient’s care",
+      "Ask another clinician to disclose without first addressing the patient\u2019s care",
       "Avoid discussing the event because the patient recovered",
       "Change the chart so the event is less visible",
       "Wait to disclose until a complaint is filed"
     ],
     "correct": 0,
-    "rationale": "Healthcare providers have ethical, professional, and legal obligations to communicate openly about harm from healthcare delivery. The patient’s immediate clinical needs come first, followed by timely, factual communication and appropriate follow-up."
+    "rationale": "Healthcare providers have ethical, professional, and legal obligations to communicate openly about harm from healthcare delivery. The patient\u2019s immediate clinical needs come first, followed by timely, factual communication and appropriate follow-up."
   },
   {
     "id": "USER_cu-ethics-minimum-disclosure-010",
@@ -9969,7 +9969,7 @@
     "sub": "Mandatory Reporting & Public Safety",
     "text": "Police ask for the chart of a patient suspected of theft. The patient has not consented, and police provide no warrant or court order. What is the best response?",
     "options": [
-      "Contact the patient’s employer",
+      "Contact the patient\u2019s employer",
       "Destroy the chart",
       "Release the chart because police requested it",
       "Give a verbal summary instead",
@@ -10000,10 +10000,10 @@
     "text": "A patient has a medical condition that may make driving dangerous. What is the most appropriate physician action?",
     "options": [
       "Ignore the issue because driving is unrelated to healthcare",
-      "Assess and counsel the patient, document the discussion, and follow the applicable jurisdiction’s reporting law",
+      "Assess and counsel the patient, document the discussion, and follow the applicable jurisdiction\u2019s reporting law",
       "Report only if the family requests it",
       "Use the same reporting rule in every province",
-      "Notify the patient’s employer"
+      "Notify the patient\u2019s employer"
     ],
     "correct": 1,
     "rationale": "Fitness-to-drive reporting rules differ by province and territory. The clinician should assess risk, counsel the patient, document, and follow the applicable law."
@@ -10017,7 +10017,7 @@
       "Consider lawful protective disclosure, limited to information necessary to address the risk",
       "Never disclose without written consent",
       "Wait until harm occurs",
-      "Disclose the patient’s full lifetime record",
+      "Disclose the patient\u2019s full lifetime record",
       "Publish the threat to the entire care team"
     ],
     "correct": 0,
@@ -10042,7 +10042,7 @@
     "id": "USER_stage-ethics-correct-chart-006",
     "cat": "Ethics & Legal",
     "sub": "Confidentiality & Privacy",
-    "text": "A physician discovers that yesterday’s progress note contains an incorrect medication dose. What is the best documentation practice?",
+    "text": "A physician discovers that yesterday\u2019s progress note contains an incorrect medication dose. What is the best documentation practice?",
     "options": [
       "Erase the original entry",
       "Recreate the entire chart",
@@ -10074,7 +10074,7 @@
     "sub": "Patient Safety & Disclosure",
     "text": "During the first disclosure discussion after a patient safety incident, the cause remains uncertain. Which communication is best?",
     "options": [
-      "Withhold the patient’s current clinical status",
+      "Withhold the patient\u2019s current clinical status",
       "Assign blame to the most junior clinician",
       "State that negligence definitely occurred",
       "Share known facts, avoid speculation or blame, and commit to follow-up as more becomes known",
@@ -10102,9 +10102,9 @@
     "id": "USER_stage-ethics-safety-escalation-010",
     "cat": "Ethics & Legal",
     "sub": "Patient Safety & Disclosure",
-    "text": "A trainee believes a colleague’s proposed action creates an immediate, serious risk to a patient. What is the best response?",
+    "text": "A trainee believes a colleague\u2019s proposed action creates an immediate, serious risk to a patient. What is the best response?",
     "options": [
-      "Alter the colleague’s order without communication",
+      "Alter the colleague\u2019s order without communication",
       "Wait until after harm occurs",
       "Remain silent to preserve collegiality",
       "Address immediate safety, communicate respectfully, and escalate through appropriate clinical channels if unresolved",
@@ -10862,5 +10862,380 @@
     "rationale": "Canadian immunization guidance recommends recombinant zoster vaccine for immunocompetent adults fifty years and older, given as two intramuscular doses two to six months apart, because it is highly effective against shingles and postherpetic neuralgia and protection persists for years. Prior chickenpox does not prevent reactivation of latent varicella-zoster virus; indeed, it is the prerequisite for shingles. The live zoster vaccine is no longer the preferred product in Canada and is unsuitable for many immunocompromised patients. Waiting until eighty leaves decades of preventable risk, since incidence rises from middle age. Daily antiviral prophylaxis is not indicated for immunocompetent adults and adds cost and adverse effects.",
     "sub": "Preventive Care & Screening",
     "text": "A healthy 58-year-old woman asks about shingles prevention after her neighbour developed postherpetic neuralgia. She had chickenpox as a child, has a normal immune system, takes no immunosuppressants, and has never received a zoster vaccine. She is up to date with influenza and COVID vaccination and has no vaccine allergy. What is the most appropriate recommendation in Canadian primary care?"
+  },
+  {
+    "cat": "Population & Prevention",
+    "correct": 0,
+    "id": "REFILL2-2026-PREV-001",
+    "options": [
+      "Fecal immunochemical test every two years, with colonoscopy if the result is positive",
+      "Colonoscopy every five years starting now because it is the only acceptable screening test",
+      "No screening until age 65, when colorectal cancer becomes common enough to justify testing",
+      "Annual carcinoembryonic antigen blood testing, with imaging only if the level rises",
+      "Flexible sigmoidoscopy every year combined with a digital rectal examination at each visit"
+    ],
+    "rationale": "For average-risk adults aged 50 to 74, Canadian guidance supports stool-based screening with fecal immunochemical testing every two years, followed by colonoscopy after a positive result to find and remove polyps or diagnose cancer. Colonoscopy is an acceptable screening option in some programs, but it is not required every five years for average-risk people and carries sedation, bleeding, and perforation risks. Waiting until 65 misses the recommended screening window. Carcinoembryonic antigen is not a screening test. Annual sigmoidoscopy is unnecessarily frequent and examines only part of the colon, so it is not the preferred population strategy. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result.",
+    "sub": "Screening & Prevention",
+    "text": "A 58-year-old woman in Ontario with no bowel symptoms, no family history of colorectal cancer, and average risk asks about screening after reading that colonoscopy is the most complete test. She has no anemia, weight loss, or change in bowel habit, and she prefers to avoid an invasive procedure if a reasonable alternative exists. Which screening approach is most appropriate for her in Canada? She is up to date with immunizations, has no inflammatory bowel disease, and would accept colonoscopy promptly if a noninvasive test suggested bleeding or another abnormality requiring direct visualization and biopsy."
+  },
+  {
+    "cat": "Population & Prevention",
+    "correct": 1,
+    "id": "REFILL2-2026-PREV-002",
+    "options": [
+      "Annual chest X-ray, because it is inexpensive and detects most early lung cancers",
+      "Low-dose CT annually for three consecutive years through an organized screening program",
+      "Sputum cytology every six months, because malignant cells appear before imaging changes",
+      "No screening is possible, so reassurance and smoking abstinence are the only options",
+      "PET-CT every two years, because metabolic imaging is the most sensitive screening tool"
+    ],
+    "rationale": "This man is 67 with a 38 pack-year history and quit within the past 15 years, placing him in the high-risk group for whom Canadian guidance recommends annual low-dose CT for three consecutive years, ideally within an organized program with shared decision-making about false positives and follow-up. Chest X-ray and sputum cytology have not shown the mortality benefit needed for screening. Saying no screening exists ignores the evidence for low-dose CT in selected heavy smokers. PET-CT is not a population screening test because of cost, radiation, and false positives from inflammation. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result.",
+    "sub": "Screening & Prevention",
+    "text": "A 67-year-old man smoked one pack daily for 38 years and quit six years ago. He has mild chronic obstructive pulmonary disease, no hemoptysis, no weight loss, and no prior lung cancer. He asks whether a chest X-ray every year would catch lung cancer early. Which screening recommendation best fits his risk profile and Canadian guidance? He remains physically active, has no prior chest imaging for comparison, and understands that screening can produce false-positive findings that sometimes require repeat imaging, biopsy, and several weeks of uncertainty before resolution."
+  },
+  {
+    "cat": "Population & Prevention",
+    "correct": 2,
+    "id": "REFILL2-2026-PREV-003",
+    "options": [
+      "CT angiography of the abdomen every five years to measure aortic diameter precisely",
+      "Ankle-brachial index testing to estimate the size of any aortic aneurysm present",
+      "Abdominal ultrasound once to screen for an abdominal aortic aneurysm",
+      "Echocardiography to look for associated aortic root dilatation and valve disease",
+      "No screening, because aneurysms are only investigated after rupture symptoms develop"
+    ],
+    "rationale": "Men aged 65 to 80 who have ever smoked benefit from one-time abdominal ultrasound screening for abdominal aortic aneurysm, because early detection allows surveillance or elective repair before rupture. Ultrasound is accurate, inexpensive, and avoids radiation and contrast. CT angiography is reserved for diagnosis, operative planning, or when ultrasound is inadequate, not routine screening. Ankle-brachial index assesses peripheral arterial disease and does not measure the aorta. Echocardiography does not screen the abdominal aorta. Waiting for symptoms is dangerous because rupture is often the first presentation and carries very high mortality. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result.",
+    "sub": "Screening & Prevention",
+    "text": "A 68-year-old man who smoked for 30 years but quit a decade ago attends for a periodic health visit. He has treated hypertension, no abdominal pain, no pulsatile mass on examination, and no family history of aneurysm. He has never had abdominal imaging. Which one-time screening test is recommended for him? His father died of myocardial infarction at age 72, his lipids are treated, and he asks whether one normal examination of his abdomen is enough to exclude a dangerous aneurysm permanently."
+  },
+  {
+    "cat": "Population & Prevention",
+    "correct": 3,
+    "id": "REFILL2-2026-PREV-004",
+    "options": [
+      "Stop screening permanently because vaccination eliminates all cervical cancer risk",
+      "Screen annually with both Pap testing and colposcopy to maximize detection",
+      "Restart screening only after age 40, when cervical cancer incidence begins to rise",
+      "Continue cervical screening every three years until age 69 despite vaccination",
+      "Use HPV urine testing at home every year instead of clinician-collected screening"
+    ],
+    "rationale": "HPV vaccination greatly reduces cervical cancer risk but does not cover every oncogenic HPV type and does not treat infections acquired before vaccination, so vaccinated people still follow routine cervical screening. In most Canadian programs, screening is offered every three years from the mid-twenties until about age 69 for people with a cervix and prior normal results, although some jurisdictions are moving to primary HPV testing at longer intervals. Annual Pap plus colposcopy causes unnecessary procedures. Delaying until 40 or relying on unvalidated home urine testing would miss preventable precancer. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result.",
+    "sub": "Screening & Prevention",
+    "text": "A 29-year-old woman has had regular cervical screening with normal results. She received HPV vaccination at age 14, is in a mutually monogamous relationship, does not smoke, and has no immunosuppression or prior abnormal screening. She asks whether she still needs Pap testing and how often. What is the most appropriate advice in most Canadian programs? She has no abnormal bleeding, pelvic pain, or discharge, takes no immunosuppressants, and her last three screening results over the past nine years were all reported as negative for intraepithelial lesion or malignancy."
+  },
+  {
+    "cat": "Population & Prevention",
+    "correct": 4,
+    "id": "REFILL2-2026-PREV-005",
+    "options": [
+      "Random glucose only, repeated in five years if the value is below the diabetes threshold",
+      "Oral glucose tolerance test for every high-risk adult as the required first screening test",
+      "Urine glucose dipstick at home monthly, because glycosuria appears before blood glucose rises",
+      "No testing until symptoms develop, because screening asymptomatic adults has no benefit",
+      "Fasting plasma glucose or HbA1c now, with confirmatory testing if in the diabetes range"
+    ],
+    "rationale": "Adults at high risk on a validated risk tool such as CANRISK should be screened with fasting plasma glucose or HbA1c, and an asymptomatic result in the diabetes range requires confirmatory repeat testing before diagnosis. A single random glucose is less standardized for screening and a five-year delay is too long for a high-risk person. Oral glucose tolerance testing is useful in selected situations, such as pregnancy or discordant results, but is not mandatory first-line screening for everyone. Urine glucose is insensitive. Waiting for symptoms delays detection of diabetes and its complications. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result.",
+    "sub": "Screening & Prevention",
+    "text": "A 46-year-old man with obesity, a parent with type 2 diabetes, and a sedentary job has a CANRISK score in the high range. He has no polyuria, thirst, weight loss, or blurred vision, and his blood pressure is 132/84 mm Hg. Which investigation is the most appropriate next step for diabetes screening? His waist circumference is elevated, he drinks sugar-sweetened beverages daily, and he asks whether a normal result would mean he can safely ignore lifestyle change and future repeat screening for many years."
+  },
+  {
+    "cat": "Population & Prevention",
+    "correct": 0,
+    "id": "REFILL2-2026-PREV-006",
+    "options": [
+      "Offer a statin for primary prevention because her estimated risk is high",
+      "Avoid statins until she has a myocardial infarction or stroke event",
+      "Use aspirin instead of a statin because bleeding risk is negligible at her age",
+      "Recommend niacin alone because raising HDL cholesterol prevents cardiovascular events",
+      "Repeat risk estimation in ten years before considering any preventive medication"
+    ],
+    "rationale": "A 10-year cardiovascular risk above 20 percent is high risk, and Canadian dyslipidemia guidance recommends statin therapy for primary prevention in this group to reduce myocardial infarction and stroke, alongside blood pressure control, activity, and diet. Waiting for a first event forfeits preventable benefit. Aspirin for primary prevention has a much less favourable balance because major bleeding offsets benefit in many adults. Niacin raises HDL but has not improved outcomes and causes adverse effects. Reassessing in ten years ignores a clearly elevated current risk that warrants treatment now. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result.",
+    "sub": "Screening & Prevention",
+    "text": "A 61-year-old woman with hypertension and dyslipidemia has an estimated 10-year cardiovascular risk of 22 percent. She does not smoke, has no diabetes or prior cardiovascular event, and her LDL cholesterol is 3.4 mmol/L. She asks whether a statin is worthwhile for prevention. Which recommendation is most appropriate? Her kidney function is normal, she has no muscle symptoms, and she is willing to take a daily tablet if the expected reduction in heart attack and stroke clearly outweighs inconvenience and adverse effects."
+  },
+  {
+    "cat": "Population & Prevention",
+    "correct": 1,
+    "id": "REFILL2-2026-PREV-007",
+    "options": [
+      "Bupropion is contraindicated in everyone who has ever smoked heavily",
+      "Varenicline with behavioural counselling and a set quit date",
+      "Nicotine patches must never be combined with short-acting nicotine replacement",
+      "Clonidine as first-line therapy because it has the highest quit rates",
+      "No medication, because pharmacotherapy does not improve long-term abstinence"
+    ],
+    "rationale": "Varenicline combined with behavioural counselling is among the most effective smoking-cessation strategies, roughly doubling or tripling quit success compared with unaided attempts, and is a reasonable first discussion for a motivated smoker without contraindications. Bupropion is another effective option, not contraindicated by heavy smoking itself, though seizure and eating disorders matter. Combination nicotine replacement with a patch plus gum or lozenge is actually more effective than a single product. Clonidine is a second-line agent with more adverse effects. Pharmacotherapy clearly improves abstinence, so withholding it would underserve this patient. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result.",
+    "sub": "Screening & Prevention",
+    "text": "A 52-year-old man smoking 20 cigarettes daily wants to quit after a friend had a myocardial infarction. He has no depression, seizure disorder, or eating disorder, and previous nicotine gum alone failed. He asks for the most effective medication option combined with counselling. Which choice is most appropriate to discuss first? He has tried quitting twice, gained weight each time, and wants a plan that also addresses cravings during work breaks, driving, and after meals, when his urge to smoke is strongest."
+  },
+  {
+    "cat": "Family Medicine",
+    "correct": 2,
+    "id": "REFILL2-2026-FM-001",
+    "options": [
+      "Stop all antihypertensives for two weeks to see whether blood pressure normalizes",
+      "Order renal artery stenting without imaging because resistant hypertension implies stenosis",
+      "Add spironolactone and evaluate for primary aldosteronism and sleep apnea",
+      "Reassure her that home readings below 160 systolic need no further treatment",
+      "Switch everything to a beta-blocker alone because it treats both pressure and snoring"
+    ],
+    "rationale": "Blood pressure above target on three drugs including a diuretic is resistant hypertension. Spironolactone is the preferred fourth agent when potassium and kidney function permit, and evaluation should look for secondary causes suggested here: low-normal potassium raises primary aldosteronism, while loud snoring and morning headaches suggest obstructive sleep apnea. Stopping therapy risks stroke and cardiac events. Renal artery intervention requires confirmed significant stenosis and selected indications, not assumption. Home averages of 152/90 are well above target. Beta-blocker monotherapy is weaker for blood pressure control and does not treat sleep apnea. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result.",
+    "sub": "Chronic Disease Management",
+    "text": "A 63-year-old woman with hypertension takes amlodipine, perindopril, and hydrochlorothiazide at good doses with confirmed adherence. Office blood pressure is repeatedly 158/92 mm Hg, home readings average 152/90, potassium is 3.4 mmol/L, and she snores loudly with morning headaches. Which investigation and management step is most appropriate next? She denies chest pain, dyspnea, edema, and neurologic symptoms, uses no nonsteroidal anti-inflammatory drugs or decongestants, and her creatinine and urine albumin results have remained stable over the past year."
+  },
+  {
+    "cat": "Family Medicine",
+    "correct": 3,
+    "id": "REFILL2-2026-FM-002",
+    "options": [
+      "Continue reliever-only treatment because symptoms are not daily",
+      "Add a long-acting beta-agonist alone without any inhaled corticosteroid",
+      "Prescribe oral prednisone monthly as preventive therapy between episodes",
+      "Use an inhaled corticosteroid-containing reliever or regular controller therapy",
+      "Stop all inhalers and rely on breathing exercises during future attacks"
+    ],
+    "rationale": "Needing a short-acting reliever several times weekly with night waking indicates uncontrolled asthma and higher exacerbation risk. Modern Canadian and international guidance favours inhaled corticosteroid-containing therapy, either regular low-dose controller treatment or an as-needed corticosteroid-formoterol reliever strategy where appropriate, because treating airway inflammation prevents severe attacks. Reliever-only therapy leaves inflammation untreated. Long-acting beta-agonist without corticosteroid is unsafe in asthma. Monthly oral steroids cause major harm without controlling baseline inflammation. Breathing exercises may help symptoms but cannot replace anti-inflammatory treatment or rescue care. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result.",
+    "sub": "Chronic Disease Management",
+    "text": "A 34-year-old woman with asthma uses a short-acting beta-agonist inhaler four times weekly and wakes at night twice monthly. She takes low-dose inhaled corticosteroid irregularly because she feels well between episodes. Spirometry shows reversible obstruction. Which change best reduces her risk of a severe exacerbation? She has had one urgent-care visit for wheeze in the past year, no hospital admission, and her inhaler technique and adherence improve when the plan is simplified and written clearly for daily use."
+  },
+  {
+    "cat": "Family Medicine",
+    "correct": 4,
+    "id": "REFILL2-2026-FM-003",
+    "options": [
+      "Daily benzodiazepine indefinitely because it is the safest long-term anxiolytic",
+      "Reassurance only, because generalized anxiety never responds to treatment",
+      "Antipsychotic monotherapy as the preferred initial treatment for worry",
+      "Alcohol at bedtime to improve sleep while anxiety settles on its own",
+      "Cognitive behavioural therapy, with an SSRI or SNRI if symptoms persist or impair function"
+    ],
+    "rationale": "Persistent excessive worry with somatic tension, insomnia, and impaired concentration fits generalized anxiety disorder. Cognitive behavioural therapy is first-line, and an SSRI or SNRI is appropriate when symptoms are moderate, persistent, or functionally impairing, with follow-up for response and adverse effects. Benzodiazepines give short-term relief but cause dependence, falls, and rebound anxiety, so they are not indefinite first-line therapy. Reassurance alone undertreats a disorder with effective options. Antipsychotics are not initial monotherapy for generalized anxiety. Alcohol worsens sleep architecture and anxiety over time. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result.",
+    "sub": "General Family Medicine",
+    "text": "A 47-year-old man reports six months of excessive worry about work, finances, and his children's safety. He has muscle tension, poor sleep, and difficulty concentrating, but no panic attacks, mania, psychosis, or suicidal thoughts. Thyroid tests and substance review are normal. He prefers to avoid sedating medication. Which first-line treatment plan is most appropriate? She continues to work full time but avoids social events, checks email repeatedly at night, and asks whether treatment can help without making her feel sedated or dependent on medication."
+  },
+  {
+    "cat": "Family Medicine",
+    "correct": 0,
+    "id": "REFILL2-2026-FM-004",
+    "options": [
+      "Urgent MRI of the lumbar spine because progressive motor weakness is a red flag",
+      "Plain lumbar X-ray to identify the disc level causing the radicular pain",
+      "No imaging ever, because back pain with weakness always resolves without assessment",
+      "Bone scan to exclude malignancy despite the absence of cancer risk features",
+      "CT myelogram as the routine first test for uncomplicated sciatica symptoms"
+    ],
+    "rationale": "Radicular pain with objective progressive motor weakness is a red flag that warrants urgent MRI to identify a compressive lesion that may need surgical referral, even without cauda equina symptoms. Plain X-ray cannot show disc herniation or nerve root compression and adds radiation. Refusing imaging ignores neurologic deficit. Bone scan is for suspected malignancy or infection, which are not suggested here. CT myelogram is invasive and reserved for selected cases when MRI is contraindicated or inconclusive. Documenting strength, reflexes, perianal sensation, and bladder function remains essential alongside imaging. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result.",
+    "sub": "General Family Medicine",
+    "text": "A 58-year-old warehouse worker has three weeks of low back pain after lifting. Pain radiates below the left knee with reduced ankle dorsiflexion, but bladder and bowel function are normal and there is no saddle anesthesia, fever, cancer history, or major trauma. Which investigation is most appropriate now? He has no unexplained weight loss, night pain unrelieved by rest, intravenous drug use, or recent infection, and analgesia has not improved the weakness over several days of modified duties."
+  },
+  {
+    "cat": "Family Medicine",
+    "correct": 1,
+    "id": "REFILL2-2026-FM-005",
+    "options": [
+      "No contraception is needed if she promises to stop the drug if she becomes pregnant",
+      "Pregnancy prevention with reliable contraception and pregnancy testing per program requirements",
+      "A single negative pregnancy test at any time in the past year is sufficient",
+      "Vitamin A supplements should be added to improve isotretinoin effectiveness",
+      "Blood donation during therapy is encouraged because the drug clears within hours"
+    ],
+    "rationale": "Isotretinoin is a potent teratogen, so reliable contraception, pregnancy testing, and enrolment in the applicable pregnancy-prevention program are essential before and during therapy, with counselling to stop and seek care immediately if pregnancy occurs. Promising to stop after conception is too late because exposure can occur before pregnancy is recognized. An old negative test does not exclude current pregnancy. Extra vitamin A increases toxicity. Blood donation is deferred during and for a period after isotretinoin because transfused blood could expose a pregnant recipient. Lipids, liver tests, mood, and mucocutaneous effects also need monitoring. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result.",
+    "sub": "Preventive Care & Screening",
+    "text": "A 19-year-old woman with severe nodular acne has scarring despite topical retinoid, benzoyl peroxide, and a course of oral doxycycline. She is sexually active with a new partner and uses condoms inconsistently. Isotretinoin is being considered. Which counselling and safety step is essential before starting therapy? She has no history of depression, inflammatory bowel disease, or hyperlipidemia, understands that treatment requires months of follow-up, and asks what safeguards are needed before the first prescription is written."
+  },
+  {
+    "cat": "Family Medicine",
+    "correct": 2,
+    "id": "REFILL2-2026-FM-006",
+    "options": [
+      "Add a stimulant each morning to counteract grogginess and prevent falls",
+      "Increase oxybutynin because urgency is the main cause of her falls",
+      "Taper and stop the sedating anticholinergic medicines, starting with lorazepam",
+      "Continue all medicines because stopping them in older adults is always dangerous",
+      "Replace amitriptyline with a higher dose of lorazepam for pain and sleep"
+    ],
+    "rationale": "This older adult has falls, orthostatic hypotension, and anticholinergic effects from lorazepam, oxybutynin, and amitriptyline, a high-risk combination for fractures, delirium, and functional decline. A gradual taper of the benzodiazepine and deprescribing anticholinergics, with safer alternatives for sleep, bladder symptoms, and pain, is the priority alongside vision, home safety, vitamin D, and physiotherapy assessment. Stimulants mask sedation without removing fall risk. More oxybutynin worsens anticholinergic burden. Continuing everything ignores harm, while more lorazepam deepens dependence and instability. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result.",
+    "sub": "Chronic Disease Management",
+    "text": "An 84-year-old woman living alone has fallen twice in three months. She takes lorazepam nightly, oxybutynin for urgency, and amitriptyline for neuropathic pain. She reports dry mouth, constipation, and morning grogginess. Blood pressure drops 28 mm Hg systolic on standing. Which medication review action is most appropriate? She has no focal neurologic deficit, her hemoglobin and thyroid tests are normal, and her daughter reports increasing forgetfulness and two near-falls in the bathroom during the night over the past month."
+  },
+  {
+    "id": "REFILL2-2026-EM-001",
+    "cat": "Emergency Medicine",
+    "sub": "Critical Care & Resuscitation",
+    "text": "A 74-year-old woman with pneumonia is febrile, confused, and hypotensive at 82/48 mm Hg despite one litre of crystalloid. Lactate is 4.6 mmol/L, urine output is minimal, and she needs increasing oxygen. Blood cultures were drawn and broad-spectrum antibiotics started. Which next step is most appropriate in ongoing septic shock management? Her oxygen requirement continues to rise, capillary refill is prolonged, and the team is reassessing for empyema or another source while avoiding excessive fluid in the setting of worsening respiratory failure.",
+    "options": [
+      "Give a beta-blocker to slow the heart rate and reduce myocardial oxygen demand",
+      "Wait six hours before vasopressors because fluids must always be completed first",
+      "Transfuse red cells to a hemoglobin of 140 g/L to correct tissue hypoxia",
+      "Start norepinephrine infusion and continue reassessing perfusion and source control",
+      "Start high-dose corticosteroids instead of vasopressors as the primary therapy"
+    ],
+    "correct": 3,
+    "rationale": "Persistent hypotension with elevated lactate, confusion, and oliguria after initial fluids is septic shock, and norepinephrine is the first-line vasopressor to restore mean arterial pressure while antibiotics, source control, and perfusion reassessment continue. Beta-blockade would worsen shock. Delaying vasopressors for a fixed fluid volume risks prolonged organ hypoperfusion, although balanced crystalloid should continue judiciously. Transfusion targets are restrictive in most critically ill patients, not 140 g/L. Hydrocortisone may be added for ongoing vasopressor-dependent shock, but it does not replace norepinephrine, antibiotics, or drainage of an infected source. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result."
+  },
+  {
+    "id": "REFILL2-2026-EM-002",
+    "cat": "Emergency Medicine",
+    "sub": "Neurology Emergencies",
+    "text": "A 69-year-old man arrives 100 minutes after sudden right-sided weakness and expressive aphasia. CT head shows no hemorrhage and no large established infarct. Blood pressure is 178/96 mm Hg, glucose is normal, platelets and INR are normal, and he takes no anticoagulant. Which treatment decision is most appropriate after stroke-team assessment? His wife confirms the exact onset time, he has had no recent surgery, bleeding, seizure, or head injury, and CT angiography is being arranged to look for a treatable large-vessel occlusion.",
+    "options": [
+      "Give aspirin and discharge home because symptoms may still resolve spontaneously",
+      "Lower blood pressure rapidly to 120/80 before any reperfusion treatment is considered",
+      "Start therapeutic heparin infusion immediately to prevent clot extension",
+      "Wait 24 hours to see whether deficits persist before deciding on reperfusion",
+      "Give intravenous thrombolysis if eligibility criteria are confirmed, without delaying for MRI"
+    ],
+    "correct": 4,
+    "rationale": "A disabling acute ischemic stroke within the thrombolysis window, with hemorrhage excluded and no contraindication identified, should receive intravenous thrombolysis promptly after stroke-team confirmation, because earlier treatment improves functional outcome. Blood pressure must be below the thrombolysis threshold, but aggressive lowering to normal is not required and delays care. Aspirin alone and discharge would miss reperfusion and secondary prevention workup. Heparin is not routine acute treatment and increases hemorrhage risk, especially around thrombolysis. Waiting a day loses the treatment window and increases disability. Large-vessel occlusion assessment for thrombectomy should proceed in parallel. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result."
+  },
+  {
+    "id": "REFILL2-2026-EM-003",
+    "cat": "Emergency Medicine",
+    "sub": "Cardiac Emergencies",
+    "text": "A 26-year-old woman develops lip swelling, wheeze, and hypotension minutes after eating shrimp at a restaurant. She is anxious, has urticaria, oxygen saturation 91 percent on room air, and blood pressure 84/50 mm Hg. Which immediate treatment is most important? She has no known drug allergy, takes no beta-blocker, and bystanders have called emergency services while restaurant staff search for an epinephrine auto-injector that nobody at the table is carrying.",
+    "options": [
+      "Intramuscular epinephrine into the lateral thigh, repeated as needed",
+      "Oral antihistamine alone, with observation for spontaneous improvement",
+      "Intravenous corticosteroid as the sole first treatment for airway swelling",
+      "Nebulized salbutamol only, because wheeze is the main problem to treat",
+      "Subcutaneous epinephrine, because intramuscular absorption is too rapid"
+    ],
+    "correct": 0,
+    "rationale": "Anaphylaxis with airway symptoms and hypotension requires immediate intramuscular epinephrine into the vastus lateralis, repeated every few minutes as needed, with oxygen, fluids, positioning, and emergency monitoring. Epinephrine reverses vasodilation, bronchospasm, and mucosal edema. Antihistamines help itch and urticaria but do not treat shock or airway obstruction. Corticosteroids act slowly and are not first-line. Salbutamol may adjunct bronchospasm but cannot replace epinephrine. Subcutaneous absorption is slower and less reliable than intramuscular injection in shock. Discharge planning includes an epinephrine auto-injector and allergy referral. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result."
+  },
+  {
+    "id": "REFILL2-2026-EM-004",
+    "cat": "Emergency Medicine",
+    "sub": "Endocrine Emergencies",
+    "text": "A 21-year-old man with type 1 diabetes missed insulin during gastroenteritis. He is drowsy, breathing deeply, glucose 31 mmol/L, pH 7.08, bicarbonate 6 mmol/L, anion gap elevated, and potassium 5.9 mmol/L with peaked T waves. Which management sequence is most appropriate in the emergency department? His abdomen is tender without guarding, chest examination is clear, cultures and infection screening are underway, and the intensive care unit has been notified because of drowsiness and severe metabolic acidosis.",
+    "options": [
+      "Insulin bolus alone without fluids because hyperglycemia is the only abnormality",
+      "Aggressive isotonic fluids, insulin infusion, and close potassium monitoring with replacement as it falls",
+      "Sodium bicarbonate for every patient with pH below 7.10 regardless of ventilation",
+      "Stop insulin until potassium normalizes completely to avoid intracellular shift",
+      "Oral fluids and discharge once glucose falls below 20 mmol/L"
+    ],
+    "correct": 1,
+    "rationale": "Severe diabetic ketoacidosis needs isotonic fluid resuscitation, a fixed-rate insulin infusion after initial assessment, and very close electrolyte monitoring because total-body potassium is depleted even when serum potassium is high, and insulin plus acidosis correction will drive potassium intracellularly. Insulin without fluids worsens hypovolemia and shock. Bicarbonate is reserved for selected severe acidemia with hemodynamic compromise or hyperkalemia concerns, not given automatically. Withholding insulin perpetuates ketogenesis. Discharge based only on glucose ignores anion gap closure, mental status, potassium, and the precipitating illness. Cardiac monitoring is essential with hyperkalemic ECG changes. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result."
+  },
+  {
+    "id": "REFILL2-2026-EM-005",
+    "cat": "Emergency Medicine",
+    "sub": "Trauma",
+    "text": "A 38-year-old cyclist is brought in after a handlebar injury to the left upper abdomen. He is pale, pulse 124/min, blood pressure 88/54 mm Hg, and FAST examination shows free fluid. He remains hypotensive after blood transfusion begins. Which next step is most appropriate? He has left shoulder-tip pain, a seatbelt mark across the abdomen, no obvious pelvic instability, and blood products are available while the operating room and interventional radiology teams are being notified simultaneously.",
+    "options": [
+      "CT abdomen with contrast to grade the splenic injury before any intervention",
+      "Discharge with analgesia because handlebar injuries are usually minor contusions",
+      "Immediate operative hemorrhage control with ongoing massive transfusion resuscitation",
+      "Endoscopy to look for a bleeding gastric ulcer as the likely source",
+      "Observation for 24 hours without blood products to see whether pressure recovers"
+    ],
+    "correct": 2,
+    "rationale": "Hypotension with free intraperitoneal fluid after blunt abdominal trauma indicates intra-abdominal hemorrhage until proven otherwise, and persistent instability despite transfusion requires immediate operative hemorrhage control with balanced massive transfusion and tranexamic acid where indicated. CT is appropriate only for hemodynamically stable patients who can safely leave the resuscitation area. Discharge or observation risks exsanguination. Endoscopy does not address traumatic hemoperitoneum. FAST-positive unstable trauma is a classic indication for laparotomy, while stable splenic injuries may be managed with embolization or observation in selected centres. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result."
+  },
+  {
+    "id": "REFILL2-2026-EM-006",
+    "cat": "Emergency Medicine",
+    "sub": "Toxicology",
+    "text": "A 31-year-old man is found unresponsive with pinpoint pupils, slow shallow breathing at six per minute, and cyanosis. A friend reports opioid use an hour earlier. Bag-mask ventilation improves oxygen saturation. Which additional treatment is most appropriate? There are no track marks suggesting another cause, glucose is normal, and the friend says the supply may have contained fentanyl mixed with a sedative that could prolong respiratory depression after initial improvement.",
+    "options": [
+      "Flumazenil to reverse opioid-induced respiratory depression immediately",
+      "Activated charcoal by mouth while he remains unresponsive and hypoventilating",
+      "Discharge as soon as he wakes, because naloxone effect always outlasts opioids",
+      "Naloxone titrated to restore breathing, with continued airway support and observation",
+      "Physostigmine to reverse central nervous system depression from opioids"
+    ],
+    "correct": 3,
+    "rationale": "Opioid overdose with hypoventilation needs airway support and naloxone titrated to adequate breathing rather than full alertness, followed by observation because naloxone may wear off before long-acting opioids and renarcotization can occur. Flumazenil reverses benzodiazepines and can precipitate seizures, especially with co-ingestants. Charcoal in an unresponsive hypoventilating patient risks aspiration and does not treat opioid toxicity. Immediate discharge after waking is unsafe without an observation period and harm-reduction planning. Physostigmine is for selected anticholinergic toxicity, not opioid overdose. Take-home naloxone and addiction referral should be offered. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result."
+  },
+  {
+    "id": "REFILL2-2026-SURG-001",
+    "cat": "Surgery",
+    "sub": "General Surgery",
+    "text": "A 27-year-old woman at 22 weeks of pregnancy has right-sided abdominal pain, fever, anorexia, and tenderness higher than McBurney point. Ultrasound does not visualize the appendix and shows no ovarian cyst. White cell count is elevated. Which investigation is most appropriate next to evaluate suspected appendicitis? She has no vaginal bleeding, contractions, urinary symptoms, or right lower quadrant mass, fetal heart activity is present, and the surgical and obstetric teams are both involved in her assessment.",
+    "options": [
+      "CT abdomen as the automatic first test despite available MRI",
+      "No imaging, because appendicitis cannot occur during pregnancy",
+      "Colonoscopy to inspect the appendiceal orifice for inflammation",
+      "Reassurance and discharge because leukocytosis is always normal in pregnancy",
+      "MRI abdomen and pelvis without gadolinium to visualize the appendix"
+    ],
+    "correct": 4,
+    "rationale": "Appendicitis remains a leading non-obstetric surgical emergency in pregnancy, and the appendix is displaced upward as the uterus grows. When ultrasound is inconclusive, MRI without gadolinium is preferred because it visualizes the appendix without ionizing radiation. CT is used when MRI is unavailable or the diagnosis remains uncertain and benefits outweigh fetal radiation concerns, not automatically first. Saying appendicitis cannot occur is false and dangerous. Colonoscopy is not an appendicitis test. Physiologic leukocytosis occurs in pregnancy, but fever, anorexia, and focal tenderness require proper evaluation and surgical consultation. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result."
+  },
+  {
+    "id": "REFILL2-2026-SURG-002",
+    "cat": "Surgery",
+    "sub": "General Surgery",
+    "text": "A 66-year-old man is five days post colectomy and develops fever 38.9 C, tachycardia, ileus, increasing abdominal pain, and purulent drain output. He is hypotensive after fluids and lactate is rising. Which complication must be excluded most urgently, and what is the key next step? His wound looks clean, chest examination shows only mild basal crackles, urine output has fallen, and the surgical team is concerned that simply observing him overnight could allow uncontrolled intra-abdominal sepsis to progress.",
+    "options": [
+      "Anastomotic leak; urgent CT with contrast if stable enough and surgical reassessment for source control",
+      "Atelectasis only; incentive spirometry and discharge planning without imaging",
+      "Urinary retention; catheterize and stop antibiotics because fever is expected",
+      "Wound dehiscence of skin only; apply a dressing and review in one week",
+      "Constipation; give laxatives and avoid imaging because ileus explains everything"
+    ],
+    "correct": 0,
+    "rationale": "Fever, tachycardia, ileus, worsening pain, purulent drainage, and shock several days after colectomy strongly suggest anastomotic leak with intra-abdominal sepsis. Urgent surgical reassessment, broad-spectrum antibiotics, resuscitation, and CT with contrast if the patient can be stabilized are needed to confirm and plan source control by drainage or reoperation. Atelectasis typically causes earlier low-grade fever and does not explain purulent output or shock. Retention and constipation do not account for this picture. Superficial wound problems still require inspection, but missing a leak can be fatal. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result."
+  },
+  {
+    "id": "REFILL2-2026-SURG-003",
+    "cat": "Surgery",
+    "sub": "General Surgery",
+    "text": "A 49-year-old woman finds a firm, non-tender 2 cm breast lump. Mammogram shows a suspicious spiculated mass, and ultrasound confirms a solid lesion. She has no skin changes or palpable nodes. Which diagnostic approach is most appropriate before definitive surgery? She has no nipple discharge, family history of breast cancer, or prior breast biopsy, and she asks why tissue sampling is needed when the imaging appearance already looks highly suspicious for malignancy.",
+    "options": [
+      "Immediate mastectomy without biopsy because imaging is sufficiently diagnostic",
+      "Core needle biopsy for histology and receptor status as part of triple assessment",
+      "Fine-needle aspiration of cyst fluid only, even though the lesion is solid",
+      "Reassurance and repeat examination in one year because painless lumps are benign",
+      "MRI-guided ablation without tissue diagnosis to avoid surgical scarring"
+    ],
+    "correct": 1,
+    "rationale": "A suspicious solid breast mass requires triple assessment: clinical examination, imaging, and tissue diagnosis, usually core needle biopsy, which provides histology, grade, and hormone receptor and HER2 status to plan surgery and systemic therapy. Proceeding to mastectomy without biopsy risks overtreatment and loses key prognostic information. Aspiration is for cysts and gives cytology rather than architecture. Painless firm spiculated masses are concerning for cancer, not reassuring. Ablation without diagnosis is inappropriate. Axillary node assessment and staging are then tailored to pathology and clinical findings. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result."
+  },
+  {
+    "id": "REFILL2-2026-PSY-001",
+    "cat": "Psychiatry",
+    "sub": "Psychopharmacology",
+    "text": "A 42-year-old man with treatment-resistant schizophrenia has taken clozapine for eight months with good response. He now has fever, sore throat, and malaise. Absolute neutrophil count is 0.4 x 10^9/L. Which action is most appropriate immediately? He has no cough, urinary symptoms, or new medication exposure, his psychosis remains controlled, and the laboratory repeats the count urgently to exclude a sampling or transcription error before treatment decisions are finalized.",
+    "options": [
+      "Continue clozapine and reassure him that sore throat is unrelated to treatment",
+      "Double the clozapine dose because fever indicates psychotic relapse",
+      "Stop clozapine, seek urgent medical assessment, and monitor for infection and neutropenia recovery",
+      "Add another antipsychotic and repeat blood work in three months",
+      "Prescribe an oral antihistamine and review only if psychosis worsens"
+    ],
+    "correct": 2,
+    "rationale": "Fever and sore throat with severe neutropenia on clozapine suggest clozapine-induced agranulocytosis, a potentially fatal adverse effect requiring immediate drug discontinuation, urgent medical evaluation, infection precautions, cultures and antibiotics as indicated, and close neutrophil monitoring. Continuing clozapine risks overwhelming sepsis. Increasing the dose or adding another antipsychotic worsens danger and delays care. Antihistamine treatment ignores the blood result. Rechallenge after true agranulocytosis is generally contraindicated, so psychiatry and hematology input are needed to plan alternative treatment once he recovers. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result."
+  },
+  {
+    "id": "REFILL2-2026-PSY-002",
+    "cat": "Psychiatry",
+    "sub": "Mood Disorders",
+    "text": "A 35-year-old woman started sertraline two weeks ago and yesterday began tramadol after a dental procedure. She is agitated, sweaty, tremulous, hyperreflexic with ankle clonus, and temperature is 38.6 C. Which diagnosis and immediate management are most appropriate? She has taken no antipsychotic, received no anesthetic, and has normal thyroid function, while her pupils are dilated, bowel sounds are increased, and creatine kinase is beginning to rise with ongoing muscle activity.",
+    "options": [
+      "Neuroleptic malignant syndrome; give dantrolene and continue sertraline and tramadol",
+      "Malignant hyperthermia; give succinylcholine to relax muscle rigidity",
+      "Thyroid storm; start propylthiouracil and continue all serotonergic medicines",
+      "Serotonin syndrome; stop serotonergic agents and provide supportive care with benzodiazepine sedation",
+      "Alcohol withdrawal; give thiamine alone and discharge once tremor improves"
+    ],
+    "correct": 3,
+    "rationale": "Agitation, diaphoresis, tremor, hyperreflexia, clonus, and fever after adding tramadol to an SSRI fit serotonin syndrome. Management is to stop serotonergic agents, provide supportive care, benzodiazepine sedation, cooling, fluids, and monitoring, with cyproheptadine considered in selected cases. Neuroleptic malignant syndrome follows dopamine blockade, typically with lead-pipe rigidity and reduced reflexes, not clonus. Malignant hyperthermia follows volatile anesthetics or succinylcholine, which would worsen it. Thyroid storm does not explain clonus after a serotonergic change. Alcohol withdrawal lacks this drug timeline and hyperreflexia pattern. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result."
+  },
+  {
+    "id": "REFILL2-2026-PSY-003",
+    "cat": "Psychiatry",
+    "sub": "Suicide & Emergency Psychiatry",
+    "text": "A 58-year-old man with depression says he has stockpiled pills and plans to take them tonight after his wife leaves. He refuses voluntary admission and tries to leave the emergency department. He understands the information but says he does not care if he dies. Which action is most appropriate in Canada? He has recently given away possessions, written a note, and stopped eating, and staff have removed access to belts and cords while a nurse remains with him and security is called to the department.",
+    "options": [
+      "Let him leave because understanding the information proves he has capacity to refuse",
+      "Call his wife to supervise him at home without any formal risk assessment",
+      "Document refusal and offer a routine clinic appointment in six weeks",
+      "Sedate him and discharge once calm, without involving psychiatry or security",
+      "Detain him for involuntary psychiatric assessment under provincial mental health legislation and ensure safety"
+    ],
+    "correct": 4,
+    "rationale": "A specific plan, means, timeframe, and refusal of voluntary help indicate imminent suicide risk requiring immediate safety measures and involuntary psychiatric assessment under the applicable provincial mental health act, with security, removal of means, collateral information, and psychiatric evaluation. Understanding information alone does not settle capacity when depression and intent impair appreciation of consequences, and public safety duties apply. Family supervision without assessment is inadequate for an imminent plan. A routine appointment in six weeks abandons a high-risk patient. Sedation and discharge do not address intent or ensure follow-up. The key is to match the intervention to the underlying risk and mechanism, reassess objectively after treatment begins, and arrange follow-up that detects complications early rather than relying on reassurance or a single test result."
   }
 ]
