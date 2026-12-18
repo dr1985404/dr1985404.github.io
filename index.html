@@ -223,6 +223,29 @@
     .daily-card { background: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%); border: 2px solid var(--blue); border-radius: 24px; padding: 20px; margin-bottom: 20px; position: relative; overflow: hidden; }
     .daily-badge { position: absolute; top: 0; right: 0; background: var(--blue); color: #fff; padding: 4px 15px; border-bottom-left-radius: 15px; font-size: 0.7rem; font-weight: 900; letter-spacing: 0.05em; }
   </style>
+
+  <!-- Professional polish step 1, 2026-12-18: CSS only, nothing removed -->
+  <style>
+    .hero-section{padding:44px 20px 38px;}
+    .hero-section h1{font-size:2rem;letter-spacing:-.02em;margin:0 0 8px;}
+    .hero-section p{font-size:1rem;margin:0 0 20px;}
+    .btn{padding:12px 20px;border-radius:999px;font-size:.95rem;box-shadow:0 4px 14px rgba(15,23,42,.12);}
+    .btn:hover{transform:translateY(-1px);}
+    .vault-stats{flex-wrap:wrap;gap:10px 22px;padding:12px 16px;}
+    .study-dashboard{margin:16px auto 4px;}
+    .dash-card{border-radius:16px;box-shadow:0 2px 10px rgba(15,23,42,.05);}
+    .main-tabs{max-width:1100px;margin:14px auto 0;border:1px solid var(--line);border-radius:999px;padding:6px;box-shadow:0 4px 16px rgba(15,23,42,.06);}
+    .tab{flex:1 1 0;min-width:0;border-radius:999px;padding:8px 4px;}
+    .tab.active{background:#eff6ff;}
+    .tab.active::after{display:none;}
+    .tab i{font-size:1.05rem;}
+    .dashboard{gap:14px;}
+    .sub-card{border-radius:18px;padding:18px 14px;box-shadow:0 2px 10px rgba(15,23,42,.05);}
+    .sub-card:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(29,78,216,.12);}
+    .sub-card:hover i{transform:none;}
+    .daily-card{border-radius:18px;border-width:1px;}
+    @media(max-width:640px){.hero-section{padding:34px 16px 30px}.hero-section h1{font-size:1.65rem}.btn{width:100%;max-width:320px}.tab span{font-size:.62rem}.main-tabs{margin:12px 10px 0}}
+  </style>
 </head>
 <body>
   <div id="loading-screen" class="loading-screen">
