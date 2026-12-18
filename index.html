@@ -1342,5 +1342,14 @@
     };
   })();
   </script>
+
+  <!-- Fullscreen exit fix, 2026-12-18 -->
+  <script>
+  window.bankFullscreen=function(){
+    var on=document.body.classList.toggle('bank-full');
+    if(on){ if(document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(function(){}); }
+    else if(document.fullscreenElement){ document.exitFullscreen().catch(function(){}); }
+  };
+  </script>
 </body>
 </html>
