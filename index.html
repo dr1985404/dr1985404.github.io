@@ -407,6 +407,25 @@
     .q-count-badge{background:rgba(255,255,255,.18);border-radius:999px;padding:3px 10px;font-size:.78rem;font-weight:800;margin-left:10px;}
     .mode-hint{font-size:.8rem;opacity:.72;margin:0 0 14px;text-align:center;}
   </style>
+
+  <!-- Bank interface upgrade, 2026-12-18: exam-style toolbar and bottom bar, nothing removed -->
+  <style>
+    #view-area .card{border-radius:10px;border:1px solid #cbd5e1;}
+    #view-area .card-header{background:#123a6d!important;padding:10px 14px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+    .bank-tool{background:#1d4e89;color:#fff;border:1px solid #3b6ea5;border-radius:4px;padding:6px 12px;font-weight:700;font-size:.82rem;cursor:pointer;}
+    .bank-tool:hover{background:#2563eb;}
+    .bank-qcount{margin:0 auto;background:#1d4e89;border:1px solid #3b6ea5;border-radius:4px;padding:6px 18px;font-weight:800;font-size:.85rem;}
+    .bank-panel{display:none;background:#f8fafc;border-bottom:1px solid #cbd5e1;padding:14px 18px;font-size:.9rem;line-height:1.6;}
+    .bank-panel textarea{width:100%;min-height:80px;border:1px solid #cbd5e1;border-radius:8px;padding:10px;}
+    #nav-btns{background:#123a6d;border-radius:8px;padding:10px;margin-top:14px;align-items:center;}
+    #nav-btns .btn{flex:0 0 auto;border-radius:4px;padding:9px 22px;}
+    #nav-btns .bank-spacer{flex:1;}
+    .option{border-radius:4px;border-color:#cbd5e1;background:#fff;}
+    .option::before{content:counter(opt,upper-alpha);background:transparent;border:2px solid #94a3b8;color:#334155;width:26px;height:26px;flex-basis:26px;}
+    .option.selected{border-color:#2563eb;background:#eff6ff;}
+    .option.selected::before{background:#2563eb;border-color:#2563eb;color:#fff;}
+    @media(max-width:640px){.bank-tool{padding:5px 8px;font-size:.75rem}.bank-qcount{order:5;width:100%;text-align:center}}
+  </style>
 </head>
 <body>
   <div id="loading-screen" class="loading-screen">
@@ -918,6 +937,60 @@
     }
     new MutationObserver(enhance).observe(document.getElementById('content-container'),{childList:true});
     enhance();
+  })();
+  </script>
+
+  <!-- Bank interface upgrade script, 2026-12-18: toolbar panels, flag, review; questions untouched -->
+  <script>
+  (function(){
+    var panels={
+      lab:'<strong>Lab Values</strong><br>Na 135-145 mmol/L &nbsp; K 3.5-5.0 &nbsp; Creatinine 45-110 umol/L &nbsp; Glucose fasting 3.9-5.5 mmol/L &nbsp; Hb 120-155 g/L (F), 135-175 (M) &nbsp; WBC 4-11 &nbsp; Platelets 150-400 &nbsp; TSH 0.4-4.5 mIU/L',
+      calc:'<strong>Calculator</strong><br><input id="bank-calc-in" placeholder="e.g. 70*1.5" style="padding:8px;border:1px solid #cbd5e1;border-radius:6px;width:180px"> <button class="bank-tool" onclick="document.getElementById(\'bank-calc-out\').textContent=Function(\'return \'+document.getElementById(\'bank-calc-in\').value.replace(/[^0-9+\-*/.() ]/g,\'\'))()">=</button> <strong id="bank-calc-out"></strong>',
+      notes:'<strong>Notes</strong><textarea id="bank-notes" placeholder="Write your note for this block..."></textarea>',
+      settings:'<strong>Settings</strong><br><button class="bank-tool" onclick="document.querySelector(\'#view-area .card-body\').style.fontSize=\'1rem\'">Normal text</button> <button class="bank-tool" onclick="document.querySelector(\'#view-area .card-body\').style.fontSize=\'1.15rem\'">Large text</button>'
+    };
+    window.bankPanel=function(k){
+      var p=document.getElementById('bank-panel'); if(!p)return;
+      if(p.dataset.open===k){p.style.display='none';p.dataset.open='';return;}
+      p.innerHTML=panels[k]; p.style.display='block'; p.dataset.open=k;
+      if(k==='notes'){var ta=document.getElementById('bank-notes'); ta.value=localStorage.getItem('bank_notes')||''; ta.oninput=function(){localStorage.setItem('bank_notes',ta.value);};}
+    };
+    window.bankFlag=function(){
+      var q=filteredQuestions[currentIdx]; if(!q)return;
+      var f=JSON.parse(localStorage.getItem('bank_flags')||'[]');
+      if(f.includes(q.id)) f=f.filter(function(x){return x!==q.id;}); else f.push(q.id);
+      localStorage.setItem('bank_flags',JSON.stringify(f)); enhance();
+    };
+    window.bankReview=function(){
+      var done=Object.keys(userSels).length;
+      alert('Review: answered '+done+' of '+filteredQuestions.length+' in this block. Flagged questions are saved on this device.');
+    };
+    window.bankEnd=function(){
+      if(typeof examMode!=='undefined' && examMode){ finishEx(); }
+      else { var done=filteredQuestions.filter(function(q){return answered.includes(q.id);}).length; alert('Block progress: '+done+' of '+filteredQuestions.length+' answered. Keep going, or go Back to choose another section.'); }
+    };
+    function enhance(){
+      var head=document.querySelector('#content-container .card-header');
+      if(head && !head.querySelector('.bank-tool')){
+        var tools='<button class="bank-tool" onclick="bankPanel(\'lab\')">Lab Values</button><button class="bank-tool" onclick="bankPanel(\'calc\')">Calculator</button><button class="bank-tool" onclick="bankPanel(\'notes\')">Notes</button><button class="bank-tool" onclick="bankPanel(\'settings\')">Settings</button>';
+        var qc='<span class="bank-qcount">Question '+(currentIdx+1)+' of '+filteredQuestions.length+'</span>';
+        var end='<button class="bank-tool" onclick="bankEnd()">End Block</button>';
+        head.insertAdjacentHTML('afterbegin',tools+qc+end);
+        var card=document.querySelector('#content-container .card');
+        if(card && !document.getElementById('bank-panel')){
+          var p=document.createElement('div'); p.id='bank-panel'; p.className='bank-panel';
+          card.insertBefore(p, card.querySelector('.card-body'));
+        }
+      }
+      var nav=document.getElementById('nav-btns');
+      if(nav && nav.children.length && !nav.querySelector('.bank-flag')){
+        var q=filteredQuestions[currentIdx];
+        var flagged=q && JSON.parse(localStorage.getItem('bank_flags')||'[]').includes(q.id);
+        nav.insertAdjacentHTML('beforeend','<span class="bank-spacer"></span><button class="bank-tool bank-flag" onclick="bankFlag()">'+(flagged?'Flagged':'Flag')+'</button><button class="bank-tool" onclick="bankReview()">Review</button>');
+      }
+    }
+    new MutationObserver(enhance).observe(document.getElementById('content-container'),{childList:true});
+    new MutationObserver(enhance).observe(document.getElementById('nav-btns'),{childList:true});
   })();
   </script>
 </body>
