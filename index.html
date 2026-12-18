@@ -988,9 +988,7 @@
           const installingWorker = reg.installing;
           installingWorker.onstatechange = () => {
             if (installingWorker.state === 'installed' && navigator.serviceWorker.controller) {
-              if (confirm("New version available! Refresh now?")) {
-                window.location.reload();
-              }
+              /* silent update: never block taps with a dialog */
             }
           };
         };
@@ -2248,7 +2246,7 @@
     }
   }
   ensureButtons();
-  new MutationObserver(ensureButtons).observe(document.body,{childList:true,subtree:true});
+  new MutationObserver(ensureButtons).observe(document.getElementById('content-container')||document.body,{childList:true,subtree:true});
 })();
 </script>
 <!-- Full Screen edge-to-edge, 2026-12-18: no inset panel/card, reserved top/bottom bars, nothing removed -->
@@ -2351,7 +2349,7 @@
     }
   }
   mark();
-  new MutationObserver(mark).observe(document.body,{childList:true,subtree:true});
+  new MutationObserver(mark).observe(document.getElementById('view-area')||document.body,{childList:true,subtree:true});
 })();
 </script>
 <!-- Full Screen bottom-bar reserve fix, 2026-12-18: nav bar can never overlap options; nothing removed -->
@@ -2479,7 +2477,7 @@
     var p=parts();
     if(isFs(p)) apply(); else restore();
   }
-  setInterval(tick,250);
+  setInterval(tick,1000);
   window.addEventListener('resize',tick);
   window.addEventListener('orientationchange',function(){ setTimeout(tick,80); setTimeout(tick,380); });
   if(window.visualViewport){
@@ -2545,7 +2543,7 @@
     var onQ=!q||q.classList.contains('active');
     document.body.classList.toggle('mv-hide-spec',!!onQ);
   }
-  setInterval(syncCards,200);
+  setInterval(syncCards,1000);
   document.addEventListener('click',function(){ setTimeout(syncCards,30); },true);
   syncCards();
 
@@ -2589,7 +2587,7 @@
       if(need>0) content.scrollTop+=need;
     }
   }
-  setInterval(fsTick,200);
+  setInterval(fsTick,500);
   window.addEventListener('resize',fsTick);
   if(window.visualViewport) window.visualViewport.addEventListener('resize',fsTick);
   fsTick();
@@ -2775,7 +2773,7 @@
     if(el) mo.observe(el,{attributes:true,attributeFilter:['style','class'],childList:true});
   });
 
-  setInterval(retarget,150);
+  setInterval(retarget,2000);
   window.addEventListener('resize',retarget);
   window.addEventListener('orientationchange',schedule);
   if(window.visualViewport){
@@ -3242,10 +3240,7 @@
   placeFsButton();
   var fsIv=setInterval(function(){ if(placeFsButton()) clearInterval(fsIv); },300);
   setTimeout(function(){ clearInterval(fsIv); placeFsButton(); },60000);
-  try{
-    new MutationObserver(function(){ placeFsButton(); })
-      .observe(document.body,{childList:true,subtree:true});
-  }catch(e){}
+  /* placeFsButton: interval above is enough; no body-wide observer */
 
   /* ---------- 2) Fresh-test session overlay ---------- */
   var fresh=null; // {ids:{}, sels:{}, flags:{}, mode:''}
@@ -3458,5 +3453,6 @@
   },true);
 })();
 </script>
+<style>button,select,.option,.main-tab{touch-action:manipulation;-webkit-tap-highlight-color:transparent} #loading-screen{pointer-events:none}</style>
 </body>
 </html>
