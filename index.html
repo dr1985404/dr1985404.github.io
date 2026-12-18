@@ -461,6 +461,11 @@
     .bank-navgrid button.flagged{box-shadow:inset 0 0 0 2px #f59e0b;}
     .bank-timer{font-weight:900;color:#fde68a;min-width:64px;text-align:center;}
   </style>
+
+  <!-- Audit fix, 2026-12-18: remove duplicate hero buttons, nothing deleted from bank -->
+  <style>
+    .hero .btn-light{display:none!important;}
+  </style>
 </head>
 <body>
   <div id="loading-screen" class="loading-screen">
@@ -1143,6 +1148,64 @@
     }
     new MutationObserver(enhance).observe(document.getElementById('content-container'),{childList:true,subtree:true});
     setInterval(function(){var el=document.getElementById('bank-timer'); if(el) el.textContent=fmt(Math.floor((Date.now()-startTime)/1000));},1000);
+  })();
+  </script>
+
+  <!-- Audit fix script, 2026-12-18: working End, Review, Navigator, Calculator -->
+  <script>
+  (function(){
+    function panel(html){
+      var p=document.getElementById('bank-panel');
+      if(!p){var card=document.querySelector('#content-container .card'); if(!card)return; p=document.createElement('div'); p.id='bank-panel'; p.className='bank-panel'; card.insertBefore(p,card.querySelector('.card-body'));}
+      p.innerHTML=html; p.style.display='block'; p.dataset.open='audit';
+      p.scrollIntoView({behavior:'smooth',block:'center'});
+    }
+    window.bankReview=function(){
+      var flagged=[]; try{flagged=JSON.parse(localStorage.getItem('bank_flags')||'[]');}catch(e){}
+      var rows=filteredQuestions.map(function(q,i){
+        var st=userSels[i]!==undefined?'Answered':'Not answered';
+        var fl=flagged.indexOf(q.id)>=0?' • Flagged':'';
+        return '<button class="bank-tool" style="margin:3px" onclick="currentIdx='+i+';showQ()">Q'+(i+1)+' '+st+fl+'</button>';
+      }).join('');
+      panel('<strong>Review this block</strong><br>Answered '+Object.keys(userSels).length+' of '+filteredQuestions.length+'. Tap any question to jump to it.<br><br>'+rows);
+    };
+    window.bankEnd=function(){
+      if(typeof examMode!=='undefined' && examMode){ finishEx(); return; }
+      var done=filteredQuestions.filter(function(q){return answered.indexOf(q.id)>=0;}).length;
+      panel('<strong>End of block check</strong><br>You answered '+done+' of '+filteredQuestions.length+' in Study mode.<br><br><button class="bank-tool" onclick="bankReview()">Review questions</button> <button class="bank-tool" onclick="document.getElementById(\'back-btn\').click()">Choose another section</button>');
+    };
+    window.bankCalcGo=function(){
+      var v=document.getElementById('bank-calc-in').value.replace(/[^0-9+\-*/.() ]/g,'');
+      var out=document.getElementById('bank-calc-out');
+      try{
+        var tokens=v.match(/(\d+\.?\d*|[+\-*/()])/g)||[]; var pos=0;
+        function parseExpr(){var x=parseTerm(); while(tokens[pos]==='+'||tokens[pos]==='-'){var op=tokens[pos++]; var y=parseTerm(); x=op==='+'?x+y:x-y;} return x;}
+        function parseTerm(){var x=parseFactor(); while(tokens[pos]==='*'||tokens[pos]==='/'){var op=tokens[pos++]; var y=parseFactor(); x=op==='*'?x*y:x/y;} return x;}
+        function parseFactor(){if(tokens[pos]==='('){pos++; var x=parseExpr(); pos++; return x;} if(tokens[pos]==='-'){pos++; return -parseFactor();} return parseFloat(tokens[pos++]);}
+        var r=parseExpr(); out.textContent=isFinite(r)?('= '+Math.round(r*10000)/10000):'Error';
+      }catch(e){out.textContent='Error';}
+    };
+    var oldPanel=window.bankPanel;
+    window.bankPanel=function(k){
+      if(k==='calc'){panel('<strong>Calculator</strong><br><input id="bank-calc-in" placeholder="e.g. 70*1.5" style="padding:8px;border:1px solid #cbd5e1;border-radius:6px;width:180px" onkeydown="if(event.key===\'Enter\')bankCalcGo()"> <button class="bank-tool" onclick="bankCalcGo()">=</button> <strong id="bank-calc-out"></strong>'); return;}
+      if(oldPanel) oldPanel(k);
+    };
+    function fix(){
+      var head=document.querySelector('#content-container .card-header');
+      if(head){
+        head.querySelectorAll('.bank-tool').forEach(function(b){if(b.textContent==='End Block') b.style.display='none';});
+        if(!head.querySelector('.bank-navbtn2')){
+          var nb=document.createElement('button'); nb.className='bank-tool bank-navbtn2'; nb.textContent='Navigator';
+          nb.onclick=function(){window.bankReview();};
+          head.appendChild(nb);
+        }
+      }
+      var prev=document.querySelector('#nav-btns .btn');
+      if(prev && typeof currentIdx!=='undefined'){prev.disabled=(currentIdx===0); prev.style.opacity=currentIdx===0?'.45':'1';}
+    }
+    new MutationObserver(fix).observe(document.getElementById('content-container'),{childList:true,subtree:true});
+    new MutationObserver(fix).observe(document.getElementById('nav-btns'),{childList:true});
+    fix();
   })();
   </script>
 </body>
