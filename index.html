@@ -293,6 +293,14 @@
     section[aria-label="MCCQE1 study sections"] a{background:#fff!important;border-left-width:5px!important;border-top-width:1px!important;border-right-width:1px!important;border-bottom-width:1px!important;}
     .progress-label{max-width:1100px;margin:20px auto 0;padding:0 20px;font-size:.78rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;opacity:.55;}
   </style>
+
+  <!-- Professional polish step 5, 2026-12-18: trust strip, nothing removed -->
+  <style>
+    .trust-strip{max-width:1100px;margin:18px auto 0;padding:0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:11px;}
+    .trust-item{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;}
+    .trust-item strong{display:block;font-size:.95rem;margin-bottom:3px;}
+    .trust-item span{font-size:.82rem;opacity:.72;line-height:1.45;}
+  </style>
 </head>
 <body>
   <div id="loading-screen" class="loading-screen">
@@ -339,6 +347,11 @@
       <div>✅ <span id="total-solved" class="stat-val">0</span> Solved</div>
     </div>
 
+    <section class="trust-strip" aria-label="Why MediVault Pro">
+      <div class="trust-item"><strong>6,000+ free questions</strong><span>Canadian MCCQE1-style practice, no subscription.</span></div>
+      <div class="trust-item"><strong>Explained answers</strong><span>Learn why the right answer wins and the others lose.</span></div>
+      <div class="trust-item"><strong>Made for IMGs in Canada</strong><span>Study plans, screening, ethics, and pathway guides.</span></div>
+    </section>
     <p class="progress-label">Your progress</p>
     <div class="study-dashboard">
       <div class="dash-card"><div class="dash-icon">⏳</div><div class="dash-info"><p class="dash-label">Exam Countdown</p><p id="exam-timer" class="dash-value">-- Days</p></div></div>
