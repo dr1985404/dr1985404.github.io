@@ -2340,5 +2340,140 @@
   new MutationObserver(mark).observe(document.body,{childList:true,subtree:true});
 })();
 </script>
+<!-- Full Screen bottom-bar reserve fix, 2026-12-18: nav bar can never overlap options; nothing removed -->
+<style>
+  /* Stronger specificity than every earlier fullscreen/sticky rule:
+     exit row, mode, progress, scrolling content, then static bottom bar. */
+  body.mv-fullscreen #view-area.mv-fs-target{
+    display:flex!important;flex-direction:column!important;
+    height:var(--mv-vh)!important;max-height:var(--mv-vh)!important;
+    overflow:hidden!important;padding:0!important;box-sizing:border-box!important;
+  }
+  body.mv-fullscreen #view-area.mv-fs-target > #mv-exit-fs{
+    order:-3!important;flex:0 0 auto!important;position:static!important;
+    margin:calc(6px + env(safe-area-inset-top)) calc(10px + env(safe-area-inset-right)) 6px auto!important;
+    padding:10px 16px!important;
+  }
+  body.mv-fullscreen #view-area.mv-fs-target > #mode-panel{order:-2!important;flex:0 0 auto!important;margin:0!important;padding:6px calc(12px + env(safe-area-inset-right)) 6px calc(12px + env(safe-area-inset-left))!important;}
+  body.mv-fullscreen #view-area.mv-fs-target > #progress-section{order:-1!important;flex:0 0 auto!important;margin:0!important;padding:6px calc(16px + env(safe-area-inset-right)) 2px calc(16px + env(safe-area-inset-left))!important;}
+  body.mv-fullscreen #view-area.mv-fs-target > #content-container{
+    order:0!important;flex:1 1 auto!important;min-height:0!important;
+    overflow-y:auto!important;overflow-x:hidden!important;
+    padding-bottom:16px!important;box-sizing:border-box!important;
+    -webkit-overflow-scrolling:touch;overscroll-behavior:contain;
+  }
+  body.mv-fullscreen #view-area.mv-fs-target > #nav-btns{
+    order:1!important;flex:0 0 auto!important;position:static!important;
+    top:auto!important;bottom:auto!important;left:auto!important;right:auto!important;
+    z-index:auto!important;transform:none!important;
+    width:100%!important;max-width:none!important;margin:0!important;box-sizing:border-box!important;
+    border-radius:0!important;box-shadow:none!important;
+    padding:10px calc(12px + env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) calc(12px + env(safe-area-inset-left))!important;
+  }
+  body.mv-fullscreen #view-area.mv-fs-target > .mv-fs-back{order:2!important;display:none!important;}
+  /* Card must not force the scroll area taller than its reserved box */
+  body.mv-fullscreen #view-area.mv-fs-target .card{min-height:0!important;height:auto!important;}
+  /* Compact fullscreen spacing so stem + options fit above the bar */
+  body.mv-fullscreen #view-area.mv-fs-target .card-header{padding:8px 12px!important;}
+  body.mv-fullscreen #view-area.mv-fs-target .card-body{
+    padding:14px calc(16px + env(safe-area-inset-right)) 20px calc(16px + env(safe-area-inset-left))!important;
+  }
+  body.mv-fullscreen #view-area.mv-fs-target .option{
+    padding:11px 14px!important;margin-bottom:9px!important;
+    scroll-margin-bottom:24px!important;scroll-margin-top:12px!important;
+  }
+  /* Normal test view: reserved space under options for the sticky bar */
+  #view-area #content-container{padding-bottom:24px;}
+  #view-area .option{scroll-margin-bottom:150px;}
+</style>
+<script>
+(function(){
+  // JS-enforced reserved layout while fullscreen is active. Inline
+  // !important styles + a measured content max-height guarantee the
+  // bottom bar sits in its own row and never overlays an option,
+  // regardless of earlier sticky/height rules or iOS flex quirks.
+  var applied=false, navHome=null, lastH=-1;
+  var PROPS=['display','flex-direction','height','max-height','overflow','padding',
+    'order','flex','position','top','bottom','left','right','z-index','transform',
+    'width','margin','min-height','overflow-y','overflow-x','padding-bottom'];
+  function setImp(el,prop,val){ if(el) el.style.setProperty(prop,val,'important'); }
+  function clearImp(el){
+    if(!el) return;
+    PROPS.forEach(function(p){ el.style.removeProperty(p); });
+  }
+  function parts(){
+    return {
+      va:document.getElementById('view-area'),
+      exit:document.getElementById('mv-exit-fs'),
+      mode:document.getElementById('mode-panel'),
+      prog:document.getElementById('progress-section'),
+      content:document.getElementById('content-container'),
+      nav:document.getElementById('nav-btns')
+    };
+  }
+  function isFs(p){
+    return document.body.classList.contains('mv-fullscreen') &&
+           p.va && p.va.classList.contains('mv-fs-target') && p.nav && p.content;
+  }
+  function apply(){
+    var p=parts(); if(!isFs(p)) return;
+    if(!applied){
+      applied=true; lastH=-1;
+      // Nav becomes the direct last child of the fullscreen target;
+      // remember its home so exit restores the exact original position.
+      navHome={parent:p.nav.parentNode,next:p.nav.nextSibling};
+      if(p.nav.parentNode!==p.va || p.va.lastElementChild!==p.nav) p.va.appendChild(p.nav);
+    }
+    setImp(p.va,'display','flex'); setImp(p.va,'flex-direction','column');
+    setImp(p.va,'overflow','hidden'); setImp(p.va,'padding','0');
+    if(p.exit && p.exit.parentNode===p.va){
+      setImp(p.exit,'order','-3'); setImp(p.exit,'flex','0 0 auto'); setImp(p.exit,'position','static');
+    }
+    setImp(p.mode,'order','-2'); setImp(p.mode,'flex','0 0 auto'); setImp(p.mode,'margin','0');
+    setImp(p.prog,'order','-1'); setImp(p.prog,'flex','0 0 auto'); setImp(p.prog,'margin','0');
+    setImp(p.content,'order','0'); setImp(p.content,'flex','1 1 auto');
+    setImp(p.content,'min-height','0'); setImp(p.content,'overflow-y','auto');
+    setImp(p.content,'overflow-x','hidden'); setImp(p.content,'padding-bottom','16px');
+    setImp(p.nav,'order','1'); setImp(p.nav,'flex','0 0 auto');
+    setImp(p.nav,'position','static'); setImp(p.nav,'top','auto');
+    setImp(p.nav,'bottom','auto'); setImp(p.nav,'left','auto'); setImp(p.nav,'right','auto');
+    setImp(p.nav,'z-index','auto'); setImp(p.nav,'transform','none');
+    setImp(p.nav,'width','100%'); setImp(p.nav,'margin','0');
+    // Measured reserve: content box ends exactly where the bar begins.
+    var total=p.va.clientHeight;
+    var used=(p.exit&&p.exit.parentNode===p.va?p.exit.offsetHeight:0)+
+             (p.mode?p.mode.offsetHeight:0)+(p.prog?p.prog.offsetHeight:0)+
+             p.nav.offsetHeight;
+    var h=Math.max(120,total-used);
+    if(Math.abs(h-lastH)>1){ lastH=h; setImp(p.content,'max-height',h+'px'); }
+  }
+  function restore(){
+    if(!applied) return;
+    applied=false; lastH=-1;
+    var p=parts();
+    [p.va,p.exit,p.mode,p.prog,p.content,p.nav].forEach(clearImp);
+    if(p.nav && navHome && navHome.parent){
+      if(navHome.next && navHome.next.parentNode===navHome.parent){
+        navHome.parent.insertBefore(p.nav,navHome.next);
+      }else{
+        navHome.parent.appendChild(p.nav);
+      }
+    }
+    navHome=null;
+  }
+  function tick(){
+    var p=parts();
+    if(isFs(p)) apply(); else restore();
+  }
+  setInterval(tick,250);
+  window.addEventListener('resize',tick);
+  window.addEventListener('orientationchange',function(){ setTimeout(tick,80); setTimeout(tick,380); });
+  if(window.visualViewport){
+    window.visualViewport.addEventListener('resize',tick);
+    window.visualViewport.addEventListener('scroll',tick);
+  }
+  tick();
+})();
+</script>
 </body>
 </html>
