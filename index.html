@@ -2771,5 +2771,346 @@
   retarget();
 })();
 </script>
+<!-- Device QA fixes, 2026-12-18: fullscreen Start transition, review sync,
+     back to setup, exam preserve, scroll-to-top; nothing removed.
+     Diagnosis: Start Test adds body.mv-started, which display:none-hides
+     #mv-first. When #mv-first is the native fullscreen element the browser
+     exits native fullscreen immediately, and the fullscreenchange handler
+     then stripped the fallback mv-fullscreen class before the retarget
+     interval could move the target to #view-area. scrollIntoView({smooth})
+     also landed mid-options. Fix: capture Start/Back clicks, remember
+     fullscreen was on, suppress the native-loss exit during the transition,
+     re-enter/transfer fullscreen on the new surface with retries, and
+     scroll the question content to the top. -->
+<style>
+  /* No duplicate Full Screen toolbar button while already fullscreen */
+  body.mv-fullscreen .bank-fs,
+  body.mv-fullscreen #mv-fs-first{display:none!important;}
+  #bank-panel .mv-review-q{margin:3px;}
+  #bank-panel .mv-review-q.mv-current{outline:2px solid #123a6d;font-weight:900;}
+</style>
+<script>
+(function(){
+  var transitionUntil=0, wantTest=null, lastNativeTry=0;
+  var sessionSels={}; // question id -> selected option index, this session
+
+  function $(id){ return document.getElementById(id); }
+  function isFs(){ return document.body.classList.contains('mv-fullscreen'); }
+  function fsEl(){ return document.fullscreenElement||document.webkitFullscreenElement||null; }
+  function fmt(s){ var m=Math.floor(s/60),ss=s%60; return (m<10?'0':'')+m+':'+(ss<10?'0':'')+ss; }
+
+  /* ---------- answer-state sync (study answered[] + exam userSels) ---------- */
+  function syncSels(){
+    try{
+      if(typeof answered!=='undefined') answered.forEach(function(a){
+        if(typeof a!=='string') return;
+        var i=a.lastIndexOf(':'); if(i<=0) return;
+        var idx=parseInt(a.slice(i+1),10);
+        if(!isNaN(idx)) sessionSels[a.slice(0,i)]=idx;
+      });
+    }catch(e){}
+    try{
+      if(typeof filteredQuestions!=='undefined' && typeof userSels!=='undefined'){
+        filteredQuestions.forEach(function(q,i){
+          if(userSels[i]!==undefined) sessionSels[q.id]=userSels[i];
+          else if(sessionSels[q.id]!==undefined) userSels[i]=sessionSels[q.id];
+        });
+      }
+    }catch(e){}
+    return sessionSels;
+  }
+  function answeredCount(){
+    syncSels();
+    if(typeof filteredQuestions==='undefined') return 0;
+    return filteredQuestions.filter(function(q){ return sessionSels[q.id]!==undefined; }).length;
+  }
+  function decorate(){
+    // Re-apply the real answer state after every render/mode switch:
+    // study shows correct/wrong + explanation, exam shows only selection.
+    try{
+      if(typeof filteredQuestions==='undefined'||!filteredQuestions.length) return;
+      var q=filteredQuestions[currentIdx]; if(!q) return;
+      syncSels();
+      var sel=sessionSels[q.id];
+      var opts=document.querySelectorAll('#content-container .option');
+      if(!opts.length) return;
+      opts.forEach(function(op,i){
+        op.classList.remove('correct','wrong','selected');
+        if(sel===undefined) return;
+        if(typeof examMode!=='undefined'&&examMode){
+          if(i===sel) op.classList.add('selected');
+        }else{
+          if(i===q.correct) op.classList.add('correct');
+          else if(i===sel) op.classList.add('wrong');
+        }
+      });
+      var rat=$('rat');
+      if(rat) rat.style.display=(!(typeof examMode!=='undefined'&&examMode)&&sel!==undefined)?'block':'none';
+    }catch(e){}
+  }
+
+  var origUpdateProgress=window.updateProgress;
+  window.updateProgress=function(){
+    try{
+      if(typeof filteredQuestions!=='undefined'&&filteredQuestions.length&&
+         typeof activeMainTab!=='undefined'&&activeMainTab==='questions'){
+        var total=filteredQuestions.length, done=answeredCount();
+        var bar=$('prog-bar'); if(bar) bar.style.width=(total?Math.round(done/total*100):0)+'%';
+        var lab=$('prog-label'); if(lab) lab.innerText=done+' / '+total+' Answered';
+        return;
+      }
+    }catch(e){}
+    if(origUpdateProgress) origUpdateProgress();
+  };
+
+  if(typeof window.showQ==='function'){
+    var origShowQ=window.showQ;
+    window.showQ=function(){ var r=origShowQ.apply(this,arguments); decorate(); window.updateProgress(); return r; };
+  }
+  if(typeof window.handleAns==='function'){
+    var origHandleAns=window.handleAns;
+    window.handleAns=function(){ var r=origHandleAns.apply(this,arguments); syncSels(); decorate(); window.updateProgress(); return r; };
+  }
+  if(typeof window.finishEx==='function'){
+    var origFinishEx=window.finishEx;
+    window.finishEx=function(){ syncSels(); return origFinishEx.apply(this,arguments); };
+  }
+
+  /* ---------- Exam/Study switch preserves answers, count, timer, question ---------- */
+  if(typeof window.setMode==='function'){
+    var origSetMode=window.setMode;
+    window.setMode=function(m){
+      syncSels();
+      var sec=(typeof examSec!=='undefined')?examSec:0;
+      var idx=(typeof currentIdx!=='undefined')?currentIdx:0;
+      origSetMode(m);
+      try{ examSec=sec; currentIdx=idx; }catch(e){}
+      var t=$('timer');
+      if(t&&m==='exam'){ t.style.display='block'; t.innerText=fmt(sec); }
+      decorate(); window.updateProgress();
+    };
+  }
+
+  /* ---------- Review panel: real data, toggle, Escape, tap-to-jump ---------- */
+  function reviewPanel(create){
+    var p=$('bank-panel');
+    if(!p&&create){
+      var card=document.querySelector('#content-container .card');
+      var content=$('content-container');
+      if(!content) return null;
+      p=document.createElement('div'); p.id='bank-panel'; p.className='bank-panel';
+      if(card) card.insertBefore(p,card.querySelector('.card-body'));
+      else content.insertBefore(p,content.firstChild);
+    }
+    return p;
+  }
+  function closeReview(){
+    var p=$('bank-panel');
+    if(p&&p.dataset.open==='review'){ p.style.display='none'; p.dataset.open=''; return true; }
+    return false;
+  }
+  window.mvReviewJump=function(i){
+    closeReview();
+    try{ currentIdx=i; showQ(); }catch(e){}
+    scrollQuestionTop();
+  };
+  window.bankReview=function(){
+    var p=reviewPanel(true); if(!p) return;
+    if(p.dataset.open==='review'&&p.style.display!=='none'){ closeReview(); return; }
+    syncSels();
+    var flagged=[]; try{flagged=JSON.parse(localStorage.getItem('bank_flags')||'[]');}catch(e){}
+    var total=(typeof filteredQuestions!=='undefined')?filteredQuestions.length:0;
+    var done=answeredCount();
+    var rows=(typeof filteredQuestions!=='undefined'?filteredQuestions:[]).map(function(q,i){
+      var st=sessionSels[q.id]!==undefined?'Answered':'Not answered';
+      var fl=flagged.indexOf(q.id)>=0?' \u2022 Flagged':'';
+      var cur=(i===currentIdx)?' mv-current':'';
+      return '<button type="button" class="bank-tool mv-review-q'+cur+'" onclick="mvReviewJump('+i+')">Q'+(i+1)+' '+st+fl+'</button>';
+    }).join('');
+    p.innerHTML='<strong>Review this block</strong><br>Answered '+done+' of '+total+
+      '. Tap any question to jump to it. Tap Review again or press Escape to close.<br><br>'+rows;
+    p.style.display='block'; p.dataset.open='review';
+  };
+
+  /* ---------- Next/Previous land on the question top ---------- */
+  function scrollQuestionTop(){
+    var content=$('content-container');
+    if(content) content.scrollTop=0;
+    var va=$('view-area');
+    if(va) va.scrollTop=0;
+    if(!isFs()&&va){
+      var y=va.getBoundingClientRect().top+(window.scrollY||window.pageYOffset||0)-8;
+      window.scrollTo(0,Math.max(0,y));
+    }
+  }
+  ['next','prev'].forEach(function(name){
+    if(typeof window[name]!=='function') return;
+    var orig=window[name];
+    window[name]=function(){
+      var r=orig.apply(this,arguments);
+      scrollQuestionTop();
+      requestAnimationFrame(scrollQuestionTop);
+      setTimeout(scrollQuestionTop,60);
+      return r;
+    };
+  });
+
+  /* ---------- Back returns to Create your test, filters retained ---------- */
+  function backToSetup(){
+    closeReview();
+    document.body.classList.remove('mv-started');
+    var va=$('view-area'); if(va) va.style.display='none';
+    var sub=$('sub-dashboard'); if(sub) sub.style.display='none';
+    if(typeof window.renderMain==='function') window.renderMain();
+    document.body.classList.remove('mv-started');
+    var first=$('mv-first');
+    if(first) first.scrollTop=0;
+    if(!isFs()&&first){
+      var y=first.getBoundingClientRect().top+(window.scrollY||window.pageYOffset||0)-8;
+      window.scrollTo(0,Math.max(0,y));
+    }
+  }
+  if(typeof window.goBack==='function'){
+    var origGoBack=window.goBack;
+    window.goBack=function(){
+      var sub=$('sub-dashboard');
+      var inTest=document.body.classList.contains('mv-started')||
+                 ($('view-area')&&$('view-area').style.display!=='none'&&
+                  !(sub&&sub.style.display==='grid'));
+      if(inTest&&$('mv-first')&&
+         (typeof activeMainTab==='undefined'||activeMainTab==='questions')){
+        backToSetup(); return;
+      }
+      return origGoBack.apply(this,arguments);
+    };
+  }
+
+  /* ---------- Fullscreen survives Start Test / Back transitions ---------- */
+  function enforce(){
+    if(Date.now()>transitionUntil||wantTest===null) return;
+    var va=$('view-area'), first=$('mv-first'), content=$('content-container');
+    if(wantTest){
+      if(!document.body.classList.contains('mv-started')||!content||!content.children.length) return;
+    }else{
+      if(document.body.classList.contains('mv-started')||!first) return;
+    }
+    var want=wantTest?va:first;
+    if(!want) return;
+    if(!isFs()&&typeof window.bankFullscreen==='function'){
+      // The native-loss exit already stripped the fallback: re-enter cleanly
+      // (pickTarget chooses the now-active surface).
+      try{ window.bankFullscreen(); }catch(e){}
+    }
+    document.body.classList.add('mv-fullscreen');
+    document.body.classList.add('mv-fs-lock');
+    document.documentElement.classList.add('mv-fs-lock');
+    document.querySelectorAll('.mv-fs-target').forEach(function(el){
+      if(el!==want) el.classList.remove('mv-fs-target');
+    });
+    want.classList.add('mv-fs-target');
+    if(wantTest){
+      va.style.display='block';
+      var mode=$('mode-panel'); if(mode) mode.style.display='flex';
+      var prog=$('progress-section'); if(prog) prog.style.display='block';
+      var nav=$('nav-btns');
+      if(nav){
+        if(nav.parentNode!==va) va.appendChild(nav);
+        nav.style.removeProperty('display');
+        nav.style.setProperty('visibility','visible','important');
+        nav.style.setProperty('opacity','1','important');
+        nav.style.setProperty('pointer-events','auto','important');
+      }
+      if(content) content.scrollTop=0;
+    }else if(first){
+      first.scrollTop=0;
+    }
+    var exitBtn=$('mv-exit-fs');
+    if(exitBtn){
+      if(exitBtn.parentNode!==want) want.appendChild(exitBtn);
+      exitBtn.style.setProperty('display','block','important');
+    }
+    // Re-enter native fullscreen on the new surface where supported;
+    // the fixed fallback already fills the viewport either way.
+    if(!fsEl()&&Date.now()-lastNativeTry>800){
+      lastNativeTry=Date.now();
+      try{
+        var req=want.requestFullscreen||want.webkitRequestFullscreen;
+        if(req){ var p=req.call(want); if(p&&p.catch) p.catch(function(){}); }
+      }catch(e){}
+    }
+  }
+  function beginTransition(toTest){
+    wantTest=toTest;
+    transitionUntil=Date.now()+1800;
+    [0,100,300,700,1200].forEach(function(ms){ setTimeout(enforce,ms); });
+  }
+  function cancelTransition(){ transitionUntil=0; wantTest=null; }
+
+  // Suppress the native-fullscreen-loss exit while a Start/Back transition
+  // is in flight (capture phase runs before the document-level handler).
+  ['fullscreenchange','webkitfullscreenchange'].forEach(function(type){
+    window.addEventListener(type,function(ev){
+      if(Date.now()<=transitionUntil&&wantTest!==null){
+        ev.stopPropagation(); ev.stopImmediatePropagation();
+        setTimeout(enforce,0);
+      }
+    },true);
+  });
+
+  document.addEventListener('click',function(ev){
+    var t=ev.target;
+    if(!t||!t.closest) return;
+    if(t.closest('#mv-exit-fs')){ cancelTransition(); return; }
+    var startBtn=t.closest('.ct-create,[onclick*="bankCreateTest"]');
+    if(startBtn){
+      if(isFs()) beginTransition(true);
+      else{
+        // Normal start also lands on the question top, not mid-options.
+        [0,100,300].forEach(function(ms){
+          setTimeout(function(){
+            if(document.body.classList.contains('mv-started')) scrollQuestionTop();
+          },ms);
+        });
+      }
+      return;
+    }
+    if(t.closest('[onclick*="goBack"]')&&isFs()) beginTransition(false);
+  },true);
+
+  document.addEventListener('keydown',function(ev){
+    if(ev.key!=='Escape') return;
+    if(closeReview()){
+      ev.preventDefault(); ev.stopPropagation(); ev.stopImmediatePropagation();
+      return;
+    }
+    cancelTransition();
+  },true);
+})();
+</script>
+
+<script>
+(function(){
+  // End-of-block "Choose another section" pointed at a non-existent
+  // #back-btn; route it through goBack() (Create your test, filters kept).
+  window.bankEnd=function(){
+    if(typeof examMode!=='undefined'&&examMode){ finishEx(); return; }
+    var p=document.getElementById('bank-panel');
+    if(!p){ var card=document.querySelector('#content-container .card');
+      if(!card) return;
+      p=document.createElement('div'); p.id='bank-panel'; p.className='bank-panel';
+      card.insertBefore(p,card.querySelector('.card-body')); }
+    var total=(typeof filteredQuestions!=='undefined')?filteredQuestions.length:0;
+    var done=(typeof filteredQuestions!=='undefined')?
+      filteredQuestions.filter(function(q){
+        return (typeof answered!=='undefined'&&answered.indexOf(q.id)>=0)||
+               (typeof userSels!=='undefined'&&userSels[filteredQuestions.indexOf(q)]!==undefined);
+      }).length:0;
+    p.innerHTML='<strong>End of block check</strong><br>You answered '+done+' of '+total+
+      ' in Study mode.<br><br><button type="button" class="bank-tool" onclick="bankReview()">Review questions</button> '+
+      '<button type="button" class="bank-tool" onclick="goBack()">Back to Create your test</button>';
+    p.style.display='block'; p.dataset.open='end';
+  };
+})();
+</script>
 </body>
 </html>
