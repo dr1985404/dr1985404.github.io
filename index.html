@@ -1584,5 +1584,145 @@
   if(oldRender){ window.renderMain=function(){ document.body.classList.remove('mv-started'); return oldRender.apply(this,arguments); }; }
 })();
 </script>
+<!-- First-screen polish fix, 2026-12-18: counts after full load, strict topics, nav/test layout; nothing removed -->
+<style>
+  .main-tabs{flex-wrap:nowrap!important;overflow-x:auto!important;justify-content:flex-start!important;scrollbar-width:none;}
+  .main-tabs::-webkit-scrollbar{display:none;}
+  .main-tabs .tab{flex:1 0 auto!important;min-width:76px;white-space:nowrap;}
+  .main-tabs .tab span{white-space:nowrap;}
+  #mv-first{position:relative;z-index:1;}
+  body.mv-started .section-label{display:none!important;}
+  .q-count-badge{display:none!important;}
+  #view-area{padding-bottom:150px;}
+  #content-container{padding-bottom:30px;}
+  #content-container .option{scroll-margin-bottom:170px;}
+  .share-btn-float{bottom:176px!important;right:14px!important;z-index:800!important;}
+  #bmc-wbtn,.bmc-btn-container{z-index:800!important;}
+  @media(max-width:640px){
+    .main-tabs{margin-left:8px!important;margin-right:8px!important;padding:4px!important;}
+    .main-tabs .tab{min-width:64px;padding:6px 2px!important;}
+    .main-tabs .tab span{font-size:.6rem!important;letter-spacing:0;}
+    .main-tabs .tab i{font-size:.95rem!important;}
+    #mv-first{padding-bottom:26px;}
+    .share-btn-float{bottom:186px!important;right:10px!important;width:42px!important;height:42px!important;}
+    #bmc-wbtn{bottom:118px!important;right:10px!important;transform:scale(.85);transform-origin:bottom right;}
+  }
+</style>
+<script>
+(function(){
+  function topicScore(q){
+    var sel=document.getElementById('mv-topic');
+    if(!sel||!sel.value) return 1;
+    var words=sel.value.split('|');
+    var label=(sel.options[sel.selectedIndex]||{}).text||'';
+    var stem=(q.text||'').toLowerCase();
+    var tags=((q.cat||'')+' '+(q.sub||'')).toLowerCase();
+    var score=0, hits=0;
+    words.forEach(function(w){
+      w=w.trim().toLowerCase(); if(!w) return;
+      if(stem.indexOf(w)>=0){ hits++; score+=(w.indexOf(' ')>=0?4:2); }
+      if(tags.indexOf(w)>=0) score+=3;
+    });
+    label.toLowerCase().split(/[^a-z]+/).forEach(function(w){
+      if(w.length>3&&tags.indexOf(w)>=0) score+=2;
+    });
+    // Rationale-only mentions never count: a stem/tag hit is required,
+    // and weak single-word stem hits need tag support or a second hit.
+    if(!hits) return 0;
+    if(score<4&&hits<2) return 0;
+    return score;
+  }
+  function pool(){
+    var mode=document.getElementById('ct-mode').value;
+    var subj=document.getElementById('ct-subject').value;
+    var sys=document.getElementById('ct-system').value;
+    var flagged=[]; try{flagged=JSON.parse(localStorage.getItem('bank_flags')||'[]');}catch(e){}
+    var incorrect={};
+    answered.forEach(function(a){ if(typeof a==='string'&&a.indexOf(':')>0){ var p=a.split(':'); var q=bank.find(function(x){return x.id===p[0];}); if(q&&parseInt(p[1])!==q.correct) incorrect[p[0]]=1; }});
+    return bank.filter(function(q){
+      if(subj!=='All'&&q.cat!==subj) return false;
+      if(sys!=='All'&&(q.sub||'General')!==sys) return false;
+      if(topicScore(q)===0) return false;
+      if(mode==='unanswered'&&answered.indexOf(q.id)>=0) return false;
+      if(mode==='answered'&&answered.indexOf(q.id)<0) return false;
+      if(mode==='incorrect'&&!incorrect[q.id]) return false;
+      if(mode==='flagged'&&flagged.indexOf(q.id)<0) return false;
+      if(mode==='bookmarked'&&bookmarks.indexOf(q.id)<0) return false;
+      return true;
+    });
+  }
+  function recount(){
+    var el=document.getElementById('ct-count'); if(!el||typeof bank==='undefined') return;
+    var n=pool().length;
+    el.textContent=n.toLocaleString()+' questions match your choices';
+    var btn=document.querySelector('#mv-slot .ct-create'); if(btn) btn.disabled=(n===0);
+  }
+  function rebuildOptions(){
+    var subjSel=document.getElementById('ct-subject');
+    var sysSel=document.getElementById('ct-system');
+    if(!subjSel||!sysSel||typeof bank==='undefined'||!bank.length) return;
+    var subj=subjSel.value, sys=sysSel.value;
+    var subjects=[...new Set(bank.map(function(q){return q.cat;}))].filter(Boolean).sort();
+    subjSel.innerHTML='<option>All</option>'+subjects.map(function(s){return '<option>'+s+'</option>';}).join('');
+    if(subjects.indexOf(subj)>=0) subjSel.value=subj;
+    var systems=[...new Set(bank.filter(function(q){return subjSel.value==='All'||q.cat===subjSel.value;}).map(function(q){return q.sub||'General';}))].sort();
+    sysSel.innerHTML='<option>All</option>'+systems.map(function(s){return '<option>'+s+'</option>';}).join('');
+    if(systems.indexOf(sys)>=0) sysSel.value=sys;
+  }
+  function startTest(){
+    var n=parseInt(document.getElementById('ct-num').value)||10;
+    var qs=pool().map(function(q){return {q:q,s:topicScore(q),r:Math.random()};})
+      .sort(function(a,b){return (b.s-a.s)||(a.r-b.r);})
+      .slice(0,n).map(function(x){return x.q;});
+    if(!qs.length){ alert('No questions match. Change the filters.'); return; }
+    filteredQuestions=qs; currentIdx=0; userSels={};
+    currentCategory=document.getElementById('ct-subject').value;
+    currentSubcategory=document.getElementById('ct-system').value;
+    activeMainTab='questions';
+    hideAll();
+    document.getElementById('view-area').style.display='block';
+    document.getElementById('mode-panel').style.display='flex';
+    document.getElementById('progress-section').style.display='block';
+    document.body.classList.add('mv-started');
+    setModeUI(examMode?'exam':'study'); showQ();
+    cleanTestHeader();
+    document.getElementById('view-area').scrollIntoView({behavior:'smooth'});
+  }
+  function cleanTestHeader(){
+    document.querySelectorAll('#content-container .card-header span').forEach(function(sp){
+      if(/^\s*ID:/.test(sp.textContent)) sp.style.display='none';
+    });
+    document.querySelectorAll('.q-count-badge').forEach(function(b){ b.style.display='none'; });
+  }
+  var wired=false, lastLen=-1, stable=0;
+  var iv=setInterval(function(){
+    if(typeof bank==='undefined') return;
+    if(!wired&&document.getElementById('ct-count')){
+      wired=true;
+      window.bankCreateTest=startTest;
+      ['ct-mode','ct-subject','ct-system','mv-topic'].forEach(function(id){
+        var el=document.getElementById(id);
+        if(el) el.addEventListener('change',function(){ setTimeout(function(){ rebuildOptions(); recount(); },0); });
+      });
+      new MutationObserver(cleanTestHeader).observe(document.getElementById('content-container'),{childList:true,subtree:true});
+    }
+    if(wired&&bank.length!==lastLen){
+      lastLen=bank.length; stable=0;
+      rebuildOptions(); recount();
+    } else if(wired){
+      stable++;
+      var totalEl=document.getElementById('total-q');
+      var loaded=totalEl&&parseInt(totalEl.textContent)===bank.length;
+      if(loaded&&stable>=2){
+        rebuildOptions(); recount();
+        var trust=document.querySelector('#mv-first .mv-trust');
+        if(trust&&bank.length) trust.textContent=bank.length.toLocaleString()+' free MCCQE1 questions \u00B7 No sign-up';
+        clearInterval(iv);
+      }
+      if(stable>120) clearInterval(iv);
+    }
+  },500);
+})();
+</script>
 </body>
 </html>
