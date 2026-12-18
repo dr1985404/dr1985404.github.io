@@ -286,6 +286,13 @@
     footer{margin-top:48px;}
     footer a{margin:0 10px;}
   </style>
+
+  <!-- Professional polish step 4, 2026-12-18: grouping labels, calmer cards, nothing removed -->
+  <style>
+    .group-label{grid-column:1/-1;margin:14px 0 0;font-size:.78rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;opacity:.55;}
+    section[aria-label="MCCQE1 study sections"] a{background:#fff!important;border-left-width:5px!important;border-top-width:1px!important;border-right-width:1px!important;border-bottom-width:1px!important;}
+    .progress-label{max-width:1100px;margin:20px auto 0;padding:0 20px;font-size:.78rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;opacity:.55;}
+  </style>
 </head>
 <body>
   <div id="loading-screen" class="loading-screen">
@@ -332,6 +339,7 @@
       <div>✅ <span id="total-solved" class="stat-val">0</span> Solved</div>
     </div>
 
+    <p class="progress-label">Your progress</p>
     <div class="study-dashboard">
       <div class="dash-card"><div class="dash-icon">⏳</div><div class="dash-info"><p class="dash-label">Exam Countdown</p><p id="exam-timer" class="dash-value">-- Days</p></div></div>
       <div class="dash-card"><div class="dash-icon">🔥</div><div class="dash-info"><p class="dash-label">Study Streak</p><p id="study-streak" class="dash-value">0 Days</p></div></div>
@@ -421,12 +429,15 @@
       <h2 style="text-align:center;font-size:1.5rem;font-weight:900;margin:0 0 6px;">Explore MediVault Pro Sections</h2>
       <p style="text-align:center;margin:0 0 18px;opacity:.75;">Free explained practice questions, Q-bank topic maps, and Canadian study guides.</p>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;">
+        <p class="group-label">Explained practice questions</p>
         <a href="/cardiology-mccqe1-practice-questions.html" style="display:block;text-decoration:none;color:#7f1d1d;background:#fee2e2;border:2px solid #ef4444;border-radius:16px;padding:18px;"><strong style="font-size:1.05rem;">Cardiology Practice Questions</strong><br><span>15 explained vignettes with Canadian traps.</span></a>
         <a href="/family-medicine-mccqe1-practice-questions.html" style="display:block;text-decoration:none;color:#134e4a;background:#ccfbf1;border:2px solid #14b8a6;border-radius:16px;padding:18px;"><strong style="font-size:1.05rem;">Family Medicine Practice Questions</strong><br><span>15 explained vignettes on screening, prevention, and daily care.</span></a>
         <a href="/ethics-communication-mccqe1-practice-questions.html" style="display:block;text-decoration:none;color:#581c87;background:#f3e8ff;border:2px solid #a855f7;border-radius:16px;padding:18px;"><strong style="font-size:1.05rem;">Ethics &amp; Communication Questions</strong><br><span>15 CanMEDS vignettes with full explanations.</span></a>
+        <p class="group-label">Guides and study plan</p>
         <a href="/mccqe1-qbank-topics.html" style="display:block;text-decoration:none;color:#1e3a8a;background:#dbeafe;border:2px solid #3b82f6;border-radius:16px;padding:18px;"><strong style="font-size:1.05rem;">Q-Bank Topics Map</strong><br><span>See how the free 6,000+ question bank is organized.</span></a>
         <a href="/mccqe1-study-plan-2026.html" style="display:block;text-decoration:none;color:#713f12;background:#fef9c3;border:2px solid #eab308;border-radius:16px;padding:18px;"><strong style="font-size:1.05rem;">MCCQE1 Study Plan 2026</strong><br><span>A practical weekly plan for IMGs in Canada.</span></a>
         <a href="/img-canada-mccqe1-pathway.html" style="display:block;text-decoration:none;color:#14532d;background:#dcfce7;border:2px solid #22c55e;border-radius:16px;padding:18px;"><strong style="font-size:1.05rem;">IMG Pathway in Canada</strong><br><span>MCCQE1, CaRMS, and provincial routes explained.</span></a>
+        <p class="group-label">More explained practice</p>
         <a href="/pediatrics-mccqe1-practice-questions.html" style="display:block;text-decoration:none;color:#831843;background:#fce7f3;border:2px solid #ec4899;border-radius:16px;padding:18px;"><strong style="font-size:1.05rem;">Pediatrics Practice Questions</strong><br><span>15 explained vignettes on common childhood presentations.</span></a>
         <a href="/obgyn-mccqe1-practice-questions.html" style="display:block;text-decoration:none;color:#701a75;background:#fae8ff;border:2px solid #d946ef;border-radius:16px;padding:18px;"><strong style="font-size:1.05rem;">OB-GYN Practice Questions</strong><br><span>15 explained vignettes on pregnancy and women's health.</span></a>
         <a href="/psychiatry-mccqe1-practice-questions.html" style="display:block;text-decoration:none;color:#312e81;background:#e0e7ff;border:2px solid #6366f1;border-radius:16px;padding:18px;"><strong style="font-size:1.05rem;">Psychiatry Practice Questions</strong><br><span>15 explained vignettes on mental health and safety.</span></a>
