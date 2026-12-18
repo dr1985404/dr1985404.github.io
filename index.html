@@ -426,6 +426,15 @@
     .option.selected::before{background:#2563eb;border-color:#2563eb;color:#fff;}
     @media(max-width:640px){.bank-tool{padding:5px 8px;font-size:.75rem}.bank-qcount{order:5;width:100%;text-align:center}}
   </style>
+
+  <!-- Bank navigation fix, 2026-12-18: Next and End together, sticky bottom bar, nothing removed -->
+  <style>
+    #nav-btns{position:sticky;bottom:10px;z-index:997;justify-content:center;flex-wrap:wrap;gap:8px;box-shadow:0 10px 28px rgba(15,23,42,.25);}
+    #nav-btns .bank-spacer{display:none!important;}
+    #nav-btns .btn,#nav-btns .bank-tool{flex:1 1 auto;min-width:92px;text-align:center;padding:12px 14px;font-size:.95rem;}
+    #nav-btns .bank-end{background:#dc2626;border-color:#b91c1c;color:#fff;font-weight:900;}
+    @media(max-width:640px){#nav-btns{bottom:6px;padding:8px}#nav-btns .btn,#nav-btns .bank-tool{min-width:70px;padding:11px 8px;font-size:.88rem}}
+  </style>
 </head>
 <body>
   <div id="loading-screen" class="loading-screen">
@@ -991,6 +1000,24 @@
     }
     new MutationObserver(enhance).observe(document.getElementById('content-container'),{childList:true});
     new MutationObserver(enhance).observe(document.getElementById('nav-btns'),{childList:true});
+  })();
+  </script>
+
+  <!-- Bank navigation fix script, 2026-12-18: End Block beside Next -->
+  <script>
+  (function(){
+    function addEnd(){
+      var nav=document.getElementById('nav-btns');
+      if(nav && nav.children.length && !nav.querySelector('.bank-end')){
+        var nextBtn=nav.querySelectorAll('.btn')[1];
+        var b=document.createElement('button');
+        b.className='bank-tool bank-end'; b.textContent='End Block';
+        b.onclick=function(){ if(window.bankEnd) bankEnd(); };
+        if(nextBtn && nextBtn.nextSibling) nav.insertBefore(b,nextBtn.nextSibling); else nav.appendChild(b);
+      }
+    }
+    new MutationObserver(addEnd).observe(document.getElementById('nav-btns'),{childList:true});
+    addEnd();
   })();
   </script>
 </body>
