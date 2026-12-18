@@ -2237,5 +2237,108 @@
   new MutationObserver(ensureButtons).observe(document.body,{childList:true,subtree:true});
 })();
 </script>
+<!-- Full Screen edge-to-edge, 2026-12-18: no inset panel/card, reserved top/bottom bars, nothing removed -->
+<style>
+  /* Fullscreen target becomes a flex column: reserved Exit row, scrolling
+     content, static bottom bar. No frame, no side inset. */
+  body.mv-fullscreen .mv-fs-target{
+    display:flex!important;flex-direction:column!important;
+    overflow:hidden!important;padding:0!important;
+  }
+  /* Exit sits in its own reserved row at the top edge, never over text */
+  body.mv-fullscreen #mv-exit-fs{
+    order:-1;position:static!important;align-self:flex-end;flex:0 0 auto;
+    margin:calc(8px + env(safe-area-inset-top)) calc(10px + env(safe-area-inset-right)) 8px auto!important;
+  }
+
+  /* ---- First screen: dark heading edge-to-edge, white panel fills rest ---- */
+  body.mv-fullscreen #mv-first.mv-fs-target{overflow-y:auto!important;text-align:center;}
+  body.mv-fullscreen #mv-first h1{margin-top:2px;padding:0 16px;}
+  body.mv-fullscreen #mv-first .mv-sub{padding:0 16px;}
+  body.mv-fullscreen #mv-card{
+    flex:1 0 auto;width:100%!important;max-width:none!important;margin:0!important;
+    border-radius:0!important;box-shadow:none!important;box-sizing:border-box;
+    padding:20px calc(16px + env(safe-area-inset-right)) 18px calc(16px + env(safe-area-inset-left))!important;
+  }
+  /* Chips + Full Screen button continue the same white surface to the bottom edge */
+  body.mv-fullscreen #mv-chips{
+    flex:0 0 auto;width:100%!important;max-width:none!important;margin:0!important;box-sizing:border-box;
+    background:#fff;padding:2px calc(16px + env(safe-area-inset-right)) 12px calc(16px + env(safe-area-inset-left));
+  }
+  body.mv-fullscreen #mv-chips button{background:#eff6ff;color:#123a6d;border:1px solid #93c5fd;}
+  body.mv-fullscreen #mv-fs-first{
+    flex:0 0 auto;width:100%!important;margin:0!important;box-sizing:border-box;border:none!important;border-radius:0!important;
+    background:#fff;color:#123a6d;padding:10px 16px calc(16px + env(safe-area-inset-bottom));
+  }
+  body.dark.mv-fullscreen #mv-chips,body.dark.mv-fullscreen #mv-fs-first{background:#1e293b;color:#93c5fd;}
+  body.dark.mv-fullscreen #mv-chips button{background:#0f172a;color:#93c5fd;border-color:#334155;}
+
+  /* ---- In-test: white surface edge-to-edge, bars reserved, content scrolls ---- */
+  body.mv-fullscreen #view-area.mv-fs-target{background:#fff!important;}
+  body.dark.mv-fullscreen #view-area.mv-fs-target{background:#1e293b!important;}
+  body.mv-fullscreen #view-area #mode-panel{
+    flex:0 0 auto;width:100%!important;max-width:none!important;margin:0!important;box-sizing:border-box;
+    border:none!important;border-bottom:1px solid var(--line)!important;border-radius:0!important;
+    padding:8px calc(12px + env(safe-area-inset-right)) 8px calc(12px + env(safe-area-inset-left))!important;
+  }
+  body.mv-fullscreen #view-area #progress-section{
+    flex:0 0 auto;width:100%!important;max-width:none!important;margin:0!important;box-sizing:border-box;
+    padding:8px calc(16px + env(safe-area-inset-right)) 4px calc(16px + env(safe-area-inset-left));
+  }
+  body.mv-fullscreen #view-area #content-container{
+    flex:1 1 auto;min-height:0;width:100%!important;max-width:none!important;margin:0!important;
+    overflow-y:auto!important;overflow-x:hidden!important;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;
+  }
+  body.mv-fullscreen #view-area .card{
+    width:100%!important;max-width:none!important;min-height:100%;margin:0!important;box-sizing:border-box;
+    border:none!important;border-radius:0!important;box-shadow:none!important;
+  }
+  body.mv-fullscreen #view-area .card-header{border-radius:0!important;}
+  body.mv-fullscreen #view-area .card-body{
+    padding:18px calc(16px + env(safe-area-inset-right)) 26px calc(16px + env(safe-area-inset-left))!important;
+  }
+  body.mv-fullscreen #view-area .option{scroll-margin-bottom:24px;scroll-margin-top:16px;}
+  /* Bottom controls: static reserved bar at the bottom edge, never overlaying options */
+  body.mv-fullscreen #view-area #nav-btns{
+    position:static!important;flex:0 0 auto;width:100%!important;max-width:none!important;margin:0!important;box-sizing:border-box;
+    border-radius:0!important;box-shadow:none!important;
+    padding:10px calc(12px + env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) calc(12px + env(safe-area-inset-left))!important;
+  }
+  body.mv-fullscreen #view-area .mv-fs-back{display:none!important;}
+
+  /* Desktop: background fills, readable centred column, still no inset frame */
+  @media(min-width:769px){
+    body.mv-fullscreen #view-area #mode-panel,
+    body.mv-fullscreen #view-area #progress-section,
+    body.mv-fullscreen #view-area #content-container,
+    body.mv-fullscreen #view-area #nav-btns{max-width:920px!important;margin-left:auto!important;margin-right:auto!important;}
+    body.mv-fullscreen #mv-card{max-width:760px!important;margin-left:auto!important;margin-right:auto!important;}
+    body.mv-fullscreen #mv-chips,body.mv-fullscreen #mv-fs-first{max-width:760px!important;margin-left:auto!important;margin-right:auto!important;}
+  }
+  /* Mobile: strictly edge-to-edge */
+  @media(max-width:768px){
+    body.mv-fullscreen .mv-fs-target{width:var(--mv-vw)!important;left:var(--mv-vleft)!important;}
+    body.mv-fullscreen #mv-card,body.mv-fullscreen #mv-chips,body.mv-fullscreen #mv-fs-first,
+    body.mv-fullscreen #view-area #mode-panel,body.mv-fullscreen #view-area #progress-section,
+    body.mv-fullscreen #view-area #content-container,body.mv-fullscreen #view-area #nav-btns{
+      max-width:none!important;margin-left:0!important;margin-right:0!important;
+    }
+  }
+</style>
+<script>
+(function(){
+  // Mark the redundant Back wrapper so fullscreen can hide it (nav bar stays).
+  function mark(){
+    var va=document.getElementById('view-area'); if(!va) return;
+    var kids=va.children;
+    for(var i=0;i<kids.length;i++){
+      var b=kids[i].querySelector?kids[i].querySelector('button[onclick*="goBack"]'):null;
+      if(b) kids[i].classList.add('mv-fs-back');
+    }
+  }
+  mark();
+  new MutationObserver(mark).observe(document.body,{childList:true,subtree:true});
+})();
+</script>
 </body>
 </html>
