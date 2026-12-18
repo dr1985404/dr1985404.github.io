@@ -435,6 +435,15 @@
     #nav-btns .bank-end{background:#dc2626;border-color:#b91c1c;color:#fff;font-weight:900;}
     @media(max-width:640px){#nav-btns{bottom:6px;padding:8px}#nav-btns .btn,#nav-btns .bank-tool{min-width:70px;padding:11px 8px;font-size:.88rem}}
   </style>
+
+  <!-- Exam review upgrade, 2026-12-18: score and explanations review, nothing removed -->
+  <style>
+    .review-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px;text-align:left;}
+    .review-item.correct{border-left:6px solid #059669;}
+    .review-item.wrong{border-left:6px solid #dc2626;}
+    .review-score{background:#123a6d;color:#fff;border-radius:14px;padding:22px;text-align:center;margin-bottom:18px;}
+    .review-score strong{font-size:2rem;display:block;}
+  </style>
 </head>
 <body>
   <div id="loading-screen" class="loading-screen">
@@ -1018,6 +1027,47 @@
     }
     new MutationObserver(addEnd).observe(document.getElementById('nav-btns'),{childList:true});
     addEnd();
+  })();
+  </script>
+
+  <!-- Exam review upgrade script, 2026-12-18 -->
+  <script>
+  (function(){
+    window.finishEx=function(){
+      clearInterval(timerInt);
+      var total=filteredQuestions.length;
+      var score=filteredQuestions.reduce(function(s,q,i){return s+(userSels[i]===q.correct?1:0);},0);
+      var pct=total?Math.round(score/total*100):0;
+      var html='<div class="review-score"><strong>'+score+' / '+total+' ('+pct+'%)</strong>Exam finished. Review every question below with its explanation.</div>';
+      html+=filteredQuestions.map(function(q,i){
+        var mine=userSels[i];
+        var ok=mine===q.correct;
+        var letters=['A','B','C','D','E','F'];
+        return '<div class="review-item '+(ok?'correct':'wrong')+'"><strong>Question '+(i+1)+' — '+(ok?'Correct':'Wrong')+'</strong><p>'+q.text+'</p><p>Your answer: <strong>'+(mine===undefined?'No answer':letters[mine]+'. '+q.options[mine])+'</strong><br>Correct answer: <strong>'+letters[q.correct]+'. '+q.options[q.correct]+'</strong></p><div class="rationale" style="display:block"><strong>Explanation:</strong><br>'+q.rationale+'</div></div>';
+      }).join('');
+      html+='<button class="btn btn-gold" style="width:100%" onclick="examMode=false;setModeUI(\'study\');start(currentSubcategory)">Back to Study Mode</button>';
+      document.getElementById('content-container').innerHTML=html;
+      document.getElementById('nav-btns').innerHTML='';
+      window.scrollTo({top:0,behavior:'smooth'});
+    };
+    window.bankBlock40=function(){
+      if(filteredQuestions.length>40){
+        filteredQuestions=filteredQuestions.slice().sort(function(){return Math.random()-0.5;}).slice(0,40);
+        currentIdx=0; userSels={}; showQ();
+        alert('40-question block started. Good luck!');
+      } else alert('This section already has '+filteredQuestions.length+' questions.');
+    };
+    function addBlockBtn(){
+      var mp=document.getElementById('mode-panel');
+      if(mp && !document.getElementById('bank-block40')){
+        var b=document.createElement('button');
+        b.id='bank-block40'; b.className='bank-tool'; b.textContent='40-Question Block';
+        b.onclick=window.bankBlock40;
+        mp.appendChild(b);
+      }
+    }
+    new MutationObserver(addBlockBtn).observe(document.getElementById('mode-panel'),{attributes:true,childList:true});
+    addBlockBtn();
   })();
   </script>
 </body>
