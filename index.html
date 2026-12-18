@@ -2059,5 +2059,183 @@
   setTimeout(function(){clearInterval(iv);window.bankCreateTest=startTest;recount();},120000);
 })();
 </script>
+<!-- True Full Screen fix, 2026-12-18: viewport-filling fallback for iPhone Safari/in-app browsers, native fullscreen where supported; nothing removed -->
+<style>
+  :root{--mv-vh:100dvh;--mv-vw:100vw;--mv-vtop:0px;--mv-vleft:0px;}
+  html.mv-fs-lock,body.mv-fs-lock{overflow:hidden!important;height:100%!important;}
+  body.mv-fs-lock{position:fixed!important;left:0!important;right:0!important;width:100%!important;}
+  body.mv-fullscreen header,body.mv-fullscreen .main-tabs,body.mv-fullscreen .share-btn-float,
+  body.mv-fullscreen #share-menu,body.mv-fullscreen #bmc-wbtn,body.mv-fullscreen .bmc-btn-container,
+  body.mv-fullscreen footer,body.mv-fullscreen .ad-wrapper,body.mv-fullscreen .bank-exit-fs{display:none!important;}
+  body.mv-fullscreen main,body.mv-fullscreen .container{overflow:visible!important;transform:none!important;filter:none!important;}
+  body.mv-fullscreen .mv-fs-target{
+    position:fixed!important;top:var(--mv-vtop)!important;left:var(--mv-vleft)!important;right:auto!important;bottom:auto!important;
+    width:var(--mv-vw)!important;max-width:none!important;min-width:0!important;
+    height:100vh!important;height:-webkit-fill-available!important;height:100dvh!important;height:var(--mv-vh)!important;max-height:none!important;
+    margin:0!important;border:none!important;border-radius:0!important;box-shadow:none!important;box-sizing:border-box!important;
+    z-index:2147483000!important;overflow-y:auto!important;overflow-x:hidden!important;
+    -webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y;
+    background:var(--bg)!important;
+    padding-top:calc(66px + env(safe-area-inset-top))!important;
+    padding-right:calc(14px + env(safe-area-inset-right))!important;
+    padding-bottom:calc(28px + env(safe-area-inset-bottom))!important;
+    padding-left:calc(14px + env(safe-area-inset-left))!important;
+  }
+  body.mv-fullscreen #mv-first.mv-fs-target{background:linear-gradient(160deg,#0f2a52,#123a6d 55%,#0e7490)!important;}
+  body.dark.mv-fullscreen .mv-fs-target{background:#0f172a!important;}
+  body.mv-fullscreen .mv-fs-target #content-container,
+  body.mv-fullscreen .mv-fs-target #mode-panel,
+  body.mv-fullscreen .mv-fs-target #progress-section,
+  body.mv-fullscreen .mv-fs-target #nav-btns{max-width:920px;margin-left:auto!important;margin-right:auto!important;width:100%;}
+  body.mv-fullscreen #nav-btns{position:sticky!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;z-index:60!important;}
+  body.mv-fullscreen .mv-fs-target .option{scroll-margin-bottom:190px;}
+  .mv-fs-target:fullscreen{width:100%!important;height:100%!important;overflow-y:auto!important;background:var(--bg)!important;}
+  .mv-fs-target:-webkit-full-screen{width:100%!important;height:100%!important;overflow-y:auto!important;background:var(--bg)!important;}
+  #mv-exit-fs{display:none;position:fixed;top:calc(10px + env(safe-area-inset-top));right:calc(10px + env(safe-area-inset-right));
+    z-index:2147483001;background:#dc2626;color:#fff;border:none;padding:13px 18px;border-radius:999px;
+    font-size:1rem;font-weight:900;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35);-webkit-tap-highlight-color:transparent;}
+  body.mv-fullscreen #mv-exit-fs{display:block!important;}
+  #mv-fs-first{display:inline-block;margin:14px auto 0;background:rgba(255,255,255,.14);color:#fff;
+    border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:11px 20px;font-weight:900;cursor:pointer;font-size:.95rem;}
+</style>
+<script>
+(function(){
+  // Edge-to-edge on notched iPhones (runtime only, original meta untouched)
+  try{
+    var meta=document.querySelector('meta[name="viewport"]');
+    if(meta&&meta.content.indexOf('viewport-fit')<0) meta.content=meta.content+', viewport-fit=cover';
+  }catch(e){}
+
+  var on=false,nativeActive=false,target=null,savedScroll=0,savedBodyTop='';
+
+  var exitBtn=document.createElement('button');
+  exitBtn.id='mv-exit-fs'; exitBtn.type='button'; exitBtn.textContent='\u2715 Exit Full Screen';
+  exitBtn.setAttribute('aria-label','Exit Full Screen');
+  document.body.appendChild(exitBtn);
+
+  function setVars(){
+    var vv=window.visualViewport;
+    var h=vv?vv.height:window.innerHeight;
+    var w=vv?vv.width:window.innerWidth;
+    var t=vv?vv.offsetTop:0, l=vv?vv.offsetLeft:0;
+    var root=document.documentElement.style;
+    root.setProperty('--mv-vh',h+'px');
+    root.setProperty('--mv-vw',w+'px');
+    root.setProperty('--mv-vtop',t+'px');
+    root.setProperty('--mv-vleft',l+'px');
+  }
+  function onViewportChange(){ if(on) setVars(); }
+  if(window.visualViewport){
+    window.visualViewport.addEventListener('resize',onViewportChange);
+    window.visualViewport.addEventListener('scroll',onViewportChange);
+  }
+  window.addEventListener('resize',onViewportChange);
+  window.addEventListener('orientationchange',function(){ setTimeout(onViewportChange,60); setTimeout(onViewportChange,350); });
+
+  function visible(el){
+    if(!el) return false;
+    var s=window.getComputedStyle(el);
+    return s.display!=='none'&&s.visibility!=='hidden';
+  }
+  function pickTarget(){
+    var view=document.getElementById('view-area');
+    var content=document.getElementById('content-container');
+    if(visible(view)&&content&&content.children.length) return view;
+    var first=document.getElementById('mv-first');
+    if(visible(first)) return first;
+    if(visible(view)) return view;
+    return first||view||document.querySelector('main');
+  }
+
+  function enter(){
+    if(on) return;
+    target=pickTarget(); if(!target) return;
+    savedScroll=window.scrollY||window.pageYOffset||0;
+    on=true; nativeActive=false;
+    setVars();
+    target.classList.add('mv-fs-target');
+    document.body.classList.add('mv-fullscreen');
+    document.documentElement.classList.add('mv-fs-lock');
+    savedBodyTop=document.body.style.top;
+    document.body.classList.add('mv-fs-lock');
+    document.body.style.top=(-savedScroll)+'px';
+    target.appendChild(exitBtn); // inside target so it stays visible in native fullscreen too
+    setVars();
+    // Native fullscreen where supported (desktop/Android Chrome, iPad).
+    // iPhone Safari has no element fullscreen: the fixed viewport-filling
+    // fallback above is already active and fills the visible viewport.
+    try{
+      var req=target.requestFullscreen||target.webkitRequestFullscreen;
+      if(req){
+        var p=req.call(target);
+        if(p&&p.catch) p.catch(function(){ /* fallback already filling viewport */ });
+      }
+    }catch(e){ /* fallback already filling viewport */ }
+    setTimeout(setVars,60); setTimeout(setVars,350);
+  }
+
+  function exit(){
+    if(!on) return;
+    on=false;
+    document.body.classList.remove('mv-fullscreen');
+    document.body.classList.remove('mv-fs-lock');
+    document.documentElement.classList.remove('mv-fs-lock');
+    document.body.style.top=savedBodyTop||'';
+    if(target) target.classList.remove('mv-fs-target');
+    document.body.appendChild(exitBtn);
+    var wasNative=nativeActive; nativeActive=false; target=null;
+    try{
+      if(document.fullscreenElement&&document.exitFullscreen){
+        var p=document.exitFullscreen(); if(p&&p.catch) p.catch(function(){});
+      }else if(document.webkitFullscreenElement&&document.webkitExitFullscreen){
+        document.webkitExitFullscreen();
+      }
+    }catch(e){}
+    window.scrollTo(0,savedScroll);
+    void wasNative;
+  }
+
+  function toggle(){ if(on) exit(); else enter(); }
+  window.bankFullscreen=toggle;
+  window.mvExitFullscreen=exit;
+  exitBtn.addEventListener('click',function(ev){ ev.preventDefault(); ev.stopPropagation(); exit(); });
+
+  // Capture every Full Screen / old Exit button, including ones wired to the
+  // previous handler before this override loaded.
+  document.addEventListener('click',function(ev){
+    var b=ev.target&&ev.target.closest?ev.target.closest('.bank-fs,.bank-exit-fs,#mv-fs-first'):null;
+    if(!b) return;
+    ev.preventDefault(); ev.stopPropagation();
+    toggle();
+  },true);
+
+  function onFsChange(){
+    var el=document.fullscreenElement||document.webkitFullscreenElement||null;
+    if(el){ nativeActive=true; setVars(); }
+    else if(on&&nativeActive){ exit(); } // user pressed Esc / system exit
+  }
+  document.addEventListener('fullscreenchange',onFsChange);
+  document.addEventListener('webkitfullscreenchange',onFsChange);
+  document.addEventListener('keydown',function(ev){ if(on&&ev.key==='Escape') exit(); });
+
+  // Full Screen button on the first screen too, plus a guaranteed one in tests.
+  function ensureButtons(){
+    var first=document.getElementById('mv-first');
+    if(first&&!document.getElementById('mv-fs-first')){
+      var b=document.createElement('button');
+      b.id='mv-fs-first'; b.type='button'; b.textContent='\u26f6 Full Screen';
+      first.appendChild(b);
+    }
+    var head=document.querySelector('#content-container .card-header');
+    if(head&&!head.querySelector('.bank-fs')){
+      var t=document.createElement('button');
+      t.className='bank-tool bank-fs'; t.type='button'; t.textContent='\u26f6 Full Screen';
+      head.appendChild(t);
+    }
+  }
+  ensureButtons();
+  new MutationObserver(ensureButtons).observe(document.body,{childList:true,subtree:true});
+})();
+</script>
 </body>
 </html>
