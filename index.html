@@ -1412,5 +1412,177 @@
     if(box){ var h=box.querySelector('h3'); links.forEach(function(c){ var a=document.createElement('a'); a.href=c[1]; a.textContent=c[0]; a.style.cssText='display:inline-block;margin:4px;padding:9px 14px;background:#fff;border:1px solid #93c5fd;border-radius:999px;color:#1d4ed8;font-weight:800;text-decoration:none;'; box.insertBefore(a,h); }); }
   })();
   </script>
+<!-- First-screen Create Test, 2026-12-18: Subject/System/Topic/Number up front, nothing removed -->
+<style>
+  #mv-first{order:0!important;width:100%;background:linear-gradient(160deg,#0f2a52,#123a6d 55%,#0e7490);color:#fff;padding:26px 16px 22px;text-align:center;}
+  #mv-first h1{font-size:2rem;font-weight:900;letter-spacing:-.02em;margin:0 0 6px;color:#fff;}
+  #mv-first .mv-sub{margin:0 0 8px;color:#dbeafe;font-size:1rem;font-weight:600;}
+  #mv-first .mv-trust{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px;font-weight:800;font-size:.88rem;margin-bottom:16px;}
+  #mv-card{max-width:760px;margin:0 auto;background:#fff;color:#0f172a;border-radius:18px;padding:18px;text-align:left;box-shadow:0 18px 40px rgba(2,6,23,.35);}
+  #mv-card h2{margin:0 0 4px;font-size:1.25rem;font-weight:900;color:#123a6d;}
+  #mv-card .mv-hint{margin:0 0 12px;color:#64748b;font-size:.9rem;font-weight:600;}
+  #mv-slot .create-test{margin:0!important;padding:0!important;border:none!important;box-shadow:none!important;max-width:none!important;}
+  #mv-slot .create-test>h2{display:none!important;}
+  #mv-slot .ct-grid{grid-template-columns:1fr 1fr!important;gap:10px!important;}
+  #mv-slot .ct-grid label{font-size:.8rem!important;text-transform:uppercase;letter-spacing:.04em;}
+  #mv-slot .ct-grid select,#mv-slot .ct-grid input{min-height:46px;font-size:1rem!important;border-radius:10px!important;}
+  #mv-slot .ct-create{background:#f59e0b!important;color:#1c1005!important;font-size:1.15rem!important;padding:16px!important;border-radius:12px!important;}
+  #mv-slot .ct-create:disabled{opacity:.45;cursor:not-allowed;}
+  #mv-slot .ct-count{color:#0e7490!important;}
+  #mv-chips{max-width:760px;margin:14px auto 0;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;}
+  #mv-chips button{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:9px 14px;font-weight:800;cursor:pointer;font-size:.9rem;}
+  #mv-chips button:hover{background:rgba(255,255,255,.25);}
+  .hero-section,.vault-stats,.trust-strip,.progress-label,.study-dashboard{display:none!important;}
+  body.mv-started #mv-first{display:none!important;}
+  body.dark #mv-card{background:#1e293b;color:#e2e8f0;}
+  body.dark #mv-card h2{color:#93c5fd;}
+  @media(max-width:640px){
+    #mv-first{padding:20px 12px 18px;}
+    #mv-first h1{font-size:1.65rem;}
+    #mv-card{padding:14px;}
+    .share-btn-float{width:44px!important;height:44px!important;opacity:.9;}
+  }
+</style>
+<script>
+(function(){
+  var main=document.querySelector('main'); if(!main||document.getElementById('mv-first')) return;
+  var sec=document.createElement('section'); sec.id='mv-first'; sec.setAttribute('aria-label','Start MCCQE1 practice');
+  sec.innerHTML='<h1>Free MCCQE1 Q-Bank</h1>'
+    +'<p class="mv-sub">Canadian-style questions with explained answers. Pick your test and start now.</p>'
+    +'<div class="mv-trust">4,600+ free MCCQE1 questions &middot; No sign-up</div>'
+    +'<div id="mv-card"><h2>Create your test</h2><p class="mv-hint">Choose Subject, System, Topic and number of questions &mdash; or just tap Start.</p>'
+    +'<div id="mv-slot"><p style="text-align:center;font-weight:800;color:#64748b;margin:18px 0;">Loading question bank&hellip;</p></div></div>'
+    +'<div id="mv-chips" aria-label="Quick subjects">'
+    +'<button type="button" data-mv-subject="Internal Medicine">Internal Medicine</button>'
+    +'<button type="button" data-mv-subject="Family Medicine">Family Medicine</button>'
+    +'<button type="button" data-mv-subject="Pediatrics">Pediatrics</button>'
+    +'<button type="button" data-mv-subject="Emergency Medicine">Emergency</button>'
+    +'</div>';
+  main.insertBefore(sec,main.firstChild);
+
+  var TOPICS={
+    'cardio':[['Heart Failure',['heart failure','hfref','ejection fraction']],['Acute Coronary Syndrome',['myocardial infarction','stemi','nstemi','troponin','angina']],['Arrhythmia',['atrial fibrillation','arrhythmia','tachycardia','bradycardia','wpw']],['Hypertension',['hypertension','blood pressure']],['Valves & Murmurs',['murmur','aortic stenosis','mitral','valve']]],
+    'neuro':[['Stroke & TIA',['stroke','tia','thrombolysis','alteplase']],['Headache',['headache','migraine','subarachnoid']],['Seizure',['seizure','epilepsy']],['Weakness & Neuropathy',['weakness','neuropathy','guillain']],['Dementia & Delirium',['dementia','delirium','alzheimer']]],
+    'gastro':[['GI Bleeding',['gi bleed','hematemesis','melena','variceal']],['Liver Disease',['cirrhosis','hepatitis','ascites','encephalopathy']],['Abdominal Pain',['abdominal pain','appendicitis','cholecystitis','pancreatitis']],['Diarrhea & IBD',['diarrhea','crohn','ulcerative colitis']]],
+    'pulmon':[['Asthma & COPD',['asthma','copd','spirometry']],['Pneumonia',['pneumonia','consolidation']],['Pulmonary Embolism',['pulmonary embolism','dvt','perc']],['Pleural Disease',['pleural','pneumothorax','effusion']]],
+    'nephro':[['Acute Kidney Injury',['acute kidney','creatinine','aki']],['Electrolytes',['hyperkalemia','hyponatremia','potassium','sodium']],['Glomerular Disease',['glomerul','nephrotic','nephritic','proteinuria']],['Dialysis',['dialysis','uremia']]],
+    'endo':[['Diabetes',['diabetes','insulin','hba1c','ketoacidosis']],['Thyroid',['thyroid','hyperthyroid','hypothyroid','tsh']],['Adrenal & Pituitary',['adrenal','cortisol','pituitary','cushing','addison']]],
+    'hemat':[['Anemia',['anemia','hemoglobin','iron deficiency']],['Bleeding & Clotting',['bleeding','thrombocytopenia','anticoagul','warfarin','heparin']],['Leukemia & Lymphoma',['leukemia','lymphoma']]],
+    'infect':[['Antibiotics',['antibiotic','antimicrobial']],['Sepsis',['sepsis','septic','shock']],['HIV & STI',['hiv','syphilis','chlamydia','gonorrhea']],['Meningitis',['meningitis','lumbar puncture']]],
+    'psych':[['Depression & Anxiety',['depression','anxiety','ssri']],['Psychosis',['schizophrenia','psychosis','antipsychotic']],['Suicide & Safety',['suicide','self-harm','capacity']],['Substance Use',['alcohol withdrawal','opioid','substance']]],
+    'pediatr':[['Fever & Infection',['fever','bronchiolitis','croup','otitis']],['Growth & Development',['development','milestone','growth']],['Newborn',['newborn','neonatal','jaundice']],['Immunization',['vaccine','immunization']]],
+    'obstet':[['Pregnancy Care',['pregnancy','prenatal','gestational']],['Labour & Delivery',['labour','labor','delivery','postpartum']],['Preeclampsia',['preeclampsia','eclampsia']]],
+    'gynec':[['Bleeding & Menses',['menorrhagia','amenorrhea','menstrual']],['Contraception',['contraception','contraceptive']],['Cervical Screening',['pap','cervical','hpv']]],
+    'surg':[['Acute Abdomen',['appendicitis','peritonitis','obstruction','acute abdomen']],['Trauma',['trauma','fracture','hemorrhage']],['Perioperative Care',['perioperative','postoperative','anesthesia']]],
+    'emerg':[['Resuscitation',['cardiac arrest','cpr','resuscitation','shock']],['Chest Pain',['chest pain','stemi','troponin']],['Toxicology',['overdose','toxicity','poisoning','antidote']]],
+    'ethic':[['Consent & Capacity',['consent','capacity','substitute decision']],['Confidentiality',['confidentiality','privacy','disclosure']],['End of Life',['maid','palliative','advance directive']]],
+    'family':[['Screening & Prevention',['screening','vaccin','prevention','mammography']],['Diabetes & Hypertension',['diabetes','hypertension']],['Mental Health',['depression','anxiety']]]
+  };
+  var GENERIC=[['Diagnosis',['diagnosis','most likely']],['Management',['management','next step','treatment']],['Screening & Prevention',['screening','prevention','vaccin']],['Emergency Care',['emergency','shock','resuscitation']],['Pharmacology',['adverse effect','side effect','contraindication']]];
+  function topicList(){
+    var sys=(document.getElementById('ct-system')||{}).value||'';
+    var subj=(document.getElementById('ct-subject')||{}).value||'';
+    var key=(sys+' '+subj).toLowerCase();
+    for(var k in TOPICS){ if(key.indexOf(k)>=0) return TOPICS[k]; }
+    return GENERIC;
+  }
+  function mvPool(){
+    var mode=document.getElementById('ct-mode').value;
+    var subj=document.getElementById('ct-subject').value;
+    var sys=document.getElementById('ct-system').value;
+    var topicEl=document.getElementById('mv-topic');
+    var words=topicEl&&topicEl.value?topicEl.value.split('|'):[];
+    var flagged=[]; try{flagged=JSON.parse(localStorage.getItem('bank_flags')||'[]');}catch(e){}
+    var incorrect={};
+    answered.forEach(function(a){ if(typeof a==='string'&&a.indexOf(':')>0){ var p=a.split(':'); var q=bank.find(function(x){return x.id===p[0];}); if(q&&parseInt(p[1])!==q.correct) incorrect[p[0]]=1; }});
+    return bank.filter(function(q){
+      if(subj!=='All'&&q.cat!==subj) return false;
+      if(sys!=='All'&&(q.sub||'General')!==sys) return false;
+      if(words.length){ var hay=((q.text||'')+' '+(q.rationale||'')).toLowerCase(); if(!words.some(function(w){return hay.indexOf(w)>=0;})) return false; }
+      if(mode==='unanswered'&&answered.indexOf(q.id)>=0) return false;
+      if(mode==='answered'&&answered.indexOf(q.id)<0) return false;
+      if(mode==='incorrect'&&!incorrect[q.id]) return false;
+      if(mode==='flagged'&&flagged.indexOf(q.id)<0) return false;
+      if(mode==='bookmarked'&&bookmarks.indexOf(q.id)<0) return false;
+      return true;
+    });
+  }
+  function mvCount(){
+    var el=document.getElementById('ct-count'); if(!el) return;
+    var n=mvPool().length;
+    el.textContent=n.toLocaleString()+' questions match your choices';
+    var btn=document.querySelector('#mv-slot .ct-create'); if(btn) btn.disabled=(n===0);
+  }
+  function refreshTopics(){
+    var sel=document.getElementById('mv-topic'); if(!sel) return;
+    sel.innerHTML='<option value="">All Topics</option>'+topicList().map(function(t){
+      return '<option value="'+t[1].join('|')+'">'+t[0]+'</option>';
+    }).join('');
+    mvCount();
+  }
+  function enhance(){
+    var panel=document.getElementById('create-test'); if(!panel) return false;
+    var slot=document.getElementById('mv-slot');
+    slot.innerHTML=''; slot.appendChild(panel);
+    // Rename System / Topic label to System, add a real Topic select after it
+    var sysSel=document.getElementById('ct-system');
+    var sysLabel=sysSel.closest('label');
+    if(sysLabel&&sysLabel.firstChild) sysLabel.firstChild.textContent='System';
+    var topicWrap=document.createElement('div');
+    topicWrap.innerHTML='<label>Topic<select id="mv-topic"><option value="">All Topics</option></select></label>';
+    sysSel.closest('div').parentNode.insertBefore(topicWrap,sysSel.closest('div').nextSibling);
+    // Number of questions as a clean 10/20/40 select, default 10
+    var num=document.getElementById('ct-num');
+    var numSel=document.createElement('select'); numSel.id='ct-num';
+    numSel.innerHTML='<option value="10" selected>10 questions</option><option value="20">20 questions</option><option value="40">40 questions</option>';
+    num.parentNode.replaceChild(numSel,num);
+    var btn=panel.querySelector('.ct-create'); if(btn) btn.textContent='Start Test \u2192';
+    // Start using the same bank state/functions, now topic-aware
+    window.bankCreateTest=function(){
+      var n=parseInt(document.getElementById('ct-num').value)||10;
+      var qs=mvPool().slice().sort(function(){return Math.random()-0.5;}).slice(0,n);
+      if(!qs.length){ alert('No questions match. Change the filters.'); return; }
+      filteredQuestions=qs; currentIdx=0; userSels={};
+      currentCategory=document.getElementById('ct-subject').value;
+      currentSubcategory=document.getElementById('ct-system').value;
+      activeMainTab='questions';
+      hideAll();
+      document.getElementById('view-area').style.display='block';
+      document.getElementById('mode-panel').style.display='flex';
+      document.getElementById('progress-section').style.display='block';
+      document.body.classList.add('mv-started');
+      setModeUI(examMode?'exam':'study'); showQ();
+      document.getElementById('view-area').scrollIntoView({behavior:'smooth'});
+    };
+    ['ct-mode','ct-subject','ct-system','mv-topic'].forEach(function(id){
+      var el=document.getElementById(id);
+      if(el) el.addEventListener('change',function(){ if(id==='ct-subject'||id==='ct-system') refreshTopics(); else mvCount(); });
+    });
+    refreshTopics();
+    return true;
+  }
+  var iv=setInterval(function(){ if(enhance()) clearInterval(iv); },300);
+  setTimeout(function(){ clearInterval(iv); },30000);
+  // Quick subject chips set the Subject select (real bank categories)
+  sec.querySelectorAll('[data-mv-subject]').forEach(function(chip){
+    chip.addEventListener('click',function(){
+      var sel=document.getElementById('ct-subject'); if(!sel) return;
+      var want=chip.getAttribute('data-mv-subject');
+      var opt=[].slice.call(sel.options).filter(function(o){return o.value===want||o.value.indexOf(want)>=0;})[0];
+      if(opt){ sel.value=opt.value; sel.dispatchEvent(new Event('change')); }
+      document.getElementById('mv-card').scrollIntoView({behavior:'smooth',block:'center'});
+    });
+  });
+  // Honest visible count everywhere on the page
+  document.querySelectorAll('body *:not(script):not(style)').forEach(function(el){
+    if(el.children.length===0&&el.textContent&&el.textContent.indexOf('6,000')>=0){
+      el.textContent=el.textContent.replace(/6,000\+?/g,'4,600+');
+    }
+  });
+  // Returning to the main list brings the first screen back
+  var oldRender=window.renderMain;
+  if(oldRender){ window.renderMain=function(){ document.body.classList.remove('mv-started'); return oldRender.apply(this,arguments); }; }
+})();
+</script>
 </body>
 </html>
