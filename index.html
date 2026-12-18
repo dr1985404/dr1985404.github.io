@@ -1351,5 +1351,18 @@
     else if(document.fullscreenElement){ document.exitFullscreen().catch(function(){}); }
   };
   </script>
+
+  <!-- Study Easy Plan single box, 2026-12-18 -->
+  <script>
+  (function(){
+    var chapters=[['Cardiology','cardiology-chapter-mccqe1.html'],['Neurology','neurology-chapter-mccqe1.html'],['Gastroenterology','gastroenterology-chapter-mccqe1.html'],['Pulmonology','pulmonology-chapter-mccqe1.html'],['Endocrinology','endocrinology-chapter-mccqe1.html'],['Nephrology','nephrology-chapter-mccqe1.html'],['Hematology','hematology-chapter-mccqe1.html'],['Infectious Disease','infectious-disease-chapter-mccqe1.html'],['Oncology','oncology-chapter-mccqe1.html'],['Rheumatology','rheumatology-chapter-mccqe1.html'],['Allergy & Immunology','allergy-immunology-chapter-mccqe1.html'],['Dermatology','dermatology-chapter-mccqe1.html']];
+    var box=document.createElement('div');
+    box.style.cssText='max-width:900px;margin:24px auto;padding:20px;background:linear-gradient(135deg,#eff6ff,#ecfdf5);border:1px solid #bfdbfe;border-radius:18px;text-align:center;';
+    box.innerHTML='<h2 style="margin:0 0 6px;color:#1e3a8a;">📚 Study Easy Plan</h2><p style="margin:0 0 14px;color:#475569;">Free chapter guides with explained questions. Pick a chapter, study it easy, then test yourself in the bank.</p>'
+      + chapters.map(function(c){return '<a href="'+c[1]+'" style="display:inline-block;margin:4px;padding:9px 14px;background:#fff;border:1px solid #93c5fd;border-radius:999px;color:#1d4ed8;font-weight:800;text-decoration:none;">'+c[0]+'</a>';}).join('');
+    var footer=document.querySelector('footer');
+    if(footer) footer.parentNode.insertBefore(box,footer); else document.body.appendChild(box);
+  })();
+  </script>
 </body>
 </html>
