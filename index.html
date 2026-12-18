@@ -3112,5 +3112,337 @@
   };
 })();
 </script>
+<!-- Device re-QA fixes 2, 2026-12-18: sticky-header clipping, fresh-test
+     session state, first-screen Full Screen button visibility; nothing removed.
+     1) Start/Next/Back scrolled the question/setup top to 8px from the viewport
+        top, underneath the sticky header + tab bar (~120px), clipping
+        Study/Exam and the heading. Scrolls now reserve the measured sticky
+        height (0 in fullscreen, where the bars are hidden).
+     2) A fresh Start Test rendered prior long-term state: Q1 already answered,
+        explanation open, already flagged, progress 1/10. A session overlay now
+        starts every test clean (answers, flags, timer, current question) while
+        long-term answered_questions / bank_flags / bookmarks are preserved;
+        Question Mode filtering still uses that prior state to build the pool,
+        and answering/flagging in the session still saves to long-term records.
+     3) #mv-fs-first sat after the subject chips at the very bottom of the first
+        screen (only its top edge visible on phones). It is moved into the
+        Create-your-test card directly under Start Test, full width, readable. -->
+<style>
+  html{scroll-padding-top:var(--mv-sticky-offset,150px);}
+  #view-area,#mv-first,#mode-panel,#content-container{
+    scroll-margin-top:var(--mv-sticky-offset,150px)!important;}
+  body.mv-fullscreen #view-area,body.mv-fullscreen #mv-first,
+  body.mv-fullscreen #mode-panel,body.mv-fullscreen #content-container{
+    scroll-margin-top:8px!important;}
+  /* Full Screen button inside the white Create card: dark, full width, readable */
+  #mv-card #mv-fs-first{
+    display:block!important;width:100%!important;margin:10px 0 0!important;
+    background:#123a6d!important;color:#fff!important;
+    border:1px solid #123a6d!important;border-radius:12px!important;
+    padding:13px 16px!important;font-size:1rem!important;font-weight:900!important;
+    cursor:pointer!important;text-align:center!important;}
+  #mv-card #mv-fs-first:hover{background:#1d4ed8!important;}
+  body.mv-fullscreen #mv-fs-first{display:none!important;}
+  body.dark #mv-card #mv-fs-first{background:#1e3a8a!important;color:#dbeafe!important;}
+</style>
+<script>
+(function(){
+  function $(id){ return document.getElementById(id); }
+  function isFs(){ return document.body.classList.contains('mv-fullscreen'); }
+
+  /* ---------- 1) Sticky offset: header + tab bar ---------- */
+  function stickyOffset(){
+    if(isFs()) return 8;
+    var h=document.querySelector('header');
+    var t=document.querySelector('.main-tabs');
+    var off=10;
+    if(h) off+=h.offsetHeight||0;
+    if(t) off+=t.offsetHeight||0;
+    return Math.max(off,60);
+  }
+  function publishOffset(){
+    try{ document.documentElement.style.setProperty(
+      '--mv-sticky-offset', stickyOffset()+'px'); }catch(e){}
+  }
+  publishOffset();
+  window.addEventListener('resize',publishOffset);
+  window.addEventListener('load',publishOffset);
+  setTimeout(publishOffset,600); setTimeout(publishOffset,2000);
+
+  function scrollBelowSticky(el){
+    if(!el) return;
+    if(isFs()){ el.scrollTop=0; var c=$('content-container'); if(c) c.scrollTop=0; return; }
+    publishOffset();
+    var y=el.getBoundingClientRect().top+(window.scrollY||window.pageYOffset||0)
+          -stickyOffset();
+    window.scrollTo(0,Math.max(0,y));
+  }
+  function scrollTestTop(){
+    var va=$('view-area'); if(va) va.scrollTop=0;
+    var c=$('content-container'); if(c) c.scrollTop=0;
+    // Mode panel is the first row of the test view: land it below the bars.
+    scrollBelowSticky($('mode-panel')||va);
+  }
+  function scrollSetupTop(){ scrollBelowSticky($('mv-first')); }
+  function later(fn,times){ times.forEach(function(ms){ setTimeout(fn,ms); }); }
+
+  ['next','prev'].forEach(function(name){
+    if(typeof window[name]!=='function') return;
+    var orig=window[name];
+    window[name]=function(){
+      var r=orig.apply(this,arguments);
+      if(document.body.classList.contains('mv-started'))
+        later(scrollTestTop,[80,180,350]);
+      return r;
+    };
+  });
+  if(typeof window.goBack==='function'){
+    var origGoBack=window.goBack;
+    window.goBack=function(){
+      var r=origGoBack.apply(this,arguments);
+      if(!document.body.classList.contains('mv-started'))
+        later(scrollSetupTop,[80,180,350]);
+      return r;
+    };
+  }
+  if(typeof window.mvReviewJump==='function'){
+    var origJump=window.mvReviewJump;
+    window.mvReviewJump=function(i){
+      var r=origJump.apply(this,arguments);
+      later(scrollTestTop,[80,180]);
+      return r;
+    };
+  }
+
+  /* ---------- 3) Full Screen button into the Create card, under Start ---------- */
+  function placeFsButton(){
+    var btn=$('mv-fs-first'), card=$('mv-card');
+    if(!btn||!card) return false;
+    if(btn.parentNode===card) return true;
+    var count=$('ct-count'), start=card.querySelector('.ct-create');
+    if(count&&count.parentNode) count.parentNode.insertBefore(btn,count.nextSibling);
+    else if(start&&start.parentNode) start.parentNode.insertBefore(btn,start.nextSibling);
+    else card.appendChild(btn);
+    return btn.parentNode===card;
+  }
+  placeFsButton();
+  var fsIv=setInterval(function(){ if(placeFsButton()) clearInterval(fsIv); },300);
+  setTimeout(function(){ clearInterval(fsIv); placeFsButton(); },60000);
+  try{
+    new MutationObserver(function(){ placeFsButton(); })
+      .observe(document.body,{childList:true,subtree:true});
+  }catch(e){}
+
+  /* ---------- 2) Fresh-test session overlay ---------- */
+  var fresh=null; // {ids:{}, sels:{}, flags:{}, mode:''}
+  function freshActive(){
+    return !!(fresh&&document.body.classList.contains('mv-started')&&
+      typeof filteredQuestions!=='undefined'&&filteredQuestions.length);
+  }
+  function sessionDone(){
+    if(!fresh) return 0;
+    return filteredQuestions.filter(function(q){
+      return fresh.sels[q.id]!==undefined; }).length;
+  }
+  function decorateFresh(){
+    if(!freshActive()) return;
+    var q=filteredQuestions[currentIdx]; if(!q) return;
+    var sel=fresh.sels[q.id];
+    document.querySelectorAll('#content-container .option').forEach(function(op,i){
+      op.classList.remove('correct','wrong','selected');
+      if(sel===undefined) return;
+      if(typeof examMode!=='undefined'&&examMode){
+        if(i===sel) op.classList.add('selected');
+      }else{
+        if(i===q.correct) op.classList.add('correct');
+        else if(i===sel) op.classList.add('wrong');
+      }
+    });
+    var rat=$('rat');
+    if(rat) rat.style.display=
+      ((typeof examMode==='undefined'||!examMode)&&sel!==undefined)?'block':'none';
+    document.querySelectorAll('#nav-btns .bank-flag').forEach(function(b){
+      b.textContent=fresh.flags[q.id]?'Flagged':'Flag';
+    });
+    // Navigator grid: session state only, not prior long-term state.
+    document.querySelectorAll('.bank-navgrid button').forEach(function(b,i){
+      var qq=filteredQuestions[i]; if(!qq) return;
+      b.classList.toggle('done',fresh.sels[qq.id]!==undefined);
+      b.classList.toggle('flagged',!!fresh.flags[qq.id]);
+      b.classList.toggle('current',i===currentIdx);
+    });
+  }
+  function freshProgress(){
+    if(!freshActive()) return false;
+    var total=filteredQuestions.length, done=sessionDone();
+    var bar=$('prog-bar'); if(bar) bar.style.width=(total?Math.round(done/total*100):0)+'%';
+    var lab=$('prog-label'); if(lab) lab.innerText=done+' / '+total+' Answered';
+    return true;
+  }
+
+  if(typeof window.updateProgress==='function'){
+    var origProgress=window.updateProgress;
+    window.updateProgress=function(){
+      if(freshProgress()) return;
+      return origProgress.apply(this,arguments);
+    };
+  }
+  if(typeof window.showQ==='function'){
+    var origShowQ=window.showQ;
+    window.showQ=function(){
+      var r=origShowQ.apply(this,arguments);
+      decorateFresh(); freshProgress();
+      return r;
+    };
+  }
+  if(typeof window.handleAns==='function'){
+    var origHandleAns=window.handleAns;
+    window.handleAns=function(idx,cor,qId){
+      if(!freshActive()) return origHandleAns.apply(this,arguments);
+      if(typeof examMode!=='undefined'&&examMode){
+        fresh.sels[qId]=idx;
+        try{ userSels[currentIdx]=idx; }catch(e){}
+        showQ();
+        return;
+      }
+      if(fresh.sels[qId]!==undefined) return; // already answered this session
+      fresh.sels[qId]=idx;
+      try{ userSels[currentIdx]=idx; }catch(e){}
+      // Save to long-term history without erasing it: replace only this
+      // question's previous selection entry, keep every other record.
+      try{
+        if(typeof answered!=='undefined'){
+          answered=answered.filter(function(a){
+            return !(typeof a==='string'&&a.indexOf(qId+':')===0); });
+          if(answered.indexOf(qId)<0) answered.push(qId);
+          answered.push(qId+':'+idx);
+          localStorage.setItem('answered_questions',JSON.stringify(answered));
+          var ts=$('total-solved');
+          if(ts) ts.innerText=new Set(answered.filter(function(x){
+            return typeof x==='string'&&x.indexOf(':')<0; })).size;
+        }
+      }catch(e){}
+      try{ if(typeof trackActivity==='function') trackActivity(); }catch(e){}
+      decorateFresh(); freshProgress();
+    };
+  }
+  if(typeof window.bankFlag==='function'){
+    var origFlag=window.bankFlag;
+    window.bankFlag=function(){
+      if(!freshActive()) return origFlag.apply(this,arguments);
+      var q=filteredQuestions[currentIdx]; if(!q) return;
+      if(fresh.flags[q.id]) delete fresh.flags[q.id];
+      else{
+        fresh.flags[q.id]=1;
+        // Flagging also saves long-term; unflagging in-session never erases
+        // the saved flag record.
+        try{
+          var f=JSON.parse(localStorage.getItem('bank_flags')||'[]');
+          if(f.indexOf(q.id)<0){ f.push(q.id);
+            localStorage.setItem('bank_flags',JSON.stringify(f)); }
+        }catch(e){}
+      }
+      decorateFresh();
+    };
+  }
+  if(typeof window.bankReview==='function'){
+    var origReview=window.bankReview;
+    window.bankReview=function(){
+      if(!freshActive()) return origReview.apply(this,arguments);
+      var p=$('bank-panel');
+      if(!p){
+        var card=document.querySelector('#content-container .card');
+        var content=$('content-container'); if(!content) return;
+        p=document.createElement('div'); p.id='bank-panel'; p.className='bank-panel';
+        if(card) card.insertBefore(p,card.querySelector('.card-body'));
+        else content.insertBefore(p,content.firstChild);
+      }
+      if(p.dataset.open==='review'&&p.style.display!=='none'){
+        p.style.display='none'; p.dataset.open=''; return;
+      }
+      var total=filteredQuestions.length, done=sessionDone();
+      var rows=filteredQuestions.map(function(q,i){
+        var st=fresh.sels[q.id]!==undefined?'Answered':'Not answered';
+        var fl=fresh.flags[q.id]?' \u2022 Flagged':'';
+        var cur=(i===currentIdx)?' mv-current':'';
+        return '<button type="button" class="bank-tool mv-review-q'+cur+
+          '" onclick="mvReviewJump('+i+')">Q'+(i+1)+' '+st+fl+'</button>';
+      }).join('');
+      p.innerHTML='<strong>Review this block</strong><br>Answered '+done+' of '+total+
+        '. Tap any question to jump to it. Tap Review again or press Escape to close.<br><br>'+rows;
+      p.style.display='block'; p.dataset.open='review';
+    };
+  }
+  if(typeof window.bankEnd==='function'){
+    var origEnd=window.bankEnd;
+    window.bankEnd=function(){
+      if(!freshActive()||(typeof examMode!=='undefined'&&examMode))
+        return origEnd.apply(this,arguments);
+      var p=$('bank-panel');
+      if(!p){
+        var card=document.querySelector('#content-container .card'); if(!card) return;
+        p=document.createElement('div'); p.id='bank-panel'; p.className='bank-panel';
+        card.insertBefore(p,card.querySelector('.card-body'));
+      }
+      p.innerHTML='<strong>End of block check</strong><br>You answered '+
+        sessionDone()+' of '+filteredQuestions.length+
+        ' in Study mode.<br><br><button type="button" class="bank-tool" '+
+        'onclick="bankReview()">Review questions</button> '+
+        '<button type="button" class="bank-tool" onclick="goBack()">'+
+        'Back to Create your test</button>';
+      p.style.display='block'; p.dataset.open='end';
+    };
+  }
+  if(typeof window.setMode==='function'){
+    var origSetMode=window.setMode;
+    window.setMode=function(m){
+      var r=origSetMode.apply(this,arguments);
+      if(freshActive()){
+        // Keep this session's answers across Study/Exam; prior long-term
+        // answers must not leak back in through the older sync layer.
+        try{
+          userSels={};
+          filteredQuestions.forEach(function(q,i){
+            if(fresh.sels[q.id]!==undefined) userSels[i]=fresh.sels[q.id]; });
+        }catch(e){}
+        decorateFresh(); freshProgress();
+      }
+      return r;
+    };
+  }
+
+  function initFresh(mode){
+    if(!document.body.classList.contains('mv-started')) return false;
+    if(typeof filteredQuestions==='undefined'||!filteredQuestions.length) return false;
+    fresh={sels:{},flags:{},mode:mode||'all'};
+    try{ userSels={}; }catch(e){}
+    try{ currentIdx=0; }catch(e){}
+    try{ examSec=0; }catch(e){}
+    var t=$('timer'); if(t) t.innerText='00:00';
+    var bt=$('bank-timer'); if(bt) bt.textContent='00:00';
+    if(typeof examMode!=='undefined'&&examMode&&typeof setModeUI==='function'){
+      try{ setModeUI('exam'); }catch(e){} // restarts exam timer from 0
+    }else{
+      try{ clearInterval(timerInt); }catch(e){}
+    }
+    if(typeof showQ==='function') showQ();
+    decorateFresh(); freshProgress();
+    later(scrollTestTop,[120,350,600]);
+    return true;
+  }
+  // Capture the mode before startTest builds the pool from prior state;
+  // initialise the clean session right after the test opens.
+  document.addEventListener('click',function(ev){
+    var t=ev.target;
+    if(!t||!t.closest) return;
+    if(!t.closest('.ct-create,[onclick*="bankCreateTest"]')) return;
+    var mode=(($('ct-mode')||{}).value)||'all';
+    var done=false;
+    [0,60,180].forEach(function(ms){
+      setTimeout(function(){ if(!done&&initFresh(mode)) done=true; },ms);
+    });
+  },true);
+})();
+</script>
 </body>
 </html>
