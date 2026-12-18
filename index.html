@@ -1364,5 +1364,28 @@
     if(footer) footer.parentNode.insertBefore(box,footer); else document.body.appendChild(box);
   })();
   </script>
+
+  <!-- Consolidate Explore cards into Study Easy Plan, 2026-12-18 -->
+  <script>
+  (function(){
+    // Hide old Explore cards section (links remain in Study Easy Plan below)
+    document.querySelectorAll('h1,h2,h3').forEach(function(h){
+      if(h.textContent.indexOf('Explore MediVault Pro Sections')>=0){
+        var el=h; for(var i=0;i<5&&el.parentElement;i++){ el=el.parentElement; if(el.querySelectorAll('a').length>=6){ el.style.display='none'; break; } }
+      }
+    });
+    var groups=[
+      ['Explained Practice Questions',[['Cardiology','cardiology-mccqe1-practice-questions.html'],['Family Medicine','family-medicine-mccqe1-practice-questions.html'],['Ethics & Communication','ethics-communication-mccqe1-practice-questions.html'],['Pediatrics','pediatrics-mccqe1-practice-questions.html'],['OB-GYN','obgyn-mccqe1-practice-questions.html'],['Psychiatry','psychiatry-mccqe1-practice-questions.html'],['Surgery','surgery-mccqe1-practice-questions.html'],['Internal Medicine','internal-medicine-mccqe1-practice-questions.html'],['Emergency','emergency-medicine-mccqe1-practice-questions.html'],['Neurology','neurology-mccqe1-practice-questions.html']]],
+      ['Guides & Study Plan',[['Q-Bank Topics','mccqe1-qbank-topics.html'],['Study Plan','mccqe1-study-plan-2026.html'],['IMG Pathway','img-canada-mccqe1-pathway.html'],['Preventive Screening','preventive-screening-canada-mccqe1.html'],['Diabetes Guide','diabetes-mccqe1-canadian-guide.html'],['Heart Failure','heart-failure-mccqe1-review.html'],['COPD & Asthma','copd-asthma-mccqe1-review.html'],['ACS Review','acute-coronary-syndrome-mccqe1-review.html'],['Hypertension','hypertension-canada-mccqe1-guide.html'],['Stroke & TIA','stroke-tia-mccqe1-review.html']]]
+    ];
+    var box=[].slice.call(document.querySelectorAll('div')).filter(function(d){return d.textContent.indexOf('Study Easy Plan')>=0 && d.querySelectorAll('a').length>=6;})[0];
+    if(box){
+      groups.forEach(function(g){
+        var h=document.createElement('h3'); h.textContent=g[0]; h.style.cssText='margin:18px 0 8px;color:#1e3a8a;font-size:16px;'; box.appendChild(h);
+        g[1].forEach(function(c){ var a=document.createElement('a'); a.href=c[1]; a.textContent=c[0]; a.style.cssText='display:inline-block;margin:4px;padding:9px 14px;background:#fff;border:1px solid #6ee7b7;border-radius:999px;color:#047857;font-weight:800;text-decoration:none;'; box.appendChild(a); });
+      });
+    }
+  })();
+  </script>
 </body>
 </html>
