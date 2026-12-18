@@ -469,6 +469,21 @@
 
   <!-- Hero cleanup fix, 2026-12-18 -->
   <style>.hero-section .btn-light{display:none!important;}</style>
+
+  <!-- Create Test builder, 2026-12-18: Ace-style filters, compact dashboard -->
+  <style>
+    .create-test{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px auto;max-width:980px;text-align:left;box-shadow:0 8px 24px rgba(15,23,42,.06);}
+    .create-test h2{margin:0 0 12px;color:var(--navy);}
+    .ct-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;}
+    .ct-grid label{font-weight:800;font-size:.85rem;color:var(--muted);display:block;}
+    .ct-grid select,.ct-grid input{width:100%;margin-top:6px;padding:11px;border:1px solid #cbd5e1;border-radius:10px;font-size:1rem;background:#fff;}
+    .ct-create{width:100%;margin-top:14px;background:#123a6d;color:#fff;border:none;padding:15px;border-radius:12px;font-size:1.05rem;font-weight:900;cursor:pointer;}
+    .ct-count{margin-top:10px;font-weight:800;color:var(--blue);text-align:center;}
+    #main-dashboard .sub-card{padding:14px!important;}
+    #main-dashboard .sub-card h2{font-size:1rem!important;}
+    body.bank-full #view-area{max-width:1200px!important;width:98vw;}
+    body.bank-full header,body.bank-full .hero-section,body.bank-full .main-tabs{display:none!important;}
+  </style>
 </head>
 <body>
   <div id="loading-screen" class="loading-screen">
@@ -1210,6 +1225,80 @@
     new MutationObserver(fix).observe(document.getElementById('content-container'),{childList:true,subtree:true});
     new MutationObserver(fix).observe(document.getElementById('nav-btns'),{childList:true});
     fix();
+  })();
+  </script>
+
+  <!-- Create Test builder script, 2026-12-18 -->
+  <script>
+  (function(){
+    function pool(){
+      var mode=document.getElementById('ct-mode').value;
+      var subj=document.getElementById('ct-subject').value;
+      var sys=document.getElementById('ct-system').value;
+      var flagged=[]; try{flagged=JSON.parse(localStorage.getItem('bank_flags')||'[]');}catch(e){}
+      var incorrect={};
+      answered.forEach(function(a){ if(typeof a==='string' && a.indexOf(':')>0){ var parts=a.split(':'); var q=bank.find(function(x){return x.id===parts[0];}); if(q && parseInt(parts[1])!==q.correct) incorrect[parts[0]]=1; }});
+      return bank.filter(function(q){
+        if(subj!=='All' && q.cat!==subj) return false;
+        if(sys!=='All' && (q.sub||'General')!==sys) return false;
+        if(mode==='unanswered' && answered.indexOf(q.id)>=0) return false;
+        if(mode==='answered' && answered.indexOf(q.id)<0) return false;
+        if(mode==='incorrect' && !incorrect[q.id]) return false;
+        if(mode==='flagged' && flagged.indexOf(q.id)<0) return false;
+        if(mode==='bookmarked' && bookmarks.indexOf(q.id)<0) return false;
+        return true;
+      });
+    }
+    function refreshSystems(){
+      var subj=document.getElementById('ct-subject').value;
+      var systems=[...new Set(bank.filter(function(q){return subj==='All'||q.cat===subj;}).map(function(q){return q.sub||'General';}))].sort();
+      document.getElementById('ct-system').innerHTML='<option>All</option>'+systems.map(function(s){return '<option>'+s+'</option>';}).join('');
+      updateCount();
+    }
+    function updateCount(){ var el=document.getElementById('ct-count'); if(el) el.textContent=pool().length+' questions match your choices'; }
+    window.bankCreateTest=function(){
+      var n=parseInt(document.getElementById('ct-num').value)||40;
+      var qs=pool().slice().sort(function(){return Math.random()-0.5;}).slice(0,n);
+      if(!qs.length){alert('No questions match. Change the filters.'); return;}
+      filteredQuestions=qs; currentIdx=0; userSels={}; currentCategory='Custom Test'; currentSubcategory='Create Test';
+      hideAll();
+      document.getElementById('view-area').style.display='block';
+      document.getElementById('mode-panel').style.display='flex';
+      document.getElementById('progress-section').style.display='block';
+      setModeUI(examMode?'exam':'study'); showQ();
+      document.getElementById('view-area').scrollIntoView({behavior:'smooth'});
+    };
+    function build(){
+      if(document.getElementById('create-test') || typeof bank==='undefined' || !bank.length) return;
+      var dash=document.getElementById('main-dashboard'); if(!dash) return;
+      var subjects=[...new Set(bank.map(function(q){return q.cat;}))].sort();
+      var div=document.createElement('div'); div.id='create-test'; div.className='create-test';
+      div.innerHTML='<h2>Create Test</h2><div class="ct-grid">'
+        +'<div><label>Question Mode<select id="ct-mode"><option value="all">All</option><option value="unanswered">Unanswered</option><option value="answered">Answered</option><option value="incorrect">Incorrect</option><option value="flagged">Flagged</option><option value="bookmarked">Bookmarked</option></select></label></div>'
+        +'<div><label>Subject<select id="ct-subject"><option>All</option>'+subjects.map(function(s){return '<option>'+s+'</option>';}).join('')+'</select></label></div>'
+        +'<div><label>System / Topic<select id="ct-system"><option>All</option></select></label></div>'
+        +'<div><label>Number of Questions<input id="ct-num" type="number" value="40" min="1" max="200"></label></div>'
+        +'</div><button class="ct-create" onclick="bankCreateTest()">Create Test</button><div class="ct-count" id="ct-count"></div>';
+      dash.parentNode.insertBefore(div,dash);
+      document.getElementById('ct-subject').onchange=refreshSystems;
+      document.getElementById('ct-mode').onchange=updateCount;
+      document.getElementById('ct-system').onchange=updateCount;
+      refreshSystems();
+    }
+    var iv=setInterval(function(){ build(); if(document.getElementById('create-test')) clearInterval(iv); },500);
+    window.bankFullscreen=function(){
+      if(document.fullscreenElement){ document.exitFullscreen(); document.body.classList.remove('bank-full'); }
+      else { document.body.classList.add('bank-full'); if(document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(function(){}); }
+    };
+    document.addEventListener('fullscreenchange',function(){ if(!document.fullscreenElement) document.body.classList.remove('bank-full'); });
+    function addFs(){
+      var head=document.querySelector('#content-container .card-header');
+      if(head && !head.querySelector('.bank-fs')){
+        var b=document.createElement('button'); b.className='bank-tool bank-fs'; b.textContent='⛶ Full Screen';
+        b.onclick=window.bankFullscreen; head.appendChild(b);
+      }
+    }
+    new MutationObserver(addFs).observe(document.getElementById('content-container'),{childList:true,subtree:true});
   })();
   </script>
 </body>
