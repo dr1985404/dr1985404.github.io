@@ -497,9 +497,9 @@
   <style>#tab-cdm{display:none!important;}</style>
 </head>
 <body>
-  <div id="loading-screen" class="loading-screen">
+  <div id="loading-screen" class="loading-screen" style="display:none">
     <div class="spinner"></div>
-    <div style="font-weight:800; letter-spacing:0.05em;">LOADING 4,600+ HIGH-YIELD QUESTIONS...</div>
+    <div style="font-weight:800; letter-spacing:0.05em;">Loading questions...</div>
   </div>
 
   <!-- Floating Share Button -->
@@ -673,20 +673,24 @@
     const cdmFiles=["cdm_cases.json"];
 
     async function fetchJson(f){
-      try{
-        const r=await fetch(`./${f}?v=${Date.now()}`);
-        if(!r.ok) return [];
-        const data = await r.json();
-        return Array.isArray(data) ? data : [];
-      }catch(e){ return[]; }
+      for(let attempt=0;attempt<2;attempt++){
+        try{
+          const ctl=('AbortController' in window)?new AbortController():null;
+          const to=ctl?setTimeout(()=>ctl.abort(),20000):null;
+          const r=await fetch('./'+f,{cache:'default',signal:ctl?ctl.signal:undefined});
+          if(to)clearTimeout(to);
+          if(!r.ok) return [];
+          const data = await r.json();
+          return Array.isArray(data) ? data : [];
+        }catch(e){ if(attempt===1) return[]; }
+      }
+      return [];
     }
 
     let dailyQ = null;
     async function init(){
-      for(const f of qFiles) { const d = await fetchJson(f); bank = bank.concat(d); }
-      for(const f of nFiles) { const d = await fetchJson(f); notes = notes.concat(d); }
-      for(const f of cdmFiles) { const d = await fetchJson(f); cdm = cdm.concat(d); }
-      for(const f of tFiles) { const d = await fetchJson(f); tricks = tricks.concat(d); }
+      const qParts = await Promise.all(qFiles.map(fetchJson));
+      qParts.forEach(d=>{ bank = bank.concat(d); });
       
       bank = bank.filter(q => q && q.text && q.id);
       document.getElementById('loading-screen').style.display="none";
@@ -699,6 +703,16 @@
       setupDailyChallenge();
       updateDashboard();
       renderMain();
+      const lazyLoad=async()=>{
+        const [nParts,cParts,tParts]=await Promise.all([Promise.all(nFiles.map(fetchJson)),Promise.all(cdmFiles.map(fetchJson)),Promise.all(tFiles.map(fetchJson))]);
+        nParts.forEach(d=>{notes=notes.concat(d);});
+        cParts.forEach(d=>{cdm=cdm.concat(d);});
+        tParts.forEach(d=>{tricks=tricks.concat(d);});
+        const tn=document.getElementById('total-n'); if(tn) tn.innerText=notes.length+cdm.length;
+        setupDailyChallenge();
+        if(activeMainTab!=='questions') renderMain();
+      };
+      if('requestIdleCallback' in window) requestIdleCallback(()=>lazyLoad(),{timeout:3000}); else setTimeout(lazyLoad,800);
     }
 
     function setupDailyChallenge(){
@@ -969,7 +983,7 @@
   </script>
   <script>
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('./sw.js?v=2.1').then(reg => {
+      navigator.serviceWorker.register('./sw.js?v=3.4').then(reg => {
         reg.onupdatefound = () => {
           const installingWorker = reg.installing;
           installingWorker.onstatechange = () => {
@@ -983,7 +997,7 @@
       });
     }
   </script>
-  <script data-name="BMC-Widget" data-cfasync="false" src="https://cdnjs.buymeacoffee.com/1.0.0/widget.prod.min.js" data-id="MediVaultPro" data-color="#fbbf24" data-position="Right" data-x_margin="18" data-y_margin="18"></script>
+  <script defer data-name="BMC-Widget" data-cfasync="false" src="https://cdnjs.buymeacoffee.com/1.0.0/widget.prod.min.js" data-id="MediVaultPro" data-color="#fbbf24" data-position="Right" data-x_margin="18" data-y_margin="18"></script>
 
   <!-- Professional polish step 14, 2026-12-18: refresh cached homepage, nothing removed -->
   <script>if('serviceWorker' in navigator){navigator.serviceWorker.getRegistration().then(function(r){if(r)r.update();}).catch(function(){});}</script>

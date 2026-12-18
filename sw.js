@@ -1,74 +1,41 @@
-const CACHE_NAME = "medivault-v3.3-final";
-const ASSETS = [
-  "./",
-  "./index.html",
-  "./questions.json",
-  "./extra_questions.json",
-  "./extra_questions_2.json",
-  "./extra_questions_3.json",
-  "./ethics_questions.json",
-  "./notes.json",
-  "./clinical_cards.json",
-  "./extra1.json",
-  "./cdm_cases.json",
-  "./mnemonics.json",
-  "./eq2_part1.json",
-  "./eq2_part2.json",
-  "./eq2_part3.json",
-  "./eq2_part4.json",
-  "./eq2_part5.json",
-  "./eq2_part6.json",
-  "./high-yield-mccqe1.html",
-  "./mccqe1-study-guide-2026.html",
-  "./canadian-medical-ethics-guide.html",
-  "./acute-abdomen-mccqe1-review.html",
-  "./pediatric-emergencies-mccqe-review.html",
-  "./obgyn-essentials-mccqe-guide.html",
-  "./psychiatry-mental-health-mccqe-review.html",
-  "./img-residency-matching-canada.html",
-  "./about.html",
-  "./contact.html",
-  "./privacy.html",
-  "./terms.html",
-  "./sids_infographic.png",
-  "./ethics_infographic.png",
-  "./cardiology_infographic.png",
-  "./mandatory_reporting_infographic.png",
-  "./pediatric_pearls_infographic.png",
-  "./maid_infographic.png",
-  "./medical-bg.jpg"
-];
+// MediVault Pro service worker v3.4 — fast repeat loads.
+// Strategy: stale-while-revalidate for same-origin GETs (serve cache
+// instantly, refresh in background). No bulk precache: question JSON
+// (~4.7 MB) is cached as it is fetched, never all at install time.
+const CACHE_NAME = "medivault-v3.4";
+const CORE = ["./", "./index.html", "./manifest.json"];
 
-// Install Event - Caching Assets
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(ASSETS);
-    })
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE)).catch(() => {})
   );
   self.skipWaiting();
 });
 
-// Activate Event - Cleaning old caches
 self.addEventListener("activate", (event) => {
   event.waitUntil(
-    caches.keys().then((cacheNames) => {
-      return Promise.all(
-        cacheNames.map((cache) => {
-          if (cache !== CACHE_NAME) {
-            return caches.delete(cache);
-          }
-        })
-      );
-    })
+    caches.keys()
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim())
   );
 });
 
-// Fetch Event - Network First Strategy
 self.addEventListener("fetch", (event) => {
+  const req = event.request;
+  if (req.method !== "GET") return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return; // ads/analytics: network only
   event.respondWith(
-    fetch(event.request).catch(() => {
-      return caches.match(event.request);
+    caches.open(CACHE_NAME).then(async (cache) => {
+      const cached = await cache.match(req, { ignoreSearch: true });
+      const network = fetch(req)
+        .then((res) => {
+          if (res && res.ok) cache.put(req, res.clone()).catch(() => {});
+          return res;
+        })
+        .catch(() => cached);
+      // Cached copy wins instantly; network refreshes it for next time.
+      return cached || network;
     })
   );
 });
