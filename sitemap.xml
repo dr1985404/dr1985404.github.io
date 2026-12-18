@@ -314,4 +314,40 @@
   <url><loc>https://dr1985404.github.io/rheumatology-chapter-mccqe1.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://dr1985404.github.io/allergy-immunology-chapter-mccqe1.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://dr1985404.github.io/dermatology-chapter-mccqe1.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url>
+    <loc>https://dr1985404.github.io/general-internal-medicine-chapter-mccqe1.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dr1985404.github.io/pediatrics-growth-development-chapter-mccqe1.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dr1985404.github.io/neonatology-chapter-mccqe1.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dr1985404.github.io/normal-pregnancy-prenatal-care-chapter-mccqe1.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dr1985404.github.io/gynecologic-oncology-chapter-mccqe1.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dr1985404.github.io/mood-disorders-chapter-mccqe1.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
