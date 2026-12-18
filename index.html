@@ -1391,12 +1391,16 @@
   })();
   </script>
 
-  <!-- Study Easy Plan batch 3 links, 2026-12-18 -->
+  <!-- Remove Question/Trick of the Day per owner, 2026-12-18 -->
   <script>
   (function(){
-    var links=[['General Internal Medicine','general-internal-medicine-chapter-mccqe1.html'],['Growth & Development','pediatrics-growth-development-chapter-mccqe1.html'],['Neonatology','neonatology-chapter-mccqe1.html'],['Normal Pregnancy','normal-pregnancy-prenatal-care-chapter-mccqe1.html'],['Gynecologic Oncology','gynecologic-oncology-chapter-mccqe1.html'],['Mood Disorders','mood-disorders-chapter-mccqe1.html']];
-    var box=[].slice.call(document.querySelectorAll('div')).filter(function(d){return d.textContent.indexOf('Study Easy Plan')>=0 && d.querySelectorAll('a').length>=6;})[0];
-    if(box){ var h=box.querySelector('h3'); links.forEach(function(c){ var a=document.createElement('a'); a.href=c[1]; a.textContent=c[0]; a.style.cssText='display:inline-block;margin:4px;padding:9px 14px;background:#fff;border:1px solid #93c5fd;border-radius:999px;color:#1d4ed8;font-weight:800;text-decoration:none;'; box.insertBefore(a,h); }); }
+    ['Question of the Day','Trick of the Day','Daily Challenge','DAILY CHALLENGE'].forEach(function(txt){
+      document.querySelectorAll('h1,h2,h3,h4,div,span,p').forEach(function(el){
+        if(el.children.length===0 && el.textContent.trim().indexOf(txt)>=0){
+          var box=el; for(var i=0;i<6&&box.parentElement;i++){ box=box.parentElement; if(box.textContent.length>80 && box.textContent.length<2500){ box.style.display='none'; break; } }
+        }
+      });
+    });
   })();
   </script>
 </body>
