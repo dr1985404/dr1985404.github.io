@@ -2907,21 +2907,6 @@
   "rationale": "Suspected child abuse evaluation requires verbatim history from caregivers separately when appropriate, detailed documentation of injuries and inconsistencies, photographs with consent/process, skeletal survey and laboratory testing as indicated, and multidisciplinary involvement including child protection, social work, and paediatrics. Interviewing only one caregiver or documenting only physical findings misses context, avoiding imaging can miss occult fractures, and cardiology referral is not routine. Safety planning takes priority over confronting caregivers."
  },
  {
-  "id": "USER_hy-611",
-  "cat": "Ethics & Legal",
-  "sub": "Mandatory Reporting & Public Safety",
-  "text": "Which of the following is an appropriate step if elder abuse is suspected?",
-  "options": [
-   "Confront the caregiver directly",
-   "Refer to psychiatry without disclosure",
-   "Discharge home with follow-up",
-   "Call police without informing the patient",
-   "Report immediately to the appropriate authority"
-  ],
-  "correct": 4,
-  "rationale": "Suspected elder abuse requires prompt reporting to the appropriate provincial/territorial authority or adult protection service according to local law, while assessing capacity, safety, injuries, and the patient's wishes. Confronting the caregiver can escalate danger, psychiatry referral without disclosure misses protection, discharge home may return the patient to harm, and police involvement should be coordinated with consent and legal duties where possible. Documentation and a safe discharge plan are essential."
- },
- {
   "id": "USER_hy-832",
   "cat": "Ethics & Legal",
   "sub": "Consent & Capacity",
@@ -6177,21 +6162,6 @@
   "rationale": "AI output can be discussed, but clinical responsibility remains with the clinician. Communication should be respectful and evidence-based."
  },
  {
-  "id": "USER_comm-mccqe-team-conflict-049",
-  "cat": "Ethics & Legal",
-  "sub": "Professionalism & Boundaries",
-  "text": "A nurse raises concern that a medication order seems unsafe. What is the best response?",
-  "options": [
-   "Ignore the concern unless the patient complains",
-   "Cancel all medications",
-   "Tell them not to question physicians",
-   "Thank them, review the order together, clarify the concern, and correct it if needed",
-   "Blame pharmacy"
-  ],
-  "correct": 3,
-  "rationale": "Good team communication improves safety. Hierarchy should not block concern escalation."
- },
- {
   "id": "USER_comm-mccqe-handoff-050",
   "cat": "Ethics & Legal",
   "sub": "Communication",
@@ -9147,21 +9117,6 @@
   "rationale": "An epidemic is disease occurrence above normal expectancy. A pandemic is an epidemic spread over several countries or continents."
  },
  {
-  "id": "USER_ethics-master-r0-interpretation-076",
-  "cat": "Ethics & Legal",
-  "sub": "General Ethics & Legal",
-  "text": "An infection has R0 of 3 in a fully susceptible population. What does this mean?",
-  "options": [
-   "Three people must be vaccinated for every case",
-   "Three percent of cases die",
-   "The test has 3 percent false positives",
-   "One case generates about three secondary cases on average",
-   "The incubation period is three days"
-  ],
-  "correct": 3,
-  "rationale": "R0 is the average number of secondary cases caused by one infectious case in a fully susceptible population. If R0 is above 1, spread can continue."
- },
- {
   "id": "USER_ethics-master-herd-immunity-077",
   "cat": "Ethics & Legal",
   "sub": "General Ethics & Legal",
@@ -9265,36 +9220,6 @@
   ],
   "correct": 4,
   "rationale": "Good screening programs target important conditions where earlier detection changes outcomes, the test is acceptable and accurate enough, and benefits outweigh harms."
- },
- {
-  "id": "USER_ethics-master-sensitivity-084",
-  "cat": "Ethics & Legal",
-  "sub": "General Ethics & Legal",
-  "text": "A screening test has high sensitivity. What does that mainly mean?",
-  "options": [
-   "It measures mortality after infection",
-   "It detects most people who truly have the disease",
-   "Its positive predictive value is always high",
-   "It is unaffected by prevalence",
-   "It rules in disease when positive with no false positives"
-  ],
-  "correct": 1,
-  "rationale": "Sensitivity is the proportion of people with disease who test positive. High sensitivity makes false negatives less likely."
- },
- {
-  "id": "USER_ethics-master-specificity-085",
-  "cat": "Ethics & Legal",
-  "sub": "General Ethics & Legal",
-  "text": "A diagnostic test has high specificity. What does that mainly mean?",
-  "options": [
-   "Its result is not affected by false positives",
-   "It measures attack rate",
-   "It detects every person with disease",
-   "It always has high sensitivity",
-   "It correctly identifies most people who do not have the disease"
-  ],
-  "correct": 4,
-  "rationale": "Specificity is the proportion of people without disease who test negative. High specificity makes false positives less likely."
  },
  {
   "id": "USER_ethics-master-ppv-prevalence-086",
