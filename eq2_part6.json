@@ -255,21 +255,6 @@
   "rationale": "Splenic rupture generally results from blunt abdominal trauma. Significant impact (eg, motor vehicle collision) can\nrupture a normal spleen. Rupture of the splenic capsule produces marked hemorrhage into the peritoneal cavity. The\nmanifestations, including hemorrhagic shock, abdominal pain, and distention, are usually clinically obvious. However,\nsplenic trauma can also produce a subcapsular hematoma, which may not rupture until hours or even months after the\ninjury.\nRupture is generally preceded by left upper quadrant abdominal pain. Splenic rupture should be suspected in patients\nwith blunt abdominal trauma and hemorrhagic shock or left upper quadrant pain (which sometimes radiates to the\nshoulder); patients with unexplained left upper quadrant pain, particularly if there is evidence of hypovolemia or shock,\nshould be asked about recent trauma.\nEvaluation of the abdominal trauma patient commonly utilizes focused assessment with sonography in trauma (FAST\nexam), and CT scan. The FAST exam is more useful in hemodynamically unstable patients; however, a negative FAST\nexamination is not adequate to exclude splenic injury, particularly intraparenchymal injury. Diagnostic peritoneal\naspiration/lavage (DPA/DPL) is less common, having been largely replaced by the FAST examination in most major\ntrauma centers.\nSplenic injury can be initially managed with observation, angiographic embolization, or surgery depending upon the\nhemodynamic status of the patient, grade of splenic injury, and presence of other injuries and medical\ncomorbidities. The hemodynamically unstable trauma patient with a positive FAST scan or DPA/DPL requires\nemergent abdominal exploration to determine the source of intraperitoneal hemorrhage.\nHemodynamically stable patients with low-grade (I to III) blunt or penetrating splenic injuries without any evidence for\nother intra-abdominal injuries, active contrast extravasation, or a blush on CT, may be initially observed safely. In\ngeneral, patients who meet the criteria for observation but who require intervention to manage extra-abdominal injuries\n(eg, leg fracture stabilization) can also be safely observed.\nNote: Splenectomy should be avoided if possible, particularly in children, to avoid the resulting permanent\nsusceptibility to bacterial infections; in which case, treatment is transfusion, as needed."
  },
  {
-  "id": "QB_qb-16836",
-  "cat": "Surgery",
-  "sub": "Trauma",
-  "text": "Which one of the following is true regarding testing the rotator cuff for injury?",
-  "options": [
-   "The infraspinatus is tested with medial rotation against resistance",
-   "The subscapularis is tested with lateral rotation against resistance",
-   "The supraspinatus is tested with abduction against resistance",
-   "The teres minor is tested with medial rotation against resistance",
-   "The teres major is tested by abduction against resistance"
-  ],
-  "correct": 2,
-  "rationale": "The rotator cuff comprises four muscles: the infraspinatus, the subscapularis, the supraspinatus, and the teres minor.\nThe supraspinatus is tested with abduction against resistance, with pain or weakness indicating injury.\n→ The infraspinatus (choice A) may be tested with lateral rotation against resistance, while the subscapularis (choice B)\nmay be tested with medial rotation against resistance.\n→ The teres minor (choice D) can be tested with lateral rotation against resistance.\n→ The teres major (choice E) is not part of the rotator cuff."
- },
- {
   "id": "QB_qb-17658",
   "cat": "Surgery",
   "sub": "Trauma",
@@ -375,21 +360,6 @@
   "rationale": "While all of the options listed may have some value in evaluating the preoperative status of a patient with long-standing\nrheumatoid arthritis, imaging of the patient’s cervical spine to detect atlantoaxial subluxation would be most important\nfor preventing a catastrophic spinal cord injury during intubation. In many cases, cervical fusion must be performed\nbefore other elective procedures can be contemplated. Although rheumatoid arthritis may influence oxygen saturation\nand the erythrocyte sedimentation rate, these tests would not alert the surgical team to the possibility of significant\noperative morbidity and mortality. Resting pulse rate and rheumatoid factor are unlikely to be significant factors in this preoperative scenario."
  },
  {
-  "id": "QB_qb-17077",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "Which one of the following is most typical of acute Achilles tendon rupture?",
-  "options": [
-   "“Hyperplantarflexion” sign",
-   "A history of a gradual onset of heel pain",
-   "The inability to do a single-leg toe raise on the affected side",
-   "Increased calf pressure, as measured with a blood pressure cuff, on dorsiflexion of the affected foot",
-   "The inability to dorsiflex the affected foot"
-  ],
-  "correct": 2,
-  "rationale": "Acute Achilles tendon rupture usually presents as a sudden sensation of being kicked in the posterior heel region.\nBecause other muscle functions of the lower extremity are preserved, there may be some active range of motion.\nHowever, the patient will not be able to do a single-leg toe raise on the affected side. Dorseiflexion of the affected foot\nwith a blood pressure cuff inflated around the calf to 100 mm Hg will normally cause an increase to 140 mm Hg. In patients with Achilles tendon rupture this rise does not occur. There is also a loss of plantar flexion power in the\naffected foot.\nClinical tests:\n“Hyperdorsiflexion” sign - With the patient prone and knees flexed to 90º, maximal passive dorsiflexion of both feet\nmay reveal excessive dorsiflexion of the affected leg.\nThompson test - With the patient prone, squeezing the calf of the extended leg may demonstrate no passive plantar\nflexion of the foot if its Achilles tendon is ruptured.\nO’Brien needle test - Insert a needle 10 cm proximal to the calcaneal insertion of the Achilles tendon. With passive\ndorsiflexion of the foot, the hub of the needle will tilt rostrally when the Achilles tendon is intact.8"
- },
- {
   "id": "QB_qb-15998",
   "cat": "Surgery",
   "sub": "Trauma",
@@ -463,21 +433,6 @@
   ],
   "correct": 0,
   "rationale": "The most common cause of small bowel obstruction (SBO) is postsurgical adhesions. Postoperative adhesions can be\nthe cause of acute obstruction within 4 weeks of surgery or of chronic obstruction decades later. The incidence of SBO\nparallels the increasing number of laparotomies performed in developing countries.\nThe second most common identified cause of SBO is an incarcerated groin hernia. Other etiologies of SBO include\nmalignant tumor (20%), hernia (10%), inflammatory bowel disease (5%), volvulus (3%), and miscellaneous causes\n(2%). The causes of SBO in pediatric patients include congenital atresia, pyloric stenosis, and intussusception."
- },
- {
-  "id": "QB_qb-17793",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "What is the most common etiology of small bowel obstruction?",
-  "options": [
-   "Foreign body",
-   "Neoplasm",
-   "Adhesions",
-   "Volvulus",
-   "Hernias"
-  ],
-  "correct": 2,
-  "rationale": "Etiology of small bowel obstruction (SBO)\nCommon causes of SBO are adhesions (60%), hernias (20%), neoplasms (15%) and strictures (e.g. Crohn’s). Other\ncauses include: volvulus, foreign bodies, congenital malformations, cystic fibrosis and an annular pancreas.\nPEARL: Adhesions are the most common cause of SBO."
  },
  {
   "id": "QB_qb-16183",
@@ -675,21 +630,6 @@
   "rationale": "Age is your first tip-off: the older the patient is with any kind of breast problem, the more likely it is to be cancer. The\ndescription is that of inflammatory carcinoma (ductal carcinoma), where the permeation of skin lymphatics has given\nthe edema, redness, fullness, and orange peel appearance. The thick, tumor-laden skin actually masks the underlying\nmass, which is felt as \"fullness\" rather than a discreet lump."
  },
  {
-  "id": "QB_qb-17792",
-  "cat": "Surgery",
-  "sub": "Breast & Endocrine Surgery",
-  "text": "What is the most common benign breast tumor in women under 30?",
-  "options": [
-   "Intraductal papilloma",
-   "Fibroadenoma",
-   "Ductal carcinoma",
-   "Lobular carcinoma",
-   "Sarcoma"
-  ],
-  "correct": 1,
-  "rationale": "Benign breast tumors\nIntraductal papillomas (a) and Fibroadenomas (b) are the only two benign tumors of the five listed options. Between the\ntwo, fibroadenomas are the most common. They are smooth, rubbery, discrete, well-circumscribed, non-tender and\nmobile tumors which are hormone dependent.\nPEARL: Fibroadenomas are the most common benign tumor of the breast in women under 30."
- },
- {
   "id": "QB_qb-15925",
   "cat": "Surgery",
   "sub": "General Surgery",
@@ -808,21 +748,6 @@
   ],
   "correct": 4,
   "rationale": "After establishing unresponsiveness (tap, shake, or shout) and absence of breathing, begin basic life support following\nthe mnemonic CAB (Compression, Airway, Breathing) - note that the 2010 CPR Guidelines rearranged the order of\nCPR steps (CAB instead of ABC)."
- },
- {
-  "id": "QB_qb-17790",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "Direct inguinal hernias pass:",
-  "options": [
-   "Laterally to the hypogastric artery",
-   "Medially to the femoral artery",
-   "Medially to the inferior epigastric artery",
-   "Laterally to the femoral artery",
-   "Laterally to the inferior epigastric artery"
-  ],
-  "correct": 2,
-  "rationale": "Inguinal Hernias\nThe anatomic considerations of inguinal hernias are notoriously difficult to appreciate and warrant spending time with.\nDirect inguinal hernias are the result of the passage of intestine through a weakness of the transversalis fascia between\n“Hesselbach’s triangle” and medial to the inferior epigastric artery (See Fig C.) below.Indirect inguinal hernias are the most common hernias among men and women originating in the deep inguinal ring and\npassing lateral to the inferior epigastric artery (See Fig B.) below. The often descend into the scrotal sac or labia majora.\n\nPEARL: Direct inguinal hernias pass medially to the inferior epigastric artery.\nInguinal Hernia"
  },
  {
   "id": "QB_qb-16706",
@@ -975,21 +900,6 @@
   "rationale": "The patient described has diverticulosis leading to diverticulitis. You must start antibiotics that cover the gram-positive\ncocci, gram-negative bacilli and anaerobes found in the abdomen. Cefoxitin (choice A) fits the bill.\nThe severity of the inflammatory and infectious processes, as well as the underlying health of the patient, determines the\nappropriate treatment for patients with diverticulitis. Hospitalization is recommended if patients show signs of\nsignificant inflammation, are unable to take oral fluids, are older than 85 years, or have significant comorbid conditions.\nThese patients should be placed on bowel rest and treated with intravenous fluids and intravenous antibiotics.\n→ Immediate surgery (choice B) is too aggressive at this point. Most patients with acute diverticulitis respond to\nconservative inpatient medical management.\n→The usual outpatient antibiotic regimen includes ciprofloxacin (500 mg PO twice daily) plus metronidazole (500 mg\nPO three times daily). For patients intolerant to metronidazole, clindamycin (choice C) may be an acceptable\nalternative.\n→ Continuing the present therapy (choice D) is incorrect because the worsening pain and chills imply infection.\n→ Colonoscopy (choice E) is dangerous in diverticulitis because it can lead to perforation."
  },
  {
-  "id": "QB_qb-16315",
-  "cat": "Surgery",
-  "sub": "Colorectal Surgery",
-  "text": "Surgical indications for diverticulitis include all of the following, except:",
-  "options": [
-   "Severe symptoms that do not respond to nonsurgical treatment within 6 hours",
-   "Peritonitis",
-   "Free perforation",
-   "Persistent tender, palpable abdominal mass in left lower quadrant",
-   "Persisting hemorrhage"
-  ],
-  "correct": 0,
-  "rationale": "Diverticulitis is inflammation of a diverticulum, which can result in phlegmon of the bowel wall, peritonitis, perforation,\nfistula, or abscess. The primary symptom is abdominal pain. Diagnosis is by CT scan. Treatment is with antibiotics\n(ciprofloxacin, or a 3rd-generation cephalosporin plus metronidazole) and occasionally surgery.\nSurgery is required immediately for patients with free perforation or general peritonitis and for patients with severe\nsymptoms that do not respond to nonsurgical treatment within 48 hours. Increasing pain, tenderness, and fever are other\nsigns that surgery is needed. Surgery should also be considered in patients with any of the following: ≥ 2 previous attacks of mild diverticulitis (or one attack in a patient < 50); a persistent tender mass; clinical, endoscopic, or x-ray\nsigns suggestive of cancer; and dysuria associated with diverticulitis in men (or in women who have had a\nhysterectomy), because this symptom may presage perforation into the bladder."
- },
- {
   "id": "QB_qb-16337",
   "cat": "Surgery",
   "sub": "General Surgery",
@@ -1033,21 +943,6 @@
   ],
   "correct": 0,
   "rationale": "This is a classic incidentaloma. Nodules are detected in up to 50% of thyroid sonograms and carry a low risk of\nmalignancy (< 5%). If the TSH level is normal, nuclear scanning and further thyroid studies are not necessary. Nodules\nsmaller than 1 cm are difficult to biopsy and thyroid surgery is not indicated for what is almost certainly benign disease.\nIt is reasonable to follow small nodules with clinical examinations and periodic sonograms.\nNote:\n• all patients with thyroid nodules require evaluation of serum TSH and ultrasound\n• any nodule > 5 mm with suspicious sonographic features (particularly microcalcifications) should undergo FNA\n• anynodule > 1cm should undergo FNA\n• when performing repeat FNA on initially non-diagnostic nodules, U/S-guided FNA should be employed\n• nuclear scanning has minimal value in the investigation ofthe thyroid nodule"
- },
- {
-  "id": "QB_qb-16116",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "Endocarditis in an I.V. drug user:",
-  "options": [
-   "Is typically found on the tricuspid valve",
-   "Is typically caused by S. pneumoniae",
-   "Is typically found on the aortic valve, producing a systolic ejection murmur",
-   "Is commonly located in the mitral valve",
-   "Is equally prevalent to that of the normal population"
-  ],
-  "correct": 0,
-  "rationale": "Infective endocarditis is infection of the endocardium, usually with bacteria (commonly, streptococci and staphylococci)\nor fungi. It produces fever, heart murmurs, petechiae, anemia, embolic phenomena, and endocardial vegetations.\nVegetations may result in valvular incompetence or obstruction, myocardial abscess, or mycotic aneurysm.\nInfective endocarditis occurs most often on the left side (eg, mitral or aortic valve). About 10 to 20% of cases are right-sided (tricuspid or pulmonic valve). IV drug abusers have a much higher incidence of right-sided endocarditis (about 30\nto 70%).\nDiagnosis requires demonstration of microorganisms in blood and usually echocardiography. Treatment consists of\nprolonged antimicrobial treatment and sometimes surgery.\nEndocarditis"
  },
  {
   "id": "QB_qb-16151",
@@ -1095,36 +990,6 @@
   "rationale": "The history and physical findings suggest an infective arthritis of the metacarpophalangeal joint. This is most commonly\nfrom a puncture or cut on the dorsum of the hand; it is often seen when a fighter’s fist strikes the tooth of his opponent,\nresulting not only in crushed tissue, but also in inoculation of organisms in the metacarpophalangeal joint, particularly\ninto the metacarpal head. Wounds of human bites should be débrided and irrigated, not sutured, and aggressive\nintravenous antibiotic therapy is immediately started. All of the other choices, including splinting and exercise, are\nusually indicated in fracture and dislocation of phalangeal and metacarpal bones. Splinting, antibiotics and reevaluation\nand splinting and antibiotic therapy are incorrect because he requires debridement."
  },
  {
-  "id": "QB_qb-16320",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "Which of the following is the least likely to occur post-tonsillectomy?",
-  "options": [
-   "Secondary hemorrhage",
-   "Dehydration",
-   "Bronchospasm",
-   "Superficial infection",
-   "Death"
-  ],
-  "correct": 4,
-  "rationale": "Complications associated with tonsillectomy (with or without adenoidectomy) include adverse effects related to\nanesthesia, bleeding, infection (choice D), and dehydration (choice B). Pain is an expected outcome and, therefore, is\nnot considered a complication per se. The most common of these potentially serious complications are airway problems,\nsuch as laryngospasm and/or bronchospasm (choice C). Postoperative hemorrhage (choice A) following tonsillectomy\ncan be classified as either primary/early (within 24 hours of surgery) or secondary/delayed (greater than 24 hours after\nsurgery). The incidence is variable.\nMortality post-tonsillectomy is an uncommon event (choice E)."
- },
- {
-  "id": "QB_qb-16332",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "Which of the following is an absolute indication for a tonsillectomy?",
-  "options": [
-   "Airway obstruction",
-   "Halitosis",
-   "Tonsillar hypertrophy",
-   "Recurrent (>5) episodes of tonsillitis",
-   "Peritonsillar abscess"
-  ],
-  "correct": 0,
-  "rationale": "Absolute indications for a tonsillectomy are:\nEnlarged tonsils that cause upper airway obstruction, severe dysphagia, sleep disorders, or cardiopulmonary\ncomplications.\nPeritonsillar abscess that is unresponsive to medical management and drainage documented by surgeon, unless surgery\nis performed during acute stage.\nTonsillitis resulting in febrile convulsions.\nTonsils requiring biopsy to define tissue pathology."
- },
- {
   "id": "QB_qb-16305",
   "cat": "Surgery",
   "sub": "General Surgery",
@@ -1168,36 +1033,6 @@
   ],
   "correct": 0,
   "rationale": "Diabetic ulcers typically develop at pressure points, and the heel is a favorite location. The patient has evidence of\nneuropathy, and the correlation with the trauma inflicted by the new shoes is classic.\nDiabetic ulcers tend to occur in the following areas:\n-Areas most subjected to weight bearing, such as the heel, plantar metatarsal head areas, the tips of the most prominent\ntoes (usually the first or second), and the tips of hammer toes (Ulcers also occur over the malleoli because these areas\ncommonly are subjected to trauma.)\n-Areas most subjected to stress, such as the dorsal portion of hammer toes\nIschemic ulcers, whether due to arteriosclerosis or embolization are typically seen at the tip of the toes, as far away from\nthe heart as one can get."
- },
- {
-  "id": "QB_qb-16310",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "Which of the following statements regarding epistaxis is true?",
-  "options": [
-   "Epistaxis rarely occurs in children",
-   "It may be treated by ligation of the ipsilateral internal carotid artery",
-   "It commonly results from rupture of posterior placed nasal vessels",
-   "It is not a common cause of emergency admission to ENT wards",
-   "Epistaxis may be treated by cautery of Little's area with silver nitrate"
-  ],
-  "correct": 4,
-  "rationale": "Epistaxis is nose bleeding, which occurs from the anterior or posterior portion of the nasal septum. Diagnosis is by\ndirect visualization. Treatment varies by site of bleeding but includes cautery and various types of packing. The\nbleeding point may then be cauterized with electrocautery or silver nitrate on an applicator stick."
- },
- {
-  "id": "QB_qb-16559",
-  "cat": "Surgery",
-  "sub": "Vascular Surgery",
-  "text": "Which one of the following procedures carries the highest risk for postoperative deep venous thrombosis?",
-  "options": [
-   "Coronary artery bypass graft",
-   "Transurethral prostatectomy",
-   "Abdominal hysterectomy",
-   "Total knee replacement",
-   "Lumbar laminectomy"
-  ],
-  "correct": 3,
-  "rationale": "Neurosurgical procedures, particularly those with penetration of the brain or meninges, and orthopedic surgeries,\nespecially those of the hip, have been linked with the highest incidence of venous thromboembolic events. The risk is\ndue to immobilization, venous injury and stasis, and impairment of natural anticoagulants. For total knee replacement,\nhip fracture surgery, and total hip replacement, the prevalence of DVT is 40%-80%, and the prevalence of pulmonary\nembolism is 2%-30%. Other orthopedic procedures, such as elective spine procedures, have a much lower rate,\napproximately 5%. The prevalence of DVT after a coronary artery bypass graft is approximately 5%, after transurethral\nprostatectomy < 5%, and after abdominal hysterectomy approximately 16%."
  },
  {
   "id": "QB_qb-17069",
@@ -1470,21 +1305,6 @@
   "rationale": "This injury is commonly called jersey finger. It is a tendinous rupture, sometimes with a bony avulsion fracture of the\nflexor digitorum profundus tendon. The tendon usually retracts, which makes nonsurgical treatment unlikely to result in\ncomplete healing. Splinting in hyperextension will distract the two ends of the tendon and it will not heal. A cast or\nflexion splint is unlikely to lend itself to complete healing because the tendon ends are unlikely to reattach to each other."
  },
  {
-  "id": "QB_qb-16474",
-  "cat": "Surgery",
-  "sub": "Trauma",
-  "text": "A high incidence of osteonecrosis of the femoral head occurs with:",
-  "options": [
-   "Intertrochanteric fractures",
-   "Supracondylar femoral fractures",
-   "Femoral shaft fractures",
-   "Femoral neck fractures",
-   "Subtrochanteric fractures"
-  ],
-  "correct": 3,
-  "rationale": "Femoral neck fractures disrupt the blood supply to the femoral head, which can lead to osteonecrosis. This does not\noccur with the other types of fractures."
- },
- {
   "id": "QB_qb-16488",
   "cat": "Surgery",
   "sub": "Urology",
@@ -1498,21 +1318,6 @@
   ],
   "correct": 3,
   "rationale": "Testicular torsion is the most common cause of spontaneous testicular pain in boys age 12 years and older and is\nuncommon before 10 years of age. There is inadequate fixation of the testis within the scrotum, resulting in excessive\nmobility. Shortly after torsion, there is acute pain and swelling of the scrotum, which is very tender. The normal\ncremasteric reflex is nearly always absent. The differential diagnosis includes strangulated inguinal hernia, which most\noften causes inguinal swelling, unlike torsion. There is no antecedent association of hydrocele with testicular torsion.\nSpermatogenesis can be lost within 6 hours of the loss of blood flow, making prompt diagnosis and surgical detorsion\nand fixation essential. Either a 99mTc-Pertechnetate flow scan of colour Doppler ultrasonography is about 95% accurate\nin determining flow, but results can be misleading if torsion is less that 360˚. These tests are reasonable, but should not\ndelay surgical intervention given the small window of therapeutic opportunity."
- },
- {
-  "id": "QB_qb-16520",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "Pallidotomy is a surgical therapy for:",
-  "options": [
-   "Huntington’s chorea",
-   "Temporal lobe epilepsy",
-   "Alzheimer’s disease",
-   "Vascular dementia",
-   "Parkinson’s disease"
-  ],
-  "correct": 4,
-  "rationale": "Thalamotomy and pallidotomy, contralateral to the side of the body that is most affected, are most effective for the\ntreatment of disabling unilateral tremor and dyskinesia from Parkinson’s disease."
  },
  {
   "id": "QB_qb-16539",
@@ -1573,21 +1378,6 @@
   ],
   "correct": 4,
   "rationale": "When a patient presents with an aortic area of less than 0.7cm2, aortic valve replacement (choice E) is warranted. This\nis the best definitive treatment for the patient's heart condition.\n→ Furosemide (choice A) would be a good initial treatment for edema relief, but it is not the best treatment for this\npatient. Choose furosemide if the question is asking initial symptomatic relief treatment.\n→ Metoprolol (choice B) is used in a patient with aortic stenosis complaining angina. In this symptomatic patient with\nan aortic area < 0.7 cm², definitive treatment is aortic valve replacement and this is what the question is asking.\n→ Lisinopril (choice C) can be attempted in a patient with pulmonary congestion; however, this is not the definitive\ntreatment this question is asking.\n→ Aortic balloon valvuloplasty (choice D) is used as a palliative measure in critically ill adult patients who are not\nsurgical candidates or as a bridge to aortic valve replacement in critically ill patients. The high rate of restenosis and the\nabsence of a mortality benefit preclude its use as a definitive treatment method."
- },
- {
-  "id": "QB_qb-16591",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "Which one of the following eye operations involves creation of a corneal flap with ablation of a precise amount of\ncorneal stroma, without sutures?",
-  "options": [
-   "Photorefractive keratectomy (PRK)",
-   "Laser-assisted in-situ keratomileusis (LASIK)",
-   "Laser thermal keratoplasy (LTK)",
-   "Intrastromal corneal ring (ICR)",
-   "Radial keratotomy (RK)"
-  ],
-  "correct": 1,
-  "rationale": "Refractive surgeries have become commonplace, and are used to correct myopia and hyperopia. The LASIK procedure\ncreates a corneal flap and ablates part of the corneal stroma with no sutures. RK and PRK involve radial incisions to\nchange the shape of the cornea. LTK uses a laser to shrink the cornea to change the shape. With ICR a plastic ring is\nplaced into the cornea to change its shape."
  },
  {
   "id": "QB_qb-16614",
@@ -1725,21 +1515,6 @@
   "rationale": "According to the International Bariatric Surgery Registry, the leading cause of death following surgery is pulmonary\nembolism. Indications for bariatric surgery include a BMI of 40 kg/m2or higher, or a BMI of 35 kg/m2 with serious\ncomorbid factors such as diabetes mellitus, obstructive sleep apnea, or coronary artery disease."
  },
  {
-  "id": "QB_qb-17644",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "Which one of the following is the leading cause of death following bariatric surgery?",
-  "options": [
-   "Sepsis related to a wound infection",
-   "Peritonitis secondary to an anastomotic leak",
-   "Adult respiratory distress syndrome",
-   "Hemorrhage from an anastomotic ulcer",
-   "Pulmonary embolism"
-  ],
-  "correct": 4,
-  "rationale": "Pulmonary emboli, anastomotic leaks, and respiratory failure are responsible for 80% of deaths in the 30 days following\nbariatric surgery, with death from pulmonary embolism being the most frequent cause. Wound infections and marginal\nulcers are not uncommon complications of this type of surgery."
- },
- {
   "id": "QB_qb-18273",
   "cat": "Surgery",
   "sub": "General Surgery",
@@ -1755,21 +1530,6 @@
   "rationale": "The National Institute of Health Consensus Development Panel recommended that surgical treatment of severe obesity\nbe considered for any patient with a BMI > 40 or those with a BMI > 35 who have serious coexisting medical problems.\nExamples of such coexisting medical problems include severe sleep apnea, Pickwickian syndrome, obesity-related\ncardiomyopathy, and severe diabetes mellitus.\n→ A 44-year-old with a BMI of 34 and degenerative joint disease of the knees that significantly limits his ability to\nwalk (choice A) - This patient's BMI is under 35, which does not meet the criteria for surgical treatment of obesity.\n→ A 45-year-old with a BMI of 36 and controlled diabetes mellitus (choice B) - This patient's BMI is over 35 and she\nhas DM, but it's well controlled.\n→ A 52-year-old with a BMI of 29 and sleep apnea (choice D) - This patient's BMI is under 35, which does not meet\nthe criteria for surgical treatment of obesity.\n→ A 55-year-old with a BMI of 29 and uncontrolled diabetes mellitus (choice E) - This patient suffers from a chronic condition but her BMI is not high enough and fails to meet the criteria for surgical treatment of obesity."
  },
  {
-  "id": "QB_qb-16886",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "Which one of the following is true regarding Osgood-Schlatter disease?",
-  "options": [
-   "Most cases are triggered by a single traumatic event",
-   "Pain usually begins at 20degrees-30degrees of hip flexion",
-   "Pain is localized to the inferior patellar pole at the origin of the patellar tendon",
-   "Effusions are often present on examination and knee range of motion is limited",
-   "It usually resolves in 18-24 months."
-  ],
-  "correct": 4,
-  "rationale": "Osgood-Schlatter disease is one of the most common orthopedic problems found in the young adolescent. It typically\nbegins at the onset of the youth’s growth spurt, and complete resolution is often seen in 18-24 months. The diagnosis is\ngenerally made from the history and physical examination alone, with pain characteristically confined to the tibial\ntubercule.\n-Pain occurs with activity and fades with rest. Pain increasing at 20degrees-30degrees of knee flexion, especially when light manual pressure is applied to the patella with side-to-side movement, is seen with patellofemoral syndrome.\n-The development of pain in Osgood-Schlatter disease is insidious and is not associated with a single traumatic event.\n-Sinding-Larsen-Johanssen disease involves pain, swelling, and tenderness at the inferior patellar pole due to patellar\ntendon inflammation at its origin.\n-Effusions, instability, and loss of knee motion indicate more ominous knee conditions and are not seen in Osgood-Schlatter disease."
- },
- {
   "id": "QB_qb-17939",
   "cat": "Surgery",
   "sub": "General Surgery",
@@ -1783,21 +1543,6 @@
   ],
   "correct": 3,
   "rationale": "When deciding whether or not to recommend preoperative noninvasive cardiac testing, both patient risk factors and\nsurgical risk factors should be taken into account. Surgical procedures associated with a high (>5%) risk of\nperioperative myocardial ischemia include aortic and peripheral vascular surgery and emergent major operations,\nespecially in patients over 75 years of age. Head and neck surgery, intraperitoneal and intrathoracic surgery, orthopedic\nsurgery, and prostate surgery carry an intermediate risk (1%-5%). Endoscopic procedures and cataract and breast\nsurgeries are considered low-risk (<1%) procedures."
- },
- {
-  "id": "QB_qb-17081",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "Which one of the following has been associated with tendon rupture?",
-  "options": [
-   "Quinolones",
-   "Tetracyclines",
-   "Cephalosporins",
-   "Penicillins",
-   "Macrolides"
-  ],
-  "correct": 0,
-  "rationale": "Although quinolones are well tolerated and relatively safe, certain adverse effects are common with all agents in this\nantibiotic class. Tendon rupture is a potential side effect of quinolone therapy."
  },
  {
   "id": "QB_qb-17071",
@@ -1828,21 +1573,6 @@
   ],
   "correct": 0,
   "rationale": "Fractures of the hook of the hamate occur with a direct blow against the hamate by the handle of a tennis racket, golf\nclub, or bat during an unbalanced swing. Radial head subluxation (nursemaid’s elbow) occurs with sudden traction of\nthe extended arm. Lunate subluxation, Colles’ fracture, and scaphoid fracture occur with sudden forceful\nhyperextension."
- },
- {
-  "id": "QB_qb-17076",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "Which one of the following is true regarding gamekeeper’s thumb (skier’s thumb)?",
-  "options": [
-   "It results from avulsion of the attachment of the ulnar collateral ligament",
-   "It is frequently associated with boxer’s fracture",
-   "The diagnosis should be confirmed by stress radiographs",
-   "It will heal with transient splinting",
-   "It is caused by a direct blow to the extended digit"
-  ],
-  "correct": 0,
-  "rationale": "Gamekeeper’s thumb results from avulsion of the attachment of the ulnar collateral ligament and can be associated with\na bony avulsion fracture.\n→ It is not associated with boxer’s fracture (choice B), which is a fracture of the fifth metacarpal bone.→ Stress radiographs (choice C) are not recommended, as they can aggravate the injury. Ultrasonography should\nconfirm the diagnosis.\n→ Transient splinting (choice D) is often inadequate and surgical repair must frequently be undertaken.\n→ Mallet finger (baseball finger) (choice E) is often caused by a direct blow to the extended digit - there is an avulsion\nof the extensor tendon at its insertion to the base of the distal phalanx."
  },
  {
   "id": "QB_qb-17079",
@@ -2098,21 +1828,6 @@
   ],
   "correct": 3,
   "rationale": "This patient has patellofemoral stress syndrome. It is often called runner's knee or anterior knee pain. The\npatellofemoral joint comprises the patella and femoral trochlea. The best initial treatment is physical therapy. Bracing,\ntaping, and medications are unlikely to have better outcomes. Arthroscopic surgery is not indicated."
- },
- {
-  "id": "QB_qb-17695",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "Which one of the following decreases pain from infiltration of local anesthetics?",
-  "options": [
-   "Cooling the anesthetic solution",
-   "Infiltrating quickly",
-   "Using a 22-gauge needle rather than a 30-gauge needle",
-   "Infiltrating through surrounding intact skin",
-   "Adding sodium bicarbonate to the mixture"
-  ],
-  "correct": 4,
-  "rationale": "The pain from infiltration of local anesthetics can be decreased by using a warm solution, using small needles,\nperforming the infiltration slowly, and adding sodium bicarbonate to the mixture. It also helps to inject the agent\nthrough the edges of the wound (assuming the wound is not contaminated) and to pretreat the wound with topical\nanesthetics."
  },
  {
   "id": "QB_qb-17720",
@@ -2610,21 +2325,6 @@
   "rationale": "Young runner with predictable exertional bilateral calf tightness/pain relieved by rest and normal pulses fits chronic exertional compartment syndrome, where muscle swelling raises compartment pressure during exercise. Peripheral artery disease usually affects older patients with vascular risk and diminished pulses, acute compartment syndrome is severe and persistent after trauma, DVT causes unilateral swelling, and Achilles tendinopathy localizes posteriorly. Bilaterality and exertional pattern are key discriminators."
  },
  {
-  "id": "QB_hy-300",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "Which of the following findings is most suggestive of extrahepatic biliary obstruction?",
-  "options": [
-   "Elevated PT with normal bilirubin",
-   "Marked elevation of ALP with conjugated hyperbilirubinemia",
-   "Elevated ammonia",
-   "Low albumin",
-   "Isolated elevated ALT"
-  ],
-  "correct": 1,
-  "rationale": "Extrahepatic obstruction produces a cholestatic pattern: markedly raised alkaline phosphatase with conjugated hyperbilirubinaemia, often with pale stool and dark urine. Isolated ALT suggests hepatocellular injury, low albumin and prolonged PT reflect synthetic dysfunction or vitamin K deficiency, and ammonia relates to encephalopathy rather than obstruction. Distinguishing cholestatic from hepatocellular patterns directs ultrasound and biliary imaging instead of a primary liver workup."
- },
- {
   "id": "QB_hy-305",
   "cat": "Surgery",
   "sub": "General Surgery",
@@ -2698,36 +2398,6 @@
   ],
   "correct": 4,
   "rationale": "A painful shoulder held internally rotated after trauma suggests posterior dislocation, where the humeral head sits behind the glenoid and external rotation is blocked. Anterior dislocation usually presents with the arm slightly abducted and externally rotated with a squared-off shoulder, acromioclavicular separation causes superior clavicle prominence, and rotator cuff tear causes weakness rather than fixed rotation. Posterior dislocation is missed on a single AP view, so obtain axillary or scapular Y views."
- },
- {
-  "id": "QB_hy-553",
-  "cat": "Surgery",
-  "sub": "Orthopedic Surgery",
-  "text": "Which of the following is an indication for orthopedic consultation after shoulder dislocation\nreduction?",
-  "options": [
-   "Pain with passive motion",
-   "Associated fracture",
-   "Decreased grip strength",
-   "Age <30",
-   "Arm numbness alone"
-  ],
-  "correct": 1,
-  "rationale": "An associated fracture after shoulder dislocation warrants orthopaedic consultation because it affects stability, reduction safety, and operative planning. Young age alone increases recurrence risk and needs follow-up but not necessarily urgent consultation, pain with motion is expected, and isolated numbness requires neurovascular documentation and reassessment after reduction. Persistent neurovascular deficit, irreducible dislocation, or open injury would also mandate urgent specialist involvement."
- },
- {
-  "id": "QB_hy-580",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "Which of the following features suggests a motility disorder rather than mechanical obstruction\nin dysphagia?",
-  "options": [
-   "Progressive symptoms",
-   "Dysphagia to both solids and liquids from onset",
-   "Dysphagia to solids then liquids",
-   "Regurgitation of undigested food",
-   "Weight loss"
-  ],
-  "correct": 1,
-  "rationale": "Dysphagia to both solids and liquids from onset points to a motility disorder such as achalasia or diffuse spasm, because liquid transit also requires coordinated peristalsis and sphincter relaxation. Mechanical obstruction typically begins with solids and progresses to liquids, often with weight loss, while regurgitation of undigested food can occur in achalasia but is less discriminating alone. This history pattern guides barium study and manometry versus endoscopy first."
  },
  {
   "id": "QB_hy-742",
@@ -2805,21 +2475,6 @@
   "rationale": "A patient with minor head trauma, normal GCS, no symptoms, and no risk factors after observation can be discharged with a responsible adult, written head-injury instructions, and return precautions. CT or MRI is not indicated without Canadian CT Head Rule features, admission is unnecessary, and EEG does not assess acute injury. Safety-netting for vomiting, worsening headache, confusion, weakness, or seizure is the essential MCCQE point."
  },
  {
-  "id": "QB_hy-904",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "Which of the following physical exam findings most strongly supports a diagnosis of inguinal\nhernia?",
-  "options": [
-   "Pain on deep palpation of the abdomen",
-   "Bruit over femoral artery",
-   "Tenderness in the flank",
-   "Irreducible midline mass",
-   "Reducible mass above the inguinal ligament"
-  ],
-  "correct": 4,
-  "rationale": "A reducible groin mass above the inguinal ligament, often with a cough impulse, supports inguinal hernia; a mass below the ligament suggests femoral hernia. Flank tenderness, femoral bruit, and deep abdominal pain point elsewhere, while an irreducible midline mass suggests ventral hernia or another pathology. Examination standing and supine, plus assessing reducibility and obstruction signs, determines urgency rather than imaging first."
- },
- {
   "id": "QB_hy-905",
   "cat": "Surgery",
   "sub": "General Surgery",
@@ -2835,21 +2490,6 @@
   "rationale": "A non-reducible painful inguinal hernia with obstruction signs is incarcerated or strangulated and needs emergency surgical assessment and operation after resuscitation. Reducible asymptomatic hernias can be repaired electively, small umbilical hernias in young children often close spontaneously, incisional hernias need planned evaluation, and an asymptomatic femoral hernia still warrants prompt elective repair because of strangulation risk but is not the emergency described."
  },
  {
-  "id": "QB_hy-919",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "Which of the following is a surgical indication for paraesophageal hernia?",
-  "options": [
-   "Obstruction or volvulus",
-   "Iron-deficiency anemia",
-   "Mild reflux controlled on PPIs",
-   "Asymptomatic small hernia",
-   "Sliding hernia"
-  ],
-  "correct": 0,
-  "rationale": "Paraesophageal hernia with obstruction or gastric volvulus is a surgical emergency because of ischaemia and perforation risk. Small asymptomatic hernias and mild reflux controlled with PPIs may be observed or managed medically after specialist assessment, iron-deficiency anaemia can occur from Cameron erosions but alone is not the clearest emergency indication, and sliding hernia is a different type usually treated for reflux. Vomiting, severe pain, and inability to pass a nasogastric tube suggest volvulus."
- },
- {
   "id": "QB_hy-959",
   "cat": "Surgery",
   "sub": "Trauma",
@@ -2863,21 +2503,6 @@
   ],
   "correct": 3,
   "rationale": "Most closed mid-shaft humeral fractures are managed initially with analgesia, neurovascular examination, and functional bracing or a coaptation splint, allowing gravity-assisted alignment. Emergency fixation is reserved for open fracture, vascular injury, floating elbow, bilateral injuries, or unacceptable alignment, while a long-arm cast immobilizes elbow and wrist unnecessarily. Repeat radiographs monitor alignment but do not replace bracing and radial nerve assessment."
- },
- {
-  "id": "QB_hy-973",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "Which intervention is indicated for immediate relief of bladder outlet obstruction causing\nhydronephrosis?",
-  "options": [
-   "Hemodialysis",
-   "Foley catheter insertion",
-   "Oral NSAIDs",
-   "IV corticosteroids",
-   "IV furosemide"
-  ],
-  "correct": 1,
-  "rationale": "Bladder outlet obstruction causing hydronephrosis is relieved immediately by Foley catheter drainage, which decompresses both kidneys and allows monitoring of post-obstructive diuresis. Furosemide worsens retention and does not relieve obstruction, dialysis is for refractory metabolic complications, and NSAIDs or steroids do not open the outlet. Check creatinine, potassium, and urine output, and investigate the cause such as prostate enlargement or stricture after decompression."
  },
  {
   "id": "QB_hy-1075",
@@ -2910,21 +2535,6 @@
   "rationale": "Strangulation is suggested by severe continuous pain out of proportion, peritoneal signs, fever, tachycardia, leukocytosis, and metabolic/lactic acidosis from ischaemic bowel. Normal lactate and intermittent colicky pain fit uncomplicated obstruction, decreased bowel sounds are nonspecific, and passing flatus argues against complete obstruction. Suspected strangulation needs resuscitation, antibiotics, nasogastric decompression, urgent CT if stable, and early surgical consultation rather than prolonged conservative trial."
  },
  {
-  "id": "QB_hy-1103",
-  "cat": "Surgery",
-  "sub": "Pediatric Surgery",
-  "text": "What is the initial non-surgical treatment of choice for intussusception?",
-  "options": [
-   "Antispasmodics",
-   "NG decompression and laxatives",
-   "Exploratory laparotomy",
-   "IV antibiotics and observation",
-   "Pneumatic (air) or contrast enema reduction"
-  ],
-  "correct": 4,
-  "rationale": "In a stable child with intussusception and no peritonitis or perforation, pneumatic or contrast enema reduction under imaging guidance is both diagnostic and therapeutic, with surgery available if it fails. Laparotomy is for peritonitis, perforation, shock, or failed reduction, antibiotics and observation alone risk bowel necrosis, antispasmodics do not reduce the telescoped bowel, and laxatives are inappropriate. Resuscitate first and involve paediatric surgery/radiology early."
- },
- {
   "id": "QB_hy-1120",
   "cat": "Surgery",
   "sub": "General Surgery",
@@ -2938,36 +2548,6 @@
   ],
   "correct": 1,
   "rationale": "Peritonitis or pneumatosis in ischaemic colitis indicates transmural necrosis or impending perforation and requires urgent surgical consultation, broad-spectrum antibiotics, and resuscitation. Resolving haematochezia with hydration and normal lactate fit milder disease managed supportively, nausea alone is nonspecific, and liver enzymes do not grade colonic ischaemia. Avoid vasoconstrictors where possible and evaluate for hypotension, vasculitis, or embolic sources after stabilization. Reassess frequently for sepsis and bleeding."
- },
- {
-  "id": "QB_hy-1162",
-  "cat": "Surgery",
-  "sub": "General Surgery",
-  "text": "Which of the following is a standard curative approach for early-stage laryngeal cancer?",
-  "options": [
-   "Chemotherapy only",
-   "Radiation therapy or surgical excision",
-   "Palliative care",
-   "High-dose corticosteroids",
-   "Thyroidectomy"
-  ],
-  "correct": 1,
-  "rationale": "Early-stage laryngeal cancer is treated curatively with radiation therapy or organ-preserving surgical excision, chosen by tumour site, voice outcomes, comorbidities, and patient preference through multidisciplinary care. Chemotherapy alone is not standard curative therapy for early disease, palliative care alone undertreats a curable cancer, corticosteroids do not treat the tumour, and thyroidectomy addresses a different organ. Smoking cessation and speech/swallowing support are important adjuncts in Canada."
- },
- {
-  "id": "QB_hy-1188",
-  "cat": "Surgery",
-  "sub": "Thoracic Surgery",
-  "text": "What is the preferred initial treatment for a lung abscess?",
-  "options": [
-   "IV broad-spectrum antibiotics with anaerobic coverage (e.g., clindamycin)",
-   "Inhaled bronchodilators",
-   "Antiviral therapy",
-   "Antifungal therapy",
-   "Oral azithromycin"
-  ],
-  "correct": 0,
-  "rationale": "Lung abscess from aspiration contains mixed aerobic and anaerobic organisms, so initial therapy is prolonged broad-spectrum antibiotics with anaerobic coverage, often a beta-lactam/beta-lactamase inhibitor or clindamycin-based regimen per local guidance, plus drainage of empyema if present. Azithromycin alone is inadequate, antifungals and antivirals treat different pathogens, and bronchodilators do not achieve source control. Evaluate dentition, swallowing, alcohol use, and obstruction underlying aspiration."
  },
  {
   "id": "QB_verified-recall-opioid-001",
@@ -3060,21 +2640,6 @@
   "rationale": "Confirmed chlamydial cervicitis requires partner notification, empirical partner treatment, abstinence until treatment is complete, and retesting for reinfection, plus screening for other sexually transmitted infections and pregnancy. Pap testing does not treat infection, pelvic ultrasound is for pain or suspected pelvic inflammatory disease, oncology referral is inappropriate, and waiting six months misses the recommended earlier retest window. In Canada, chlamydia is reportable and public-health partner services may assist confidentially."
  },
  {
-  "id": "QB_hy-395",
-  "cat": "Population & Prevention",
-  "sub": "Screening & Prevention",
-  "text": "Which of the following is the most sensitive test for colorectal cancer screening?",
-  "options": [
-   "Sigmoidoscopy",
-   "CT colonography",
-   "Fecal immunochemical test (FIT)",
-   "Colonoscopy",
-   "FOBT"
-  ],
-  "correct": 3,
-  "rationale": "Colonoscopy is the most sensitive test for colorectal cancer and advanced adenomas because it visualizes the entire colon and allows biopsy and polypectomy. FIT is the usual organized screening test in many Canadian programs for average-risk adults and is less sensitive, guaiac FOBT is inferior, CT colonography misses flat lesions and cannot biopsy, and sigmoidoscopy examines only the distal colon. Sensitivity alone does not make colonoscopy the population screening strategy."
- },
- {
   "id": "QB_hy-397",
   "cat": "Population & Prevention",
   "sub": "Screening & Prevention",
@@ -3120,21 +2685,6 @@
   "rationale": "Alpha-1 antitrypsin testing is indicated in COPD that is early-onset, basilar-predominant, or disproportionate to smoking exposure, and guidelines support testing adults with COPD more broadly than the distractors suggest. It is not limited to smokers over 65, all asthma patients, transplant recipients, or normal spirometry. Identifying deficiency enables smoking avoidance, family testing, vaccination, and specialist consideration of augmentation therapy in selected patients."
  },
  {
-  "id": "QB_hy-975",
-  "cat": "Population & Prevention",
-  "sub": "Screening & Prevention",
-  "text": "What is the best initial screening test for suspected primary hyperaldosteronism?",
-  "options": [
-   "Plasma cortisol",
-   "Serum renin and aldosterone levels",
-   "Dexamethasone suppression test",
-   "24-hour urine sodium",
-   "CT abdomen"
-  ],
-  "correct": 1,
-  "rationale": "Primary aldosteronism screening uses paired plasma aldosterone and renin activity/concentration, interpreted as an aldosterone-to-renin ratio under standardized medication and potassium conditions. Urine sodium reflects intake, cortisol and dexamethasone testing assess Cushing syndrome, and CT cannot distinguish a functioning adenoma from incidentaloma or bilateral hyperplasia. Positive screening requires confirmatory suppression testing and subtype evaluation before surgery or mineralocorticoid antagonist therapy. Correct hypokalaemia before interpreting the result."
- },
- {
   "id": "QB_hy-1107",
   "cat": "Population & Prevention",
   "sub": "Epidemiology & Biostatistics",
@@ -3148,21 +2698,6 @@
   ],
   "correct": 1,
   "rationale": "Removing central venous catheters as soon as they are no longer needed reduces candidemia and invasive candidiasis risk in ICU patients, alongside hand hygiene, line care, and antimicrobial stewardship. Routine antifungal prophylaxis is reserved for selected high-risk units or patients, stool cultures do not prevent invasion, corticosteroids increase risk, and early broad antibiotics for every fever promote fungal overgrowth and resistance. Source control is the key prevention principle."
- },
- {
-  "id": "QB_hy-1192",
-  "cat": "Population & Prevention",
-  "sub": "Screening & Prevention",
-  "text": "What is the role of low-dose CT in lung cancer?",
-  "options": [
-   "Diagnostic confirmation",
-   "Evaluation of bone metastasis",
-   "Assessment of pleural effusions",
-   "Screening in high-risk populations",
-   "Monitoring asthma control"
-  ],
-  "correct": 3,
-  "rationale": "Low-dose CT is used to screen selected high-risk adults for lung cancer based on age and smoking history, with shared decision-making about false positives, radiation, and follow-up. It does not confirm cancer, which needs tissue diagnosis, and it is not primarily for pleural effusion, bone metastasis, or asthma monitoring. Canadian programs target people at high risk rather than the general population because benefits depend on baseline risk."
  },
  {
   "id": "QB_cg-family-low-back-no-red-flags-022",
@@ -3373,81 +2908,6 @@
   ],
   "correct": 1,
   "rationale": "The guideline found that repeating BMD at intervals of three to eight years did not improve fracture-risk prediction; rescreening within eight years does not appear useful. New risk factors or a fragility fracture still require clinical reassessment."
- },
- {
-  "id": "QB_hy-resource-map-canadian-core-001",
-  "cat": "Study Resources",
-  "sub": "Study Resources",
-  "text": "Which group of resources should be prioritized first when verifying MCCQE1 clinical management decisions in the user-provided source list?",
-  "options": [
-   "BC Guidelines, Alberta Guidelines, RxFiles, Bugs and Drugs, Do Bugs Need Drugs, Choosing Wisely Canada, CEP, MQ6 and Alberta Antenatal Pathway",
-   "Only patient leaflets without clinician guidelines",
-   "Only image-based dermatology sites for every specialty",
-   "Only broad encyclopedias without Canadian context",
-   "Only non-Canadian blogs because they are easier to read"
-  ],
-  "correct": 0,
-  "rationale": "Prioritize Canadian and provincial guidance first. Core sources from the file include RxFiles, Bugs and Drugs, Do Bugs Need Drugs, Alberta Diabetes Link, CEP, Alberta/BC Guidelines, Choosing Wisely Canada, medSask minor ailment guidance, Specialist Link, MQ6 and the Alberta Antenatal Pathway. Use them to anchor management, stewardship, counselling and referral decisions."
- },
- {
-  "id": "QB_hy-resource-map-communication-ethics-002",
-  "cat": "Study Resources",
-  "sub": "Study Resources",
-  "text": "A student wants to strengthen MCCQE1 questions that ask “What should you say next?” or “What is the best counselling response?” Which sources from the list match best?",
-  "options": [
-   "Orthobullets and foot surgery pages only",
-   "UBC 99 Priority Topics, CMPA, Choosing Wisely Canada, TheNNT, This Changed My Practice and Do Bugs Need Drugs",
-   "Digital dermatology image atlases only",
-   "Merck Manual only",
-   "Drug price lists only"
-  ],
-  "correct": 1,
-  "rationale": "Communication and ethics are best supported by UBC priority topics such as Bad News, Counselling, Difficult Patient, Domestic Violence, Mental Competency and Violent/Aggressive Patient. CMPA supports consent, disclosure and documentation. Choosing Wisely and TheNNT support risk-benefit communication. Do Bugs Need Drugs supports antibiotic refusal and safety-netting."
- },
- {
-  "id": "QB_hy-resource-map-derm-ortho-exam-003",
-  "cat": "Study Resources",
-  "sub": "Study Resources",
-  "text": "Which sources from the uploaded list are useful as clinical recognition or examination aids rather than primary Canadian management guidelines?",
-  "options": [
-   "CANMAT and CMPA only",
-   "Pricing guide and eFrailty only",
-   "Alberta Antenatal Pathway only",
-   "TheNNT only",
-   "DermNet, Skinsight, Skin Therapy Letter, Orthobullets, Stanford Medicine 25, UCSD Clinical Medicine, NYU neurosurgery modules and Edmonton Bone and Joint"
-  ],
-  "correct": 4,
-  "rationale": "DermNet, Skinsight and Skin Therapy Letter are strong for dermatology pattern recognition and counselling. Orthobullets, Stanford Medicine 25, UCSD Clinical Medicine, NYU modules and Edmonton Bone and Joint help anatomy, examination and orthopedic reasoning. They are helpful, but Canadian guideline sources should still verify management when a Canadian recommendation exists."
- },
- {
-  "id": "QB_hy-resource-map-patient-counselling-004",
-  "cat": "Study Resources",
-  "sub": "Study Resources",
-  "text": "Which source group is best used for patient-facing counselling language and safety-netting examples?",
-  "options": [
-   "Only paid drug comparison tables",
-   "Only specialist referral portals",
-   "Fraser Health patient education, BC Diabetes handouts, BAD patient information leaflets, FootCareMD, OrthoInfo, AAFP handouts, Cirrhosis Care and Do Bugs Need Drugs viral prescription pad",
-   "Only surgery procedure videos",
-   "Only clinical calculators"
-  ],
-  "correct": 2,
-  "rationale": "Patient handouts help you phrase explanations in plain language. They are useful for MCCQE1 communication, teach-back and safety-net questions. They should not replace clinician guidelines for diagnosis or treatment thresholds."
- },
- {
-  "id": "QB_hy-resource-map-specialty-support-005",
-  "cat": "Study Resources",
-  "sub": "Study Resources",
-  "text": "Which listed sources are best treated as useful specialty support rather than first-line MCCQE1 core sources?",
-  "options": [
-   "Choosing Wisely only",
-   "BC Guidelines and Alberta Guidelines only",
-   "Do Bugs Need Drugs only",
-   "Merck Manual Professional, FPNotebook, OpenEvidence, DigitalDDx, FMLearner, Time of Care, The Hub UofT Family, Specialist Link, eFrailty and pricingdoc ACFP",
-   "CANMAT and RxFiles only"
-  ],
-  "correct": 3,
-  "rationale": "These sources can be helpful for differential diagnosis, quick review, teaching cases, referral pathways, frailty assessment and Alberta drug cost context. Use them after core Canadian guidance, or when the core source does not cover the point being tested."
  },
  {
   "id": "QB_verified-recall-take-home-naloxone-008",
