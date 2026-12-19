@@ -30,21 +30,6 @@
   "rationale": "In Cushing's syndrome, the level of corticosteroids is excessive, usually from overproduction by the adrenal glands.\nCorticosteroids alter the amount and distribution of body fat. Excessive fat develops throughout the torso and may be\nparticularly noticeable at the top of the back. A person with Cushing's syndrome usually has a large, round face (moon\nface). The arms and legs are usually slender in proportion to the thickened trunk. Muscles lose their bulk, leading to\nweakness.\nHigh corticosteroid levels over time raise the blood pressure, weaken bones (osteoporosis), and diminish resistance to\ninfections. The risk of developing kidney stones and diabetes is increased, and mental disturbances, including depression\nand hallucinations, may occur. Women usually have an irregular menstrual cycle. Children with Cushing's syndrome grow\nslowly and remain short. In some people, the adrenal glands also produce large amounts of androgens (testosterone and\nsimilar hormones), leading to increased facial and body hair in women and balding.\nWhen Cushing's syndrome is suspected one should measure the level of cortisol, the main corticosteroid hormone, in the\nblood. Normally, cortisol levels are high in the morning and lower late in the day. In people who have Cushing's syndrome, cortisol levels are very high throughout the day.\nCushing Syndrome"
  },
  {
-  "id": "QB_qb-15408",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "All the following can be given to improve sexual function in males, except:",
-  "options": [
-   "Sildenafil",
-   "Estrogen",
-   "Testosterone",
-   "Gonadotrophin-releasing hormone analogues",
-   "Tadalafil"
-  ],
-  "correct": 1,
-  "rationale": "Sexual dysfunction in males can be treated with various drugs. Viagra (sildenafil) (choice A) is a popular choice for\nerectile dysfunction (ED). Testosterone (choice C) is used as it promotes and maintains secondary sex characteristics in\nandrogen-deficient males. Gonadotropin-releasing hormones (choice D) have been used in patients with Gonadotropin-Releasing Hormone Deficiency because these patients can develop hypogonadism leading to infertility and sexual\ndysfunction.\nEstrogen (choice B) has no role in the treatment of male sexual dysfunction, but in females estrogen creams are used for\natrophic vaginitis in the elderly."
- },
- {
   "id": "QB_qb-17187",
   "cat": "Internal Medicine",
   "sub": "Rheumatology",
@@ -210,21 +195,6 @@
   "rationale": "When we are exposed to harmful noise, sounds that are too loud or loud sounds that last a long time, sensitive structures\nin our inner ear can be damaged, causing noise-induced hearing loss (NIHL).\nContinuous exposure to loud noise also can damage the structure of hair cells, resulting in hearing loss and tinnitus,\nalthough the process occurs more gradually than for impulse noise.\nNIHL is 100 percent preventable. All individuals should understand the hazards of noise and how to practice good hearing\nhealth in everyday life. To protect your hearing: Know which noises can cause damage (those at or above 85 decibels).\nWear earplugs or other hearing protective devices when involved in a loud activity."
  },
  {
-  "id": "QB_qb-16340",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which of the following is not a cause of sensorineural hearing loss?",
-  "options": [
-   "Ossicular discontinuity",
-   "Presbycusis",
-   "Méniére disease",
-   "Ototoxicity",
-   "Noise"
-  ],
-  "correct": 0,
-  "rationale": "Hearing loss also may be caused by damage to the sensory structures (hair cells) of the inner ear, auditory nerve, or\nauditory nerve pathways in the brain (sensorineural hearing loss). These sensory structures may be damaged by drugs,\ninfections, tumors, and skull injuries.\nCauses of sensorineural hearing loss include aging, brain tumors, certain drugs (ototoxicity), presbycusis, loud noise,\nMeniere's disease and sudden pressure changes from flying, diving, and strenuous exercise."
- },
- {
   "id": "QB_qb-17883",
   "cat": "Internal Medicine",
   "sub": "General Internal Medicine",
@@ -253,21 +223,6 @@
   ],
   "correct": 4,
   "rationale": "Presbycusis, the hearing loss associated with aging, is gradual in onset, bilateral, symmetric, and sensorineural."
- },
- {
-  "id": "QB_qb-17995",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Conductive hearing loss is a symptom of:",
-  "options": [
-   "Bell's palsy",
-   "Meniere disease",
-   "Cholesteatoma",
-   "Presbycusis",
-   "Acoustic neuroma"
-  ],
-  "correct": 2,
-  "rationale": "Conductive hearing loss is reduced conduction (transmission) of the vibrations of sound waves to the inner ear. It\ngenerally results from a problem with the outer or middle ear. Typical causes of conductive hearing loss among adults are\nblockage of the ear canal by earwax, stiffening of the ossicles by scar tissue that results from middle ear infection or\nsurgery, and fluid accumulation in the middle ear due to a blocked eustachian tube.\nCauses of conductive hearing loss include cholesteatoma (noncancerous tumor in the middle ear caused by an ear\ninfection), chronic middle ear fluid (otitis media with effusion), middle ear infection (otitis media), obstruction of external\near canal (for example, with wax, a tumor, or pus from an infection), otosclerosis (bony overgrowth of the ossicles) and\nperforated eardrum."
  },
  {
   "id": "QB_qb-15564",
@@ -343,21 +298,6 @@
   ],
   "correct": 4,
   "rationale": "Recent data suggests that insulin resistance and hyperinsulinemia are important in the pathogenesis of polycystic ovary\nsyndrome (PCOS). Treatment with drugs that reduce glucose levels, such as metformin, has been shown to correct many\nof the metabolic abnormalities associated with PCOS. Such correction results in resumption of ovulation, decreased\ninsulin resistance, and improved beta-cell function; it also produces improvement in cardiovascular risk factors such as\ndyslipidemia and impaired fibrinolysis."
- },
- {
-  "id": "QB_qb-16919",
-  "cat": "Internal Medicine",
-  "sub": "Endocrinology",
-  "text": "Thiazolidinedione antidiabetic agents include rosiglitazone (Avandia) and pioglitazone (Actos). Their mechanism of\naction is:",
-  "options": [
-   "Increased insulin production by the pancreas",
-   "Increased insulin release by the pancreas",
-   "Decreased insulin resistance",
-   "Increased gluconeogenesis",
-   "Decreased carbohydrate absorption in the intestinal tract"
-  ],
-  "correct": 2,
-  "rationale": "Thiazolidinediones decrease insulin resistance by binding to nuclear peroxisome proliferators-activated receptors. They\ndecrease gluconeogenesis and have no effect on insulin release or production by the pancreas, or on intestinal\ncarbohydrate absorption."
  },
  {
   "id": "QB_qb-16997",
@@ -720,21 +660,6 @@
   "rationale": "Vagal maneuvers are the first-line treatment in hemodynamically stable patients. Vagal maneuvers, such as breath-holding\nand the Valsalva maneuver (ie, having the patient bear down as though having a bowel movement), all slow conduction in\nthe AV node and can potentially interrupt the reentrant circuit.\nCarotid massage is another vagal maneuver that can slow AV nodal conduction. Massage the carotid sinus for several\nseconds on the nondominant cerebral hemisphere side. This maneuver is usually reserved for young patients. Due to the\nrisk of stroke from emboli, auscultate for bruits before attempting this maneuver. Do not perform carotid massage on both\nsides. A Valsalva maneuver, if performed properly by the patient, can frequently avert an attack.\nSynchronized cardioversion starting at 50 J can be used immediately in patients who are hypotensive, have pulmonary\nedema, have chest pain with ischemia, or are otherwise unstable.\nWhen SVT is not terminated by vagal maneuvers, short-term management involves intravenous adenosine.\nOther alternatives for the acute treatment of SVT include calcium channel blockers like verapamil, diltiazem or beta-blockers like metoprolol or esmolol."
  },
  {
-  "id": "QB_qb-17279",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which one of the following is true regarding supraventricular tachycardia (SVT)?",
-  "options": [
-   "Verapamil is useful for decreasing recurrences of SVT",
-   "Hyperparathyroidism is a common cause of SVT",
-   "Excessive alcohol intake can suppress SVT",
-   "Hyponatremia is a common cause of SVT",
-   "Carotid sinus massage and adenosine are contraindicated in SVT"
-  ],
-  "correct": 0,
-  "rationale": "The use of verapamil, propranolol, or digoxin reduces SVT episodes by 30%-50%. There is no evidence that one is superior to the others.\nHypokalemia and hyperthyroidism can cause SVT, but there is no association with hyperparathyroid disease or\nhyponatremia.\nCarotid sinus massage and adenosine have been used for diagnosing atrial tachycardia. (Adenosine is an ultra-short-acting\ndrug that is useful in SVTs of unknown origin both in making the diagnosis and in terminating those that are dependent on\nthe AV junction and some focal atrial tachycardia.)\nExcessive alcohol use can precipitate SVT."
- },
- {
   "id": "QB_qb-17666",
   "cat": "Internal Medicine",
   "sub": "General Internal Medicine",
@@ -885,21 +810,6 @@
   "rationale": "This patient has already been diagnosed with a seizure disorder. He has been placed on carbamazepine and is currently at\na therapeutic level. But his seizures are not controlled. At this time another medication should be added. Choices include\nphenytoin and valproic acid.> A repeat CT and EEG is not needed at this time.\n> His carbamazepine level is therapeutic yet he still has seizures so obtaining a repeat level is not correct.\n> Although lab tests may be necessary, it is not the best choice at this time."
  },
  {
-  "id": "QB_qb-16891",
-  "cat": "Internal Medicine",
-  "sub": "Neurology",
-  "text": "Of the following, which is the most frequent cause of seizures in the elderly?",
-  "options": [
-   "Alcohol withdrawal",
-   "Hypoglycemia",
-   "Head trauma",
-   "Stroke",
-   "Dementia"
-  ],
-  "correct": 3,
-  "rationale": "The conditions listed are all causes of seizures. Of course, there are many other causes of seizures in the elderly, including\nprimary and metastatic neoplasias (e.g., electrolyte disorders). However, in the geriatric population, cerebrovascular\ndisease is the most common cause of seizures, with about 10% of stroke victims developing epileptic seizures. Seizures\nare more common following hemorrhagic strokes compared to nonhemorrhagic strokes."
- },
- {
   "id": "QB_qb-17200",
   "cat": "Internal Medicine",
   "sub": "Neurology",
@@ -1018,21 +928,6 @@
   ],
   "correct": 0,
   "rationale": "The diagnosis of hereditary hemochromatosis is based on a combination of clinical, laboratory, and pathologic criteria,\nincluding elevated serum transferrin saturation and elevated serum ferritin concentration. Elevated serum transferrin\nsaturation is the earliest phenotypic abnormality. While this is the best initial screening test, results may be normal early in\nthe course of the disease. In addition, because serum iron concentrations vary throughout the day and measurements may\nbe affected by the ingestion of food, a test showing elevated serum transferrin saturation should be repeated as a fasting\nearly-morning determination. Furthermore, the serum ferritin concentration and serum transferrin saturation may be\nelevated in 30%-50% of patients with acute or chronic viral hepatitis or alcoholic liver disease.\nSerum ferritin concentration is a sensitive measure of iron overload, but it is also an acute-phase reactant and is therefore\nelevated in a variety of infectious and inflammatory conditions in the absence of iron overload. Consequently, it should\nnot be used as the initial screening test to detect hereditary hemochromatosis."
- },
- {
-  "id": "QB_qb-18049",
-  "cat": "Internal Medicine",
-  "sub": "Oncology",
-  "text": "Currently, which one of the following is the best screening test for hereditary hemochromatosis?",
-  "options": [
-   "HFE gene testing",
-   "Serum ALT (SGPT)",
-   "Serum transferrin saturation",
-   "Serum iron",
-   "Serum alkaline phosphatase"
-  ],
-  "correct": 2,
-  "rationale": "Transferrin saturation is the best initial screening test for hereditary hemochromatosis because increased iron absorption raises saturation early, often before ferritin becomes markedly abnormal. Serum iron alone fluctuates with diet and inflammation, and ALT or alkaline phosphatase only suggest organ injury. HFE genotyping is useful to confirm the diagnosis after biochemical evidence of iron overload, but many HFE variants never cause clinical disease, so genotype alone is a poor screening test. This sequence—phenotype first, genotype second—is the key distinction."
  },
  {
   "id": "QB_qb-18226",
@@ -1215,21 +1110,6 @@
   "rationale": "The risk of pulmonary embolism continues in the postpartum period, and may actually increase during that time. For\npatients who have had a deep-vein thrombosis during pregnancy, treatment should be continued for 6 weeks after\ndelivery, with either warfarin or low molecular weight heparin."
  },
  {
-  "id": "QB_qb-18064",
-  "cat": "Internal Medicine",
-  "sub": "Hematology",
-  "text": "Risk factors for venous thromboembolism include which one of the following?",
-  "options": [
-   "Anemia",
-   "Spinal cord injury",
-   "Young age",
-   "The use of oral hypoglycemic agents",
-   "Being underweight"
-  ],
-  "correct": 1,
-  "rationale": "There are many risk factors for thromboembolism, including polycythemia vera, oral contraceptive use, obesity, advanced\nage, and spinal cord injury. Spinal cord injury induces immobility, as do obesity and advanced age. Oral contraceptives\nmake blood more coagulable, particularly in patients with clotting factor abnormalities such as factor V Leiden.\nPolycythemia vera increases sludging of blood cells and increases the risk of forming clots. Clot risk is not increased by\noral hypoglycemic agents, low BMI, youth, or anemia."
- },
- {
   "id": "QB_qb-18302",
   "cat": "Internal Medicine",
   "sub": "Hematology",
@@ -1243,21 +1123,6 @@
   ],
   "correct": 3,
   "rationale": "When any of the following is present, a patient should be managed on inpatient basis:\n• Presence of massive DVT (eg, iliofemoral DVT)\n• Presence of symptomatic pulmonary embolism\n• High risk of bleeding with anticoagulant therapy\n• Presence of comorbid conditions or other factors that warrant in-hospital care\nPatients who have none of the mentioned criteria (as in this patient) are safe to be managed in the outpatient setting.\nLow Molecular Weight Heparin, rather than Warfarin alone or Unfractioned Heparin, is the preferred initial agent for the\noutpatient management of Deep Venous Thrombosis. Warfarin should be started at the same time with Low Molecular\nWeight Heparin when not contraindicated. Compression stockings are recommended for at least 1 year in symptomatic\nDVT for the prevention of post-thrombotic syndrome.\n→ This patient has no indications for inpatient management (choices A, B, and C). Her management should include Low\nMolecular Weight Heparin, Warfarin and Compression Stocks. Compression stockings are recommended for at least 1\nyear in symptomatic DVT for the prevention of post-thrombotic syndrome."
- },
- {
-  "id": "QB_qb-15513",
-  "cat": "Internal Medicine",
-  "sub": "Gastroenterology",
-  "text": "All of the following are present in irritable bowel syndrome (IBS), except:",
-  "options": [
-   "Bloating",
-   "Cramping",
-   "Constipation",
-   "Bloody diarrhea",
-   "Recurrent type of nature"
-  ],
-  "correct": 3,
-  "rationale": "The Rome criteria are standardized symptom-based criteria for diagnosing irritable bowel syndrome (IBS). The Rome\ncriteria require the presence of abdominal pain or discomfort for at least 3 days per month in the last 3 months along with\n≥2 of the following: (1) improvement with defecation; (2) onset (of each episode of discomfort) associated with a change\nin frequency of defecation, or (3) change in consistency of stool.\nOther symptoms of IBS include abdominal pain or cramping, a bloated feeling, gas (flatulence), diarrhea or constipation,\nwith sometimes alternating bouts of constipation and diarrhea and mucus in the stool.\nSymptoms not consistent with irritable bowel syndrome should alert you to the possibility of an organic pathology.\nInconsistent symptoms include the following:\n Onset in middle age or older\n Acute symptoms (irritable bowel syndrome is defined by chronicity)\n Progressive symptoms\n Nocturnal symptoms\n Anorexia or weight loss\n Fever\n Rectal bleeding\n Painless diarrhea\n Steatorrhea\n Lactose and/or fructose intolerance\n Gluten intolerance"
  },
  {
   "id": "QB_qb-17597",
@@ -1303,21 +1168,6 @@
   ],
   "correct": 1,
   "rationale": "Beta blockers are either beta 1 selective where they only block the receptors on the heart. Or they can be non-selective and\nblock both beta 1 and beta 2 receptors. Blockade of beta 1 receptors leads to a decrease in heart rate. Blockade of the beta\n2 receptor leads to bronchoconstriction. This should be avoided in asthmatic patients.\nTherefore it is best to only given beta 1 selective beta blockers to asthma patients when treating their hypertension. This\ngroup includes the following four: acebutolol, atenolol, esmolol and metoprolol."
- },
- {
-  "id": "QB_qb-15519",
-  "cat": "Internal Medicine",
-  "sub": "Cardiology",
-  "text": "Which of the following is the most sensitive method for diagnosing aortic dissection?",
-  "options": [
-   "CXR",
-   "TEE",
-   "MRI",
-   "CT scan",
-   "TTE"
-  ],
-  "correct": 2,
-  "rationale": "Aortic dissection is the surging of blood through a tear in the aortic intima with separation of the intima and media and\ncreation of a false lumen. The intimal tear may be a primary event or secondary to hemorrhage within the media. The\ndissection may occur anywhere along the aorta and extend proximally or distally into other arteries.\nDiagnosis is by imaging tests (eg, transesophageal echocardiography, CT angiography, MRI, contrast aortography).\nMRI is the gold standard test for the detection and assessment of aortic dissection, which has approximately 98%\nsensitivity and specificity. It is the most sensitive method for diagnosing aortic dissection and has similar specificity to CT\nscanning. It is a non-invasive test (does not require the use of iodinated contrast material) and can detect and quantitate\nthe degree of aortic insufficiency.→ Transesophageal echocardiography (TEE) has greater sensitivity (97% versus 80%) and specificity (97-100% versus\n90%) than transthoracic echocardiography (TTE). TEE is as accurate as CT scanning in terms of sensitivity and\nspecificity, and it can be used at the bedside, which makes it ideal for hemodynamically unstable patients.\n→ Widening of the mediastinum on an x-ray of the chest has moderate sensitivity in the setting of an ascending aortic\ndissection. However, it has low specificity, as many other conditions can cause a widening of the mediastinum on chest x-ray\nAortic Dissection"
  },
  {
   "id": "QB_qb-15520",
@@ -1560,21 +1410,6 @@
   "rationale": "Duchenne muscular dystrophy is inherited in an X-linked recessive pattern. The following table illustrates the outcomes for an affected male with a normal female and an affected female with a normal male:\nIn first scenario (concerning this question), the affected male mates with a normal female. The female offspring will be\ncarriers and the male offspring will be normal. No offspring will be affected.\nIn the second scenario, a normal male mates with an affected female resulting in male offspring that are affected and\nfemale offspring that are carriers.\nDuchenne Muscular Dystrophy"
  },
  {
-  "id": "QB_qb-16922",
-  "cat": "Internal Medicine",
-  "sub": "Cardiology",
-  "text": "Which one of the following diseases is most commonly associated with atrial fibrillation?",
-  "options": [
-   "Systemic hypertension",
-   "Tuberculosis",
-   "Crohn's disease (regional enteritis)",
-   "Hypothyroidism",
-   "Rheumatoid arthritis"
-  ],
-  "correct": 0,
-  "rationale": "Atrial fibrillation can be a cardiac sequela of primary noncardiac diseases. Systemic hypertension is present in 45% of\npatients with atrial fibrillation. Atrial fibrillation is also associated with diabetes mellitus, pulmonary diseases (specifically\nCOPD, primary pulmonary hypertension, and acute pulmonary embolism), and acute ethanol ingestion. Atrial fibrillation\nis not commonly associated with Crohn's disease, tuberculosis, hypothyroidism (2% of patients), or rheumatoid arthritis."
- },
- {
   "id": "QB_qb-16987",
   "cat": "Internal Medicine",
   "sub": "Cardiology",
@@ -1693,36 +1528,6 @@
   ],
   "correct": 1,
   "rationale": "Of the listed laboratory abnormalities (elevated ALT amylase, bilirubin, and glucose) the one that is most suggestive of\nsevere pancreatic inflammation, and even necrosis, is hypocalcemia. This is presumably due to the results of\nsaponification of calcium by released fatty acids."
- },
- {
-  "id": "QB_qb-17700",
-  "cat": "Internal Medicine",
-  "sub": "Gastroenterology",
-  "text": "Which one of the following is a risk factor for acute pancreatitis?",
-  "options": [
-   "Gallstones",
-   "Intravenous drug abuse",
-   "Pyelonephritis",
-   "Angiotensin receptor blocker (ARB) use",
-   "Gastroesophageal reflux disease"
-  ],
-  "correct": 0,
-  "rationale": "Pancreatitis is most closely associated with gallstones and excessive alcohol use. Gastroesophageal reflux disease,\npyelonephritis, drug abuse (other than alcohol), and angiotensin receptor blocker use are not risk factors for the\ndevelopment of pancreatitis."
- },
- {
-  "id": "QB_qb-17997",
-  "cat": "Internal Medicine",
-  "sub": "Nephrology",
-  "text": "Which of the following drugs will NOT promote urine retention?",
-  "options": [
-   "Anticholinergics",
-   "Cholinergic agonists",
-   "Smooth muscle depressants",
-   "Sympathomimetics",
-   "TCAs"
-  ],
-  "correct": 1,
-  "rationale": "Urinary retention is a common side effect that occurs with drugs that have anticholinergic properties. Drugs with such side\neffect profiles include sympathomimetic, anticholinergics, TCAs, smooth muscle depressants."
  },
  {
   "id": "QB_qb-15764",
@@ -2115,21 +1920,6 @@
   "rationale": "This constellation of symptoms strongly suggests celiac disease, a surprisingly common disease with a prevalence of 1:13\n(more common in women). Classical clinical features include: diarrhea, weight loss, anemia, symptoms of\nvitamin/mineral deficiency, and now more common bloating gas, iron deficiency. Diarrhea is the most common symptom\nin untreated celiac sprue and present in 45-85% of all patients. Disease is usually most severe in proximal bowel;\ntherefore iron, calcium and folic acid deficiency is common."
  },
  {
-  "id": "QB_qb-16927",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Celiac sprue is associated with which one of the following test abnormalities?",
-  "options": [
-   "Low alkaline phosphatase",
-   "Elevated total serum protein",
-   "Low serum ferritin",
-   "Hypercalcemia",
-   "Low blood glucose"
-  ],
-  "correct": 2,
-  "rationale": "Iron-deficiency anemia, which causes low serum ferritin, is the most common clinical presentation of celiac sprue in\nadults. Osteopenia is common in untreated celiac sprue due to vitamin D deficiency, which also results in hypocalcemia\nand elevated alkaline phosphatase. Celiac sprue is associated with type I diabetes. Patients with unmanaged celiac sprue\nalso have low protein levels from malabsorption."
- },
- {
   "id": "QB_qb-17757",
   "cat": "Internal Medicine",
   "sub": "Cardiology",
@@ -2158,21 +1948,6 @@
   ],
   "correct": 2,
   "rationale": "Wernicke's encephalopathy is a disorder characterized by acute onset of confusion, nystagmus, partial ophthalmoplegia,\nand ataxia due to thiamin deficiency. Diagnosis is primarily clinical. The disorder may remit with treatment, persist, or\ndegenerate into Korsakoff's psychosis. Treatment consists of thiamine and supportive measures.\nWernicke's encephalopathy results from inadequate intake or absorption of thiamine plus continued carbohydrate ingestion. Severe alcoholism is a common underlying condition. Excessive alcohol intake interferes with thiamine\nabsorption from the GI tract and hepatic storage of thiamine; the poor nutrition associated with alcoholism often precludes\nadequate thiamine intake.\nWernicke's encephalopathy may also result from other conditions that cause prolonged undernutrition or vitamin\ndeficiency (eg, recurrent dialysis, hyperemesis, starvation, gastric plication, cancer, AIDS)."
- },
- {
-  "id": "QB_qb-15688",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which of the following is correct regarding Wernicke's encephalopathy?",
-  "options": [
-   "It is not related to Korsakoff’s psychosis",
-   "It has a mortality rate of 70% to 80% if untreated",
-   "The treatment is thiamine 100 mg PO daily for 5 days",
-   "The symptoms include nystagmus and ataxia",
-   "Lumbar puncture is done to confirm the diagnosis"
-  ],
-  "correct": 3,
-  "rationale": "Wernicke-Korsakoff syndrome, which combines Wernicke's encephalopathy and Korsakoff's psychosis, occurs in some\nalcoholics who do not consume foods fortified with thiamine. Wernicke's encephalopathy consists of psychomotor\nslowing or apathy, nystagmus, ataxia, ophthalmoplegia, impaired consciousness, and, if untreated, coma and death (a\nclinical triad that classically, but not always, consists of confusion, ataxia, and nystagmus). This syndrome is most\ncommonly observed in patients with alcoholism.\n> Korsakoff's psychosis consists of mental confusion, dysphonia, and confabulation with impaired memory of recent\nevents. It probably results from chronic deficiency and may develop after repeated episodes of Wernicke's\nencephalopathy. (choice A)\n> The mortality rate is 10-20% (choice B).\n> Thiamine deficiency (causing beriberi) is most common among people subsisting on white rice or highly refined\ncarbohydrates in developing countries and among alcoholics. Symptoms include diffuse polyneuropathy, high-output\nheart failure, and Wernicke-Korsakoff syndrome. Thiamine is given to help diagnose and treat the deficiency. For\nWernicke-Korsakoff syndrome, parental (IM or IV) thiamine 100 mg (choice C) must usually be given 3-7 days, followed\nby oral thiamine until a therapeutic response is obtained.\n> Lumbar puncture/CSF analysis (choice E) should be considered for any confused patient with fever and/or headache,\nparticularly elderly patients, to rule out an infectious etiology."
  },
  {
   "id": "QB_qb-18300",
@@ -2235,21 +2010,6 @@
   "rationale": "Esophagitis is a common medical condition usually caused by gastroesophageal reflux. Less frequent causes of\nesophagitis include infectious esophagitis (in patients who are immunocompromised), radiation esophagitis, and\nesophagitis from direct erosive effects of ingested medication or corrosive agents.\nThe most common complaint in patients with esophagitis is heartburn (dyspepsia), a burning sensation in the mid chest\ncaused by contact of stomach acid with inflamed esophageal mucosa. Symptoms often are maximal while the person is supine, bending over, wearing tight clothing, or has eaten a large meal.\nWater brash is a bitter taste of refluxed gastric contents often associated with heartburn.\nOther common symptoms of esophagitis include upper abdominal discomfort, nausea, bloating, and fullness. Less\ncommon symptoms of esophagitis include dysphagia, odynophagia, cough, hoarseness, wheezing, and hematemesis.\nThe patient may experience chest pain indistinguishable from that of coronary artery disease. Pain is often midsternal with\nradiation to the neck or arm and may be associated with shortness of breath and diaphoresis. Chest pain may be relieved\nwith nitrates if esophageal spasm is involved, further confounding diagnostic evaluation.\nThe physical examination usually is not helpful in confirming the diagnosis of uncomplicated esophagitis. However, the\nexamination may reveal other potential sources of chest or abdominal pain.\nDiagnosis is clinical, sometimes with endoscopy, with or without acid testing. Treatment involves lifestyle modification,\nacid suppression using proton pump inhibitors, and sometimes surgical repair."
  },
  {
-  "id": "QB_qb-17258",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which class of antibiotics is most likely to induce esophagitis in the elderly?",
-  "options": [
-   "Quinolones",
-   "Tetracyclines",
-   "Sulfonamides",
-   "Penicillins",
-   "Cephalosporins"
-  ],
-  "correct": 1,
-  "rationale": "Decreased esophageal peristaltic clearance, which is common among older persons, may be associated with pill retention.\nEsophageal injury may occur as a result of prolonged contact of the caustic contents of the medication with the esophageal\nmucosa. Tetracyclines, particularly doxycycline, are the most common antibiotics associated with esophagitis, but aspirin\nand all NSAIDs can also damage the esophagus. Other offenders include potassium chloride, quinidine, iron, and\nalendronate."
- },
- {
   "id": "QB_qb-15649",
   "cat": "Internal Medicine",
   "sub": "Gastroenterology",
@@ -2263,21 +2023,6 @@
   ],
   "correct": 3,
   "rationale": "Toxic shock syndrome is caused by staphylococcal or streptococcal exotoxins. Symptoms include high fever,\nhypotension, diffuse erythematous rash, and multiple organ involvement that may rapidly progress to severe and\nintractable shock.\nDiagnosis is made clinically and by isolating the organism. Treatment includes antibiotics, intensive support, and\nimmunoglobulin.\nCreatine kinase levels may indicate rhabdomyolysis. Electrolyte levels may indicate hyponatremia,\nhypokalemia, hypocalcemia out of proportion to hypoalbuminemia, hypophosphatemia, and hypomagnesemia. The CBC\nmay reveal leukocytosis, Mild anemia with abnormal cells on smear and thrombocytopenia. Liver function test results\nmay reveal an elevated aspartate aminotransferase (AST/SGOT) level.\nToxic Shock Syndrome"
- },
- {
-  "id": "QB_qb-17998",
-  "cat": "Internal Medicine",
-  "sub": "Cardiology",
-  "text": "Which of the following findings is inconsistent with cardiac tamponade?",
-  "options": [
-   "Jugular venous distension (JVD)",
-   "Muffled heart sounds",
-   "Pulsus paradoxus",
-   "Hypotension",
-   "Pericardial friction rub"
-  ],
-  "correct": 4,
-  "rationale": "Cardiac tamponade is the compression of the heart caused by blood or fluid accumulation in the space between the\nmyocardium (the muscle of the heart) and the pericardium (the outer covering sac of the heart).\nBeck's triad is a collection of three medical signs associated with acute cardiac tamponade, an emergency condition wherein fluid accumulates around the heart and impairs its ability to pump blood. The result is the triad of low arterial\nblood pressure, increased central venous pressure (leading to JVD), and distant heart sounds.\nA pericardial friction rub is used in the diagnosis of pericarditis."
  },
  {
   "id": "QB_qb-15642",
@@ -2355,21 +2100,6 @@
   "rationale": "It is essential to exclude active tuberculosis infection through a screening chest radiograph before instituting therapy for\nlatent tuberculosis. Failure to do so increases the risk of developing drug resistance.\n→ Patients who have had hepatitis in the past require monitoring of liver function but can usually be treated.\n→ Diabetics, who have a higher risk of developing tuberculosis, should be treated.\n→ Pyridoxine (vitamin B) is often given to patients with neuropathy.\n→ Pregnancy is not a contraindication for INH prophylaxis when there is documentation of a valid indication such as\nconversion to a positive PPD within the past 2 years. In addition to INH, pregnant patients should be treated with\npyridoxine. In otherwise healthy individuals, pyridoxine supplementation is unnecessary."
  },
  {
-  "id": "QB_qb-16137",
-  "cat": "Internal Medicine",
-  "sub": "Pulmonology",
-  "text": "Each of the following is a correct statement about COPD, except:",
-  "options": [
-   "The type of emphysema associated with smoking is usually centriacinar",
-   "Clubbing is a typical clinical feature of COPD",
-   "Inhaled corticosteroids are not recommended as monotherapy for COPD",
-   "Smoking cessation is the single most effective therapy for the majority of COPD patients",
-   "Long-term oxygen therapy improves survival in hypoxemic patients with COPD"
-  ],
-  "correct": 1,
-  "rationale": "Chronic obstructive pulmonary disease is partially reversible airflow obstruction caused by an inflammatory response to\ninhaled toxins, often cigarette smoke. Alpha-1-antitrypsin deficiency and various of occupational exposures are less\ncommon causes in nonsmokers. Symptoms are productive cough and dyspnea that develop over years; common signs\ninclude decreased breath sounds, prolonged expiratory phase of respiration, and wheezing.\n→ Centriacinar emphysema (choice A) begins in the respiratory bronchioles and spreads peripherally. Also termed\ncentrilobular emphysema, this form is associated with long-standing cigarette smoking and predominantly involves the\nupper half of the lungs.\n→ The use of systemic steroids in the treatment of acute exacerbations is widely accepted and recommended, given their\nhigh efficacy. However, Inhaled corticosteroids are not recommended as monotherapy and should be added to a regimen\nthat already includes a long-acting bronchodilator (choice C).\n→ Smoking cessation continues to be the most important therapeutic intervention for COPD (choice D).→ Long-term O2 (choice E) therapy prolongs life in COPD patients whose PaO2 is chronically < 55 mm Hg. Continual\n24-h use is more effective than a 12-h nocturnal regimen. O2 therapy brings Hct toward normal levels; moderately\nimproves neuropsychologic factors, possibly by facilitating sleep; and ameliorates pulmonary hemodynamic\nabnormalities. O2 therapy also increases exercise tolerance in many patients. Long-term oxygen therapy improves\nsurvival by 2-fold or more in hypoxemic patients with COPD\nClubbing (choice B) is an enlargement of the tips of the fingers or toes and a change in the angle where the nails\nemerge. Clubbing seems to occur with some lung disorders (lung cancer, lung abscess, bronchiectasis), but not with others\n(pneumonia, asthma, chronic obstructive pulmonary disease). Clubbing also occurs with some congenital heart disorders\nand liver disorders, or in some cases, it may be inherited and not indicate any disorder. Clubbing itself does not need\ntreatment."
- },
- {
   "id": "QB_qb-16625",
   "cat": "Internal Medicine",
   "sub": "Pulmonology",
@@ -2398,36 +2128,6 @@
   ],
   "correct": 2,
   "rationale": "For patients afflicted with severe COPD, as evidenced by an FEV1 of 1.0 or less and PaO2 of 60 mm Hg or less, only\nsupplemental oxygen (choice C) has been shown to positively affect survival, reduce dyspnea scores, and reduce\npulmonary artery pressure.\n→ Beta-agonists (choice A) and inhaled corticosteroids (choice B), especially when used in combination, are associated\nwith a lower rate of exacerbations, but have no direct effect on mortality.\n→ Finally, there is no compelling study showing any impact on survival with pulsed antibiotic therapy (choice D).\n→ Thick, tenacious secretions can be a major problem in patients with COPD, but there is little evidence that thinning or\nincreasing the clearance rate of secretions induces clinical improvement (choice E)."
- },
- {
-  "id": "QB_qb-16963",
-  "cat": "Internal Medicine",
-  "sub": "Pulmonology",
-  "text": "Which one of the following is most effective in slowing lung function decline in COPD?",
-  "options": [
-   "Theophylline",
-   "Inhaled beta-agonists",
-   "Smoking cessation",
-   "Antibiotics",
-   "Inhaled corticosteroids"
-  ],
-  "correct": 2,
-  "rationale": "In patients with COPD, smoking cessation has been shown to slow the decline of lung function and even improve lung\nfunction. Theophylline, inhaled beta-agonists, inhaled corticosteroids, and antibiotics will not provide this benefit."
- },
- {
-  "id": "QB_qb-17217",
-  "cat": "Internal Medicine",
-  "sub": "Pulmonology",
-  "text": "Which one of the following is most effective in limiting the complications of COPD?",
-  "options": [
-   "Theophylline",
-   "Oral corticosteroids",
-   "Pneumococcal vaccination",
-   "Smoking cessation",
-   "Albuterol"
-  ],
-  "correct": 3,
-  "rationale": "Smoking cessation is the only intervention that has been shown to slow the progression of COPD and limit complications.\nAlbuterol and theophylline will improve acute problems, but will not slow disease advancement. Corticosteroids are not\nindicated for chronic management. Although pneumococcal vaccine is administered frequently, there is very little\nevidence to support a direct benefit in preventing complications of COPD."
  },
  {
   "id": "QB_qb-17799",
@@ -2625,21 +2325,6 @@
   "rationale": "Eosinophilia is defined as a peripheral blood eosinophil count > 450/μL. Causes are plenty but often represent an allergic\nreaction or parasitic infection. Diagnosis involves selective testing directed at clinically suspected underlying causes. A\nstool study for ova and parasites is most appropriate at this time. Treatment is directed at the underlying cause."
  },
  {
-  "id": "QB_qb-15672",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which one of the following is least associated with Behcet's syndrome?",
-  "options": [
-   "Mouth ulcers",
-   "Viral meningitis",
-   "Genital ulcers",
-   "Deep vein thrombosis",
-   "Conjunctivitis"
-  ],
-  "correct": 1,
-  "rationale": "Behçet's syndrome is a multisystem, inflammatory, relapsing, chronic vasculitic disorder. Common manifestations include\nrecurrent oral ulcers, ocular inflammation, genital ulcers, and skin lesions. Blindness, neurologic or GI involvement,\nvenous thromboses, and arterial aneurysms are the most serious manifestations. Neurologic involvement is one of the\nmost serious manifestations of Behçet syndrome, occurring in 10-30% of patients and carrying a poor prognosis.\nManifestations include meningitis (aseptic) or meningoencephalitis; psychiatric symptoms, including personality changes;\nneurological deficits, including hemiparesis; and brainstem symptoms.\nDiagnosis is clinical using international criteria. Treatment is mainly symptomatic but may involve corticosteroids for\nacute severe ocular or neurologic involvement or immunosuppressants for severe chronic features.\nAlmost all patients have recurrent painful oral ulcers resembling those of aphthous stomatitis; in most, these ulcers are the\nfirst manifestations. Similar ulcers occur on the penis and scrotum, on the vulva where they are painful, or in the vagina\nwhere they may cause little or no pain."
- },
- {
   "id": "QB_qb-15902",
   "cat": "Internal Medicine",
   "sub": "Pulmonology",
@@ -2835,21 +2520,6 @@
   "rationale": "The concern with infectious mononucleosis, a disease caused by the Epstein-Barr virus, is for splenomegaly. The issue of\ncontact sports after a course of mono relates solely to when the risk of splenic injury has declined. No treatment other than\nrest is needed in the vast majority of cases. The spleen, being part of the lymphatic system, will generally regress in size in\naccord with the decline in physical signs, such as swollen lymph nodes.\nWaiting until next season is too long and, although likely to allow a large margin of safety, will unnecessarily keep the\nstudent from playing his sport. The Monospot test is the diagnostic test that detects the antibody generated against the EBV (heterophil antibody) in the blood of the patient. Since the immune response is last quite long, a negative Monospot\ntest may take years to become present.\nWaiting for the patient to be symptom free is also too long as fatigue may persist for months after the resolution of the\nlymph node enlargement. The CBC may return to normal well before the lymph nodes have regressed in size."
  },
  {
-  "id": "QB_qb-15682",
-  "cat": "Internal Medicine",
-  "sub": "Pulmonology",
-  "text": "Which of the following is not given in an acute attack of asthma?",
-  "options": [
-   "Sodium cromolyn",
-   "Ipratropium bromide",
-   "Prednisone",
-   "Albuterol",
-   "Oxygen"
-  ],
-  "correct": 0,
-  "rationale": "Asthma is a disease of diffuse airway inflammation caused by a variety of triggering stimuli resulting in partially or\ncompletely reversible bronchoconstriction. Symptoms and signs include dyspnea, chest tightness, and wheezing.\nThe diagnosis is based on history, physical examination, and pulmonary function tests. Treatment involves controlling\ntriggering factors and drug therapy, most commonly with inhaled β-agonists and inhaled corticosteroids. Anticholinergic\nmedications, such as ipratropium bromide provide addition benefit when used in combination with beta-agonists in those\nwith moderate or severe symptoms.\n> Cromolyn is used more in the prophylaxis of asthma."
- },
- {
   "id": "QB_qb-16111",
   "cat": "Internal Medicine",
   "sub": "Pulmonology",
@@ -2895,21 +2565,6 @@
   "rationale": "This patient has mild persistent asthma and a controller medicine is indicated. The preferred treatment for patients with\nmild persistent asthma is low-dose inhaled corticosteroids. Alternate second-line treatments include cromolyn, leukotriene\nmodifiers, nedocromil, and sustained-release theophylline. Long-acting beta2-agonists should not be used alone for the\ntreatment of persistent asthma. They can be used in combination with inhaled corticosteroids for initial treatment of\nmoderate persistent asthma, but are not recommended for initial treatment of mild persistent asthma. Short-acting\nbronchodilators, such as albuterol, are effective for treatment of acute asthma symptoms, but should not be used as\npreventive treatment of patients with persistent asthma."
  },
  {
-  "id": "QB_qb-17179",
-  "cat": "Internal Medicine",
-  "sub": "Pulmonology",
-  "text": "Which one of the following is most consistent with a diagnosis of asthma?",
-  "options": [
-   "Reduced FEV1 and reduced FEV1 /FVC ratio",
-   "Reduced FEV1 and normal FEV1 /FVC ratio",
-   "Reduced FEV1 and increased FEV1 /FVC ratio",
-   "Reduced FVC and normal FEV1 /FVC ratio",
-   "Reduced FVC and increased FEV1 /FVC ratio"
-  ],
-  "correct": 0,
-  "rationale": "Asthma is typically associated with an obstructive impairment that is reversible with short-acting bronchodilators. A\nreduced FEV1 and decreased FEV1 /FVC ratio indicates airflow obstruction.\nA reduced FVC with a normal or increased FEV1 /FVC ratio is consistent with a restrictive pattern of lung function."
- },
- {
   "id": "QB_qb-17553",
   "cat": "Internal Medicine",
   "sub": "Pulmonology",
@@ -2953,21 +2608,6 @@
   ],
   "correct": 1,
   "rationale": "Hypoglycemia unrelated to exogenous insulin therapy is an uncommon clinical syndrome characterized by low plasma\nglucose level, symptomatic sympathetic nervous system stimulation, and CNS dysfunction. Many drugs and disorders\ncause it.\nA diagnosis of hypoglycemic disorder can be suggested by the Whipple's triad (choice B). Essential conditions of this triad are:\n Symptoms are known or likely to be caused by hypoglycemia\n A low plasma glucose measured at the time of the symptoms\n Relief of symptoms when the glucose is raised to normal\n> Cushing's triad (choice A) is characterized by bradycardia, bradypnea, and hypertension, which are often associated\nwith head injuries.\n> Samter's triad (choice C) is seen in aspirin-induced asthma and is characterized by aspirin sensitivity, nasal polyps,and\nasthma.\n> Virchow's triad (choice D) is composed of stasis, hypercoagulability, and vessel injury. It is associated with venous\nthrombosis.\n> Beck's triad (choice E) is characterized by muffled heart sound, distended neck veins, and hypotension; it is diagnostic\nof cardiac tamponade."
- },
- {
-  "id": "QB_qb-15711",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Regarding fibroadenoma of the breast, all of the following are true, except:",
-  "options": [
-   "The most common benign tumor",
-   "When aspirated - no fluid comes out",
-   "Malignant tumor",
-   "Tumor is mobile",
-   "Tumor is encapsulated"
-  ],
-  "correct": 2,
-  "rationale": "Fibroadenoma is the most common benign tumor of the breast and the most common breast tumor in women under age\n30. They are typically painless lumps that feel like small, slippery marbles. They usually develop in young women, often\nin teenagers, and may be mistaken for cancer although they are benign and tend to be more circumscribed and mobile.\nSimple fibroadenoma does not appear to increase risk of breast cancer; complex fibroadenoma may increase risk slightly.\nThe tumor is not fixed to the adjacent skin, muscle, or lymph nodes, so they are mobile within the breast on palpation. It is\ncommonly found immediately adjacent to the areola, though rarely directly behind the nipple.\nMacroscopically the tumor is round or ovoid, elastic, nodular, and has a well demarcated capsule; on cut surface it is grey-white. When aspirated - no fluid comes out."
  },
  {
   "id": "QB_qb-16431",
@@ -3135,21 +2775,6 @@
   "rationale": "Gallstones are frequently discovered on a diagnostic workup for an unrelated problem. Only 1%-2% of persons with\nasymptomatic gallstones will require cholecystectomy in a given year, and two-thirds of patients with asymptomatic\ngallstones will remain symptom free over a 20-year period. The longer the patient remains asymptomatic, the more likely\nthat no symptoms will develop in the future. This patient may have had gallstones for several years, and the best\nmanagement would be to do nothing unless symptoms develop."
  },
  {
-  "id": "QB_qb-16954",
-  "cat": "Internal Medicine",
-  "sub": "Pulmonology",
-  "text": "Which one of the following is most characteristic of noncardiogenic pulmonary edema?",
-  "options": [
-   "Brain natriuretic peptide levels > 500 pg/mL",
-   "Poor left ventricular function",
-   "An S3 gallop",
-   "A history of sepsis, trauma, or aspiration",
-   "Paroxysmal nocturnal dyspnea"
-  ],
-  "correct": 3,
-  "rationale": "Increased membrane permeability in the lungs causes noncardiogenic pulmonary edema, flooding the lungs with fluid\nfrom the vascular space. Consequently, it is associated with damage to the lungs from trauma, aspiration, or sepsis.\nParoxysmal nocturnal dyspnea, an S3 gallop, and poor left ventricular function are associated with cardiac-induced\npulmonary edema. Elevated brain natriuretic peptide levels mean that the cardiac walls are stretched and that the heart is\nlikely the cause of the pulmonary edema."
- },
- {
   "id": "QB_qb-17563",
   "cat": "Internal Medicine",
   "sub": "Pulmonology",
@@ -3163,21 +2788,6 @@
   ],
   "correct": 1,
   "rationale": "The best initial therapy for Acute cardiogenic pulmonary edema includes Loop diuretics, Morphine, Nitrates and Oxygen\n“LMNO”. Morphine promotes venodilation thus decreases the preload; moreover, morphine alleviates the severe anxiety\nof acute pulmonary edema patients.→ Beta-blockers are excellent drugs for congestive heart failure and decrease mortality; however they should be avoided\nin the acute exacerbation because of its negative inotropism.\n→ Osmotic diuretics such as mannitol are contraindicated because they increase the blood volume thus the afterload.\n→ Digoxin would be appropriate for long term management.\n→ In the absence of a ventricular tachycardia or other arrhythmia, lidocaine is not recommended."
- },
- {
-  "id": "QB_qb-16339",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which of the following radiographic features is most consistent with osteoarthritis of the knee?",
-  "options": [
-   "Loss of articular cartilage with narrowing of the radiologic joint space",
-   "Syndesmophyte formation",
-   "Marginal erosions",
-   "Juxta-articular osteopenia (demineralization)",
-   "Periosteal thickening or elevation"
-  ],
-  "correct": 0,
-  "rationale": "Osteoarthritis is a chronic arthropathy of an entire joint characterized by disruption and potential loss of joint cartilage\nalong with other joint changes, including bone hypertrophy (osteophyte formation). Symptoms include gradually\ndeveloping pain aggravated or triggered by activity, stiffness relieved < 30 min after activity, and occasional joint\nswelling. Diagnosis is confirmed by x-rays. X-rays generally reveal marginal osteophytes, narrowing of the joint space,\nincreased density of the subchondral bone, subchondral cyst formation, bony remodeling, and joint effusions.\n> Marginal erosions and juxtaarticular osteopenia are seen in rheumatoid arthritis\n> Periosteal thickening or elevation, cortical thickening, sclerosis, and irregularity are some of the radiographic findings in\nosteomyletis.\n> Syndesmophyte formation is is a typical sign of progressed ankylosing spondylitis"
  },
  {
   "id": "QB_qb-17108",
@@ -3225,21 +2835,6 @@
   "rationale": "Osteoarthritis causes changes predominantly in the proximal interphalangeal (PIP) and distal interphalangeal (DIP) joints\nof the hands, and the carpometacarpal joints of the thumbs. While rheumatoid arthritis commonly causes subluxations in the metacarpophalangeal joints, this patient’s subluxation is most likely due to osteoarthritis. The other choices are less\nlikely to cause this problem."
  },
  {
-  "id": "QB_qb-16569",
-  "cat": "Internal Medicine",
-  "sub": "Endocrinology",
-  "text": "Raloxifene (Evista):",
-  "options": [
-   "Increases bone density",
-   "Stimulates breast tissue",
-   "Stimulates endometrial proliferation",
-   "Is used to manage hot flashes",
-   "Raises LDL and total cholesterol levels"
-  ],
-  "correct": 0,
-  "rationale": "Raloxifene is a selective estrogen-receptor modulator. It was initially approved by the FDA just to treat osteoporosis\nbecause it increases bone density. It does not stimulate either endometrium or breast tissue. It does lower both LDL and\ntotal cholesterol. However, it can actually cause hot flashes, and is therefore not useful for managing menopausal\nsymptoms."
- },
- {
   "id": "QB_qb-16710",
   "cat": "Internal Medicine",
   "sub": "Endocrinology",
@@ -3285,21 +2880,6 @@
   "rationale": "There is not a linear correlation between bone mineral density and fracture risk. Bone architecture may be changed by\nbisphosphonate therapy, which may result in a decreased fracture risk. This patient has not had a fracture and is on\nadequate medical therapy that should be continued."
  },
  {
-  "id": "QB_qb-18046",
-  "cat": "Internal Medicine",
-  "sub": "Endocrinology",
-  "text": "Which one of the following is associated with a reduced risk of postmenopausal osteoporosis?",
-  "options": [
-   "Corticosteroid use",
-   "Thiazide diuretic use",
-   "Asian ethnicity",
-   "Low BMI",
-   "Cigarette smoking"
-  ],
-  "correct": 1,
-  "rationale": "Thiazide diuretic use is associated with a lower risk of osteoporosis, perhaps due to decreased urinary calcium excretion.\nThiazide diuretics lower while loop diuretics promote calcium excretion by the kidney. Several studies have found\nthiazide use to be associated with higher bone mineral density and some have found that thiazides reduce the risk of hip\nfracture.\nCigarette smoking, low BMI, corticosteroid use, and Asian ethnicity are among factors associated with increased risk."
- },
- {
   "id": "QB_qb-18061",
   "cat": "Internal Medicine",
   "sub": "Endocrinology",
@@ -3313,21 +2893,6 @@
   ],
   "correct": 4,
   "rationale": "Osteoporosis can be diagnosed clinically after a fragility fracture, meaning a fracture from a fall at standing height or less, such as this wrist fracture onto carpet. A pelvic fracture from a motor vehicle collision is high-trauma and does not establish osteoporosis. Densitometric osteoporosis requires a T-score of -2.5 or lower; -1.7 and -2.0 indicate low bone mass, while +2.5 is above average. The MCCQE trap is requiring DEXA confirmation when a low-trauma fracture already makes the diagnosis."
- },
- {
-  "id": "QB_qb-18065",
-  "cat": "Internal Medicine",
-  "sub": "Endocrinology",
-  "text": "Secondary causes of osteoporosis in males include which one of the following?",
-  "options": [
-   "Weekly consumption of 3 - 6 alcoholic drinks",
-   "Obesity",
-   "Vitamin D excess",
-   "Male hormone supplementation",
-   "Corticosteroid use"
-  ],
-  "correct": 4,
-  "rationale": "Corticosteroids are among the common secondary causes of osteoporosis in men. Other causes include excessive alcohol\nuse, hypogonadism, vitamin D deficiency, and decreased body mass index."
  },
  {
   "id": "QB_qb-16372",
@@ -3420,36 +2985,6 @@
   "rationale": "This patient has multiple sclerosis. This is a demyelinating disorder of the central nervous system. The important\ninformation about localization of this lesion comes from the history and physical examination. The patient reports loss of\nvision and exam reveals normal extra-ocular movements with pallor of the optic disk. This is consistent with loss of\ncranial nerve two (the optic nerve) which conveys sensory information from the retina to the brain.\nMultiple Sclerosis"
  },
  {
-  "id": "QB_qb-15753",
-  "cat": "Internal Medicine",
-  "sub": "Dermatology",
-  "text": "All of the following are true regarding contact dermatitis, except:",
-  "options": [
-   "It is diagnosed by exposure history, examination, and sometimes skin patch testing.",
-   "The primary symptom is pruritus",
-   "Treatment includes exposure to irritants, which leads to desensitization",
-   "Treatment with systemic steroids could be useful.",
-   "May be caused by many plants"
-  ],
-  "correct": 2,
-  "rationale": "Contact dermatitis (CD) is acute inflammation of the skin caused by irritants or allergens. The primary symptom is\npruritus. Skin changes range from erythema to blistering and ulceration, often on or near the hands but occurring on any\nexposed skin surface. Diagnosis is by exposure history, examination, and sometimes skin patch testing.\nTreatment entails antipruritics, topical corticosteroids, and avoidance of causes.\nTopical treatment includes cool compresses (saline or Burow's) and corticosteroids; patients with mild to moderate cases\nare given mid-potency topical corticosteroids (eg, triamcinolone 0.1% ointment or betamethasone valerate cream 0.1%).\nOral corticosteroids (eg, prednisone 60 mg once/day for 7 to 14 days) can be used for severe blistering or extensive\ndisease."
- },
- {
-  "id": "QB_qb-15754",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "What is the most sensitive means of differentiating primary from secondary causes of hyperaldosteronism?",
-  "options": [
-   "Saline infusion test",
-   "Oral salt loading test",
-   "Captopril test",
-   "Aldosterone-to-renin ratio",
-   "Postural testing"
-  ],
-  "correct": 3,
-  "rationale": "The aldosterone-to-renin ratio (ARR) - that is, the ratio of plasma aldosterone to plasma renin activity (PRA) - is the most\nsensitive means of differentiating primary from secondary causes of hyperaldosteronism. It can be obtained under random\nconditions of sodium intake. The principle behind this test is that as aldosterone secretion rises, PRA (which measures the\nrate of production of angiotensin I from endogenous angiotensinogen) in ex vivo testing should fall because of sodium\nretention. This negative feedback response should occur when the aldosterone levels are supraphysiologic for that individual patient, and PRA may fall well before plasma aldosterone is clearly increased. Patients should be\nnormokalemic because hypokalemia suppresses aldosterone secretion.\n> The saline infusion test (choice A) can confirm autonomous aldosterone secretion.\n> The oral salt loading test (choice B) consists of administration of sodium chloride tablets with an ad libitum diet for 3\ndays, followed by a 24-hour urinary aldosterone measurement. (increased urinary aldosterone and sodium excretion\nconfirms primary hyperaldosteronism)\n> The captopril test (choice C) has also been used for screening. Its use is based on the principle that inhibition of\nangiotensin II production should not affect autonomous secretion of aldosterone in primary aldosteronism.\n> Posural test (choice E) is used for differentiating aldosterone-producing adenoma from other primary\nhyperaldosteronism."
- },
- {
   "id": "QB_qb-15845",
   "cat": "Internal Medicine",
   "sub": "Nephrology",
@@ -3508,21 +3043,6 @@
   ],
   "correct": 4,
   "rationale": "Myasthenia gravis is an autoimmune disorder in which communication between nerves and muscles is impaired, resulting\nin episodes of muscle weakness. Myasthenia gravis is more common among women. It usually develops in women\nbetween the ages of 20 and 40. However, the disorder may affect men or women at any age.\nThe most common symptoms are weak, drooping eyelids; weak eye muscles, which cause double vision; and excessive\nfatigue of specific muscles after exercise. In 40% of people with myasthenia gravis, the eye muscles are affected first, but\n85% eventually have this problem. In 15% of people, only the eye muscles are affected, but in most people, the whole\nbody is affected. Difficulty speaking and swallowing and weakness of the arms and legs are common. Hand grip may\nalternate between weak and normal; this fluctuating grip is called milkmaid's grip. The neck muscles may become weak.\nSensation is not affected.\nWhen a person with myasthenia gravis uses a muscle repetitively, the muscle usually becomes weak. For example, a\nperson who once could use a hammer well becomes weak after hammering for several minutes. However, muscle\nweakness varies in intensity from hour to hour and from day to day, and the course of the disease varies widely.Myasthenia Gravis"
- },
- {
-  "id": "QB_qb-16119",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which of the following is true of Myasthenia Gravis?",
-  "options": [
-   "Characterized by antibodies that are produced against acetylcholinesterase",
-   "Can be associated with autoimmune thyroiditis",
-   "Thymic hypoplasia is well recognized in myasthenic patients.",
-   "It is diagnosed by CT or MRI",
-   "Associated with small cell lung carcinoma"
-  ],
-  "correct": 1,
-  "rationale": "Myasthenia gravis is an autoimmune disorder of episodic muscle weakness and easy fatigability caused by antibody- and\ncell-mediated destruction of acetylcholine receptors. It is more common among young women and older men but may\noccur at any age. Symptoms worsen with muscle activity and lessen with rest. The diagnostic approach to myasthenia is\nfocused on confirming the clinical diagnosis established by the history and typical examination findings. Bedside tests\n(the edrophonium test and the ice pack test) are easy to perform and are sensitive, but they have major limitations due to\nconcerns about excess false-positive results. More reliable laboratory methods that aid in the confirmation are serologic\ntests for autoantibodies and electrophysiologic studies. Treatment includes anticholinesterase drugs, immunosuppressants,\ncorticosteroids, thymectomy, and plasmapheresis.\nOnce myasthenia is diagnosed, CT or MRI of the thorax should be done to check for a thymoma. Other tests should be\ndone to screen for autoimmune disorders frequently associated with myasthenia gravis (eg, vitamin B12 deficiency,\nhyperthyroidism, RA, SLE).\nImmunogenic mechanisms play important roles in the pathophysiology of myasthenia gravis. Supporting clinical\nobservations include the presence of associated autoimmune disorders in patients suffering from myasthenia gravis (eg,\nautoimmune thyroiditis, systemic lupus erythematosus, rheumatoid arthritis). The importance of T cells in pathogenesis of\nmyasthenia gravis is becoming increasingly apparent. The thymus is the central organ in T cell-mediated immunity, and\nthymic abnormalities such as thymic hyperplasia or thymoma are well recognized in myasthenic patients.\nMyasthenia Gravis"
  },
  {
   "id": "QB_qb-17130",
@@ -3645,21 +3165,6 @@
   "rationale": "HyperGLUC is a mnemonic used to remember the side effects of Hydrochlorothiazide (HCTZ). GLUC stands for\nhyperglycemia, hyperlipidemia, hyperuricemia, and hypercalcemia.\nThiazide diuretics increase the excretion of water by inhibiting the reabsorption of sodium and chloride ions at the distal\nrenal tubule. The natriuretic effects are accompanied by a secondary loss of potassium and bicarbonate which can cause a\nmild hypokalemic, hypochloremic, metabolic alkalosis. The changes in plasma volume induce an elevation in plasma\nrenin activity and aldosterone secretion which contributes to the potassium losses associated with thiazide diuretics."
  },
  {
-  "id": "QB_qb-16948",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which one of the following is most likely to trigger or exacerbate acne?",
-  "options": [
-   "Phenytoin (Dilantin)",
-   "Lisinopril (Prinivil, Zestril)",
-   "Amoxicillin",
-   "Lovastatin (Mevacor)",
-   "Rosiglitazone (Avandia)"
-  ],
-  "correct": 0,
-  "rationale": "Acne may be triggered or worsened by external factors such as mechanical obstruction (i.e., helmets, shirt collars),\noccupational exposures, or medications. Common medications that may cause or affect acne include phenytoin."
- },
- {
   "id": "QB_qb-18073",
   "cat": "Internal Medicine",
   "sub": "Cardiology",
@@ -3673,21 +3178,6 @@
   ],
   "correct": 2,
   "rationale": "Steroid acne (choice C) has a sudden onset and patients will give a history of use of steroid medications, as in the case of\nthis patient. The lesions will appear monomorphic (at same stage of development). Usual areas of involvement are the\nupper trunk.\n→ Pityriasis rosea (choice A) is an acute self-limiting disorder affecting young adults and teens. Lesions have a\ncharacteristic pattern and shape, described as thin oval plaques, often with a central scale, and a characteristic \"herald\npatch\". This is not what is seen on this patient's physical examination.\n→ Acne vulgaris (choice B) - the patient does have findings that are suggestive of acne vulgaris on her face, as these\nlesions include comedones and are described as being in various stages of healing. However, the mother is concerned\nabout the new symptoms of rash to her daughter's chest and back. The question asks the most likely diagnosis of the new\nsymptoms.\n→ Varicella (choice D) - this rash is characterised by 2-3 successive crops of diffuse, pruritic vesicles or papules over\nseveral days. These lesions evolve into pustules and crusted erosions, so that various stages of development are present\ntogether.\n→ Acne rosacea (choice E) - a chronic skin disease that usually affects persons aged 30-50 years. Course is chronic with\nremissions and relapses. It most commonly affects the face and is characterized by flushing and telangiectasias. This does\nnot describe the findings here."
- },
- {
-  "id": "QB_qb-15787",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Propranolol can be used in all of the following, except:",
-  "options": [
-   "Panic attack",
-   "Hypoglycemia",
-   "Angina",
-   "Lithium induced tremor",
-   "Hypertension"
-  ],
-  "correct": 1,
-  "rationale": "Propranolol is a beta-blocker used to treat chest pain (angina), high blood pressure, irregular heartbeats, migraine\nheadaches, tremors and anxiety.\nBeta-blockers can cause hypoglycemia or hyperglycemia. Also, beta-blockers can blunt some of the body's responses to\nhypoglycemia such as rapid heart rate, thus making it difficult for patients to recognize (and treat) hypoglycemic\nreactions."
  },
  {
   "id": "QB_qb-18193",
@@ -4020,21 +3510,6 @@
   "rationale": "The clinical description is that of trigeminal neuralgia (\"tic douloureux\"), which is treated with anticonvulsants.\nCarbamazepine is usually the first choice, but phenytoin has also been used. Antidepressants, such as amitriptyline, have\nalso been tried. Surgical decompression of the nerve or stereotactic ablation are used in recalcitrant cases.\nTrigeminal Neuralgia"
  },
  {
-  "id": "QB_qb-16947",
-  "cat": "Internal Medicine",
-  "sub": "Cardiology",
-  "text": "The most appropriate and commonly used treatment for acute pericarditis is:",
-  "options": [
-   "Prednisone",
-   "Acetaminophen",
-   "Erythromycin",
-   "Ibuprofen",
-   "Dipyridamole (Persantine)"
-  ],
-  "correct": 3,
-  "rationale": "Appropriate therapy for acute pericarditis includes NSAIDs, mainly ibuprofen, for 1-3 weeks. Other NSAIDs could be\nused, but corticosteroids should be avoided since they may cause a stubborn corticosteroid-dependent syndrome. A combination of ibuprofen and colchicines may be the ideal therapy."
- },
- {
   "id": "QB_qb-17564",
   "cat": "Internal Medicine",
   "sub": "Cardiology",
@@ -4093,21 +3568,6 @@
   ],
   "correct": 2,
   "rationale": "Obstructive sleep apnea consists of episodes of partial or complete closure of the upper airway that occur during sleep and\nlead to breathing cessation (defined as a period of apnea > 10 sec). Symptoms include restlessness, snoring, recurrent\nawakening, morning headache, and excessive daytime sleepiness.\nDiagnosis is based on sleep history, and polysomnography. Treatment is with nasal continuous positive airway pressure,\noral appliances, and, in refractory cases, surgery. Prognosis is good with treatment. Most cases remain undiagnosed and\nuntreated and are often associated with hypertension, heart failure, and injury or death from motor vehicle crashes and\nother accidents resulting from hypersomnolence."
- },
- {
-  "id": "QB_qb-16643",
-  "cat": "Internal Medicine",
-  "sub": "Pulmonology",
-  "text": "Sleep apnea is known to be associated with:",
-  "options": [
-   "Carpal tunnel syndrome",
-   "Respiratory muscle dysfunction",
-   "Hypertension",
-   "Previous tonsillectomy",
-   "Hypercalcemia"
-  ],
-  "correct": 2,
-  "rationale": "Sleep apnea is associated with hypertension, and may in fact be a cause of hypertension. Improvement of sleep apnea can\nbe associated with improved blood pressure."
  },
  {
   "id": "QB_qb-17165",
@@ -4333,21 +3793,6 @@
   ],
   "correct": 4,
   "rationale": "Silicosis is caused by inhalation of crystalline-free silica dust and is characterized by nodular pulmonary fibrosis. Chronic\nsilicosis initially causes no symptoms or only mild dyspnea but over years can advance to involve most of the lung and\ncause dyspnea, hypoxemia, pulmonary hypertension, and respiratory impairment. Diagnosis is based on history and chest\nx-ray. No effective treatment exists except supportive care and, for severe cases, lung transplantation."
- },
- {
-  "id": "QB_qb-15881",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "All of the following are signs of digoxin toxicity, except:",
-  "options": [
-   "Thrombocytopenia",
-   "Pleural effusions",
-   "Delirium",
-   "AV Block",
-   "Ventricular arrhythmias"
-  ],
-  "correct": 1,
-  "rationale": "Digoxin is used to treat congestive heart failure and the associated symptoms of shortness of breath when lying flat,\nwheezing, and ankle swelling. Digoxin is also used to slow heart rate in rapid atrial rhythm disturbances such as atrial\nfibrillation and atrial flutter.Severe digoxin toxicity can present with: AV block, severe bradycardia, ventricular arrhythmias, thrombocytopenia,\ndelirium, hallucinations. Common reactions to digoxin include: dizziness, headache, diarrhea, nausea, vomiting, anorexia,\ntachycardia, visual disturbance, confusion, anxiety, rash."
  },
  {
   "id": "QB_qb-17105",
@@ -4708,21 +4153,6 @@
   ],
   "correct": 3,
   "rationale": "The patient has classic signs and symptoms of overflow incontinence most likely due to autonomic neuropathy caused by\nthe uncontrolled diabetes. Detrusor hypotonia will result in the overflow incontinence.\nTreatment of overflow incontinence includes cholinergic drugs such as bethanechol which will promote detrusor muscle\ncontraction. Intermittent, not continuous, catheterization may also be helpful.\nKegel’s exercises and surgery (Urethropexy) are appropriate for stress incontinence.\nAmitryptiline has anticholinergic effects and would worsen the patient’s condition. It is beneficial for patients with urge\nincontinence."
- },
- {
-  "id": "QB_qb-15932",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Red eye due to acute glaucoma is often associated with all of the following, except:",
-  "options": [
-   "Shallow anterior chamber",
-   "Decreased vision",
-   "Fixed pupil",
-   "Purulent discharge",
-   "Pain in the eye"
-  ],
-  "correct": 3,
-  "rationale": "Open-angle glaucoma is painless and causes no early symptoms. The most important symptom is the development of\nblind spots, or areas of vision loss, over months to years. The blind spots slowly grow larger and merge. Vision loss\noccurs so gradually that it is often not noticed until much of it is lost. Side (peripheral) vision is usually lost first; central\nvision is lost last. The changes may progress to the point where only a small central island of vision remains, in which the\nperson can see straight ahead perfectly but becomes blind in all other directions (sometimes referred to as tunnel vision).\nIf glaucoma is left untreated, eventually even central vision can be lost, resulting in total blindness.\nClosed-angle glaucoma causes abrupt onset of severe pain in and around the eye, headache, redness, blurred vision,\nrainbow-colored halos around lights, and sudden vision loss. Nausea and vomiting may occur in response to the increased\neye pressure. Closed-angle glaucoma is considered a medical emergency, because if left untreated, blindness can occur as\nquickly as 2 to 3 hours after the start of symptoms.\nGlaucoma"
  },
  {
   "id": "QB_qb-15984",
@@ -5115,21 +4545,6 @@
   "rationale": "The patient shows classic symptoms of early Alzheimer's disease, with difficulties in at least two cognitive domains that\nare severe enough to influence daily living.\n→ Depression (choice B) was previously thought to cause \"pseudodementia\" with significant regularity. However, several\nrecent studies have shown that treating depressive symptoms does not result in significantly improved cognitive\nperformance. It is now believed that progressive memory loss frequently results in depressive symptoms, rather than the\nconverse.\n→ Lewy body dementia (choice C) is associated with physical findings of parkinsonism and often the presence of visual\nhallucinations, both of which are absent in this patient.\n→ There are no signs of multiple infarcts (choice C) on brain imaging, effectively ruling out this diagnosis.\n→ Normal aging changes can decrease one's ability to retrieve information but do not influence daily living and are\nusually noticed more by the patient than by family members."
  },
  {
-  "id": "QB_qb-18023",
-  "cat": "Internal Medicine",
-  "sub": "Neurology",
-  "text": "Which one of the following is associated with an increased risk of developing Alzheimer’s disease?",
-  "options": [
-   "A positive homozygous genotype for apolipoprotein E4",
-   "A low-fiber diet",
-   "Elevated serum alpha-tocopherol",
-   "Decreased serum beta-carotene",
-   "Elevated serum aluminum"
-  ],
-  "correct": 0,
-  "rationale": "Recent genetic work has demonstrated a high risk for the development of Alzheimer’s disease in patients with the\napolipoprotein E4 genotype. Other predictors of the disease have been elusive. Serum aluminum is not predictive,\nalthough higher than normal brain aluminum levels have been studied for many years. Eating a low-fiber diet has no\nknown correlation, and serum levels of Beta-carotene and vitamin E are not useful for predicting the development of\nAlzheimer’s disease, although supplementation is considered helpful by some sources."
- },
- {
   "id": "QB_qb-18035",
   "cat": "Internal Medicine",
   "sub": "Neurology",
@@ -5220,21 +4635,6 @@
   "rationale": "The most common cause of anemia in the geriatric age group is chronic disease (35%-40%), which is often asymptomatic,\nfollowed by iron deficiency anemia (8%-15%), chronic renal disease (6%-8%), blood loss (7%), myelodysplasia (5%),\nand vitamin B12 deficiency (5%). Renal insufficiency accounts for the greatest percentage of patients with anemia of\nchronic disease."
  },
  {
-  "id": "QB_qb-17801",
-  "cat": "Internal Medicine",
-  "sub": "Hematology",
-  "text": "A low hemoglobin, normal MCV, and high reticulocyte count would support a diagnosis of:",
-  "options": [
-   "Alcoholism",
-   "Myelofibrosis",
-   "Thalassemia",
-   "Folate deficiency",
-   "Bleeding"
-  ],
-  "correct": 4,
-  "rationale": "Anemia ApproachNormal red blood cells (RBCs) have a lifespan of about 120 days. The body attempts to maintain a stable number of\nRBCs in circulation by continually removing old RBCs and producing new ones in the bone marrow. Reticulocytes are\nimmature RBC’s; normally, approximately 2% of these reticulocytes will enter the bloodstream - eventually maturing into\nRBC’s after a few days. If the steady state of RBC production/destruction is disrupted by an increased loss of RBCs or by\ndecreased production, then anemia will develop.\nIncreased loss of red blood cells may be due to acute or chronic bleeding (choice E) or hemolysis. The body compensates\nfor this loss by increasing the rate of RBC production. When this happens, the number and percentage of reticulocytes in\nthe blood increases until a sufficient number of RBCs are present. Note that being in high altitudes may also cause\nreticulocyte counts to increase - a mechanism to compensate for lower oxygen levels.\n→ Alchoholism (choice A): low Hb, high MCV\n→ Myelofibrosis (choice B): low Hb, normal MCV, low reticulocytes\n→ Thalassemia (choice C): low Hb, low MCV\n→ Folate deficiency (choice D): low Hb, high MCV"
- },
- {
   "id": "QB_qb-17159",
   "cat": "Internal Medicine",
   "sub": "Gastroenterology",
@@ -5278,36 +4678,6 @@
   ],
   "correct": 3,
   "rationale": "Hypokalemia is a very common side effect of nonpotassium-sparing diuretics (e.g., chlorthalidone). This is often more\npronounced in the older age group. Patients usually complain of muscle weakness, fatigue, and cramps. Constipation and\nileus characterize the smooth muscle involvement, whereas hyporeflexia, flaccid paralysis, and tetany are signs of severe\nhypokalemia."
- },
- {
-  "id": "QB_qb-16083",
-  "cat": "Internal Medicine",
-  "sub": "Gastroenterology",
-  "text": "Which of the following is a feature of secretory diarrhea?",
-  "options": [
-   "Blood and/or pus in stools",
-   "Increased stool osmotic gap",
-   "Malodorous, often floating stools",
-   "Small stool volume (< 1L/day)",
-   "Persistent diarrhea despite fasting"
-  ],
-  "correct": 4,
-  "rationale": "Secretory diarrhea means that there is an increase in the active secretion, or there is an inhibition of absorption. There is\nlittle to no structural damage. The most common cause of this type of diarrhea is a cholera toxin that stimulates the\nsecretion of anions, especially chloride ions. Therefore, to maintain a charge balance in the lumen, sodium is carried with\nit, along with water. Secretory diarrhea is not relieved by fasting."
- },
- {
-  "id": "QB_qb-16084",
-  "cat": "Internal Medicine",
-  "sub": "Oncology",
-  "text": "Each of the following are risk factors for colon cancer, except:",
-  "options": [
-   "Low fiber diet",
-   "Ulcerative colitis",
-   "High fat diet",
-   "Familial adenomatous polyposis",
-   "Severe diverticular disease"
-  ],
-  "correct": 4,
-  "rationale": "People with a family history of colorectal cancer have a higher risk of developing the cancer themselves. A family history\nof polyps also increases the risk of colorectal cancer. People with ulcerative colitis or Crohn's disease are at greater risk as\nwell. This risk is related to the person's age when the disease developed and the length of time the person has had the\ndisease.\nPeople at highest risk tend to consume a high-fat, low-fiber diet. Greater exposure to air and water pollution, particularly\nto industrial cancer-causing substances (carcinogens), may play a role.\nColon Cancer"
  },
  {
   "id": "QB_qb-17173",
@@ -5385,21 +4755,6 @@
   "rationale": "In addition to tight glucose control, cessation of smoking, weight control, and treatment of hyperlipidemia, patients should\nstrive to control hypertension. If proteinuria is less than 1 g/day, then the blood pressure goal should be 130/80 mm Hg\n(choice B); however, if proteinuria is more than 1 g/day, some authorities recommend a goal of 125/75 mm Hg.→ There are several strategies for slowing the progression of chronic kidney disease to end-stage renal disease, which\nrequires either a renal transplant or dialysis. ACE inhibitors have been shown to be renoprotective by preventing the\nprogression of diabetic nephropathy. There also is data showing that angiotensin receptor blockers (ARBs) (choice A)\nprobably are as effective as ACE inhibitors.\n→ Recent studies have shown that patients on a low-protein diet (choice C) have a slower rate of deterioration in renal\nstatus. The recommended restriction is 0.6-0.8 g/kg/day.\n→ Anemia of chronic disease is a manifestation of chronic renal disorder. Although erythropoietin therapy (choice D)\nmay not prevent progression, it does improve survival and quality of life.\n→ While good control of blood pressure is ideal, calcium channel blockers (especially the dihydropyridine class) (choice\nE) should be used only if necessary, because they have been associated with a more rapid decline of glomerular filtration\nrate."
  },
  {
-  "id": "QB_qb-16095",
-  "cat": "Internal Medicine",
-  "sub": "Gastroenterology",
-  "text": "Which of the following is not a common infectious cause of acute diarrhea?",
-  "options": [
-   "Escherichia coli",
-   "Shigella",
-   "Vibrio cholerae",
-   "Helicobacter pylori",
-   "Norwalk virus"
-  ],
-  "correct": 3,
-  "rationale": "Acute diarrhea can be caused by Escherichia coli, shigella, norwalk virus, vibrio cholerae. H. pylori is a common gastric\npathogen that causes gastritis, peptic ulcer disease, gastric adenocarcinoma, and low-grade gastric lymphoma."
- },
- {
   "id": "QB_qb-16097",
   "cat": "Internal Medicine",
   "sub": "Nephrology",
@@ -5443,21 +4798,6 @@
   ],
   "correct": 1,
   "rationale": "The Glascow coma scale (GCS) is determined by assigning points to the following three questions:\nEyes open: Spontaneously (4 points), to speech (3), to pain (2), none (1).\nBest verbal response: Orientated (5 points), confused (4), Inappropriate words and jumbled phrases consisting of words\n(3), incomprehensible sounds (2), none (1).\nBest motor response: Obeys commands (6 points), localizes pain (5), withdraws to pain (4), flexion (abnormal) to pain\n(3), extension to pain (2), none (1).\nThis patient has scores of 3, 3 and 4 to the three questions respectively, making his GCS score 10."
- },
- {
-  "id": "QB_qb-16103",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which of the following pairs of CNS lesions and corresponding visual field defects is correct?",
-  "options": [
-   "Multiple Sclerosis - superior quadrantanopia",
-   "Pituitary tumour - bitemporal hemianopsia",
-   "Occipital lobe tumour - altitudinal field defect",
-   "Temporal lobe tumour - central scotoma",
-   "Frontal lobe tumour - homonomous hemianopsia"
-  ],
-  "correct": 1,
-  "rationale": "A pituitary tumour can cause bitemporal hemianopsia. This is a condition where one cannot see out of the periphery.\nDamage to the medial aspect of the optic chiasm, as is often seen with a pituitary gland tumor, may compromise the\ndecussating fibers from both nasal hemiretinas. The loss of peripheral vision in both eyes is called bitemporal hemianopia."
  },
  {
   "id": "QB_qb-16106",
@@ -5533,36 +4873,6 @@
   ],
   "correct": 2,
   "rationale": "The serum-ascitic fluid albumin gradient > 1.1 indicates that this patient has ascites due to portal hypertension. The\nnegative cytology and an ascitic fluid amylase level < 100 U/L make peritoneal carcinomatosis and ascites secondary to\npancreatitis unlikely. An ascitic fluid WBC count > 500 x 10^9/L, with > 50% polymorphonuclear leukocytes, points to\nbacterial peritonitis. Secondary bacterial peritonitis is usually polymicrobial, with ascitic fluid total protein levels >10 g/L.\nWith primary bacterial peritonitis a single organism is usually seen on a culture, with ascitic fluid total protein levels < 10\ng/L."
- },
- {
-  "id": "QB_qb-16118",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Schistocytes on blood film examination are unlikely to be seen in which of the following?",
-  "options": [
-   "Mechanical heart valve prostheses",
-   "Disseminated intravascular coagulation (DIC)",
-   "Alpha thalassemia",
-   "Thrombotic thrombocytopenia purpura (TTP)",
-   "Hemolytic anemia"
-  ],
-  "correct": 2,
-  "rationale": "Schistocytes are red cell fragments which are formed when fibrin strands come in contact with circulating red cells.\nThey are the result of erythrocytic membrane damage caused by sheering of red blood cells as they pass through a fibrin\nmesh of clot formation occurring in the blood vessels\nSchistocytes can be seen in disseminated intravascular coagulation (DIC), microangiopathic hemolytic anemia, and\nhemolytic anemia resulting from mechanical trauma to the red blood cells (such as severe burns). They are frequently a\nconsequence of mechanical heart valve prostheses, Hemolytic Uremic Syndrome, among other causes.\nIn alpha-thalassemia the peripheral blood smear may show Heinz bodies."
- },
- {
-  "id": "QB_qb-16120",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "All of the following are treatments for physiological non-scarring alopecia, except:",
-  "options": [
-   "Spironolactone",
-   "Minoxidil",
-   "Hair transplantation",
-   "Finasteride",
-   "Long-acting oral tetracycline"
-  ],
-  "correct": 4,
-  "rationale": "Most treatments for hair loss have been developed for male-pattern baldness because it is so prevalent. Minoxidil prolongs\nthe anagen phase and may increase blood flow to the follicle; 1 mL of 2% or 5% topical drug applied bid to the scalp is\nmost effective for vertex alopecia in male-pattern baldness affecting men or women. However, at most 30 to 40% of\npatients experience significant hair growth, and minoxidil is generally not effective or indicated for other causes except\npossibly alopecia areata.Finasteride inhibits 5-α reductase enzyme, blocking conversion of testosterone to dihydrotestosterone, and is useful for\nmale-pattern baldness. Finasteride 1 mg po once/day stimulates scalp hair growth.\nHormonal modulators such as oral contraceptives or spironolactone may be useful for female-pattern hair loss associated\nwith hyperandrogenemia.\nSurgical options include follicle transplant, scalp flaps, and alopecia reduction. Few procedures have been subjected to\nscientific scrutiny, but patients who are self-conscious about their hair loss may consider them.\nScarring alopecia as seen in central centrifugal scarring alopecia, dissecting cellulitis of the scalp, and acne keloidalis\nnuchae is best treated by a long-acting oral tetracycline in combination with a potent topical corticosteroid."
  },
  {
   "id": "QB_qb-16563",
@@ -6000,36 +5310,6 @@
   "rationale": "Early hypertension, enlarged tender kidneys, renal impairment, and a father and grandfather requiring dialysis around age 50 strongly suggest autosomal dominant polycystic kidney disease. Renal ultrasound is the next investigation because it can demonstrate multiple bilateral cysts and kidney enlargement without contrast or radiation. Intravenous pyelography adds contrast risk in renal failure and is inferior for cyst detection. Chromosomal studies are not the urgent diagnostic step, and simple follow-up would miss progressive kidney disease and uncontrolled hypertension requiring treatment and family screening."
  },
  {
-  "id": "QB_qb-16328",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which of the following is least likely to cause avascular necrosis?",
-  "options": [
-   "Sickle cell disease",
-   "Constrictive dressings",
-   "Post-traumatic fracture",
-   "Steroid use",
-   "Hip dislocation"
-  ],
-  "correct": 1,
-  "rationale": "Avascular necrosis (AVN) is focal bone infarction, which may be secondary to various conditions or idiopathic. Severe\nosteoarthritis can result. Symptoms include bone or joint pain. Early diagnosis is best made by MRI.\nAVN involves ischemic death of osteocytes and other bone marrow components, producing subchondral bone infarction.\nOf the many conditions associated with AVN, some are more clearly causative.\nPosttraumatic AVN develops when blood supply is impaired. Susceptible bone is usually intra-articular and has a limited\nattachment of soft tissue and accompanying vasculature. The hips, shoulders, body of the talus, and carpal scaphoid are\ncommonly affected.\nCauses of avascular necrosis include alcohol abuse, coagulation disorders, corticosteroids (high dose), decompression\nsickness, fatty liver, fracture of the femoral neck, hip dislocation and sickle cell disease."
- },
- {
-  "id": "QB_qb-16330",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which is following statement about PSA is true?",
-  "options": [
-   "PSA is a protein produced by abnormal prostate cells.",
-   "PSA levels can be slightly decreased in men with prostatitis",
-   "PSA is a useless test",
-   "Increased complex PSA to total PSA ratio favors BPH over prostate cancer",
-   "PSA is best used to follow disease progression or recurrence post-operatively"
-  ],
-  "correct": 4,
-  "rationale": "Prostate-specific antigen (PSA) is a protein produced by normal prostate cells. Rising levels of PSA in serum are\nassociated with prostate cancer. PSA levels can be misleading: they can be normal when prostate cancer is present or\nelevated when prostate cancer is absent. PSA levels normally increase with age, but cancer increases the age-related\nchange. Also, PSA levels can be slightly elevated in men with disorders other than prostate cancer (such as BPH or\nprostatitis) and in men who have undergone procedures involving the urinary tract within the previous 2 days. That is why\na PSA level is not the best screening test, but is best used to follow disease progression or recurrence post-operatively. PSA should not be measured in patients with prostatitis, UTI."
- },
- {
   "id": "QB_qb-16684",
   "cat": "Internal Medicine",
   "sub": "Oncology",
@@ -6405,21 +5685,6 @@
   "rationale": "The Urological Association recommends that all patients over 40 years of age and those who have risk factors for bladder\ncancer undergo cystoscopy to complete the evaluation of microscopic hematuria. Cystoscopy is the only reliable method\nof detecting transitional cell carcinoma of the bladder and the urethra.\nNote: Voided urinary cytology may be helpful if results are positive, but a negative cytology result cannot be considered\ndefinitive. Urinary cytology for routine screening is controversial."
  },
  {
-  "id": "QB_qb-17923",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "The test of choice for immediate evaluation of an acutely swollen scrotum is:",
-  "options": [
-   "A pelvic radiograph",
-   "Radionuclide imaging",
-   "Color Doppler ultrasonography",
-   "CT",
-   "MRI"
-  ],
-  "correct": 2,
-  "rationale": "Any patient with a new scrotal mass should be evaluated immediately because of the risk of potential emergencies, such\nas testicular torsion, or of life-threatening diseases such as testicular carcinoma. Color Doppler ultrasonography is the test\nof choice for immediate evaluation of scrotal masses (SOR B) because it can be done quickly and has a high sensitivity\n(86%-88%) and specificity (90%-100%) for detecting testicular torsion, which is a surgical emergency. Radionuclide\nimaging is also accurate in diagnosing testicular torsion, but involves too much of a time delay to be useful. CT and MRI should be used only if ultrasonography is inconclusive or carcinoma is suspected, and are particularly useful for staging\ntesticular tumors. Pelvic radiographs are not recommended for evaluation of scrotal masses."
- },
- {
   "id": "QB_qb-18122",
   "cat": "Internal Medicine",
   "sub": "Nephrology",
@@ -6480,21 +5745,6 @@
   "rationale": "This patient most likely has Clostridium difficile colitis, suggested by semiformed rather than watery stool, fecal\nleukocytes (not seen in viral gastroenteritis or sprue), and a hospital stay greater than 2 weeks. While this disease has\ntraditionally been associated with antibiotic use, it is posing an increasing threat to patients in hospitals and chronic-care\nfacilities who have not been given antibiotics. The primary sources for infection in such cases have been toilets, bedpans,\nfloors, and the hands of hospital personnel. Prompt recognition and treatment is essential to prevent patient relapse and to\nminimize intramural epidemics. The diarrhea of ulcerative colitis usually contains blood and occurs intermittently over a\nprotracted course. Digoxin toxicity is likely to be accompanied by electrocardiographic and laboratory abnormalities,\nparticularly hyper- or hypokalemia.\nClostridium Difficile"
  },
  {
-  "id": "QB_qb-17911",
-  "cat": "Internal Medicine",
-  "sub": "Cardiology",
-  "text": "A 70-year-old black male who has been hospitalized for 2½ weeks for heart failure develops severe, persistent diarrhea.\nFor the past 3 days he has had abdominal cramps and profuse, semi-formed stools without mucus or blood.\nThe patient’s current medications include captopril (Capoten), digoxin, furosemide (Lasix), subcutaneous heparin,\nspironolactone (Aldactone), and loperamide (Imodium). He has coronary artery disease, but has been relatively pain free\nsince undergoing coronary artery bypass surgery 4 years ago. An appendectomy and cholecystectomy were performed in\nthe past, and the patient has since been free of gastrointestinal disease.\nOn physical examination his blood pressure is 100/80 mm Hg, pulse 100 beats/min and regular, and temperature 37.0°C\n(98.6°F). He has mild jugular venous distention and crackles at both lung bases. Examination of his heart is unremarkable,\nalthough there is 1+ dependent edema. His abdomen is diffusely tender without masses or organomegaly. Findings on a\nrectal examination are normal.\nThe results of routine laboratory tests, including a CBC, chemistry profile, EKG, and urinalysis, are all normal. The stool\nexamination shows numerous white blood cells.\nOf the following, the most likely diagnosis is:",
-  "options": [
-   "Ulcerative colitis",
-   "Clostridium difficile colitis",
-   "Viral gastroenteritis",
-   "Digoxin toxicity",
-   "Gluten-sensitive enteropathy (celiac sprue)"
-  ],
-  "correct": 1,
-  "rationale": "This patient most likely has Clostridium difficile colitis, suggested by semiformed rather than watery stool, fecal\nleukocytes (not seen in viral gastroenteritis or sprue), and a hospital stay greater than 2 weeks. While this disease has\ntraditionally been associated with antibiotic use, it is posing an increasing threat to patients in hospitals and chronic-care\nfacilities who have not been given antibiotics. The primary sources for infection in such cases have been toilets, bedpans,\nfloors, and the hands of hospital personnel. Prompt recognition and treatment is essential to prevent patient relapse and to\nminimize intramural epidemics. The diarrhea of ulcerative colitis usually contains blood and occurs intermittently over a\nprotracted course. Digoxin toxicity is likely to be accompanied by electrocardiographic and laboratory abnormalities,\nparticularly hyper-or hypokalemia.\nClostridium Difficile"
- },
- {
   "id": "QB_qb-16446",
   "cat": "Internal Medicine",
   "sub": "General Internal Medicine",
@@ -6508,21 +5758,6 @@
   ],
   "correct": 3,
   "rationale": "While all of the conditions listed are associated with flashing light before the eyes, a sudden shower of flashing lights is\nhighly suggestive of retinal detachment. Migraine syndrome rarely begins in the eighth decade, vitreous floaters are more\nlikely to be perceived as spots rather than lights, and central retinal vein thrombosis would likely cause more loss of\nvision. Emergency referral to an ophthalmologist is mandatory in cases of probable retinal detachment."
- },
- {
-  "id": "QB_qb-16615",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which one of the following is the most common risk factor for retinal detachment?",
-  "options": [
-   "Posterior detachment of the vitreous",
-   "Hyphema",
-   "Glaucoma",
-   "Cataract surgery",
-   "Hyperopia"
-  ],
-  "correct": 0,
-  "rationale": "Vitreous detachment is very common after age 60 and occurs frequently in younger persons with myopia. The separation\nof the posterior aspect of the vitreous from the retina exerts traction on the retina, with the attendant risks of a retinal tear\nand detachment. Symptoms of retinal detachment may include light flashes (photopsia), a sudden appearance or increase\nin “floaters,” or peripheral visual field loss, any of which should prompt an ophthalmology referral.\n> Cataract surgery (choice D) can result in premature shrinkage of the vitreous and thereby poses an increased risk, but\nvitreous detachment resulting from other processes is more common.\n> Hyphema (choice B), glaucoma (choice C) are not specific risk factors for retinal detachment.\n> Myopia, rather than hyperopia (choice E) is a known risk factor for retinal detachment."
  },
  {
   "id": "QB_qb-16452",
@@ -6630,36 +5865,6 @@
   "rationale": "Age-related macular degeneration (AMD) is the most common cause of blindness in the older population. It occurs more\nfrequently in light-skinned individuals. Risk factors include smoking, hypertension, and alcohol abuse. Out of the choices\ngiven, by far smokng has the strongest association with AMD.\n→ Diabetes mellitus (choice A) is considered to be an accelerator of development of AMD, but smoking has the strongest\nassociation with AMD\n→ Hypertension (choice C) has been associated with AMD and studies indicate beta-blockers anti-hypertensive helpful in\ndecreasing the risks by 20%, but smoking remains the most common cause of AMD.\n→ Gout (choice D) is incorrect. Currently no evidence links gout to AMD.\n→ Alcohol (choice E) consumed in quantity 20g/day was shown by the Melbourne collaborative cohort study to increase\nthe risk of AMD by 1.44; however this association is not as strong as smoking."
  },
  {
-  "id": "QB_qb-16485",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which one of the following is a risk factor for perioperative ventricular arrhythmias?",
-  "options": [
-   "Age > 60",
-   "Supraventricular tachycardia",
-   "Premature atrial contractions",
-   "Congestive heart failure",
-   "Past history of hyperthyroidism"
-  ],
-  "correct": 3,
-  "rationale": "Significant predictors of intra-operative and peri-operative ventricular arrhythmias include preoperative ventricular (not\nsupraventricular) ectopy, a history of congestive heart failure, and a history of cigarette smoking.\nAge and a history of hyperthyroidism are not significant predictors of peri-operative ventricular arrhythmias."
- },
- {
-  "id": "QB_qb-16507",
-  "cat": "Internal Medicine",
-  "sub": "Oncology",
-  "text": "The tumor marker most closely associated with ovarian cancer is:",
-  "options": [
-   "Carcinoembryonic antigen",
-   "CD25",
-   "CA 19-9",
-   "Alpha-fetoprotein",
-   "CA-125"
-  ],
-  "correct": 4,
-  "rationale": "The work-up of a patient with suspected ovarian cancer includes checking serum levels of the tumor marker CA-125.\nWhile it can be elevated in some other malignancies, and even some nonmalignant gynecologic conditions, the CA-125\nmarker is most closely associated with ovarian cancer. It is not useful as a screening tool because many women with early\n(stage I or II) ovarian cancer have normal CA-125 levels.\nCEA is most commonly used to follow colon cancer, while AFP is a marker for hepatocellular carcinoma. CA 19-9 is\nelevated in pancreatic, colon, and breast cancer. CD25 is a marker for certain leukemias."
- },
- {
   "id": "QB_qb-18298",
   "cat": "Internal Medicine",
   "sub": "Gastroenterology",
@@ -6673,21 +5878,6 @@
   ],
   "correct": 2,
   "rationale": "Gilbert’s syndrome (choice C), which is more common in males in their early adult life, is usually discovered incidentally\nwhen liver function tests are done for purposes other than suspected liver disease. Typically, hyperbilirubinemia is mild (\n< 51µmol/L) and more than 95% of bilirubin is of the unconjugated type in Gilbert’s syndrome. Hyperbilirubinemia in\npatients with Gilbert’s syndrome is due to deficiency of uridine diphosphate-glucouronosyl transferase that is responsible\nfor conjugation of bilirubin in the liver. Other than the raised serum bilirubin, liver function tests and complete blood\ncount are usually normal in this syndrome. Our patient had most of these features and Gilbert’s syndrome is thus, the most\nlikely diagnosis. The high prevalence of Gilbert’s syndrome (about 8%) also puts this syndrome on the top of the list of\ncauses of isolated hyperbilirubinemia.\n→ Hereditary spherocytosis (choice A), autoimmune hemolytic anemia (choice B) and G6PD (choice E) are incorrect\nchoices. In these disorders, unconjugated hyperbilirubinemia is caused by hemolysis (hemolytic jaundice) and complete\nblood count would show high reticulocyte count and low hemoglobin concentration. In our patient CBC was normal.\n→ Alcoholic hepatitis (choice D) is not the correct choice. Although hyperbilirubinemia is usually mild in alcoholic\nhepatitis, levels of serum transaminases are moderately elevated. In our patient serum level of these enzymes are normal\nand alcoholic hepatitis is an unlikely cause of his hyperbilirubinemia. The fact that our patient drinks alcohol is not\nenough to establish a causal relation between alcohol consumption and liver disease. In addition, for alcohol consumption\nto cause liver disease, consumption of more than three drinks per day for ten years is usually required."
- },
- {
-  "id": "QB_qb-16535",
-  "cat": "Internal Medicine",
-  "sub": "Oncology",
-  "text": "Positron emission tomography (PET) scans used to detect cancer most commonly use a radioactive tracer tagged to a\nmolecule that is an analogue of:",
-  "options": [
-   "Hemoglobin",
-   "Phosphate",
-   "Glucose",
-   "Oxygen",
-   "Nitrate"
-  ],
-  "correct": 2,
-  "rationale": "The fluorine-18-labeled tracer fluorodeoxyglucose (FDG) is a glucose analogue taken up by metabolically active cells\nusing glucose as a substrate for their metabolism. This enables the PET scanner to detect metabolically active tissues such\nas cancer metastases."
  },
  {
   "id": "QB_qb-16537",
@@ -6810,21 +6000,6 @@
   "rationale": "Answer: A - Dicloxacillin is the appropriate medication for Staphylococcus cellulitis. Dicloxacillin is penicillin derivate\nactive against staphylococcus aureus, which is resistant to other penicillin derivatives. Mechanism of action of\ndicloxacillin is by inhibiting the synthesis of bacterial cell walls. It weakens the peptidoglycan chain structure of the cell\nwall of the bacteria there by inhibiting the synthesis of it. Since dicloxacillin is acid stable it can be given orally. It is very\neffective for the treatment of cellulitis.\nB. Vancomycin is not the correct choice of the medication for staphylococcus cellulitis because of its poor bioavailability\nthrough oral route.\nC. Methicillin is also wrong choice because of its unfavorable side effects, though Staphylococcus aureus is sensitive to it.\nD. Cefazolin is not the correct choice because it is administered parenterally in hospitalized penicillin-allergic patients.\nE. Penicillin is not preferred as the best choice of medication because of the resistance from the majority of strains of\nbacteria."
  },
  {
-  "id": "QB_qb-16921",
-  "cat": "Internal Medicine",
-  "sub": "Allergy & Immunology",
-  "text": "When used to lower total serum cholesterol, nicotinic acid tends to:",
-  "options": [
-   "Decrease HDL cholesterol",
-   "Increase serum glucose",
-   "Increase LDL cholesterol",
-   "Increase the LDL/HDL cholesterol ratio",
-   "Increase serum triglycerides"
-  ],
-  "correct": 1,
-  "rationale": "Nicotinic acid lowers total serum cholesterol, LDL cholesterol, serum triglycerides, and the LDL/HDL ratio. It increase\nHDL cholesterol. It worsens glucose control, and is therefore not a good choice for use in diabetics."
- },
- {
   "id": "QB_qb-16960",
   "cat": "Internal Medicine",
   "sub": "Allergy & Immunology",
@@ -6868,21 +6043,6 @@
   ],
   "correct": 2,
   "rationale": "No blood! No Drug! Patients taking propylthiouracil for a long time should be followed routinely with blood tests “CBC\nwith differential” to guard against the potentially life threatening agranulocytosis which could put the patient at risk for\ndisseminated infections.\nLiver necrosis and failure is a possible side effect for propylthiouracil; however it is very rare to occur. Always read the\nstatement of the question carefully; we are asking for the most common one. Do not let them fool you on the exam!\nHypocalcemia is a common side effect following thyroidectomy.\nRenal failure and stomach cancer are not associated with propylthiouracil."
- },
- {
-  "id": "QB_qb-17678",
-  "cat": "Internal Medicine",
-  "sub": "Allergy & Immunology",
-  "text": "Which one of the following is associated with testosterone supplementation in men with hypogonadism?",
-  "options": [
-   "Osteoporosis",
-   "Polycythemia",
-   "Increased fat mass",
-   "Muscle wasting",
-   "Hyperlipidemia"
-  ],
-  "correct": 1,
-  "rationale": "Testosterone increases hematocrit and can cause polycythemia. In patients receiving testosterone supplementation,\nhematocrit should be monitored every 6 months for the first 18 months, then annually. Testosterone should be\ndiscontinued if there is more than a 50% rise in hematocrit. Testosterone also causes an increase in lean body mass, and\nmay increase bone density and increase PSA. No major unfavorable effects on lipids were reported."
  },
  {
   "id": "QB_qb-16617",
@@ -7020,21 +6180,6 @@
   "rationale": "According to the current guidelines, thiazolidinediones (TZDs) are associated with fluid retention, and their use can be\ncomplicated by the development of heart failure. Caution is necessary when prescribing TZDs in patients with known\nheart failure or other heart diseases, those with preexisting edema, and those on concurrent insulin therapy.\nOlder patients can be treated with the same drug regimens as younger patients, but special care is required when\nprescribing and monitoring drug therapy. Metformin is often contraindicated because of renal insufficiency or heart\nfailure. Sulfonylureas and other insulin secretagogues can cause hypoglycemia. Insulin can also cause hypoglycemia, and\ninjecting it requires good visual and motor skills and cognitive ability on the part of the patient or a caregiver."
  },
  {
-  "id": "QB_qb-17844",
-  "cat": "Internal Medicine",
-  "sub": "Allergy & Immunology",
-  "text": "Which one of the following antihypertensive drugs is most likely to cause ankle edema?",
-  "options": [
-   "Amlodopine",
-   "Hydrochlorothiazide",
-   "Losartan",
-   "Atenolol",
-   "Lisinopril"
-  ],
-  "correct": 0,
-  "rationale": "The most common side effects of calcium channel blockers, such as amlodipine, are due to vasodilation. One result of this\nmay be peripheral edema, but it can also cause dizziness, nausea, hypotension, cough, and pulmonary edema. These\nproblems may decrease with time, with reductions in dosage, or with the addition of a diuretic or second calcium\nantagonist. Other classes of drugs are not associated with these problems."
- },
- {
   "id": "QB_qb-16649",
   "cat": "Internal Medicine",
   "sub": "Allergy & Immunology",
@@ -7078,66 +6223,6 @@
   ],
   "correct": 3,
   "rationale": "When the flexion abduction external rotation (FABER or Patrick's Test) test elicits pain posteriorly, it indicates sacroiliac\ninvolvement. Anterior pain indicates hip involvement."
- },
- {
-  "id": "QB_qb-16677",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "The Mini-Mental State Examination (MMSE) tests for:",
-  "options": [
-   "Functional impairment",
-   "Mood",
-   "Intelligence quotient",
-   "Cognitive function",
-   "Behaviour"
-  ],
-  "correct": 3,
-  "rationale": "The MMSE is most commonly used in clinical settings. It is considered valuable because it assesses a broad range of\ncognitive abilities (i.e., memory, language, spatial ability, set shifting) in a simple and straightforward manner. In\naddition, the wide use of the MMSE in epidemiologic studies has yielded cutoff scores that facilitate the identification of\npatient with cognitive dysfunction."
- },
- {
-  "id": "QB_qb-16714",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which one of the following is associated with Kaposi’s sarcoma?",
-  "options": [
-   "Human herpesvirus 8",
-   "Human papillomavirus",
-   "Cytomegalovirus",
-   "Herpes simplex virus",
-   "Coxsackievirus"
-  ],
-  "correct": 0,
-  "rationale": "Patients with HIV infection are at increased risk for a number of opportunistic infections, including herpes simplex,\nhuman papillomavirus infection, cytomegalovirus infection, and many others. Human herpesvirus 8 (HHV-8) infection is\nof particular concern because it is associated with Kaposi’s sarcoma. The method of transmission is unknown.\nKaposi Sarcoma"
- },
- {
-  "id": "QB_qb-16722",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "The most common cause of syncope is:",
-  "options": [
-   "Medications",
-   "Psychiatric disorders",
-   "Vasovagal syncope",
-   "Cardiac dysrhythmia",
-   "Orthostatic hypotension"
-  ],
-  "correct": 2,
-  "rationale": "Neurally mediated syncope (also termed neurocardiogenic or vasovagal syncope) comprises the largest group of disorders\ncausing syncope. These disorders result from reflex-mediated changes in vascular tone or heart rate."
- },
- {
-  "id": "QB_qb-17906",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "A 75-year-old otherwise healthy white female states that she has passed out three times in the last month while walking\nbriskly during her daily walk with the local senior citizens mall walkers’ club. This history would suggest which one of\nthe following as the etiology of her syncope?",
-  "options": [
-   "Atrial myxoma",
-   "Orthostatic hypotension",
-   "Vasovagal syncope",
-   "Aortic stenosis",
-   "Transient ischemic attack"
-  ],
-  "correct": 3,
-  "rationale": "Syncope with exercise is a manifestation of organic heart disease in which cardiac output is fixed and does not rise (or\neven fall) with exertion. Syncope, commonly on exertion, is reported in up to 42% of patients with severe aortic stenosis.\nVasovagal syncope is associated with unpleasant stimuli or physiologic conditions, including sights, sounds, smells,\nsudden pain, sustained upright posture, heat, hunger, and acute blood loss. Transient ischemic attacks are not related to\nexertion. Orthostatic hypotension is associated with changing from a sitting or lying position to an upright position. Atrial\nmyxoma is associated with syncope related to changes in position, such as bending, lying down from a seated position, or\nturning over in bed."
  },
  {
   "id": "QB_qb-16734",
@@ -7243,21 +6328,6 @@
   ],
   "correct": 0,
   "rationale": "A systematic review of 42 randomized, controlled trials showed that acyclovir reduced the incidence of postherpetic\nneuralgia at 3 months (number needed to treat = 3.2-8.0). Famciclovir was shown to reduce the duration of postherpetic\npain.\nNo conclusions could be drawn with regard to amitriptyline, narcotics, capsaicin, anticonvulsants, or percutaneous nerve\nstimulation. Studies examining these treatments were of fair to poor quality. Systemic corticosteroids showed no\nadditional benefit."
- },
- {
-  "id": "QB_qb-16824",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Ehrlichiosis may result from exposure to:",
-  "options": [
-   "Ticks",
-   "Rats",
-   "Freshwater snails",
-   "Fleas",
-   "Macaques"
-  ],
-  "correct": 0,
-  "rationale": "Human ehrlichiosis is an illness from infection with Ehrlichia chaffeensis. Monocytotropic ehrlichiosis is transmitted by\nthe bite of the lone star tick, Amblyomma americanum, which feeds primarily on deer. Granulocytotropic ehrlichiosis is\ntransmitted by the bite of Ixodes ticks. Freshwater snails are vectors for schistosomiasis, and fleas are vectors for plague\nand murine typhus. Macaque bites can transmit B virus, which results in CNS disease, and rat bites may result in rat bite\nfever."
  },
  {
   "id": "QB_qb-17145",
@@ -7380,21 +6450,6 @@
   "rationale": "Enoxaparin is eliminated mostly by the kidneys. When it is used in patients with severe renal impairment the dosage must\nbe significantly reduced. For some indications the dose normally given every 12 hours is given only every 24 hours.\nAlthough some beta-blockers require a dosage adjustment, metoprolol and carvedilol are metabolized by the liver and do\nnot require dosage adjustment in patients with renal failure. Clopidogrel is currently recommended at the standard dosage\nfor patients with renal failure and acute coronary syndrome. Thrombolytics are given at the standard dosage in renal\nfailure, although hemorrhagic complications are increased."
  },
  {
-  "id": "QB_qb-16882",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "The lesions shown here are typical of:",
-  "options": [
-   "Molluscum contagiosum",
-   "Chickenpox",
-   "Herpes zoster",
-   "Herpes simplex",
-   "Pyogenic granuloma"
-  ],
-  "correct": 0,
-  "rationale": "Molluscum contagiosum is a viral infection of the skin characterized by discrete, 2- to 5-mm, slightly umbilicated, flesh-colored, dome-shaped papules. It spreads by autoinoculation, by scratching, or by touching a lesion. Most lesions are self-limited and clear spontaneously in 6-9 months."
- },
- {
   "id": "QB_qb-16883",
   "cat": "Internal Medicine",
   "sub": "Cardiology",
@@ -7425,21 +6480,6 @@
   "rationale": "The patient is having supraventricular tachycardia - this EKG shows: narrow and regular QRS complexes with absent P\nwave. The patient is clinically stable; thus, the goal is to convert him back to sinus rhythm through a brief episode of AV\nblock. Adenosine is the drug of choice for short-term termination of SVT.\nSynchronized cardioversion would be appropriate if the patient was unstable.\nAsynchronous cardioversion is the treatment of choice for ventricular fibrillation.\nAlthough propranolol is effective, it is slow in action and much less effective than adenosine in the treatment of SVT.Magnesium sulfate is the drug of choice for Torsade de point.\nDon’t be afraid of EKGs on the exam! There are a few EKGs that you should memorize, and that’s it! Look at A fib, A\nflutter, SVT, V tach, V fib, AV block, Torsade de point and WPW EKGs."
  },
  {
-  "id": "QB_qb-16885",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "The fundoscopic findings shown here are most likely to be found in which one of the following patients?",
-  "options": [
-   "A 43-year-old hypertensive male who presents with a chief complain of gradually increasing difficulty reading the\nnewspaper, except when held at arm’s length",
-   "A 70-year-old diabetic female who has sudden painless impairment of vision in her left eye",
-   "A 64-year-old male who complains of “floaters” in his left eye",
-   "A 45-year-old female with metastatic melanoma and no visual symptoms, who is undergoing evaluation to determine\nthe primary site of her tumor",
-   "A 20-year-old male who was hit in the left eye in a fight and complains of a “black eye” but no visual symptoms"
-  ],
-  "correct": 1,
-  "rationale": "The 70-year-old diabetic woman with a sudden painless impairment of vision in her left eye is most likely to have the\nfunduscopic findings shown. There is a classic boat-shaped preretinal hemorrhage, probably secondary to diabetic\nretinopathy-induced neovascularization. The flat top of the lesion has resulted from the effects of gravity, confirming the\nlesion’s location in the potential space between the retina and the vitreous.\n>Preretinal hemorrhages can result from trauma, such as a blow to the eye, but this one would be symptomatic because of\nits location.>Difficulty reading a newspaper at a normal distance is most likely due to presbyopia.\n>Melanoma has a different appearance and would not cause visual symptoms in this location.\n>“Floaters” are located in the vitreous."
- },
- {
   "id": "QB_qb-17566",
   "cat": "Internal Medicine",
   "sub": "Neurology",
@@ -7468,21 +6508,6 @@
   ],
   "correct": 0,
   "rationale": "Arterial insufficiency is suggested by a history of underlying cardiac or cerebrovascular disease, leg claudication,\nimpotence, or pain in the distal foot when the patient is supine (the \"rest pain\"syndrome). Findings of diminished or\nabsent pulses, pallor on elevation, redness of the foot on lowering of the leg (dependent rubor), sluggish refilling of toe\ncapillaries, and thickened nails or absence of toe hair are consistent with impaired arterial perfusions to the foot.\nMeasurement of cutaneous pressure perception with the use of Semmes-Weinstein monofilaments has been widely\nconsidered an ideal method of screening because of its simplicity, sensitivity, and low cost."
- },
- {
-  "id": "QB_qb-17996",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which of the following is NOT a complication of untreated otitis media?",
-  "options": [
-   "Tympanic membrane perforation",
-   "Trigeminal neuralgia",
-   "Cholesteatoma",
-   "Conductive hearing loss",
-   "Meningitis"
-  ],
-  "correct": 1,
-  "rationale": "Chronic otitis media is a persistent, chronically draining (> 6 week), suppurative perforation of the tympanic membrane.\nSymptoms include painless otorrhea with conductive hearing loss. Complications include development of aural polyps,\ncholesteatoma, and other infections. Treatment requires complete cleaning of the ear canal several times daily, careful\nremoval of granulation tissue, and application of topical corticosteroids and antibiotics. Systemic antibiotics and surgery\nare reserved for severe cases."
  },
  {
   "id": "QB_qb-16915",
@@ -7725,36 +6750,6 @@
   "rationale": "There is strong evidence that prolonged bed rest does not improve outcome of back pain from paraspinal muscles. Patients\nshould be encouraged to remain as active as possible (choice D). There are no specific exercises or techniques proven to\nspeed recovery . Neither opioids nor trigger-point injections have shown superiority over placebo, NSAIDs, or\nacetaminophen in relieving acute back pain. There is no good evidence to suggest that systemic corticosteroids are\neffective for low back pain with or without sciatica.\n→ Systemic corticosteroids speed recovery (choice A) incorrect. Steroids have not been proven to offer speedy recovery\nin these patients.\n→ Transcutaneous electrical nerve stimulation (choice B) is incorrect. A Cochrane review found there's conflicting\nevidence regarding its effectiveness.\n→ Opioids have significant advantages for symptom relief when compared with NSAIDs or acetaminophen (choice C) is\nincorrect. Opioids have not been proven to be better than acetaminophen to offer speedy recovery in these patients.\n→ Trigger-point injections are superior to placebo in relieving acute back pain (choice E) is incorrect. Trigger point\ninjections have not been proven to be better than placebo or NSAIDs or acetaminophen in these patients."
  },
  {
-  "id": "QB_qb-16953",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "The most significant risk factor for spontaneous intracerebral hemorrhage is:",
-  "options": [
-   "Atrial fibrillation",
-   "Cigarette smoking",
-   "Excessive alcohol use",
-   "Hyperlipidemia",
-   "Hypertension"
-  ],
-  "correct": 4,
-  "rationale": "Intracranial hemorrhage (ICH) causes 10%-15% of all strokes, and is associated with the highest mortality. The rate of\nICH is expected to double in the next 50 years as our population ages, as the incidence of ICH increases after age 55. The\nincidence in blacks is twice that of whites. Other risk factors include diabetes, menopause, excessive alcohol use, low\nserum cholesterol, and low education levels. However, hypertension (choice E) is the most common cause of ICH, and its\nmost important risk factor. In patients with hypertension, the risk for ICH increases further if the patient also smokes, or is\nnonadherent to a medication regimen. Having hypertension also increases the risk of ICH in people younger than 55\nyears. While atrial fibrillation is a risk factor for stroke, it is not an independent risk factor for ICH."
- },
- {
-  "id": "QB_qb-17223",
-  "cat": "Internal Medicine",
-  "sub": "Gastroenterology",
-  "text": "Which one of the following is correct regarding nonalcoholic fatty liver disease?",
-  "options": [
-   "It is not associated with cirrhosis",
-   "Isolated alkaline phosphatase elevation is the most common associated laboratory abnormality",
-   "The diagnosis is usually confirmed by CT",
-   "It is considered a benign condition",
-   "It is associated with type 2 diabetes mellitus"
-  ],
-  "correct": 4,
-  "rationale": "Nonalcoholic fatty liver disease is associated with type 2 diabetes mellitus. It is not always a benign condition; in fact, it is\nnow thought to be the most common cause of cryptogenic cirrhosis, particularly in overweight or obese individuals. It is\nassociated with aminotransferase elevation, but can occur with normal or only slightly elevated levels. Imaging studies\nhave limited utility in diagnosing nonalcoholic fatty liver disease, and cannot be routinely recommended."
- },
- {
   "id": "QB_qb-16989",
   "cat": "Internal Medicine",
   "sub": "Cardiology",
@@ -7920,21 +6915,6 @@
   "rationale": "This patient has a clinical presentation typical of subacute thyroiditis. An elevated erythrocyte sedimentation rate is an\nalmost certain feature, and slight leukocytosis may also be seen, as well as a modest degree of thyrototoxicosis and a\nslightly elevated serum T4 level. A small thyroid gland would be expected on a thyroid scan. Because the disease\ninterferes with iodine metabolism, radioiodine uptake is decreased. Hot, toxic nodules or a multinodular goiter would not\nbe expected. Generalized thyroid enlargement and increased radioactive iodine uptake would be expected with Graves’\ndisease."
  },
  {
-  "id": "QB_qb-16976",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Moderate-to-severe ophthalmopathy associated with Grave's disease usually responds to:",
-  "options": [
-   "Beta-blocker therapy",
-   "Prednisone",
-   "Systemic I131 therapy",
-   "Subtotal thyroidectomy",
-   "Propylthiouracil"
-  ],
-  "correct": 1,
-  "rationale": "Ophthalmopathy associated with Grave's disease usually runs a benign course independent of the hyperthyroidism.\nModerate-to-severe disease resistant to time and diuretics usually responds to prednisone, 100-200 mg/day. Radiation to\nthe orbits and surgery may occasionally be needed. The other treatments listed will treat only the hyperthyroidism and not\nthe ophthalmopathy."
- },
- {
   "id": "QB_qb-16977",
   "cat": "Internal Medicine",
   "sub": "Cardiology",
@@ -7948,21 +6928,6 @@
   ],
   "correct": 1,
   "rationale": "Herpetic whitlow results from inoculation of type 1 or type 2 herpes simplex virus into broken skin. Health care workers\nexposed to oral secretions may be susceptible. An abrupt onset of redness and significant localized pain associated with\nthe development of small, clear vesicles is typical. The vesicles often coalesce over the next several days, and the fluid\nmay become cloudy. Fever with epitrochlear and axillary lymphadenopathy also may occur. Herpetic whitlow may mimic\nother hand infections and injuries, but the history and examination usually lead to an accurate diagnosis, which may be\nconfirmed by viral culture."
- },
- {
-  "id": "QB_qb-16983",
-  "cat": "Internal Medicine",
-  "sub": "Neurology",
-  "text": "Which one of the following is characteristic of benign positional vertigo?",
-  "options": [
-   "Being triggered by turning the head",
-   "Being preceded or accompanied by headache",
-   "Associated hearing loss and tinnitus",
-   "A duration of 10-15 minutes",
-   "Associated diplopia and facial numbness"
-  ],
-  "correct": 0,
-  "rationale": "Benign positional vertigo is provoked by a change in position and lasts only 10-20 seconds.\n→ Meniere’s disease involves vertigo lasting for hours, and is accompanied by unilateral hearing loss and tinnitus.\n→ Vertebrobasilar insufficiency can cause vertigo, diplopia, and facial numbness.\n→ Migraine-associated vertigo is preceded or accompanied by headache."
  },
  {
   "id": "QB_qb-17663",
@@ -8100,21 +7065,6 @@
   "rationale": "For patients with asymptomatic PAD with an ABI < 0.9, low-dose ASA (75-162 mg daily) may be considered for those at\nhigh risk because of associated atherosclerotic risk factors in the absence of risk factors for bleeding (Class IIb, Level C).\nFor patients with symptomatic PAD without overt CAD or cerebrovascular disease, low-dose ASA (75-162 mg daily) or\nclopidogrel 75 mg daily (choice A) is recommended providing the risk for bleeding is low (Class IIb, Level B). The\nchoice of drug may depend on patient preference and cost considerations. For patients allergic or intolerant to ASA, use of\nclopidogrel is suggested (Class IIa, Level B). For patients with intermittent claudication, dipyridamole should not be used\nin addition to ASA (Class III, Level C).\n→ For patients with intermittent claudication, using clopidogrel 75 mg daily in addition to ASA 75-162 mg daily (choice\nB) is not recommended unless the patient is judged to be at high vascular risk along with a low risk of bleeding.\n→ Neither pentoxifylline (choice C) nor ginkgo biloba (choice D), a dietary supplement with antiplatelet, vasodilating,\nand antioxidant activity, has been shown to be more effective than placebo. At best, they would be a weak intervention for\nperipheral artery disease.\n→ If the patient has been compliant with risk reduction strategies, yet six months to a year of exercise therapy and\nadjunctive pharmacotherapy have failed to provide satisfactory improvement, referral for possible intervention (choice E)\ncan be suggested."
  },
  {
-  "id": "QB_qb-18063",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which one of the following is a risk factor for intermittent claudication?",
-  "options": [
-   "Hypogonadism",
-   "Elevated angiotensin-converting enzyme",
-   "Diabetes mellitus",
-   "Hyperthyroidism",
-   "Hypercalcemia"
-  ],
-  "correct": 2,
-  "rationale": "Diabetes mellitus and cigarette smoking are significant risk factors for intermittent claudication, as are hypertension and\ndyslipidemia. Hyperthyroidism, hypercalcemia, and hypogonadism are not closely associated with intermittent\nclaudication. Elevation of angiotensin-converting enzyme occurs with sarcoidosis."
- },
- {
   "id": "QB_qb-17125",
   "cat": "Internal Medicine",
   "sub": "Pulmonology",
@@ -8203,21 +7153,6 @@
   ],
   "correct": 3,
   "rationale": "A perilymphatic fistula (choice D) between the middle and inner ear may be caused by barotrauma from scuba diving, as\nwell as by direct blows, heavy weight bearing, and excessive straining (e.g., with sneezing or bowel movements.) This patient’s recent trip involved two of these potential factors. Most patients with fistulas find that their symptoms get worse\nwith changes in altitude (elevators, airplanes, travel over mountain passes) or air pressure (weather changes).\n→ Vestibular neuronitis (choice A) is a more sudden, unremitting syndrome.\n→ Meniere’s disease (choice B) is manifested by episodes of vertigo, associated with hearing loss and often with nausea\nand vomiting.\n→ Benign paroxysmal positional vertigo (choice C) is more likely in older individuals, and is associated with postural\nchange.\n→ Multiple sclerosis (choice E) requires symptoms in multiple areas and is not thought to be provoked by climate change."
- },
- {
-  "id": "QB_qb-17158",
-  "cat": "Internal Medicine",
-  "sub": "Allergy & Immunology",
-  "text": "Most cases of chronic urticaria are:",
-  "options": [
-   "associated with an anxiety disorder",
-   "idiopathic",
-   "caused by an autoimmune response",
-   "caused by an allergic reaction",
-   "caused by infection"
-  ],
-  "correct": 1,
-  "rationale": "Chronic urticaria was once considered to be a manifestation of an anxiety disorder or an allergic or idiosyncratic reaction\nto foods, food additives, or food dyes. There is no good evidence to support these suppositions. The likelihood of there\nbeing infectious causes of chronic urticaria, such as Helicobacter pylori, is still being debated, but is unlikely. An\nautoimmune mechanism appears to be the likely cause in a subpopulation of patients, but 60% of cases appear to be\nidiopathic."
  },
  {
   "id": "QB_qb-17730",
@@ -8338,21 +7273,6 @@
   ],
   "correct": 0,
   "rationale": "Vertebroplasty is a reasonable therapeutic consideration for vertebral compression fractures if pain is not adequately\ncontrolled with analgesics and conservative therapy. Some studies indicate a better response with less chronic fractures.\nTreatment of fractures less than 6 months old is acceptable. More prolonged conservative therapy with an inadequate\nresponse is not appropriate.\nNeurologic dysfunction, including bladder dysfunction, paralysis, and sensory deficits, is a relative contraindication to\nvertebroplasty. Spinal cord compression requires other treatment, and high degrees of compression (> 67%) are not\namenable to this therapy. Destruction of the posterior wall is a contraindication to this therapy because the injected\npolymethyl methacrylate should not directly contact the spinal cord. Coagulopathies and infectious processes are also\ncontraindications."
- },
- {
-  "id": "QB_qb-17198",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which one of the following is the most common cause of hyperandrogenism in women?",
-  "options": [
-   "Carcinoma of the ovary",
-   "Cushing’s syndrome",
-   "Polycystic ovary syndrome",
-   "Acromegaly",
-   "Congenital adrenal hyperplasia"
-  ],
-  "correct": 2,
-  "rationale": "Hyperandrogenism is caused by polycystic ovary syndrome in at least 75% of cases. This diagnosis is made when there is\notherwise unexplained chronic hyperandrogenism and oligo-ovulation or anovulation. Women with polycystic ovary\nsyndrome should also be evaluated for glucose intolerance and the metabolic syndrome.\nCongenital adrenal hyperplasia is present in 2% of women with hyperandrogenism; androgen-secreting tumors are seen in\n0.2%, with more than half being malignant. Cushing’s syndrome and acromegaly are other infrequent causes of androgen\nexcess."
  },
  {
   "id": "QB_qb-17206",
@@ -8490,21 +7410,6 @@
   "rationale": "Instead of dementia, this patient has signs of pseudodementia of depression, which usually has a subacute onset. Memory\nusually is intact when adequate time is taken to carefully evaluate the patient.\n→ The onset of Alzheimer’s disease, however, is gradual and includes memory loss.\n→ Lewy body dementia is associated with hallucinations, and the onset is gradual.\n→ Frontotemporal dementia generally occurs before age 60. Memory is usually preserved for orientation, although\ninformation retrieval may be difficult.\n→ The onset of mild cognitive impairment is gradual and includes memory loss."
  },
  {
-  "id": "QB_qb-17251",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "The most common cause of hemoptysis seen in the primary care setting is:",
-  "options": [
-   "lung cancer",
-   "pulmonary embolism",
-   "heart failure",
-   "lower respiratory tract infection",
-   "asthma"
-  ],
-  "correct": 3,
-  "rationale": "Infection of the lower respiratory tract causes well over half of all cases of hemoptysis, with bronchitis implicated more\noften than pneumonia. Lung cancer should always be considered, as it may account for up to a quarter of hemoptysis\ncases. Pulmonary embolism is a much less common cause."
- },
- {
   "id": "QB_qb-17253",
   "cat": "Internal Medicine",
   "sub": "General Internal Medicine",
@@ -8518,36 +7423,6 @@
   ],
   "correct": 3,
   "rationale": "The Lachman test is performed with the knee flexed to 25°-30° while the examiner grasps the distal femur in one hand\nand the proximal tibia in the other. While the femur is held stationary, the tibia is pulled anteriorly, using a “shucking”\naction. If a distinct end point is reached, as if a piece of loose rope suddenly becomes taut, the test is negative or normal.\nA soft or indistinct end point, as if stretching an elastic band, is a positive or abnormal test that indicates a ruptured\nanterior cruciate ligament. In this case, the anterior drawer test would also be positive, but it is not as specific as the\nLachman test. Injuries to the other structures listed are diagnosed using other maneuvers, and are not associated with a\npositive Lachman test."
- },
- {
-  "id": "QB_qb-17256",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Food with a higher glycemic index:",
-  "options": [
-   "releases carbohydrates into the bloodstream as glucose more rapidly",
-   "induces a slower insulin response",
-   "leads to lower levels of circulating insulin",
-   "is less likely to lead to reactive hypoglycemia",
-   "is less likely to lead to metabolic syndrome"
-  ],
-  "correct": 0,
-  "rationale": "The higher the glycemic index of a food, the more rapidly its carbohydrates are released into the bloodstream as glucose.\nFoods with a high glycemic index induce a more rapid insulin response, are more likely to lead to reactive hypoglycemia\nand a metabolic syndrome, and lead to higher levels of circulating insulin."
- },
- {
-  "id": "QB_qb-17260",
-  "cat": "Internal Medicine",
-  "sub": "Infectious Disease",
-  "text": "Which one of the following is associated with a group A beta-streptococcal infection?",
-  "options": [
-   "Lichen planus",
-   "Guttate psoriasis",
-   "Bullous impetigo",
-   "Pityriasis rosea",
-   "Roseola"
-  ],
-  "correct": 1,
-  "rationale": "In guttate psoriasis there is an acute onset of small, widely scattered, uniform lesions, often following a streptococcal\ninfection.\n→ Bullous impetigo is caused by a dermatologic toxin produced at the site of an infection with Staphylococcus aureus\n(where as impetigo is caused by either Staphylococcus aureus, or Streptococcus.)\n→ Exanthem subitum (roseola, sixth disease) is caused by human herpesvirus 6.\n→ Lichen planus is a papulosquamous disorder with an unknown etiology, but cutaneous eruptions clinically resembling\nlichen planus have been observed after administration of numerous drugs, including diuretics, gold, antimalarials,\npenicillamine, and phenothiazines, and in patients with skin lesions of chronic graft-versus-host-disease. Additionally,\nlichen planus associated with abnormal liver function has been correlated with viral hepatitis, particularly hepatitis C\ninfection.\n→ Pityriasis rosea is a papulosquamous eruption of unknown etiology that occurs more commonly in the spring and fall.\nIts first manifestation is the development of a 2- to 6-cm annular lesion (the herald patch). There is some evidence that it\nhas a viral origin."
  },
  {
   "id": "QB_qb-17261",
@@ -8925,21 +7800,6 @@
   "rationale": "Most tinea infections respond to topical therapy, but oral therapy is required for tinea capitis so that the drug will penetrate the hair shafts. Tinea corporis may require oral therapy in severe cases, but usually responds to topical therapy. Oral\ntherapy has a higher likelihood of side effects.\nErythrasma and mycosis fungoides are not fungal diseases."
  },
  {
-  "id": "QB_qb-17630",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Dizziness is most likely to have a serious etiology when it:",
-  "options": [
-   "occurs when the patient first arises in the morning",
-   "occurs when the patient rolls over in bed",
-   "is associated with diplopia",
-   "occurs after 2 minutes of hyperventilation",
-   "is associated with intense nausea and vomiting"
-  ],
-  "correct": 2,
-  "rationale": "Diplopia, along with other neurologic symptoms such as weakness or difficulty with speech, suggests a central cause of\nvertigo and requires a complete workup. Dizziness on first arising, dizziness with rolling over in bed, and dizziness with\nnausea and vomiting are consistent with peripheral causes of vertigo, such as benign positional vertigo. Dizziness that\noccurs after a couple of minutes of hyperventilation suggests a psychogenic cause."
- },
- {
   "id": "QB_qb-17632",
   "cat": "Internal Medicine",
   "sub": "Dermatology",
@@ -9150,36 +8010,6 @@
   "rationale": "Development of pleural plaques is the most common pathologic pulmonary response to asbestos inhalation. Over time,\ncollagen is deposited in the pleura and may calcify. Most plaques are asymptomatic, and there is no evidence that plaques\ntransform into malignant lesions. Plaques occur in approximately 50% of persons with heavy and prolonged exposure to\nasbestos and, therefore, are a marker of asbestos exposure. This should alert you to follow the patient for development of\nmore serious asbestos-related diseases (e.g., lung cancer and mesothelioma).\n→ Although the other substances listed are associated with pulmonary diseases (coal dust and silicon dust with\npneumoconiosis, and vinyl chloride and radon with lung cancer), none is associated with pleural plaques as found in this\npatient."
  },
  {
-  "id": "QB_qb-18036",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which one of the following is not typically seen in asbestosis?",
-  "options": [
-   "Obstructive pattern on pulmonary function tests",
-   "Finger clubbing",
-   "Increased risk of bronchogenic cancer",
-   "Pleural thickening and calcification",
-   "Interstitial fibrosis"
-  ],
-  "correct": 0,
-  "rationale": "Asbestosis is a chronic and restrictive lung disease. Total lung capacity is reduced in asbestosis as in other restrictive\ndisorders. It is caused by inhalation of asbestos particles over prolonged periods of time.\nThere is typically a prolonged interval (20-30 years) between exposure and clinical manifestations of disease.\n→ signs and symptoms:\n• insidious onset\n• SOB on exertion usually first symptom with increased dyspnea as disease progresses\n• cough: paroxysmal, non-productive\n• fine end-respiratory crackles (increased at bases)\n• clubbing (much more likely in asbestosis than silicosis or coal workers' pneumoconioses), edema, jugular venous\ndistention\n→ investigations: CXR:\n• lower > upper lobe\n• early: fibrosis with linear streaking\n• later: cysts and honeycombing\n• asbestos exposure can also cause pleural and diaphragmatic plaques (± calcification), pleural effusion, round atelectasis\n→ Asbestos exposure increases risk of bronchogenic cancer and malignant mesothelioma."
- },
- {
-  "id": "QB_qb-17725",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Osmotic demyelination can result when which one of the following is corrected too rapidly?",
-  "options": [
-   "Hypokalemia",
-   "Hypomagnesemia",
-   "Hypocalcemia",
-   "Hypoglycemia",
-   "Hyponatremia"
-  ],
-  "correct": 4,
-  "rationale": "The adaptation that permits survival in chronic hyponatremia also makes the brain vulnerable to injury from overzealous\ntherapy. When hyponatremia is corrected too rapidly, outpacing the brain’s ability to recapture lost organic osmolytes,\nosmotic demyelination can result. Osmotic demyelination syndrome can usually be avoided by limiting correction of\nchronic hyponatremia to < 10-12 mmol/L in 24 hours and to < 18 mmol/L in 48 hours."
- },
- {
   "id": "QB_qb-17727",
   "cat": "Internal Medicine",
   "sub": "Infectious Disease",
@@ -9223,21 +8053,6 @@
   ],
   "correct": 1,
   "rationale": "When it is unclear whether the patient has nocturnal asthma or gastroesophageal reflux disease, a trial of proton pump\ninhibitors (choice B) is both diagnostic and therapeutic.\n→ There is no evidence of bacterial infectious process; thus empiric antibiotics (choice A) are inappropriate.\n→ Oral steroids (choice C) would worsen the GERD and even if this were nocturnal asthma, they are never appropriate as\nan initial approach.\n→ Salbutamol and/or Ipratropium (choice D and choice E) would be appropriate for asthma or COPD control."
- },
- {
-  "id": "QB_qb-17806",
-  "cat": "Internal Medicine",
-  "sub": "Hematology",
-  "text": "Which one of the following drugs inhibits platelet function for the life of the platelet?",
-  "options": [
-   "Diclofenac",
-   "Dipyridamole",
-   "Ibuprofen",
-   "Aspirin",
-   "Warfarin"
-  ],
-  "correct": 3,
-  "rationale": "A number of drugs inhibit platelet function, but aspirin is the only effective drug that interferes with platelet aggregation\nfor the life of the platelet (irreversibly). It does this by permanently acetylating the platelet enzyme cyclooxygenase, thus\ninhibiting prostaglandin synthesis. This phenomenon is clinically helpful when an antithrombotic effect is desired, but it\nmay require that necessary surgical procedures be delayed. The effect of a single aspirin on bleeding times can persist for\nup to 5 days.\n→ Other NSAIDs (i.e., indomethacin, sulfinpyrazone, diclofenac) also inhibit platelet activity, but their effect on\nprostaglandin synthesis is reversible.\n→ The anti-platelet effect of dipyridamole is less well understood.\n→ Warfarin is a biochemical antagonist of prothrombin and vitamin K-dependent coagulation factors, and therefore has\nno significant effect on platelet activity."
  },
  {
   "id": "QB_qb-17813",
@@ -9420,21 +8235,6 @@
   "rationale": "Temporomandibular joint (TMJ) disorders occur in a large number of adults. The etiology is varied, but includes dental\nmalocclusion, bruxism (teeth grinding), anxiety, stress disorders, and, rarely, rheumatoid arthritis. Dental occlusion\nproblems, once thought to be the primary etiology, are not more common in persons with TMJ disorder. While dental\nsplints have been commonly recommended, the evidence for and against their use is insufficient to make a\nrecommendation either way. Physical therapy modalities such as iontophoresis or phonophoresis may benefit some\npatients, but there is no clearly preferred treatment. Radiologic imaging is unnecessary in the vast majority of patients, and\nshould therefore be reserved for chronic or severe cases. In fact, the majority of patients with TMJ disorders have\nspontaneous resolution of symptoms, so noninvasive symptomatic treatments and “tincture of time” are the best approach\nfor most."
  },
  {
-  "id": "QB_qb-18006",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Causes of secondary (not primary) amenorrhea include:",
-  "options": [
-   "Imperforate hymen",
-   "Anorexia",
-   "Gonadal dysgenesis",
-   "Androgen insensitivity syndrome",
-   "Turner syndrome"
-  ],
-  "correct": 1,
-  "rationale": "Secondary amenorrhea is the absence of menstrual periods for 6 months in a woman who had previously been regular, or\nfor 12 months in a woman who had irregular periods. This problem is seen in about 1% of women of reproductive age.\nPrimary amenorrhea is when the woman has never had a period in her life. This page will not discuss primary amenorrhea\nwhich is rare. The causes of primary amenorrhea are also quite different from secondary amenorrhea.\nSecondary amenorrhea can be caused by hyperprolactinemia, certain medications such as phenothiazines (used for\npsychiatric disorders), anorexia nervosa, Cushing's disease, hypothyroidism, Sheehan's syndrome and asherman's\nsyndrome."
- },
- {
   "id": "QB_qb-18009",
   "cat": "Internal Medicine",
   "sub": "Dermatology",
@@ -9450,21 +8250,6 @@
   "rationale": "Olfactory hallucinations are related to lobe lesions throughout the entire brain, though mainly to the temporal lobe.\nComplex automatic behaviorisms are related to lesions of the temporal lobe.\nVisual hallucinations (formed images) are related to lesions of the posterior temporal lobe or amygdala-hippocampus.\nVisual hallucinations (unformed images) are related to lesions of the occipital lobe."
  },
  {
-  "id": "QB_qb-18030",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which one of the following medications is most effective for restless legs syndrome?",
-  "options": [
-   "Calcium carbonate",
-   "Olanzapine",
-   "Fluoxetine",
-   "Diphenhydramine",
-   "Gabapentin"
-  ],
-  "correct": 4,
-  "rationale": "Restless leg syndrome is a disorder characterized by an urge to move the legs to relieve unpleasant sensations. It gets\nworse at night and with prolonged immobility and is described as crawling, aching, tingling sensation, lasting for 1 h or\nlonger.\nTreatment includes\n- warm baths, gentle stretching and massage, aimed at reducing stress and relaxing muscles\n- if symptoms are unmanageable, medications such as low dose pramipexole or gabapentin may be used\nSleep hygiene measures should be recommended to all patients. Moreover, patients with mild RLS who are sensitive to\ncaffeine, alcohol, or nicotine should avoid these substances. Offending medications such as SSRIs (choice C),\ndiphenhydramine, and dopamine antagonists (choice B) also should be discontinued when possible."
- },
- {
   "id": "QB_qb-18031",
   "cat": "Internal Medicine",
   "sub": "General Internal Medicine",
@@ -9478,21 +8263,6 @@
   ],
   "correct": 0,
   "rationale": "Studies suggest dopamine agonists and opioids are among the most effective medications for the treatment of restless legs\nsyndrome. Since haloperidol is a dopamine antagonist and naloxone antagonizes opiods, both medications may aggravate\nsymptoms of restless legs syndrome. The administration of magnesium has not been shown to be of benefit. While\npotentially useful for the treatment of nocturnal leg cramps, quinine has no role in the treatment of restless legs syndrome."
- },
- {
-  "id": "QB_qb-18032",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which one of the following is the best treatment for restless leg syndrome?",
-  "options": [
-   "Tricyclic antidepressants",
-   "SSRIs",
-   "Cyclobenzaprine",
-   "Ropinirole",
-   "Continuous positive airway pressure (CPAP)"
-  ],
-  "correct": 3,
-  "rationale": "Dopaminergic agents are considered first-line therapy for restless legs syndrome (RLS). The non-ergot dopamine\nagonists, pramipexole and ropinirole, are effective in the treatment of RLS and less likely to cause side effects than other\ndopamine agonists (eg, cabergoline and pergolide) and levodopa. These agents, along with rotigotine, are considered to be\nthe drugs of choice in most patients with daily RLS, and all three have been FDA-approved for treatment of RLS.\nLong-term treatment with dopaminergic agents can lead to augmentation, with symptoms occurring earlier in the evening\nand spreading to the arms and trunk.Augmentation is more likely with the use of levodopa. Rebound, the occurrence of\nRLS early in the morning, may also be seen. Other treatments for RLS include benzodiazepines, benzodiazepine agonists,\nlow-dose opioids, anticonvulsants, and supplemental iron."
  },
  {
   "id": "QB_qb-18033",
@@ -9555,21 +8325,6 @@
   "rationale": "Commotio cordis usually results from impact with a projectile in sports. Children and adolescents may have increased risk\ndue to a compliant chest wall. Ventricular fibrillation is thought to result from the impact. Softer “safety” baseballs are\none consideration in primary prevention.\nOlder competitors are at less risk. Large blunt objects or body-to-body contact also carries less risk."
  },
  {
-  "id": "QB_qb-17999",
-  "cat": "Internal Medicine",
-  "sub": "Oncology",
-  "text": "What is the most common type of thyroid cancer?",
-  "options": [
-   "Papillary",
-   "Medullary",
-   "Follicular",
-   "Anaplastic",
-   "Lymphoma"
-  ],
-  "correct": 0,
-  "rationale": "Papillary cancer is the most common type of thyroid cancer, accounting for 60 to 70% of all thyroid cancers. About 2 to 3\ntimes as many women as men have papillary cancer. Papillary cancer is more common in young people but grows and\nspreads more quickly in older people. People who have received radiation treatment to the neck, usually for a\nnoncancerous condition in infancy or childhood or for some other cancer in adulthood, are at greater risk of developing\npapillary cancer."
- },
- {
   "id": "QB_qb-18081",
   "cat": "Internal Medicine",
   "sub": "Cardiology",
@@ -9583,21 +8338,6 @@
   ],
   "correct": 1,
   "rationale": "The pain caused by acute intermittent porphyria is neurologic rather than inflammatory, and therefore, tenderness does not\naccompany the pain. Palpation might seem to reduce the pain rather than aggravating it. Thus if tenderness is elicited in\nthis patient, an inflammatory pain like appendicitis must be considered. The fact that the patient is febrile also prompts\none to consider inflammatory pain.\nConstipation, abdominal distension, decrease in bowel sounds, and nausea and vomiting all accompany the neurologic\npain of acute intermittent porphyria.\nPhysical examination may give more clues to understanding the cause of pain."
- },
- {
-  "id": "QB_qb-18077",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Intravenous magnesium is used to correct which one of the following arrhythmias?",
-  "options": [
-   "Reentrant supraventricular tachycardia",
-   "Wenckebach second-degree heart block",
-   "Idioventricular rhythm",
-   "Ventricular tachycardia of torsades de pointes",
-   "Complete heart block"
-  ],
-  "correct": 3,
-  "rationale": "A well-known use of intravenous magnesium is for correcting the uncommon ventricular tachycardia of torsades de\npointes. Results of a meta-analysis suggest that 1.2-10.0 g of intravenous magnesium sulfate also is a safe and effective\nstrategy for the acute management of rapid atrial fibrillation."
  },
  {
   "id": "QB_qb-18242",
@@ -9718,21 +8458,6 @@
   ],
   "correct": 0,
   "rationale": "The first line therapy in a patient with hiccups when no cause can be identified is physical maneuvers. Asides from being\neasy to perform, they are safe and in many cases effective to stop the bout. Examples of physical maneuvers for the\ntreatment of hiccups are:\n Interrupting the respiratory cycle (breath holding)\n Valsalva maneuver\n Catheter or cotton swab stimulation of nasooropharynx\n Vagal maneuvers (choice A) - Pressing on the eyeballs, putting an ice bag on the forehead.\n Counteract irritation of the diaphragm - knees to chest or leaning forward to compress the chest\nPharmacological therapy is reserved for hiccups when physical therapy has failed. This is because the medications that\nhave proven to be effective can have serious adverse effects. The pharmacological therapy includes the following\nmedications:\n→ Chlorpromazine (choice B) - the most widely used medication used to treat hiccups, regarded as the most effective. It can cause dystonic reactions and drowsiness on short term use, and tardive dyskinesia.\n→ Metoclopramide (choice C) - has also proven to be effective in large case series. It is associated with tardive\ndyskinesia, especially in long term use and high doses.\n→ Baclofen (choice D) - is a muscle relaxant. It is effective in the treatment of hiccups, although it causes drowsiness and\nits effectiveness has only been proven in a few small case series.\n→ When physical therapy and pharmacological therapy fail, the use of complementary medicine is available for the\ntreatment of hiccups. Acupuncture (choice E) has been reported to be effective to treat hiccups in a small study."
- },
- {
-  "id": "QB_qb-18105",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Brain natriuretic peptide (BNP) is a marker for which one of the following?",
-  "options": [
-   "Ureteral obstruction",
-   "Renal failure",
-   "Heart failure",
-   "Cerebrovascular accident",
-   "Acute adrenal insufficiency"
-  ],
-  "correct": 2,
-  "rationale": "Brain-type natriuretic peptide (BNP) is synthesized, stored, and released by the ventricular myocardium in response to\nvolume expansion and pressure overload. It is a marker for heart failure. This hormone is highly accurate for identifying\nor excluding heart failure, as it has both high sensitivity and high specificity. BNP is particularly valuable in\ndifferentiating cardiac causes of dyspnea from pulmonary causes. In addition, the availability of a bedside assay makes\nBNP useful for evaluating patients in the emergency department."
  },
  {
   "id": "QB_qb-18415",
@@ -9988,21 +8713,6 @@
   ],
   "correct": 2,
   "rationale": "This patient has a history of type II diabetes mellitus and hypertension and his BUN and creatinine level suggest renal\ndysfunction. In patients with diabetes and renal disease, it is recommended that their BP be maintained below 130/80\nmmHg and HbA1C < 7%. This patient's HbA1C level is > 7% and he should have another hypoglycemic agent added to\nthe insulin secretagogue, glimepiride, he is already taking. Among the choices available for glycemic control only\nmetformin (choice C) is contraindicated in patients with creatinine > 132.5 micromol/l. Metformin is also contraindicated\nin patients with moderate to severe liver dysfunction as well as heart failure patients. In patients with these conditions,\nmetformin is likely to cause lactic acidosis. This side effect has been estimated to have a mortality of up to 50%.\n→ Diltiazem (choice A) is not contraindicated in this patient. Since this patient’s systolic blood pressure control is sub-optimal, he should have another antihypertensive drug added. Calcium channel blockers are recommended for isolated\nsystolic blood pressure hypertension and since non-dihydropiridine calcium channel blockers are also anti-proteinuric,\ndiltiazem would be a great addition to lisinopril he is already taking.→ Pramlintide (choice B), is an analogue of amylin, a small peptide hormone released by pancreatic beta cells and is most\neffective when combined with insulin. This patient has no contraindications to pramlintide. Patients with renal\ndysfunction do not show increased exposure or reduced clearance. It is contraindicated in patients who have\nhypersensitivity to the drug, gastroparesis, HbA1C > 9%, and current prokinetic agent usage.\n→ Metoprolol (choice D) may be used in this patient if he develops cardiovascular disease. While diltiazem would be\nmore preferrable for an isolated systolic hypertension than metoprolol, this patient has no contraindications for\nmetoprolol. The main contraindications for this drug are any type of heart block or pulse < 45bpm, hypoglycemia, and\ncardiogenic shock. Since it is a selective beta-1 blocker, it may be used in asthmatic patients with caution, if no other\nantihypertensive drug is suitable for that particular case.\n→ Pioglitazone (choice E) is the main thiazolidinediones known to have the best safety profile compared to other drugs in\nthe same class. It is contraindicated in patients with hepatic dysfunction and congestive heart failure. It is not\ncontraindicated in this patient."
- },
- {
-  "id": "QB_qb-18133",
-  "cat": "Internal Medicine",
-  "sub": "Rheumatology",
-  "text": "Which one of the following is most appropriate for the treatment of fibromyalgia syndrome?",
-  "options": [
-   "Amitriptyline",
-   "Hydrocodone",
-   "Metaxalone",
-   "Tizanidine",
-   "Naproxen"
-  ],
-  "correct": 0,
-  "rationale": "A meta-analysis of antidepressant medications for the treatment of fibromyalgia syndrome concluded that short-term use\nof amitriptyline and duloxetine can be considered for the treatment of pain and sleep disturbance in patients with\nfibromyalgia. In addition, a 2008 evidence-based review for the management of fibromyalgia syndrome performed for the\nEuropean League Against Rheumatism recommends heated pool treatment with or without exercise, tramadol for the\nmanagement of pain, and certain antidepressants, including amitriptyline. Evidence for long-term effectiveness of\nantidepressants in fibromyalgia syndrome is lacking, however."
  },
  {
   "id": "QB_qb-18308",
@@ -10320,21 +9030,6 @@
   "rationale": "The patient is most likely having a cocaine overdose. The presenting symptoms are characteristic of high sympathetic output. With a presentation of blood at the nares and diffuse ST segment elevation on his EKG, one has to suspect a\ncocaine overdose.\nWith a cocaine overdose one needs to avoid the use of beta selective blockage (choice D). As cocaine inhibits the reuptake\nof norepinephrine, there is overwhelming alpha-1-receptor activity causing systemic and coronary vasoconstriction. If one\ninhibits the vasodilatory action of the beta-2-receptor with the use of propranolol, there is unopposed alpha-1 activity\nleading to coronary vasoconstriction and worsening of myocardial ischemia.\nIn order to control the sympathetic output caused by a cocaine overdose and prevent worsening myocardial ischemia, one\nneeds to use diazepam (choice A), aspirin (choice B), diltiazem (choice C), and hydralazine (choice E)."
  },
  {
-  "id": "QB_qb-18164",
-  "cat": "Internal Medicine",
-  "sub": "Dermatology",
-  "text": "Actinic keratoses of the skin may progress to:",
-  "options": [
-   "Pigmented basal cell cancer",
-   "Nodular basal cell cancer",
-   "Malignant melanoma",
-   "Squamous cell cancer",
-   "Merkel cell cancer"
-  ],
-  "correct": 3,
-  "rationale": "Actinic keratoses are scaly lesions that develop on sun-exposed skin, and are believed to be carcinoma in situ. While most\nactinic keratoses spontaneously regress, others progress to squamous cell cancers."
- },
- {
   "id": "QB_qb-18207",
   "cat": "Internal Medicine",
   "sub": "Hematology",
@@ -10573,21 +9268,6 @@
   ],
   "correct": 4,
   "rationale": "This patient presents with an acute onset of a focal neurological deficit, which is suggestive of stroke. The blood supply to\nthe brain is divided into the carotid circulation and the vertebrobasilar circulation. The anterior cerebral artery and middle\ncerebral artery comprise the carotid circulation.\nSince this patient presents with a sudden onset of slurred speech and weakness of his right hand, he most likely suffers\nfrom occlusion of the middle cerebral artery located in the left side of his brain. Moreover, his age, gender, and history of\nhypertension and diabetes put him at relatively high risk of developing a stroke.\nConditions that can mimic a stroke include hypoglycemia, tumours, Bell's palsy, metabolic disturbances, seizures,\ndelirium, dementia, myocardial infarction, and certain infections, which must be ruled out with appropriate laboratory and\ndiagnostic testing.\nAbout eighty percent of strokes are from cerebral ischemia, either from embolus or thrombus. Twenty percent of the\nstrokes are hemorrhagic. Because of the sudden onset of symptoms in this case, the most likely cause is an embolus. The\ncomputed tomography scan of the head without contrast is done to rule out hemorrhagic stroke. Once hemorrhagic stroke\nis ruled out, aspirin is given as the first line treatment for secondary prevention of ischemic stroke. If a stroke occurs while\npatient is on aspirin, dipyridamole may be added or aspirin may be switched to clopidogrel to enhance antiplatelet\ntherapy. In addition to the treatment, further managament includes admission to ward, echocardiogram, carotid Doppler,\nand 24-hour Holter monitor to search for embolic sources. A workup for inherited hypercoagulability may be considered.\nOccupational therapy and physical therapy may also be helpful for patients with stroke.\nSince this patient is currently on aspirin, the appropriate step in management is to add dipyridamole or switch aspirin to\nclopidogrel to enhance antiplatelet therapy (choice E).\n→ Increase aspirin to 100 mg (choice A) is incorrect. Increasing the dosage of aspirin has not been shown to protect\nagainst subsequent episodes of stroke.\n→ Increase aspirin to 325 mg (choice B) is incorrect for the same reason as above.\n→ Add tissue plasminogen activator (choice C) is incorrect. Had the patient arrived to the emergency department within\n4.5 hours after the onset of symptoms, administration of a tissue plasminogen activator would be appropriate. Since his\nsymptoms began 12 hours ago, tissue plasminogen activators offer no benefit in this case.\n→ Add clopidogrel (choice D) is incorrect. A combination of aspirin and clopidogrel has not been proven to be more\nbeneficial than clopidogrel alone. In addition, such combination further increases the risk of bleeding."
- },
- {
-  "id": "QB_qb-18194",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "The most common cause of acute interstitial nephritis is:",
-  "options": [
-   "Collagen vascular disease",
-   "Hypertension",
-   "Pyelonephritis",
-   "Hypersensitivity to medications",
-   "Dehydration"
-  ],
-  "correct": 3,
-  "rationale": "Approximately 85% of cases of acute interstitial nephritis result from a drug-related hypersensitivity reaction; other cases\nare due to mechanisms such as an immunologic response to infection or an idiopathic immune syndrome. Hypertension\nand dehydration do not cause interstitial nephritis. Medications that most commonly cause acute interstitial nephritis\nthrough hypersensitivity reactions include penicillins, sulfa drugs, and NSAIDs.\nUrinalysis typically reveals moderate to minimal proteinuria, except in NSAID-induced acute interstitial nephritis, in\nwhich proteinuria may reach the nephrotic range. Other typical findings include sterile pyuria, the absence of red blood\ncell casts, and frequently eosinophiluria, but none of these findings is pathognomonic. Withdrawal of the causative agent\nleads to resolution of the problem within 7-10 days in the majority of cases, and most patients have a good recovery."
  },
  {
   "id": "QB_qb-18210",
@@ -11880,36 +10560,6 @@
   "rationale": "A serum-ascites albumin gradient of 13 g/L is above the 11 g/L threshold, indicating portal hypertension, which in a patient with known cirrhosis makes cirrhotic ascites most likely. Peritoneal carcinomatosis, tuberculosis, and pancreatic ascites usually produce a low SAAG because albumin leaks into peritoneal fluid, while nephrotic syndrome also gives low SAAG despite hypoalbuminemia. The trap is using total protein or the transudate-exudate label; SAAG specifically answers whether portal hypertension is driving fluid formation."
  },
  {
-  "id": "QB_hy-60",
-  "cat": "Internal Medicine",
-  "sub": "Nephrology",
-  "text": "Which of the following is the most appropriate first-line treatment for cirrhotic ascites?",
-  "options": [
-   "Low-sodium diet and diuretics",
-   "Therapeutic paracentesis only",
-   "Antibiotics and IV albumin",
-   "High-protein diet",
-   "TIPS procedure"
-  ],
-  "correct": 0,
-  "rationale": "First-line treatment for uncomplicated cirrhotic ascites is sodium restriction plus diuretics, typically spironolactone with furosemide, while monitoring weight, electrolytes, and renal function. Therapeutic paracentesis relieves tense or refractory ascites but does not prevent recurrence as sole therapy, and TIPS is reserved for selected refractory cases because of encephalopathy and procedural risks. Antibiotics with albumin treat spontaneous bacterial peritonitis, not routine ascites, and a high-protein diet does not address portal hypertension or renal sodium retention."
- },
- {
-  "id": "QB_hy-64",
-  "cat": "Internal Medicine",
-  "sub": "Pulmonology",
-  "text": "Which one of the following is the most appropriate first-line therapy for mild persistent asthma?",
-  "options": [
-   "Leukotriene receptor antagonist",
-   "Inhaled corticosteroid daily",
-   "Long-acting beta-agonist alone",
-   "Oral prednisone",
-   "Short-acting beta-agonist (SABA) as needed"
-  ],
-  "correct": 1,
-  "rationale": "Persistent asthma requires daily anti-inflammatory controller therapy, so an inhaled corticosteroid is the appropriate first-line treatment rather than relying on a short-acting beta-agonist alone. SABA-only treatment relieves bronchospasm but leaves airway inflammation and exacerbation risk untreated, a key safety trap. A long-acting beta-agonist must never be used as asthma monotherapy, leukotriene antagonists are generally less effective than inhaled corticosteroids, and oral prednisone is reserved for exacerbations or severe uncontrolled disease because of systemic adverse effects."
- },
- {
   "id": "QB_hy-65",
   "cat": "Internal Medicine",
   "sub": "Pulmonology",
@@ -12045,21 +10695,6 @@
   "rationale": "Acute or subacute low back pain without red flags and with a normal neurologic examination is usually mechanical and should be managed with reassurance, activity as tolerated, and NSAIDs when safe. Bed rest delays recovery and promotes deconditioning, while MRI commonly shows incidental age-related findings and is reserved for red flags, progressive deficits, or persistent symptoms affecting management. Neurosurgery referral and oral corticosteroids have no routine role. The trap is imaging or immobilizing uncomplicated back pain instead of encouraging early mobilization and reviewing warning symptoms."
  },
  {
-  "id": "QB_hy-87",
-  "cat": "Internal Medicine",
-  "sub": "Cardiology",
-  "text": "Which of the following features suggests mechanical rather than inflammatory back pain?",
-  "options": [
-   "Morning stiffness >1 hour",
-   "Associated with psoriasis",
-   "Insidious onset in young adult",
-   "Improves with exercise",
-   "Acute onset after lifting"
-  ],
-  "correct": 4,
-  "rationale": "Acute onset after lifting favours mechanical back pain, which typically worsens with loading or movement and improves with rest. Inflammatory back pain, as in axial spondyloarthritis, begins insidiously in a younger adult, causes prolonged morning stiffness, improves with exercise rather than rest, and may accompany psoriasis, uveitis, or inflammatory bowel disease. Distinguishing these patterns matters because inflammatory disease needs rheumatology assessment and targeted therapy, whereas uncomplicated mechanical pain usually needs activity modification, analgesia, and avoidance of unnecessary imaging."
- },
- {
   "id": "QB_hy-88",
   "cat": "Internal Medicine",
   "sub": "Cardiology",
@@ -12073,21 +10708,6 @@
   ],
   "correct": 1,
   "rationale": "For back pain lasting six weeks without red flags or neurologic deficits, no imaging is initially indicated; management remains activity, analgesia, physiotherapy as appropriate, and reassessment for warning features. Lumbar radiographs and CT expose the patient to radiation and rarely change management, bone scan is nonspecific, and MRI often reveals incidental disc or degenerative findings that provoke unnecessary interventions. Imaging becomes appropriate with trauma, cancer history, infection risk, cauda equina features, progressive weakness, or failure of conservative care where results would alter treatment."
- },
- {
-  "id": "QB_hy-96",
-  "cat": "Internal Medicine",
-  "sub": "Cardiology",
-  "text": "What is the most appropriate imaging modality to assess for valvular vegetations in suspected\nendocarditis?",
-  "options": [
-   "Transthoracic echocardiogram (TTE)",
-   "Abdominal ultrasound",
-   "ECG",
-   "CT chest",
-   "Chest x-ray"
-  ],
-  "correct": 0,
-  "rationale": "Transthoracic echocardiography is the appropriate initial imaging test for suspected infective endocarditis because it is noninvasive and can identify vegetations, valve regurgitation, abscess, and ventricular function. Chest radiography, CT chest, abdominal ultrasound, and ECG cannot directly assess valvular vegetations. If transthoracic imaging is negative but suspicion remains high, or with a prosthetic valve or device, transesophageal echocardiography is more sensitive. The trap is stopping after a negative TTE in a high-risk patient rather than escalating to TEE and specialist consultation."
  },
  {
   "id": "QB_hy-97",
@@ -12525,21 +11145,6 @@
   "rationale": "Sudden dyspnea, pleuritic pain, hypoxemia and recent knee surgery create a high pretest probability for pulmonary embolism from postoperative venous thromboembolism. Pneumothorax can cause sudden pleuritic dyspnea but lacks the surgical risk context and usually has unilateral absent breath sounds. Asthma causes wheeze and prolonged expiration, pneumonia evolves with fever, cough and consolidation, and heart failure causes orthopnea, edema and crackles rather than abrupt pleuritic pain. The trap is anchoring on chest pain alone; timing, oxygen saturation and provoking risk factors point to embolism and urgent imaging/anticoagulation assessment."
  },
  {
-  "id": "QB_hy-194",
-  "cat": "Internal Medicine",
-  "sub": "General Internal Medicine",
-  "text": "Which one of the following is a contraindication to external cephalic version (ECV)?",
-  "options": [
-   "Breech presentation at 35 weeks",
-   "Posterior placenta",
-   "Unengaged presenting part",
-   "Oligohydramnios",
-   "Multiparity"
-  ],
-  "correct": 3,
-  "rationale": "Oligohydramnios is a contraindication to external cephalic version because inadequate amniotic fluid leaves little room to turn the fetus and increases cord compression, placental abruption and fetal distress risk. Multiparity and an unengaged presenting part actually favour success, posterior placenta is not prohibitive, and breech at 35 weeks is the indication being considered, although version is usually attempted from about 36 weeks. The MCCQE trap is confusing factors predicting failure or timing with true safety contraindications such as ruptured membranes, placenta previa, nonreassuring fetal status or oligohydramnios."
- },
- {
   "id": "QB_hy-196",
   "cat": "Internal Medicine",
   "sub": "General Internal Medicine",
@@ -12585,21 +11190,6 @@
   "rationale": "A healthy afebrile adult with five days of cough, clear sputum and no respiratory distress most likely has viral acute bronchitis, so reassurance, antipyretics, fluids, honey or cough measures and return precautions are appropriate. Azithromycin and amoxicillin-clavulanate do not shorten uncomplicated viral bronchitis and cause resistance and adverse effects; sputum colour alone is not a bacterial indication. Chest radiography is reserved for focal signs, tachypnea, hypoxemia, hemoptysis or suspected pneumonia, and inhaled corticosteroids are not routine without asthma. Antibiotic stewardship is the key MCCQE discriminator."
  },
  {
-  "id": "QB_hy-206",
-  "cat": "Internal Medicine",
-  "sub": "Hematology",
-  "text": "Which of the following lab results is most consistent with disseminated intravascular coagulation\n(DIC)?",
-  "options": [
-   "Isolated aPTT prolongation",
-   "Low fibrinogen, high D-dimer, prolonged PT",
-   "High platelets, low PT",
-   "Low D-dimer, high platelets",
-   "Normal INR, high fibrinogen"
-  ],
-  "correct": 1,
-  "rationale": "Disseminated intravascular coagulation consumes platelets and clotting factors while generating fibrin breakdown products, so low fibrinogen, markedly raised D-dimer and prolonged PT/INR, often with thrombocytopenia and prolonged aPTT, fit best. High platelets with shortened PT suggest inflammation or recovery, not consumption. Normal INR with high fibrinogen is an acute-phase pattern. Low D-dimer argues against active fibrin formation and lysis. Isolated aPTT prolongation points instead to heparin, lupus anticoagulant or a single factor deficiency. Always interpret DIC labs with an underlying trigger such as sepsis or malignancy."
- },
- {
   "id": "QB_hy-217",
   "cat": "Internal Medicine",
   "sub": "Cardiology",
@@ -12628,21 +11218,6 @@
   ],
   "correct": 0,
   "rationale": "Acute unilateral calf pain, swelling, warmth and tenderness after a transatlantic flight strongly suggest deep vein thrombosis from venous stasis and immobility. Cellulitis can mimic warmth and pain but usually has spreading erythema, fever and a portal of entry, with less marked whole-calf swelling. Muscle strain follows activity and lacks persistent edema. Baker cyst rupture causes sudden calf pain and swelling, often with prior knee effusion or arthritis, and Achilles tendinopathy localizes to the tendon with activity-related pain. Risk context plus unilateral edema should trigger validated DVT assessment and ultrasound."
- },
- {
-  "id": "QB_hy-231",
-  "cat": "Internal Medicine",
-  "sub": "Cardiology",
-  "text": "What is the drug of choice for refractory ventricular fibrillation?",
-  "options": [
-   "Atropine",
-   "Adenosine",
-   "Epinephrine",
-   "Amiodarone",
-   "Lidocaine"
-  ],
-  "correct": 3,
-  "rationale": "In refractory ventricular fibrillation despite CPR, defibrillation and epinephrine, amiodarone is the preferred antiarrhythmic to improve return of spontaneous circulation. Lidocaine is an alternative, particularly when amiodarone is unavailable or in ischemic arrest, but it is not first choice in standard algorithms. Atropine has no role in VF, adenosine treats regular narrow-complex supraventricular tachycardia, and epinephrine is a vasopressor given earlier rather than the specific refractory VF antiarrhythmic. The trap is sequencing: shocks and high-quality CPR remain paramount, drugs never replace defibrillation."
  },
  {
   "id": "QB_hy-232",
