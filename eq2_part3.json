@@ -1,20 +1,5 @@
 [
  {
-  "id": "QB_qb-15399",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Pulmonology",
-  "text": "The parents brought in their 10-month-old boy, who present with a history of excessive\nstraining when trying to have a bowel movement. On physical exam you clearly see he has\ndeveloped a rectal prolapse (see image below.)\nWhat is your next step in management?",
-  "options": [
-   "Stool studies",
-   "Prescribe a stool softener",
-   "Surgical consult",
-   "Sweat chloride test",
-   "Reassurance"
-  ],
-  "correct": 3,
-  "rationale": "Rectal prolapse occurs in 20% of patients with cystic fibrosis who are aged 6 months to 3\nyears. The appropriate intervention at this point is to order a sweat chloride test to see if this\nchild has cystic fibrosis.\nRectal prolapse should be viewed as a symptom of an underlying condition rather than a\ndiscrete disease entity. Potential causes are increased intraabdominal pressure, diarrheal and\nneoplastic diseases, malnutrition, and conditions predisposing to pelvic floor weakness. Its\nstrong association with cystic fibrosis makes the sweat test mandatory for infants and\nchildren with recurrent rectal prolapse.\nThe treatment of rectal prolapse is mainly conservative and is directed at the underlying\nconditions. Surgical intervention may be required for recurrent rectal prolapse refractory to\nconservative measures.\nCystic Fibrosis"
- },
- {
   "id": "QB_qb-16255",
   "cat": "Pediatrics",
   "sub": "Pediatric Pulmonology",
@@ -88,21 +73,6 @@
   ],
   "correct": 0,
   "rationale": "This patient has Bell's palsy, a postinfectious allergic or immune demyelinating facial\nneuritis. Epstein Barr Virus (EBV) (choice A) is the preceding infection in approximately\n20% of cases. 85% of patients have their symptoms resolve on their own over a period of\nseveral weeks. 10% retain mild facial weakness and 5% have permanent severe facial\nweakness. Therapeutic intervention should include daily and nocturnal eye lubricants to\nprotect the cornea from drying.\n→ Group A Streptococcus (choice B), HIV (choice C), and influenza (choice D) are not\nassociated with Bell's palsy. However, herpes simplex virus, Lyme disease caused by\nBorrelia burgdorferi and mumps have been associated with Bell's palsy.\n→ Measles (choice E) is associated with subacute sclerosing panencephalitis, a chronic\nencephalitis of the central nervous system manifested by progressively bizarre behavior and\ndecline in cognitive function."
- },
- {
-  "id": "QB_qb-15506",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Gastroenterology",
-  "text": "A child suffering from constipation, decreased activity and poor feeding is shown here. The\nmother says that overall he is a \"good baby\" since he rarely cries and sleeps most of the\ntime. You notice a large protruding tongue.\nWhat is the most likely diagnosis?",
-  "options": [
-   "Hypopituitarism",
-   "Trisomy 18",
-   "Hypothyroidism",
-   "Trisomy 13",
-   "Down syndrome"
-  ],
-  "correct": 2,
-  "rationale": "Cretinism is a condition of severely stunted physical and mental growth due to untreated\ncongenital deficiency of thyroid hormones (hypothyroidism).\nChildren with hypothyroidism may develop excessive sleeping, reduced interest in nursing,\npoor muscle tone, low or hoarse cry, infrequent bowel movements, exaggerated jaundice,\nand low body temperature. Physical features may include a larger anterior fontanel,\npersistence of a posterior fontanel, an umbilical hernia, and a large tongue\n(macroglossia). Often, they are described as \"good babies\" because they rarely cry and sleep\nmost of the time.\nIn the developed world, nearly all cases of congenital hypothyroidism are detected by the\nnewborn screening program. These are based on measurement of TSH or thyroxine (T4) on\nthe second or third day of life. If the TSH is high, or the T4 low, the infant's doctor and\nparents are called and a referral to a pediatric endocrinologist is recommended to confirm\nthe diagnosis and initiate treatment.\nThe goal of newborn screening programs is to detect and start treatment within the first 1-2\nweeks of life. Treatment consists of a daily dose of thyroxine, available as a small tablet.\nDown syndrome (Trisomy 21), Edwards syndrome (Trisomy 18) and Patau syndrome\n(Trisomy 13) would not present like this."
  },
  {
   "id": "QB_qb-16262",
@@ -180,36 +150,6 @@
   "rationale": "Fever, drooling or inability to swallow, muffled voice, anxiety, and leaning forward indicate acute epiglottitis with a threatened upper airway. The child must remain upright in the position of comfort, usually held by a parent, while oxygen is given without agitation and anesthesia and otolaryngology are summoned immediately for controlled airway management. Forcing the child supine, examining the throat, or separating them from the parent can precipitate complete obstruction and arrest. Antibiotics and imaging come only after the airway plan is secured."
  },
  {
-  "id": "QB_qb-15516",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Gastroenterology",
-  "text": "Nonbilious projectile vomiting occurs in which of the following condition?",
-  "options": [
-   "Intussusception",
-   "Hiatal hernia",
-   "Pyloric stenosis",
-   "Constipation",
-   "Annular pancreas"
-  ],
-  "correct": 2,
-  "rationale": "Hypertrophic pyloric stenosis can cause almost complete gastric outlet obstruction.\nSymptoms develop between 2 and 6 weeks of life. Projectile vomiting (without bile) occurs\nshortly after eating. Until dehydration sets in, the child feeds avidly and otherwise appears\nwell, unlike many of those with vomiting due to systemic illness. Diagnosis is by abdominal ultrasonography showing increased thickness of the pylorus\n(typically to ≥ 4 mm; normal, < 2 mm). The classic electrolyte pattern of an infant with\npyloric stenosis is that of hypochloremic, hypokalemic, metabolic alkalosis.\nInitial treatment is directed at hydration and correcting electrolyte abnormalities. Definitive\ntreatment is a longitudinal pyloromyotomy, which leaves the mucosa intact and separates\nthe incised muscle fibers.\nPyloric Stenosis"
- },
- {
-  "id": "QB_qb-15675",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Gastroenterology",
-  "text": "All of the following are present in pyloric stenosis, except:",
-  "options": [
-   "Sausage shaped mass in right lower quadrant",
-   "Olive shaped mass in right upper quadrant",
-   "Non-bilious vomiting",
-   "Visible gastric peristaltic waves",
-   "Hypochloremic metabolic alkalosis"
-  ],
-  "correct": 0,
-  "rationale": "Hypertrophic pyloric stenosis is obstruction of the pyloric lumen due to pyloric muscular\nhypertrophy. It is more common in males by a 4:1 ratio.\nProjectile vomiting (without bile) occurs shortly after eating. Until dehydration sets in, the\nchild feeds avidly and otherwise appears well, unlike many of those with vomiting due to\nsystemic illness. Gastric peristaltic waves may be visible, crossing the epigastrium from left\nto right. An enlarged pylorus (firm, movable mass), classically described as an \"olive,\" can\nbe palpated in the right upper quadrant or epigastrium of the abdomen in 60-80% of infants.\nThe classic electrolyte pattern of an infant with pyloric stenosis is that of hypochloremic,\nhypokalemic, metabolic alkalosis.\n→ The hallmark physical findings in intussusception are a right hypochondrium sausage-shaped mass and emptiness in the right lower quadrant (Dance sign).Pyloric Stenosis"
- },
- {
   "id": "QB_qb-15943",
   "cat": "Pediatrics",
   "sub": "Pediatric Gastroenterology",
@@ -268,21 +208,6 @@
   ],
   "correct": 1,
   "rationale": "This is the classic presentation of pyloric stenosis. It presents most commonly in a 6-week\nto 3-month-old first-born male infant. Hypochloremic, hypokalemic metabolic alkalosis is\nseen secondary to the loss of HCI and a compensatory H+/K+ exchange in the kidneys.\nA. Gastroesophageal reflux disease is common, although it generally does not cause\ndehydration.\nC. In the setting of a viral infection, the infant would likely have fever and diarrhea.\nD. Duodenal atresia presents with vomiting (usually bilious) in the first few days of life.\nE. Hirschsprung’s disease is characterized by constipation."
- },
- {
-  "id": "QB_qb-15527",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "The most likely complication of an undescended testis is:",
-  "options": [
-   "Torsion",
-   "Inguinal hernia",
-   "Hydrocele",
-   "Ischemic atrophy",
-   "Malignancy"
-  ],
-  "correct": 4,
-  "rationale": "Cryptorchidism is defined as failure of the testis to descend from its intra-abdominal\nlocation into the scrotum. Incidence in premature male infants is 9.2-30%. In full-term\ninfants, the incidence is 3.3-5.8%, and in infants aged 1 year, it is 0.8%.\nThe lifetime risk of death from testicular malignancy in men of any age with undescended\ntestis is approximately 9.7 times the risk in men with normally descended testis.\nMalignant degeneration: Testicular malignancies occur in 10% of men with cryptorchid\ntestis. The incidence of malignant degeneration in an undescended testis is reportedly as high as 48 times greater than in a normal testis. Seminoma is the most commonly reported\nmalignancy.\nTorsion is a rare condition, if present, usually is secondary to the presence of a mass."
  },
  {
   "id": "QB_qb-17040",
@@ -2160,36 +2085,6 @@
   "rationale": "Metabolic disturbances are frequent causes of apnea in preterm and term infants. However,\nhypoglycemia, NOT hyperglycemia, may preset as apnea in the newborn.\nA. Sepsis in a newborn may frequently present as new onset apnea or as an increase in\napneic events in preterm infants. It may be the only symptom.\nB. Apnea of prematurity is a diagnosis of exclusion in preterm infants <37 weeks gestation\nwho present with apnea after birth. It is centrally mediated and metabolic, infectious, and\nstructural anomalies need to be excluded.\nD. Severe hypoxemia in utero or during delivery may result in central apnea, secondary to\nneurologic damage.\nE. Intraventricular hemorrhage may cause apnea in preterm and term infants. It may be\nassociated with a decreasing hematocrit. Head ultrasound will reveal the hemorrhage."
  },
  {
-  "id": "QB_qb-16240",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "Which of the following genetic diseases is incorrectly linked with its transmission pattern?",
-  "options": [
-   "Cystic fibrosis - autosomal recessive",
-   "Achondroplasia - autosomal dominant",
-   "Neurofibromatosis type 1 - autosomal dominant",
-   "Hemophilia - X-linked dominant",
-   "Duchenne muscular dystrophy - X-linked recessive"
-  ],
-  "correct": 3,
-  "rationale": "Hemophilia A (factor VIII deficiency), which affects about 80% of hemophilic patients, and\nhemophilia B (factor IX deficiency) have identical clinical manifestations, screening test\nabnormalities, and X-linked recessive genetic transmission."
- },
- {
-  "id": "QB_qb-16248",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Cardiology",
-  "text": "Which of the following congenital anomalies usually resolves spontaneously?",
-  "options": [
-   "Genu varus",
-   "Cleft lip",
-   "Clubfoot",
-   "Rigid flat feet",
-   "Developmental dysplasia of the hip"
-  ],
-  "correct": 0,
-  "rationale": "Clinical assessment for Genu varus or bow-leggedness is often made with the legs together\nby measuring the distance between the knees for bowing and the ankles for knock knee\n(genu valgum) deformity. A more accurate measurement would be the tibial femoral angle\nas seen on the standing x-ray. One must be careful that the legs are in neutral rotation when\nthe x-ray is taken, as internal or external rotation will alter this angle.\nPhysiologic bow leg deformity should spontaneously correct by two years of age. No x-rays\nare usually necessary before then. Internal tibial torsion and external rotation contracture of\nthe hips often accompany genu varum and tend to accentuate the deformity.\nTreatment is reassurance and observation. Shoe corrections, splints and exercise programs\ndo not produce any change different than the normal expected spontaneous correction.\n→ Clubfoot is treated with manipulation, serial casting or surgery if it doesn't respond to\nnonsurgical treatments\n→ Developmental dysplasia of the hip must be treated, to prevent the development of\ndegenerative arthritis of the hip (Pavlik harness or surgery).\n→ Cleft lip (cheiloschisis) is a failure of fusion of maxillary and medial nasal processes.\nThe repair of a cleft lip requires surgery.→ Rigid flatfeet are uncommon and may be due to abnormal connections between the bones\nin the foot. Symptoms (pain) can often be relieved using orthotics as the first line of\ntreatment. Occasionally, surgery may be needed to relieve pain symptoms."
- },
- {
   "id": "QB_qb-16251",
   "cat": "Pediatrics",
   "sub": "Growth & Development",
@@ -2278,21 +2173,6 @@
   ],
   "correct": 0,
   "rationale": "Whereas many antibiotics temporarily suppress nasopharyngeal colonization by\nHaemophilus influenzae type b, only rifampin is effective in eradicating the organism. It should therefore be administered to all attendees and staff of a day-care facility in which\ntwo or more children have been diagnosed with disease caused by H. influenzae, regardless\nof previous immunization status. The patients should also receive rifampin before returning\nto the center. Prophylaxis after a single case is controversial."
- },
- {
-  "id": "QB_qb-17035",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "Nontypeable Haemophilus influenzae is frequently responsible for:",
-  "options": [
-   "Septic arthritis in young children",
-   "Epiglottitis in older children",
-   "Recurrent otitis media in children",
-   "Meningitis in college students",
-   "Cellulitis in toddlers"
-  ],
-  "correct": 2,
-  "rationale": "Nontypeable (unencapsulated strains) Haemophilus influenzae is a significant pathogen in\nchildren, causing otitis media, sinusitis, conjunctivitis, pneumonia, and occasionally\ninvasive infections. H. influenzae type b conjugate vaccines have no effect on infections\ncaused by nontypeable strains because nontypeable strains are nonencapsulated.\nApproximately, one-third of episodes of otitis media are caused by nontypeable H.\ninfluenzae, which is the most common cause of recurrent otitis media.\n→ Epiglottitis is classically associated with Haemophilus influenzae type b (Hib) infection.\n→ Bacterial meningitis in college students is typically caused by Neisseria meningitides.\n→ The most common bacterial causes of cellulitis include: Group A beta-hemolytic\nstreptococcus, Streptococcus pneumoniae, Staphylococcus aureus, and Methicillin-resistant\nstaphylococcus aureus (MRSA).\n→ Children with septic arthritis are more likely than adults to be infected with Group B\nstreptococcus or Haemophilus influenza, if they have not been vaccinated.\nNote: In infants and young children, H. influenzae type b (Hib) causes bacteremia,\npneumonia, epiglottitis and acute bacterial meningitis. Unencapsulated H. influenzae strains\nare unaffected by the Hib vaccine and cause otitis media, conjunctivitis, and sinusitis in\nchildren, and are associated with pneumonia."
  },
  {
   "id": "QB_qb-16403",
@@ -2505,21 +2385,6 @@
   "rationale": "Cytomegalovirus (CMV) is the leading infectious cause of congenital sensorineural\ndeafness and occurs in up to 2.2% of newborns. It is the leading cause of congenital hearing\nloss. The virus is transmitted by contact with infected blood, urine, or saliva, or by sexual\ncontact. Risk factors for CMV include low socioeconomic status, birth outside North\nAmerica, first pregnancy prior to age 15, a history of cervical dysplasia, and a history of\nsexually transmitted diseases. Infection can be primary or a reactivation of a previous\ninfection. While the greatest risk of infection is during the third trimester, those occurring in\nthe first trimester are the most dangerous to the fetus."
  },
  {
-  "id": "QB_qb-17411",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Cardiology",
-  "text": "Which of the following is not true of congenital cytomegalovirus (CMV) infection?",
-  "options": [
-   "With acute fulminant infection, CMV may present with hepatosplenomegaly, petechiae,\njaundice, intrauterine growth retardation, thrombocytopenia, and elevated direct\nhyperbilirubinemia",
-   "Periventricular calcifications may be present",
-   "Child may develop mental retardation",
-   "There is no evidence of hearing loss",
-   "Microcephaly may be present at birth"
-  ],
-  "correct": 3,
-  "rationale": "Hearing loss (choice D) is the most common sequela of congenital CMV infections and\nshould be screened for as soon as the diagnosis is entertained.\nA. Acute fulminant CMV infections in the neonate present with multiorgan involvement.\nCMV affects the liver presenting with elevated direct bilirubin and transaminases. It also\ncauses hepatosplenomegaly with petechiae related to abnormal spleen sequestration and\nthrombocytopenia.\nB. Periventricular calcifications are a classic finding on head ultrasound or CT of the head\nwith congenital CMV infections, but calcifications may occur anywhere in the brain.\nC. Mental retardation is common and related to both microcephaly, central nervous system\ncalcifications, and neurologic dysfunction from primary CMV infection.\nE. Microcephaly is not specific for congenital CMV infections but may be seen in up to 15%\nof patients."
- },
- {
   "id": "QB_qb-16778",
   "cat": "Pediatrics",
   "sub": "Growth & Development",
@@ -2670,21 +2535,6 @@
   "rationale": "The first priority in a comatose, unresponsive, vomiting patient is management of airway,\nbreathing, and circulation (ABC’s). Establishment of a secure airway is the first and most\nimportant step.\nA. Syrup of ipecac should not be used in comatose patients.\nB. It will be important to learn what medicines have been ingested, but this is not the first\npriority.\nC. Gastric lavage is not likely to be beneficial more than 60 minutes after an ingestion. In\norder to prevent pulmonary aspiration, gastric lavage should never be performed in a\ncomatose patient prior to placing an endotracheal tube.\nE. This child will require admission to an intensive care unit after stabilization."
  },
  {
-  "id": "QB_qb-17367",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Neurology",
-  "text": "Which of the following is not true of Erb’s palsy?",
-  "options": [
-   "The affected arm is adducted and internally rotated with the elbow extended, the forearm\nis in pronation, and the wrist is flexed",
-   "It affects the fourth and fifth cervical spinal nerves",
-   "The Moro, biceps, and radial reflexes are absent on the affected side",
-   "It can result from traction on the head, neck, and arms of large infants during a vaginal\ndelivery",
-   "The grasp reflex is intact"
-  ],
-  "correct": 1,
-  "rationale": "In Ebr's palsy, the fifth and sixth cervical spinal nerves are affected.\nB. Frequently seen with large, hypotonic infants that require increased traction on the head\nand neck during a vaginal delivery.\nC. The grasp reflex is not affected and should be intact.\nD. Because of the brachial plexus injury in C5 and C6 spinal nerves, the Moro, biceps, and\nradial reflexes are absent on the injured side.\nE Because of the brachial plexus injury in C5 and C6 spinal nerves, the neonate’s arm\nwould be adducted and internally rotated with the elbow extended, the forearm in pronation,\nand the wrist in flexion."
- },
- {
   "id": "QB_qb-17382",
   "cat": "Pediatrics",
   "sub": "Pediatric Cardiology",
@@ -2820,21 +2670,6 @@
   "rationale": "This boy has fragile X syndrome, an X-linked disorder caused by expansion of a\ntrinucleotide repeat region in the FMR-1 gene on chromosome Xq. Mothers of affected\npatients are obligate gene carriers with an intermediate size gene expansion and may have\nmild learning and behavior problems.\n→ Both parents are gene carriers only in autosomal recessive conditions.\n→ Boys with fragile X syndrome have normal genitalia and may develop macroorchidism at\npuberty.\n→ In an X-linked condition, there is a 50% recurrence risk for brothers to be affected, but a\nmuch lesser risk for sisters.→ Fragile X chromosome analysis will reveal a “fragile site” on one X chromosome, not an\nextra chromosome DNA analysis of the CGG repeat region of the FMR-1 gene is now the\npreferred testing method."
  },
  {
-  "id": "QB_qb-18028",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "Fragile X syndrome is associated with each of the following characteristics, except:",
-  "options": [
-   "Involves the long arm of the X chromosome",
-   "Can be diagnosed with a blood test",
-   "More common in females",
-   "Most common form of inherited mental retardation",
-   "Treatment is limited to symptomatic management"
-  ],
-  "correct": 2,
-  "rationale": "Fragile X syndrome is more common in males than females, affecting 1 in 2000 and 1 in\n4000, respectively. It is the most common inherited form of mental retardation and second\nonly to Down’s syndrome as a cause of mental impairment. As the name implies, the\nsyndrome is the result of a fragile site on the long arm of the X chromosome attributed to\nthe excess amplification of the trinucleotide CGG sequence. It is thought that the protein\nproduced by this gene is responsible for guiding the connections between neurons involved\nin learning and memory. The symptoms of this pervasive developmental disorder include\nmental retardation ranging from learning disabilities to severe intellectual impairment,\nhyperactivity, unstable mood, and autistic-like behaviors. The diagnosis can now be made\nby a DNA probe to pinpoint the defective gene. Presently gene repair is not possible, so\ntreatments include behavioral and pharmacologic management of the symptoms."
- },
- {
   "id": "QB_qb-17439",
   "cat": "Pediatrics",
   "sub": "Growth & Development",
@@ -2893,21 +2728,6 @@
   ],
   "correct": 0,
   "rationale": "Low urine 24-hour calcium levels or a low urine calcium to urine creatinine ratio is not\ncharacteristic of primary hyperparathyroidism. This finding should suggest familial\nhypocalciuric hypercalcemia (FHH). Awareness of this condition is important to avoid\nunnecessary surgery.\n→ Serum chloride (choice C) tends to be high normal or mildly elevated.\n→ Alkaline phosphatase (choice D) may be elevated in more severe cases, while serum\nphosphate levels (choice B) tend to be low.\n→ The parathyroid hormone level (choice E) may be mildly elevated. Parathyroid hormone\nis elevated in hyperparathyroidism."
- },
- {
-  "id": "QB_qb-17933",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "The physician counseling a 4-year-old child about the death of a loved one should keep in\nmind that children in this age group:",
-  "options": [
-   "Should usually be told the loved one is having a long sleep",
-   "Often believe they are somehow responsible for the death",
-   "Often feel no sense of loss",
-   "Should not attend a funeral",
-   "Usually accept the finality of death with little question"
-  ],
-  "correct": 1,
-  "rationale": "Children from the ages of 2 to 6 often believe they are somehow responsible for the death of\na loved one. The emotional pain may be so intense that the child may react by denying the\ndeath, or may somehow feel that the death is reversible. If children wish to attend a funeral,\nor if their parents want them to, they should be accompanied by an adult who can provide\ncomfort and support. Telling a child the loved one is asleep or that he or she “went away”\nusually creates false hopes for return, or it may foster a sleep phobia."
  },
  {
   "id": "QB_qb-17953",
@@ -3210,36 +3030,6 @@
   "rationale": "Glomerulonephritis generally presents as a set of findings that includes hematuria, edema,\nand often hypertension. It is caused by a number of disorders that are all characterized by\nglomerular injury accompanied by inflammation. In some cases, it may progress to renal\nfailure. Treatment is mainly supportive, because there is no specific therapy for renal\ndisease. When acute glomerulonephritis is associated with chronic infections, the underlying\ninfections must be treated.→ Nephritis treatment involves a diet that is low in protein and sodium (choice B), and may\nbe necessary until kidney function recovers.\n→ Diuretics (choice A) may be prescribed to help the kidneys excrete excess sodium and\nwater and to treat high blood pressure.\n→ Other agents useful in treating hypertension include calcium channel blockers (choice E)\nand nitroprusside and angiotensin converting enzyme inhibitors.\n→ Most of acute glomeulonephritis patients have a recent streptococcal infection and are\ntreate with penicillin (choice C), even though this antibiotic doesn't reduce the risks of\nglomerulonephritis development after 36 hours of clinical presentation, it is still useful to\ncontrol symptoms of the throat and to prevent spread of infection to close contacts.\nGlucocorticoids (choice D) are usually not indicated for acute glomerulonephritis and are\nonly used in rare cases that develop into rapidly progressive glomerulonephritis. Therefore,\nglucocorticoids was the only treatment that is not generally indicated for patients with acute\nglomerulonephritis."
  },
  {
-  "id": "QB_qb-15741",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "What is the most common complication of juvenile rheumatoid arthritis?",
-  "options": [
-   "Nephritis",
-   "Vasculitis",
-   "Iridocyclitis",
-   "Hepatitis",
-   "Macrognathia"
-  ],
-  "correct": 2,
-  "rationale": "Juvenile rheumatoid arthritis (JRA) is a rheumatic disease that begins at or before age 16.\nArthritis, fever, rash, adenopathy, splenomegaly, and iridocyclitis are typical of some forms.\nPatients with JRA can have joint stiffness, swelling, effusion, pain, and tenderness. JRA\nmay interfere with growth and development. Micrognathia (receded chin) due to early\nclosure of mandibular epiphyses may occur. Iridocyclitis may develop, which may cause\nconjunctival injection, pain, and photophobia but can be asymptomatic; scarring and\nglaucoma with band keratopathy can result. Diagnosis is clinical. Treatment involves NSAIDs and often disease-modifying\nantirheumatic drugs."
- },
- {
-  "id": "QB_qb-16228",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "Which of the following is not required for a diagnosis of juvenile rheumatoid arthritis?",
-  "options": [
-   "Arthritis lasting for at least 6 weeks",
-   "Other causes of arthritis excluded",
-   "Arthritis in at least one joint",
-   "Positive rheumatoid factor",
-   "Onset before the age of 16"
-  ],
-  "correct": 3,
-  "rationale": "Juvenile rheumatoid arthritis (JRA) should be suspected in children with symptoms of\narthritis, signs of iridocyclitis, generalized adenopathy, splenomegaly, or unexplained fever\nlasting more than a few days, or rash. Diagnosis is primarily clinical. Patients suspected of\nhaving JRA should be tested for rheumatoid factor (RF), antinuclear antibodies (ANA), and\nESR as these tests may be helpful in diagnosing JRA and distinguishing its subtypes. In\nStill's disease, RF and ANA are absent. In pauciarticular-onset JRA, ANA are present in up\nto 75%. In polyarticular-onset JRA, RF usually is negative, but in some patients, mostly\nadolescent girls, it can be positive."
- },
- {
   "id": "QB_qb-15454",
   "cat": "Pediatrics",
   "sub": "General Pediatrics",
@@ -3328,21 +3118,6 @@
   ],
   "correct": 1,
   "rationale": "This is a classic presentation for Turner syndrome. In Turner syndrome (gonadal\ndysgenesis), girls are born with one of the two X chromosomes partially or completely\nmissing. A karyotype will reveal her chromosome profile to be 45,X.\nGirls with Turner syndrome have a webbed neck, a low hairline at the back of the neck, a\nbroad chest with wide-spaced nipples, and poorly developed nails.\nAs a girl with Turner syndrome gets older, she has no menstrual periods (amenorrhea), and\nthe breasts, vagina, and labia remain childlike rather than undergoing the changes of\npuberty. A girl or woman with Turner syndrome is virtually always short; obesity is\ncommon."
- },
- {
-  "id": "QB_qb-15788",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "All of the following are associated with Turner syndrome, except:",
-  "options": [
-   "Hirsutism",
-   "Amenorrhea",
-   "Short stature",
-   "Webbed neck",
-   "Coarctation of the aorta"
-  ],
-  "correct": 0,
-  "rationale": "In Turner syndrome (gonadal dysgenesis), girls are born with one of the two X\nchromosomes partially or completely missing. Many newborns with Turner syndrome have swelling (lymphedema) on the backs of their\nhands and tops of their feet. Swelling or loose folds of skin are often evident over the back\nof the neck. Many other abnormalities often develop, including a webbed neck, a low\nhairline at the back of the neck, a broad chest with wide-spaced nipples, and poorly\ndeveloped nails.\nAs a girl with Turner syndrome gets older, she has no menstrual periods (amenorrhea), and\nthe breasts, vagina, and labia remain childlike rather than undergoing the changes of\npuberty. The ovaries usually do not contain developing eggs. A girl or woman with Turner\nsyndrome is virtually always short; obesity is common.\nOther disorders often develop. Heart defects include narrowing of part of the aorta\n(coarctation of the aorta). Kidney and eye defects, diabetes mellitus, and thyroid diseases\nare common."
  },
  {
   "id": "QB_qb-17408",
@@ -3643,21 +3418,6 @@
   ],
   "correct": 4,
   "rationale": "The five stages of puberty in girls is as follows:\n1 Age Range: Usually 8-11\nIn Stage 1 there are no outside signs of development, but a girl's ovaries are enlarging and\nhormone production is beginning.\n2 Age Range: Usually 8-14. Average: 11-12 The first sign is typically the beginning of breast growth, including \"breast buds.\" A girl may\nalso grow considerable height and weight. The first signs of pubic hair start out fine and\nstraight, rather than curly.\n3 Age Range: Usually 9-15. Average: 12-13\nBreast growth continues, and pubic hair coarsens and becomes darker, but there still isn't a\nlot of it. The body is still growing, and the vagina is enlarging and may begin to produce a\nclear or whitish discharge, which is a normal self-cleansing process. Some girls get their\nfirst menstrual periods late in this stage.\n4 Age Range: Usually 10-16. Average: 13-14\nPubic hair growth takes on the triangular shape of adulthood, but doesn't quite cover the\nentire area. Underarm hair is likely to appear in this stage, as is menarche. Ovulation\n(release of egg cells) begins in some girls, but typically not in a regular monthly routine\nuntil Stage 5.\n5 Age Range: Usually 12-19. Average: 15\nThis is the final stage of development, when a girl is physically an adult. Breast and pubic\nhair growth are complete, and your full height is usually attained by this point. Menstrual\nperiods are well established, and ovulation occurs monthly."
- },
- {
-  "id": "QB_qb-18011",
-  "cat": "Pediatrics",
-  "sub": "Growth & Development",
-  "text": "In normal female pubertal development, which of the following is true?",
-  "options": [
-   "Menarche usually precedes adrenarche",
-   "Regular ovulatory cycles occur about 2 years after menarche",
-   "Menarche usually precedes peak height velocity",
-   "Adrenarche usually precedes thelarche",
-   "Ovulation must occur before menses can begin"
-  ],
-  "correct": 1,
-  "rationale": "The normal stages of female pubertal development in order are: thelarche (breast budding),\nadrenarche (pubic and axillary hair), peak height velocity, and menarche.\nThe age of pubertal change has been getting earlier, with breast development starting\nbetween the ages of 10 and 11 and menarche between the ages of 12 and 13. The mean\ninterval from thelarche to menarche is 2.3 years, with a standard deviation of 1 year. If there is an absence of secondary sexual characteristics by age 14 with no menarche or normal\nsecondary sexual characteristics but no menarche by 16, then the diagnostic workup of\nprimary amenorrhea is necessary.\nA. Thelarche is before adrenarche.\nB. Menarche is the final event in the process.\nC. Peak height velocity is about 1 year before the onset of menarche.\nE. Often the first bleeding is not ovulatory."
  },
  {
   "id": "QB_qb-15618",
@@ -3990,21 +3750,6 @@
   "rationale": "The clinical scenario described above would point to a diagnosis of Nephritic Syndrome.\nThe most likely cause of it in this particular patient would be Postinfectious\nGlomerulonephritis, which is caused by prior infection with specific nephritogenic strains of\ngroup A beta-hemolytic streptococcus. This disease tends to affect children between 5 and\n12 years old, as well as adults over 60 years of age.\nTypically, it would take between 1 and 3 weeks to develop postinfectious\nglomerulonephritis after having pharyngitis, while it would take between 3 and 6 weeks\nafter having a skin infection.\nThe clinical manifestations usually include, gross hematuria, edema and hypertension.\nLaboratory findings include: hematuria with or without red cell cast and non-nephrotic\nrange proteinuria in the urinalysis; increase in creatinine level; and low C3 and normal C4\ncomplement levels (choice D). Anti-streptolysin (ASO), Anti-hyaluronidase (AHase), Anti-streptokinase (ASKase), Anti-nicotinamide-adenine dinucleotidase (anti-NAD) and Anti-DNAse B antibodies are also positive in most of the cases 90 percent in pharyngitis and 80\npercent in skin infection).\n→ Normal C3 level and normal C4 level (choice A) could be found in IgA nephropathy.\n→ Low C3 level and low C4 level (choice B) could be found in Systemic Lupus\nErythematous.\n→ Normal C3 level and low C4 level (choice C) could be found in Membranoproliferative\nglomerulonephritis.\n→ Very high levels of C3 (choice E) can be found in hematologic malignancies, although it\nis not common.\nOut of these, the only pattern that could rarely be found in a patient with Postinfectious\nglomerulonephritis is Normal C3 and Normal C4. However, 90 percent of the cases show\nlow C3 and normal C4."
  },
  {
-  "id": "QB_qb-15743",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Cardiology",
-  "text": "All of the following are features of Kawasaki disease, except:",
-  "options": [
-   "Skin rash",
-   "Strawberry tongue",
-   "Conjunctivitis",
-   "Fissured lips",
-   "Fever for 1 day"
-  ],
-  "correct": 4,
-  "rationale": "Kawasaki disease is a vasculitis, sometimes involving the coronary arteries, that tends to\noccur in infants and children between ages 1 and 8 years. It is characterized by prolonged\nfever, exanthem, conjunctivitis, mucous membrane inflammation, and lymphadenopathy.\nCoronary artery aneurysms may develop and rupture or cause MI. The illness tends to\nprogress in stages, beginning with fever lasting at least 5 days. Associated signs include\nerythematous macular rash, fissured lips and a red strawberry tongue.\nDiagnosis is by clinical criteria, once the disease is diagnosed, echocardiography is\nperformed. Treatment is aspirin and IV immune globulin. Coronary thrombosis may require\nfibrinolysis or percutaneous interventions."
- },
- {
   "id": "QB_qb-16021",
   "cat": "Pediatrics",
   "sub": "Pediatric Cardiology",
@@ -4125,21 +3870,6 @@
   "rationale": "Von Willebrand's disease (choice D) is a hereditary deficiency of von Willebrand's factor\n(VWF), which causes platelet dysfunction. Bleeding tendency is usually mild. Screening\ntests show a prolonged bleeding time, normal platelet count, and, possibly, a slightly\nprolonged PTT. Diagnosis is based on low levels of VWF antigen and abnormal ristocetin\ncofactor activity. Treatment involves control of bleeding with replacement therapy\n(cryoprecipitate or pasteurized intermediate-purity factor VIII concentrate) or desmopressin.\n→ Hemophilia A (choice A) and hemophilia B (Christmas disease) (choice B) are X-linked\ncongenital bleeding disorders affecting male infants, usually diagnosed through family\nhistory and prolonged PTT. Undiagnosed hemophilia may cause severe bleeding with\ncircumcision. It can also result in significant ecchymosis with minimal trauma or joint and\nmuscle bleeding, usually by the end of infancy or in early childhood. These children have a\nsignificantly prolonged PTT and normal PT. Diagnosis is made through measurement of\nFactor VIII activity for Hemophilia A and Factor IX activity for Hemophilia B.\n→ Activated partial thromboplastin time (aPTT) and international normalized ratio (INR)\nassessments are normal in factor XIII deficiency (choice C).\nWiskott-Aldrich syndrome (choice E) is an X-linked recessive disorder, which is\ncharacterized by immunodeficiency, severely dysfunctional platelets, and thrombocytopenia\nwith microthrombocytes. INR and PTT are normal."
  },
  {
-  "id": "QB_qb-16219",
-  "cat": "Pediatrics",
-  "sub": "Neonatology",
-  "text": "Which of the following is false about neonatal physiologic jaundice?",
-  "options": [
-   "Presentation is on the second or third day of life",
-   "It usually does not continue beyond the first 1-2 weeks of life",
-   "It is mainly due to temporarily impaired hepatic clearance of bilirubin",
-   "It almost always causes kernicterus",
-   "Medications are not usually administered in infants with physiologic neonatal jaundice"
-  ],
-  "correct": 3,
-  "rationale": "Physiologic jaundice is caused by a combination of increased bilirubin production\nsecondary to accelerated destruction of erythrocytes, decreased excretory capacity\nsecondary to low levels of ligandin in hepatocytes, and low activity of the bilirubin-conjugating enzyme uridine diphosphoglucuronyltransferase.\nPhysiological jaundice occurs in approximately 50% of newborns. Its onset is on 2 to 3 days\nof age, with a peak on day 4 to 5, then improves. It disappears usually without treatment by\n1 to 2 weeks of age. It almost never causes kernicterus. Jaundice that is visible during the\nfirst 24 hours of life is likely to be nonphysiologic; further evaluation is suggested.\nMedications are not usually administered in infants with physiologic neonatal jaundice.\nHowever, in certain instances, phenobarbital, an inducer of hepatic bilirubin metabolism,\nhas been used to enhance bilirubin metabolism."
- },
- {
   "id": "QB_qb-17222",
   "cat": "Pediatrics",
   "sub": "Growth & Development",
@@ -4198,21 +3928,6 @@
   ],
   "correct": 2,
   "rationale": "5% permethrin cream is the drug of choice for scabies treatment, especially in infants over\nage 2 months and small children. It is more effective than crotamiton in treating symptoms\nand reducing chances of secondary bacterial infection. This agent is highly effective,\nminimally absorbed, and minimally toxic."
- },
- {
-  "id": "QB_qb-17142",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "Which one of the following is true concerning scabies?",
-  "options": [
-   "The absence of a history of itching among family members excludes the diagnosis",
-   "It is typically spread by contact with infected bedding",
-   "The distribution of lesions is the same in adults and children",
-   "The classic diagnostic sign is the mite burrow",
-   "Recurrence of symptoms after treatment indicates another diagnosis"
-  ],
-  "correct": 3,
-  "rationale": "The mite burrow confirms the diagnosis of scabies, but can be missed if the skin is\nexcoriated. Scabies spreads by direct skin contact, and is seldom spread by transfer from\nbedding. Children frequently have scabies lesions on the face or neck, while this rarely\nhappens in adults. Scabies infections usually cause itching among several family members,\nbut they may not admit it. Scabies can recur after treatment, usually because of incorrect or\ninsufficient application of the treatment."
  },
  {
   "id": "QB_qb-15829",
@@ -4680,21 +4395,6 @@
   "rationale": "A herald patch followed weeks later by asymptomatic oval erythematous patches with collarette scale in a Christmas-tree distribution on the back is classic pityriasis rosea. Tinea corporis usually has fewer annular lesions with an active scaly border and central clearing. Lichen planus causes pruritic purple polygonal papules, often with wrist and mucosal involvement. Psoriasis favours elbows, knees, scalp, and sacrum with thicker silvery scale, while seborrheic dermatitis involves scalp, nasolabial folds, and presternal areas. Pityriasis rosea is self-limited and needs reassurance and symptomatic care."
  },
  {
-  "id": "QB_qb-16098",
-  "cat": "Pediatrics",
-  "sub": "Neonatology",
-  "text": "Which of the following is true about congenital heart block in neonatal lupus\nerythematosus?",
-  "options": [
-   "Neonatal lupus is a much more common cause of heart block presenting after the\nneonatal period",
-   "It is associated with maternal anti-Ku autoantibodies",
-   "The risk of mortality is small",
-   "The majority of patients will require a pacemaker",
-   "It is transient"
-  ],
-  "correct": 3,
-  "rationale": "In severe cases, surgical implantation of a pacemaker, along with the correction of structural\nabnormalities in the heart, may be necessary. Congenital heart block, an important\nmanifestation of neonatal lupus erythematosus (NLE) that carries a poor prognosis, may\nmerit preventive therapy in pregnancy during fetal cardiac development. It should be\nconsidered in pregnant women with systemic lupus erythematosus who are anti-SSA/Ro\nantibody positive and have previous children with congenital heart block.\nCongenital complete heart block is the most serious manifestation of NLE. NLE is\nresponsible for 80 to 95 % of all cases of congenital complete heart block diagnosed in utero or in the neonatal period. NLE is a much less common cause of heart block presenting after\nthe neonatal period.\nA general management plan of pregnancy in mothers with systemic lupus erythematosus\nincludes treatment of disease flares using drugs that are effective but also safe for the fetus.\nSuch an approach may diminish or reduce the prevalence of complete heart block associated\nwith NLE. Corticosteroids and some immunosuppressive drugs are sometimes used, but\nlong-term outcome data in children exposed to immunosuppressive drugs in utero is\nlacking."
- },
- {
   "id": "QB_qb-16115",
   "cat": "Pediatrics",
   "sub": "Pediatric Cardiology",
@@ -4860,21 +4560,6 @@
   "rationale": "Absence of blood in the diarrheal stools should point you away from the diagnosis of\nNecrotizing Enterocolitis (NEC). Trace guaiac positivity to grossly bloody stools may be\npresent with NEC.\nA. A fixed position loop of bowel, ileus, on abdominal films is consistent with NEC.\nPneumatosis cystoids intestinalis is the radiologic hallmark. Thickened bowel wall, gross\nperforation with free air, and hepatic venous air may also be seen.\nB. Temperature instability is a non-specific sign in neonates but is frequently seen with\nNEC. It may also be seen with prematurity alone or with sepsis.\nC. Increased gastric aspirates are seen secondary to the development of an ileus. When NEC\nis suspected, feeds should be discontinued immediately.\nD. Oliguria may be seen in the presence of hypotension and decreased renal perfusion."
  },
  {
-  "id": "QB_qb-17396",
-  "cat": "Pediatrics",
-  "sub": "Growth & Development",
-  "text": "Which of the following is true of neonates exposed to intrauterine maternal cocaine use?",
-  "options": [
-   "They are seldom premature",
-   "Cocaine addicted neonates have normal sleep patterns",
-   "They are frequently large for gestational age (LGA)",
-   "Their risk for sudden infant death syndrome (SIDS) is equal to that of infants not\nexposed to intrauterine drugs",
-   "They are at increased risk of early onset necrotizing enterocolitis (NEC)"
-  ],
-  "correct": 4,
-  "rationale": "Due to the alteration of blood flow and vasoconstriction associated with cocaine, these\ninfants are at increased risk of early onset necrotizing enterocolitis (NEC).\nA. These neonates are frequently small for gestational age (SGA) since cocaine is a\npowerful anorexic in the mothers. It also acts as a potent vasoconstrictor and frequently\nproduces placental insufficiency.\nB. Cocaine-exposed infants have a 3-7 times higher risk for SIDS.\nD. Cocaine is a common cause of preterm labor and spontaneous abortions.\nE. Cocaine-addicted neonates may have abnormal sleep patterns with an inability to be\nconsoled."
- },
- {
   "id": "QB_qb-16223",
   "cat": "Pediatrics",
   "sub": "Child Protection & Adolescent Health",
@@ -4948,21 +4633,6 @@
   ],
   "correct": 3,
   "rationale": "Fever is a minor criterion. The five major criteria are chorea, carditis, erythema marginatum,\nsubcutaneous nodules, and migratory polyarthritis. The diagnosis of rheumatic fever\nrequires the presence of either two major criteria, or one major criterion and two minor\ncriteria, plus evidence of an antecedent streptococcal infection (throat culture, rapid antigen\ntest or elevated or increasing streptococcal antibody test). Minor criteria include fever,\narthralgia, prolonged PR interval, and elevation of acute phase reactants.\nB. Sydenham’s chorea occurs in 10-15% of patients with acute rheumatic fever (ARF).\nC. This is the most serious manifestation of ARF characterized by pancarditis. Endocarditis\naffecting the aortic and mitral valves can lead to acute regurgitation and long-term valvular\nstenosis.\nD. Occurs in < 3% of patients with ARF. It consists of erythematous macular lesions with\npale centers that are not pruritic. It occurs primarily on the trunk and extremities, not the\nface.\nE. Occurs in < 1% of patients with ARF. Approximately 1 cm nodules may be palpated\nalong extensor tendon surfaces and correlates with significant rheumatic heart disease.Rheumatic Fever"
- },
- {
-  "id": "QB_qb-16230",
-  "cat": "Pediatrics",
-  "sub": "Growth & Development",
-  "text": "Which of the following statements about precocious puberty is true?",
-  "options": [
-   "All girls with breast development before age 10 require karyotyping for Turner syndrome",
-   "The cause is never found in most cases",
-   "The children are always shorter than average",
-   "Ketoconazole is the treatment of choice for females",
-   "The incidence is the same for males and females"
-  ],
-  "correct": 1,
-  "rationale": "Precocious puberty is onset of sexual maturation before age 8 in girls or age 9 in boys. The\nonset of puberty is normally triggered by the hypothalamus (the area of the brain that helps\ncontrol pituitary gland function). It signals the pituitary gland (a pea-sized gland near the\nbase of the brain) to release hormones that stimulate the ovaries (in girls) or testicles (in\nboys) to make sex hormones.\nSometimes, precocious puberty stems from a structural problem in the brain (such as a\ntumor), brain injury due to head trauma, an infection (such as meningitis), or a problem in\nthe ovaries or thyroid gland that triggers the onset of puberty ahead of schedule - but this\nusually isn't the case.\nFor the majority of girls, there's no underlying medical problem - they simply start puberty\ntoo early for no known reason. In boys, the condition is less common, and more likely to be\nassociated with an underlying medical problem than it is in girls.\nIn about 5% of boys, precocious puberty is inherited. Starting puberty early can be passed to\nthe son from the father or to the son from the maternal grandfather through the mother (who\nwill not be affected by the disorder). But less than 1% of girls affected by precocious\npuberty have inherited the condition."
  },
  {
   "id": "QB_qb-16244",
@@ -5400,21 +5070,6 @@
   "rationale": "Seatbelts are designed for adults and older children. Once a child can sit all the way against\nthe vehicle seat back with legs bent comfortably over the edge of the seat, and with the\nshoulder belt flat across the shoulder and chest, he or she is ready to move from the booster\nseat to the vehicle seatbelt.\nOne should make sure the shoulder strap lies across the child's shoulder and the middle of\nthe chest (not the neck or face), and the lap belt crosses over the hips (not the stomach).\nChildren under 13 years of age are safest in the back seat. Never put two children in the\nsame seatbelt or place the shoulder strap behind the child's back.\nUse a seatbelt for every trip.\n-36 kg (80 lb.), or 145 cm (4', 9”) tall or 8 years old\n-One person. One seatbelt\n[for more info refer to Ministry on Transportation website, ON --> http://\nwww.mto.gov.on.ca/english/safety/carseat/choose.shtml]"
  },
  {
-  "id": "QB_qb-17148",
-  "cat": "Pediatrics",
-  "sub": "Growth & Development",
-  "text": "Which one of the following is a contraindication to participation in contact sports?",
-  "options": [
-   "Mononucleosis",
-   "Gastroesophageal reflux",
-   "Essential hypertension",
-   "Sickle cell trait",
-   "Atrial septal defect"
-  ],
-  "correct": 0,
-  "rationale": "Mononucleosis (choice A) is the only contraindication for contact sport out of the choices\ngiven in this question. It is a clinical syndrome consisting of fever, pharyngitis, and\nadenopathy caused by Epstein-Barr virus. It is commonly seen in adolescents and young\nadults.It is primarily diagnosed by observation of symptoms, but suspicion can be confirmed\nby diagnostic tests such as heterophile antibody tests.Mortality and morbidity rates due to\nuncomplicated primary EBV infectious mononucleosis are low. The rare cases of attributed\nmortality are usually related to spontaneous splenic rupture. Contact sports increase risks of\nsplenic rupture in these patients, therefore, they should be avoided.\n→ Gastroesophageal reflux (choice B) is not a contraindication for contact sports.\n→ Essential hypertension (choice C ) can improve with watching diet and exercise. While\nexercise doesn't necessarily have to be contact sport, this is also a form of physical activity\nthat would be beneficial in hypertension management.→ Sickle cell trait (choice D) almost never causes clinical disease. Occasionally hematuria\nmay be noted in patients with sickle cell disease, but it is not a condition that requires to\navoid contact sports.\n→ Atrial septal defect (choice E) is usually asymptomatic and is not a contraindication for\ncontact sports."
- },
- {
   "id": "QB_qb-17401",
   "cat": "Pediatrics",
   "sub": "General Pediatrics",
@@ -5443,21 +5098,6 @@
   ],
   "correct": 0,
   "rationale": "The most widely accepted definition of infantile colic is the Wessel definition, which\ndescribes colic as “unexplained paroxysmal bouts of fussing and crying that lasted > 3 hours\na day, for > 3 days a week, for > 3 weeks duration.” The absence of vomiting and the\nnormal stools make the other diagnoses unlikely."
- },
- {
-  "id": "QB_qb-17193",
-  "cat": "Pediatrics",
-  "sub": "Growth & Development",
-  "text": "Little League elbow refers to a problem located over the:",
-  "options": [
-   "olecranon",
-   "lateral epicondyle",
-   "medial epicondyle",
-   "capitellum",
-   "ulnar groove"
-  ],
-  "correct": 2,
-  "rationale": "Little League elbow is an apophysitis of the medial epicondyle of the elbow. It occurs in\nthrowing athletes between 9 and 12 years of age, and causes elbow pain during throwing. It\nmay also affect velocity and control. It may cause pain and swelling in the arm and/or\nelbow, but the diagnosis should be considered in throwing athletes with elbow pain even if\nsymptoms are minimal."
  },
  {
   "id": "QB_qb-17219",
@@ -5518,21 +5158,6 @@
   ],
   "correct": 0,
   "rationale": "Primary amenorrhea is absence of menstruation by age 14 in women without secondary\nsexual characteristics or absence of menstruation by age 16 in women with secondary\nsexual characteristics. Because this patient had no secondary sexual characteristics, her FSH\nand LH levels were measured. The fact that both are low indicates hypogonadotropic\nhypogonadism. The most common cause for this situation in girls with primary amenorrhea\nis constitutional delay of growth and puberty. A detailed family history might help confirm\nthis etiology, because it is often familial. Watchful waiting (choice A) is appropriate for this\nproblem.\n→ Karyotype analysis (choice B) would be the next step in diagnosis if FSH and LH were\nelevated, indicating hypergonadotropic hypogonadism, which could be associated with\n46,XX and premature ovarian failure, or 45,XO and Turner's syndrome.\n→ Ultrasonography (choice C) would be appropriate if secondary sexual characteristics\nwere present and would identify whether the uterus is absent or abnormal, and whether an\noutflow obstruction exists.\n→ The hormone challenge tests (choice D) and pregnancy test (choice E) are used to\nevaluate secondary amenorrhea.Amenorrhea"
- },
- {
-  "id": "QB_qb-17283",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "A 14-year-old Hispanic female presents with a dark spot on her right lateral chest (see\nImage). Her mother says the lesion has been there for “years.”\nWhich one of the following would be most appropriate initially?",
-  "options": [
-   "An FSH level",
-   "A cosyntropin test",
-   "Observation only",
-   "A biopsy of the lesion",
-   "A yearly skin survey and photographs"
-  ],
-  "correct": 2,
-  "rationale": "This is a classic presentation of an accessory nipple that requires only observation. These\ncongenital remnants of the “mammary lines” may be found on both the anterior and\nposterior chest walls. This lesion has no propensity to malignancy or endocrine\nrelationships."
  },
  {
   "id": "QB_qb-17381",
@@ -5608,21 +5233,6 @@
   ],
   "correct": 3,
   "rationale": "Roseola is characterized by 3 days of high fever, which disappears suddenly as the typical\nrash appears. Roseola is typically characterized by a history of 3 days of high fever (often\nup to 40°C) followed by rapid defervescence and a characteristic rash (fades within a few\nhours to 2 d) which is:\n-Maculopapular or erythematous\n-Typically beginning on the trunk and may spread to involve the neck and extremities\n-Nonpruritic\n-Blanches on pressure\nA. Rubella is typically only a 3-day illness and the rash would already be present.\nB. Children are unlikely to have fever with erythema infectiosum.\nC. Erythema toxicum is a common normal newborn rash.\nE. This diagnosis is unlikely because the child is acting well between fevers and does not\nappear toxic; he is also not seriously ill after a 3-day history of illness."
- },
- {
-  "id": "QB_qb-17406",
-  "cat": "Pediatrics",
-  "sub": "Growth & Development",
-  "text": "Which of the following is not a direct cause of proportionate short stature?",
-  "options": [
-   "Malnutrition",
-   "Rickets",
-   "Teratogen exposure in utero",
-   "Turner's syndrome",
-   "Constitutional growth delay"
-  ],
-  "correct": 1,
-  "rationale": "Rickets (choice B) is a cause of disproportionate short stature. This condition predominantly\naffects the long bones and results in disproportionate growth of the extremities compared\nwith the trunk.\n→ Malnutrition (choice A) is commonly associated with proportionate short stature.\n→ Teratogen exposure (choice C), intrauterine growth retardation, and placental\ndysfunction are prenatal causes of proportionate short stature.\n→ Turner’s syndrome (choice D) and trisomy 21 are chromosomal causes of proportionate\nshort stature.\n→ Constitutional delay (choice E) is one of the most common causes of proportionate short\nstature."
  },
  {
   "id": "QB_qb-17420",
@@ -5728,21 +5338,6 @@
   ],
   "correct": 4,
   "rationale": "I.M. Ceftriaxone is considered adequate prophylaxis for meningococcus and is often\npreferred in the pregnant woman.\nB. Four doses of rifampin given 12 hours apart are considered adequate prophylaxis for\nmeningococcus.\nC. Terminal complement studies (not High-resolution chromosomal studies) are ordered for\npatients with recurrent disease to rule out complement deficiencies, as these patients are\nmore susceptible to meningococcal disease.\nD. The meningococcal vaccine is given to those patients who are without a spleen, are\nfunctionally asplenic (sickle cell), have a terminal complement deficiency, are living in a\ndormitory environment, or are in the midst of an epidemic.E. Respiratory isolation may be discontinued after 24 hours of appropriate antibiotic\ntherapy."
- },
- {
-  "id": "QB_qb-17435",
-  "cat": "Pediatrics",
-  "sub": "Growth & Development",
-  "text": "In males, the initiation sequence of sexual development is:",
-  "options": [
-   "Pubic hair, testicular enlargement, penile enlargement, height growth spurt",
-   "Testicular enlargement, penile enlargement, pubic hair, height growth spurt",
-   "Pubic hair, height growth spurt, penile enlargement, testicular enlargement",
-   "Penile enlargement, testicular enlargement, height growth spurt, pubic hair",
-   "Testicular enlargement, height growth spurt, penile enlargement, pubic hair"
-  ],
-  "correct": 1,
-  "rationale": "In boys, sexual changes begin with growth of the scrotum and testes, followed by\nlengthening of the penis and growth of the seminal vesicles and prostate. Next, pubic hair\nappears. Axillary and facial hair appears about 2 year after pubic hair. The growth spurt\nusually begins a year after the testes start growing. The median age for 1st ejaculation\n(between 121/2 and 14 year) is affected by psychologic, cultural, and biologic factors. First\nejaculation takes place about 1 year after penis growth accelerates. Gynecomastia, usually in\nthe form of breast buds, is common in young adolescent boys and usually resolves within\nseveral years."
  },
  {
   "id": "QB_qb-17689",
@@ -5938,21 +5533,6 @@
   ],
   "correct": 0,
   "rationale": "This infant has the typical “flea-bitten” rash of erythema toxicum neonatorum (ETN). ETN\nis a benign self-limited eruption occurring primarily in healthy newborns in the early\nneonatal period. Erythema toxicum neonatorum is characterized by macular erythema,\npapules, vesicles, and pustules, and it resolves without permanent sequelae.→ Transient neonatal pustular melanosis (choice B) is most common in black newborns,\nand the lesions lack the surrounding erythema typical of ETN.\n→ Acne neonatorum (choice C) is associated with closed comedones, mostly on the face.\n→ As the infant described is not ill, infectious etiologies (choice D and choice E) are\nunlikely."
- },
- {
-  "id": "QB_qb-18099",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "Which one of the following is true concerning Norwalk virus?",
-  "options": [
-   "Outbreaks occur mostly in settings with large numbers of children, such as schools and\nday-care centers",
-   "Viral shedding continues long after the acute illness",
-   "The virus does not survive long on most environmental surfaces",
-   "An episode of Norwalk gastroenteritis leads to long-lasting immunity",
-   "It is a less common cause of diarrhea in adults than Shigella"
-  ],
-  "correct": 1,
-  "rationale": "Outbreaks of Norwalk gastroenteritis occur in a wide variety of settings, involve all ages,\nand are more likely to involve high-risk groups such as immunocompromised patients or the\nelderly (choice A is incorrect).\nNot only does viral shedding of the Norwalk virus often precede the onset of illness, but it\ncan continue long after the illness has clinically ended (choice B is correct).\nThe virus persists on environmental surfaces and can tolerate a broad range of temperatures\n(choice C is incorrect).\nThere are multiple strains of the virus, so a single infection does not confer immunity, and\nrepeated infections occur throughout life (choice D is incorrect).\nIt is the most common cause of diarrhea in adults (choice E is incorrect)."
  },
  {
   "id": "QB_qb-18332",
@@ -7335,21 +6915,6 @@
   "rationale": "CPS recommends device teaching, trigger review, and a written action plan explaining home treatment and when and where to seek help."
  },
  {
-  "id": "QB_cu-ped-asthma-followup-160",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Pulmonology",
-  "text": "When should asthma control, triggers, symptom recognition, and the action plan be reviewed after discharge?",
-  "options": [
-   "At the annual physical",
-   "Within 4 weeks",
-   "After six months",
-   "No follow-up if symptoms resolve",
-   "Only after another ED visit"
-  ],
-  "correct": 1,
-  "rationale": "Follow-up within 4 weeks permits review of control, triggers, technique, adherence, symptom recognition, and the written action plan."
- },
- {
   "id": "QB_cu-ped-bronch-diagnosis-161",
   "cat": "Pediatrics",
   "sub": "Pediatric Pulmonology",
@@ -7543,21 +7108,6 @@
   ],
   "correct": 3,
   "rationale": "Use isotonic 0.9% sodium chloride with 5% dextrose and monitor serum sodium because of hyponatremia risk."
- },
- {
-  "id": "QB_cu-ped-bronch-suction-174",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "Nasal mucus is interfering with feeding. Which suction strategy is most appropriate?",
-  "options": [
-   "Deep suction every hour",
-   "No nasal care ever",
-   "Gentle superficial nasal suction when needed",
-   "Chest percussion",
-   "Bronchoscopy"
-  ],
-  "correct": 2,
-  "rationale": "Gentle superficial suction may help blocked nares, while deep suctioning has been associated with longer hospitalization."
  },
  {
   "id": "QB_cu-ped-bronch-steroid-175",
@@ -8325,21 +7875,6 @@
   "rationale": "A CENTOR score of at least 3 identifies children who warrant a throat swab. The score guides testing, not automatic treatment."
  },
  {
-  "id": "QB_cu-ped-gas-culture-226",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "Which investigation is the gold standard for confirming GAS pharyngitis?",
-  "options": [
-   "Chest radiograph",
-   "Serum ASO titre",
-   "Nasopharyngeal viral swab",
-   "CBC with differential",
-   "Bacterial culture of a swab from the tonsils and posterior pharyngeal wall"
-  ],
-  "correct": 4,
-  "rationale": "The gold standard is culture from a properly collected swab of the tonsils and posterior pharyngeal wall."
- },
- {
   "id": "QB_cu-ped-gas-radt-227",
   "cat": "Pediatrics",
   "sub": "Pediatric Infectious Disease",
@@ -8458,21 +7993,6 @@
   ],
   "correct": 2,
   "rationale": "Macrolides or clindamycin are options for documented type I hypersensitivity, but regional resistance can reach 20%, so local susceptibility matters."
- },
- {
-  "id": "QB_cu-ped-gas-symptoms-235",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Infectious Disease",
-  "text": "Which adjunct is recommended for pain and fever in uncomplicated GAS pharyngitis?",
-  "options": [
-   "Routine opioid therapy",
-   "Acetaminophen or ibuprofen",
-   "Antibiotics without analgesia",
-   "Routine systemic corticosteroid",
-   "Daily aspirin in young children"
-  ],
-  "correct": 1,
-  "rationale": "Acetaminophen or ibuprofen is recommended for symptom management. Routine corticosteroids are discouraged because evidence quality and safety are concerns."
  },
  {
   "id": "QB_cu-ped-gas-complications-236",
@@ -8998,21 +8518,6 @@
   ],
   "correct": 1,
   "rationale": "For pneumococcus with reduced third-generation cephalosporin susceptibility, CPS recommends ceftriaxone or cefotaxime plus vancomycin and specialist consultation."
- },
- {
-  "id": "QB_cu-ped-meningitis-meningococcus-271",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Infectious Disease",
-  "text": "CSF identifies penicillin-susceptible Neisseria meningitidis. Which definitive antimicrobial is appropriate?",
-  "options": [
-   "Fluconazole",
-   "Metronidazole",
-   "Oral vancomycin",
-   "Trimethoprim-sulfamethoxazole",
-   "IV penicillin G or ampicillin"
-  ],
-  "correct": 4,
-  "rationale": "Penicillin-susceptible meningococcal meningitis can be narrowed to IV penicillin G or ampicillin; ceftriaxone or cefotaxime is an alternative."
  },
  {
   "id": "QB_cu-ped-meningitis-hib-272",
@@ -9690,21 +9195,6 @@
   "rationale": "Either hypertonic saline or mannitol may be used promptly, with critical care consultation and supportive measures."
  },
  {
-  "id": "QB_stage-ped-dka-fluid-type-047",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "Which IV fluid is acceptable for the initial bolus in paediatric DKA?",
-  "options": [
-   "3 percent saline for every child",
-   "Sterile water",
-   "0.9 percent saline or a balanced crystalloid such as Ringer’s lactate",
-   "0.2 percent saline",
-   "D5W alone"
-  ],
-  "correct": 2,
-  "rationale": "Normal saline and balanced crystalloids are acceptable initial isotonic fluids. Balanced solutions may reduce hyperchloremic acidosis."
- },
- {
   "id": "QB_stage-ped-dka-ketone-monitor-048",
   "cat": "Pediatrics",
   "sub": "General Pediatrics",
@@ -9718,21 +9208,6 @@
   ],
   "correct": 3,
   "rationale": "Blood beta-hydroxybutyrate tracks changes in pH and bicarbonate better than urine ketones, which can lag or mislead."
- },
- {
-  "id": "QB_stage-ped-dka-monitoring-049",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "What is the recommended minimum monitoring frequency during an insulin infusion for paediatric DKA?",
-  "options": [
-   "Glucose hourly and laboratory studies at least every 2 hours",
-   "Neurologic status once at admission",
-   "Glucose every 8 hours and electrolytes daily",
-   "CT brain every 2 hours",
-   "No laboratory repetition if symptoms improve"
-  ],
-  "correct": 0,
-  "rationale": "Frequent biochemical and neurologic monitoring is essential. Glucose is checked hourly and broader labs at least every 2 hours during insulin therapy."
  },
  {
   "id": "QB_stage-ped-dka-disposition-050",
