@@ -15,21 +15,6 @@
   "rationale": "This patient is presenting with secondary amenorrhea and headaches. Secondary amenorrhea can be due to pregnancy,\nanatomic defects of the outflow tract, ovarian disorders, and pituitary or hypothalamic disorders. Since this patient has not\nbeen sexually active the last 2 years, pregnancy is ruled out. Her only child was also born 8 years ago, therefore we can\nexclude post-partum amenorrhea or lactation. Her current headaches that are not responsive to acetaminophen should\nmake us suspected of a brain tumor, especially a pituitary adenoma. Prolactinomas are the most common hormone-secreting pituitary tumors and are associated with amenorrhea and headaches. They also commonly cause bitemporal\nhemianopsia from compression of the optic chiasm, which can easily lead to motor vehicle accidents. Prolactinomas also\ncause galactorrhea (choice B) due to their elevated prolactin levels.\n→ Hirsutism (choice A) is a common feature of polycystic ovarian syndrome, another cause of secondary amenorrhea. It\nis also associated with weight gain, diabetes mellitus, and elevated gonadotropin hormones.\n→ Palpitations (choice C) and weight loss (choice D) are commonly seen in hyperthyroidism. While it may also cause\nmenstrual cycle disturbance, the combination of amenorrhea and headaches, should make us think of a brain lesion in the\nfirst place. Large prolactinomas may compress the surrounding normal hormone-secreting pituitary cells and lead to\ndecreased TSH, but clinically, galactorrhea is more likely to be noted in prolactinomas than thyroid disorders.\n→ Pelvic pain (choice E) is incorrect. Causes of amenorrhea and pelvic pain include ectopic pregnancy, polycystic\novarian syndrome, and in rare cases Asherman syndrome. These conditions are less suggestive of headaches combined\nwith amenorrhea than prolactinomas."
  },
  {
-  "id": "QB_qb-15807",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Labour & Delivery",
-  "text": "Which of the following is not associated with Intrauterine Growth Retardation?",
-  "options": [
-   "Maternal cigarette smoking",
-   "Low fundal height",
-   "Maternal short stature",
-   "Decreased blood flow in the uterus and placenta",
-   "Absence of fetal weight gain"
-  ],
-  "correct": 2,
-  "rationale": "Intrauterine growth restriction (IUGR) is a term used to describe a condition in which the fetus is smaller than expected\nfor the number of weeks of pregnancy. Another term for IUGR is fetal growth restriction. Newborn babies with IUGR\nare often described as small for gestational age (SGA). A fetus with IUGR often has an estimated fetal weight less than\nthe 10th percentile.\nMaternal factors associated with IUGR are high blood pressure, chronic kidney disease, advanced diabetes, heart or\nrespiratory disease, malnutrition, anemia, infection, substance abuse (alcohol, drugs) and cigarette smoking.\nFactors involving the uterus and placenta are: decreased blood flow in the uterus and placenta, placental abruption,\nplacenta previa, and infection in the tissues around the fetus.\nFactors related to the developing fetus are: multiple gestation, infection, birth defects and chromosomal abnormality."
- },
- {
   "id": "QB_qb-16141",
   "cat": "Obstetrics & Gynecology",
   "sub": "Labour & Delivery",
@@ -43,21 +28,6 @@
   ],
   "correct": 1,
   "rationale": "Asymmetrical intrauterine growth restriction is shown by relatively preserved head size with a markedly small abdominal circumference, head-to-abdomen ratio above one, estimated weight below the tenth percentile, and reduced amniotic fluid, reflecting placental insufficiency with fetal brain sparing. Symmetrical restriction affects head and abdomen proportionally and more often suggests early insult such as congenital infection, chromosomal anomaly, or severe early placental disease. A congenital anomaly or infection would usually produce symmetrical findings or structural markers. Unknown dates would not explain discordant head-abdomen growth and oligohydramnios. Doppler assessment and delivery planning are the next concerns."
- },
- {
-  "id": "QB_qb-16527",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Labour & Delivery",
-  "text": "The most common maternal cause of fetal growth restriction is:",
-  "options": [
-   "Chronic hypertension",
-   "Alcohol intake",
-   "Autoimmune disease",
-   "Fetal aneuploidy",
-   "Multiple gestation"
-  ],
-  "correct": 0,
-  "rationale": "The most common cause of Fetal Growth Restriction (FGR) is maternal chronic hypertension. Moreover, infants of\nhypertensive mothers have a threefold increase in perinatal mortality compared to infants with FGR who are born to\nnormotensive mothers.\nMaternal causes of FGR include the following:\n- chronic hypertension (choice A)\n- pregnancy-associated hypertension\n- cyanotic heart disease\n- class F or higher diabetes\n- hemoglobinopathies\n- autoimmune disease (choice C)\n- protein-calorie malnutrition\n- smoking\n- substance abuse (choice B)\n- uterine malformations\n- thrombophilias\n- prolonged high-altitude exposure\n→ Fetal genetic abnormalities account for 5 to 20% of FGR. Genetic abnormalities include: aneuploidy (choice D)\n(including triploidy), uniparental disomy, single gene mutations, partial deletions or duplications, ring chromosome, and\naberrant genomic imprinting.\n→ Multiple gestation (choice E) is considered a uteroplacental cause of FGR."
  },
  {
   "id": "QB_qb-16651",
@@ -300,36 +270,6 @@
   "rationale": "Following insertion of either device, a follow-up appointment should be planned after the next menses to address any\nconcerns or adverse effects, ensure the absence of infection, and check the presence of the strings.\nThe most common adverse effects of IUDs are cramping, abnormal uterine bleeding, and expulsion. Adverse effects\nrelated specifically to the hormone-releasing IUD include amenorrhea, acne, depression, weight gain, decreased libido,\nand headache.\nIf the IUD threads are ever not present, a pregnancy test should be performed. When the results are negative, a\ncytobrush can be inserted gently into the cervical canal to locate the threads. If this method is unsuccessful, radiography\nor ultrasonography may be used to locate the IUD.\nWhen the results of the pregnancy test are positive, an ectopic implantation must be ruled out. If the strings are visible\nand the pregnancy is early, the IUD can be removed but with a risk of pregnancy loss. If the strings are not visible,\nultrasonography should be performed to identify the IUD for removal."
  },
  {
-  "id": "QB_qb-17469",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "General Obstetrics & Gynecology",
-  "text": "The main contraceptive action of the copper-based intrauterine device is:",
-  "options": [
-   "Elevation of serum copper level",
-   "Induced abortion",
-   "Production of a spermicidal environment",
-   "Prevention of implantation of the fertilized ovum",
-   "Cessation of ovulation"
-  ],
-  "correct": 2,
-  "rationale": "The main mechanism of the contraceptive action of copper bearing IUDs in the human is as a spermicide. The presence\nof a device in the uterus prompts the release of leukocytes and prostaglandins by the endometrium. These substances are\nhostile to both sperm and eggs; the presence of copper increases the spermicidal effect. Because of the spermicidal\naction of the copper IUD, few, if any, sperm reach the oviduct, and the ovum usually does not become fertilized.\n→ Although there is a local inflammatory reaction, the main effect is spermicidal.\n→ No effect on ovulation occurs from the copper IUD since it is nonhormonal.\n→ See the answer to A.\n→ No change in serum copper level occurs."
- },
- {
-  "id": "QB_qb-17796",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Reproductive Endocrinology & Infertility",
-  "text": "A copper Intra-Uterine Device (IUD) has a contraception efficacy rate of:",
-  "options": [
-   "99%",
-   "80%",
-   "50%",
-   "10%",
-   "1%"
-  ],
-  "correct": 0,
-  "rationale": "Effectiveness of contraceptive methods\nGeneral efficacy of methods:\n• With perfect usage: Abstinence > Hormonal or IUD > condom > withdrawal\n• With typical usage: Abstinence > IUD > Hormonal > condom > withdrawal\nBased on these statistics: if abstinence or surgery are undesirable options, practitioners should promote “patient-independent” modes of contraception (i.e. methods that do not rely on the patient’s preparedness (e.g. condom) or\nmemory (daily pills)…etc. Implantable hormones such as Implanon (available in the US) or IUDs (e.g. Mirena) would\nbe such options.PEARL: Abstinence & IUDs show greater contraception efficacy compared to the typical use of other methods."
- },
- {
   "id": "QB_qb-16415",
   "cat": "Obstetrics & Gynecology",
   "sub": "Postpartum Care",
@@ -343,21 +283,6 @@
   ],
   "correct": 2,
   "rationale": "The causes of galactorrhea are multiple, including intraductal papillomatosis, mammary duct ectasia, empty sella\nsyndrome, hyperprolactinemia, hypothyroidism, and illicit drug ingestion.\nHowever, bilateral galactorrhea, or milk production, can be physiologic for up to 2 years after breastfeeding an infant. It\nis also more likely if there continues to be breast stimulation, such as this woman’s daily expression of milk."
- },
- {
-  "id": "QB_qb-16572",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "General Obstetrics & Gynecology",
-  "text": "Which one of the following is associated with galactorrhea?",
-  "options": [
-   "Hypothyroidism",
-   "Breast cancer",
-   "Fibrocystic breast disease",
-   "Adrenal insufficiency",
-   "Graves’ disease"
-  ],
-  "correct": 0,
-  "rationale": "Galactorrhea, or inappropriate lactation, is a relatively common problem with multiple causes. Systemic disease is one\ncause, the most common being hypothyroidism. Low levels of thyroid hormone result in increased levels of thyrotropin-releasing hormone (TRH), which increases prolactin secretion. Galactorrhea and symptoms of hypothyroidism abate\nwith thyroid hormone replacement therapy.\n→ This condition is not associated with breast cancer (choice B) or fibrocystic disease of the breast (choice C).\n→ Cushing’s disease, rather than adrenal insufficiency (choice D), is associated with galactorrhea.\n→ In Grave's disaese (choice E), there are high levels of circulating thyroid hormone (hypERthyroidism)."
  },
  {
   "id": "QB_qb-17604",
@@ -435,21 +360,6 @@
   "rationale": "In a car accident, the gravid uterus in the third trimester will have a rapid deceleration within the abdominal cavity\nwhich can increase the risk of a placental abruption, as well as uterine rupture. Most cases of abruption occur within 24\nhours of the accident. In this case - the fetal heart tones are absent, her abdominal wall is tense and there is a clinical\nevidence of hypovolemia - one should suspect the more serious condition of uterine rupture. With her vital sign\nchanges, evaluation and correction of DIC as well as maternal blood volume replacement are indicated. The blood loss\nwill continue until the uterus is repaired, therefore, Cesarean delivery of the fetus is indicated.\n→ Ruptured spleen (choice A) can definitely be associated with significant hemorrhage and shock. But, the lower\nabdominal tenderness is more likely to be from a pelvic origin.\n→ Perforated viscus (choice C) is uncommon without penetrating trauma.\n→ Abruption placentae (choice D) is a common occurrence in abdominal trauma of this nature. Due to the absent heart\ntones, tense abdomen, and signs of significant hypovolemia, uterine rupture is more likely.\n→ Ruptured bladder (choice E) is not associated with absent fetal heart tones."
  },
  {
-  "id": "QB_qb-15813",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Labour & Delivery",
-  "text": "Oligohydramnios is associated with which of the following fetal conditions?",
-  "options": [
-   "Anencephaly",
-   "Down syndrome",
-   "Tracheo-esophageal fistula",
-   "Talipes equinovarus (club foot)",
-   "Fetal erythoblastosis"
-  ],
-  "correct": 3,
-  "rationale": "Potter syndrome is a term used to describe the typical physical appearances of a fetus or neonate due to a dramatically\ndecreased amniotic fluid volume oligohydramnios, or absent amniotic fluid anhydramnios, secondary to renal diseases\nsuch as bilateral renal agenesis. Other causes of Potter syndrome can be obstruction of the urinary tract, polycystic or\nmulticystic kidney diseases, renal hypoplasia and rupture of the amniotic sac.\nThe decreased volume of amniotic fluid causes the growing fetus to become compressed by the mother's uterus. This\ncompression can cause many physical deformities of the fetus, most common of which is Potter facies. Lower extremity\nanomalies are frequent in these cases, which often presents with clubbed feet and/or bowing of the legs."
- },
- {
   "id": "QB_qb-16444",
   "cat": "Obstetrics & Gynecology",
   "sub": "Reproductive Endocrinology & Infertility",
@@ -463,21 +373,6 @@
   ],
   "correct": 3,
   "rationale": "Injectable medroxyprogesterone acetate is not causally linked with thromboembolic events. The most common side\neffect is menstrual irregularities; weight gain is also a bothersome side effect. There may be a decrease in HDL-cholesterol and an increase in LDL. The cost is similar to that of combination oral contraceptives."
- },
- {
-  "id": "QB_qb-16745",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Reproductive Endocrinology & Infertility",
-  "text": "Which one of the following is true regarding the use of a diaphragm for contraception?",
-  "options": [
-   "It must be refitted if the patient gains more than 15 lb (6.8 kg)",
-   "Diaphragms are recommended for women with a history of toxic shock syndrome",
-   "The diaphragm should be removed immediately after intercourse",
-   "Use of nonoxynol-9 will prevent HIV",
-   "Diaphragms are made only of latex"
-  ],
-  "correct": 0,
-  "rationale": "The diaphragm is an effective method of contraception if used correctly. A weight change of more than 15 lb (6.8 kg),\npregnancy, or pelvic surgery may necessitate refitting. If used with nonoxynol-9, a diaphragm may actually increase the\nrisk of HIV transmission. Diaphragms are made of latex, but a wide seal rim model made of silicon is available for\nthose who are latex sensitive. Diaphragm use is contraindicated in women with a history of toxic shock syndrome. The\ndiaphragm should remain in place for 6-24 hours after intercourse."
  },
  {
   "id": "QB_qb-17057",
@@ -523,21 +418,6 @@
   ],
   "correct": 0,
   "rationale": "This patient presents with severe preeclampsia, which is defined as the presence of 1 of the following symptoms in a\npregnant patient who has had preeclampsia: systolic blood pressure of 160 mmHg or higher or diastolic blood pressure\nof 110 mmHg or higher on 2 occasions at least 6 hours apart, proteinuria of more than 5 g in a 24-hour collection or\nmore than 3+ on 2 random urine samples collected at least 4 hours apart, pulmonary edema, oliguria (< 400 mL in 24\nhours), persistent headaches, epigastric pain and/or impaired liver function, thrombocytopenia, oligohydramnios,\ndecreased fetal growth, or placental abruption. While this patient’s BP has not been measured twice following these\nguidelines, the persistent headaches and oliguria are sufficient to make a diagnosis of severe preeclampsia. Treatment of\nthis condition consists of lowering BP to 140/90 mmHg and the most common drugs used are hydralazine and labetalol;\nseizure prophylaxis should also be part of treatment to prevent progression to eclampsia. This is accomplished with\nmagnesium sulfate. It is usually given by either the intramuscular or intravenous routes.\nThe effects and toxicity of magnesium sulfate are dose dependent and usually > 4 mg/dl of magnesium sulfate can\naccomplish seizure prophylaxis. Minor side effects such as feeling warm, flushing, vomiting, muscle weakness, and\ndizziness are reported in 35 % of patient on average while severe side effects such as respiratory depression and\npostpartum hemorrhage are observed in 2.5% of patients. This patient’s respiratory rate of 9/min is an indication of\nmagnesium toxicity and the infusion should be immediately stopped (choice A) and then calcium gluconate can be\ngiven to reverse magnesium sulfate toxicity.\n→ Administering calcium gluconate (choice B) is done to reverse magnesium sulfate toxicity, but magnesium sulfate\ninfusion should be discontinued first.\n→ Labetalol (choice C) is unlikely to be the cause of respiratory depression and patellar reflex loss in this patient.\n→ Atropine (choice D), and neostigmine (choice E) are not used to reverse magnesium sulfate toxicity in pregnant\npatients."
- },
- {
-  "id": "QB_qb-16110",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Labour & Delivery",
-  "text": "Diagnostic criteria for fetal alcohol syndrome include all of the following except:",
-  "options": [
-   "Macrocephaly",
-   "Cognitive impairment",
-   "Postnatal growth deficiency",
-   "Hearing loss",
-   "Smooth philtrum"
-  ],
-  "correct": 0,
-  "rationale": "Fetal alcohol syndrome is one of the most serious consequences of drinking during pregnancy with prevalence of 1 in\n300.\nCriteria for Diagnosis of Fetal Alcohol Syndrome:\n- Evidence of a characteristic pattern of facial anomalies that includes features such as short palpebral fissures and\nabnormalities in the premaxillary zone (e.g., flat upper lip, flattened philtrum and flat midface)\n- Evidence of growth retardation, as in at least one of the following:\n• low birth weight for gestational age\n• decelerating weight over time not due to nutrition\n• disproportional low weight-to-height ratio\n- Evidence of central nervous system neurodevelopmental abnormalities, as in at least one of the following:\n• decreased cranial size at birth\n• structural brain abnormalities (e.g., microcephaly, partial or complete agenesis of the corpus callosum, cerebellar\nhypoplasia)\n• neurologic hard or soft signs (as age appropriate), such as impaired fine motor skills, neurosensory hearing loss, poor\ntandem gait, poor eye-hand coordination"
  },
  {
   "id": "QB_qb-15581",
@@ -598,21 +478,6 @@
   ],
   "correct": 4,
   "rationale": "Endometriosis is a condition in which bits of tissue from the lining of the uterus (endometrium) grow outside the uterus.\nThe endometrial tissue, called an endometrial implant, usually adheres to the pelvic organs, which include the ovaries,\nuterus, fallopian tubes, the cavity behind the uterus, and the ligaments that support the uterus. Endometrial implants may\nalso adhere to the tubes leading from the kidneys to the bladder, the bladder, the vagina, the outer surface of the small\nand large intestine, or the lining of the chest cavity.\nEndometriosis progresses slowly. So, a woman may have the disease but not experience any symptoms for years. There\nis no link between the severity of the symptoms and the severity of the disease. Some women have great pain, but very\nfew endometrial implants. The most common symptoms include pain in the lower abdomen during the menstrual period,\nspotting between periods, heavy or irregular periods, pain during intercourse, pain during bowel movements or\nurination, and lower back pain. Many women with endometriosis experience infertility because the endometrial\nimplants block the passage of the egg from the ovary to the uterus.\nDiagnoses is aided by a pelvic exam to feel for endometrial implants. The best way to diagnosis this disease, however,\nis through a procedure called laparoscopy."
- },
- {
-  "id": "QB_qb-16203",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Benign Gynecology",
-  "text": "Which of the following statements regarding endometriosis is incorrect?",
-  "options": [
-   "The differential diagnosis of endometriomas include hemorrhagic corpus luteum cysts as well as neoplasms",
-   "Symptoms of endometriosis may include urinary frequency and diarrhea",
-   "Theories proposed to explain the histogenesis of endometriosis include retrograde menstruation and coelemic\nmetaplasia",
-   "The risk of endometriosis is several fold greater if there is a first degree relative with this condition",
-   "CA-125 is often used to diagnose endometriosis"
-  ],
-  "correct": 4,
-  "rationale": "Measurement of the serum concentration of the CA-125 glycoprotein antigen is the most widely studied biochemical\nmethod of screening for ovarian cancer. Serum CA 125 values are elevated in approximately 50 percent of women with\nearly stage disease and in over 80 percent of women with advanced ovarian cancer. However, the specificity of CA 125\nis limited. CA-125 is also increased in a variety of benign and malignant conditions, including endometriosis, but it's not\nuseful in diagnosing it."
  },
  {
   "id": "QB_qb-16907",
@@ -720,21 +585,6 @@
   "rationale": "The criteria for hospitalizing patients with pelvic inflammatory disease include failure to improve after 3 days of oral\ntherapy, inability to tolerate antibiotics, suspicion that the patient will not comply with therapy, tubo-ovarian abscess,\nsevere illness with high fever, vomiting, pain, pregnancy, and the underlying possibility of a surgical problem such as\nappendicitis."
  },
  {
-  "id": "QB_qb-17482",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Sexually Transmitted Infections",
-  "text": "Pelvic inflammatory disease is characterized by all of the following, except:",
-  "options": [
-   "Anemia",
-   "Cervical motion tenderness",
-   "Pelvic pain",
-   "Leukocytosis",
-   "Fever"
-  ],
-  "correct": 0,
-  "rationale": "Pelvic inflammatory disease (PID) has a high association with gonorrhea and Chlamydia. After several days of\ninflammation, the bacterial flora is often polymicrobial. Pain, cervical motion tenderness, leucorrhea from the cervical\nos, fever, and leukocytosis are all common signs found when a patient presents with PID.\nA. This is one of the criteria that is often used in making the diagnosis of pelvic inflammatory disease.\nB. See answer to A.C. See answer to A.\nE. See answer to A. This is due to the inflammation of the tubes and peritoneum; moving the cervix from side to side\nwill result in significant pain from the stretching of the inflamed peritoneum."
- },
- {
   "id": "QB_qb-17993",
   "cat": "Obstetrics & Gynecology",
   "sub": "Gynecologic Oncology",
@@ -808,21 +658,6 @@
   ],
   "correct": 2,
   "rationale": "Preeclampsia is pregnancy-induced hypertension plus proteinuria. Eclampsia is unexplained generalized seizures in\npatients with preeclampsia. Preeclampsia and eclampsia develop between 20 weeks gestation and the end of the 1st\nweek postpartum.\nDiagnostic criteria for severe preeclampsia include at least one of the following:\n-Systolic BP greater than 160 mm Hg or diastolic BP greater than 110 mm Hg on 2 occasions 6 hours apart with the\npatient at bed rest\n-Proteinuria greater than 5000 mg (5 g) in a 24-hour collection or more than 3+ on 2 random urine samples collected at\nleast 4 hours apart\n-Oliguria with less than 500 mL per 24 hours\n-Persistent maternal headache or visual disturbance\n-Pulmonary edema or cyanosis\n-Concerning abdominal pain\n-Impaired liver function test findings\n-Thrombocytopenia\n-Oligohydramnios, decreased fetal growth, or placental abruption\nWhen severe preeclampsia is diagnosed after 34 weeks' gestation, delivery is most appropriate. The mode of delivery\nshould depend on severity of the disease and the likelihood of a successful induction. However, whenever possible,\nvaginal delivery should be attempted and cesarean section should be reserved for routine obstetric indications. In\naddition, women with severe preeclampsia who have nonreassuring fetal status, ruptured membranes, labor, or maternal\ndistress should be delivered regardless of gestational age.\nMagnesium sulfate is the drug of choice for seizure prophylaxis in women with preeclampsia. Therapy is started at the\nbeginning of labor or prior to cesarean section and continued 24 hours postpartum in most cases. The duration of postpartum therapy may be modified depending on the severity of the disease.\n→ C-section (choice A) and inducing labor (choice B) are incorrect. While the patient is approaching term and severe\npre-eclampsia warrants delivery, the patient is at risk of seizures and should first receive prophylaxis.\n→ Hydralazine (choice D) and Nifedipine (choice E) are considered \" conservative\" management of pre-eclampsia and\nwhile there have been some reports of successful management, currently there are no recommended protocols for\nconservative management of patients with severe pre-eclampsia and eclampsia.The first goal of management of severe\npre-eclampsia and eclampsia is prevention or control of convulsions and stabilization of the patient's basic\ncardiovascular status. Administration of magnesium sulfate by an established protocol is considered to be the most\nrapid, efficient, and safe pharmacologic approach for accomplishing this goal."
- },
- {
-  "id": "QB_qb-15747",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Pregnancy Complications",
-  "text": "All of the following are risk factors for developing preeclampsia, except:",
-  "options": [
-   "Diabetes mellitus",
-   "History of preeclampsia",
-   "Maternal age > 40",
-   "Chronic renal disease",
-   "Multiparity"
-  ],
-  "correct": 4,
-  "rationale": "Factors associated with an increased risk of developing preeclampsia:\n Nulliparity\n Preeclampsia in a previous pregnancy\n Age > 40 years or < 18 years\n Family history of preeclampsia\n Chronic hypertension\n Chronic renal disease\n Antiphospholipid antibody syndrome or inherited thrombophilia\n Vascular or connective tissue disease\n Diabetes mellitus (pregestational and gestational)\n Multifetal gestation\n High body mass index\n Black race\n Male partner whose mother or previous partner had preeclampsia\n Hydrops fetalis\n Unexplained fetal growth restriction\n Woman herself was small for gestational age\n Fetal growth restriction, abruptio placentae, or fetal demise in a previous pregnancy\n Prolonged interpregnancy interval\n Partner related factors (new partner, limted sperm exposure [eg, previous use of barrier contraception])\n Hydatidiform mole Susceptibility genes"
  },
  {
   "id": "QB_qb-16172",
@@ -945,21 +780,6 @@
   "rationale": "Vaginal birth after Cesarean (VBAC) is possible only if conditions are favorable. Absolute contraindication to VBAC\ninclude a prior low vertical uterine incision.\nThe medical and obstetrical benefits of successful vaginal delivery after Cesarean delivery derive from avoidance of the\nrisks associated with repeat cesarean delivery, and especially multiple cesarean deliveries. The highest rate of maternal\nand neonatal morbidity occurs with uterine rupture, which can be fatal."
  },
  {
-  "id": "QB_qb-16900",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Labour & Delivery",
-  "text": "When repairing a perineal laceration after a vaginal delivery, which one of the following suture materials decreases both\nwound dehiscence and postpartum perineal pain?",
-  "options": [
-   "Polyglactin 910 (Vicryl)",
-   "Plain catgut",
-   "Chromic catgut",
-   "Silk",
-   "Polypropylene"
-  ],
-  "correct": 0,
-  "rationale": "Researches show that the use of 3-0 polyglactin 910 suture (choice A) material results in decreased wound dehiscence\nand less postpartum perineal pain compared with repair using natural and absorbable plain catgut (choice B) or chromic\ncatgut (choice C). Furthermore, use of rapidly absorbed polyglactin 910 suture decreases the need for postpartum suture\nremoval after repair of second-degree lacerations. Nonabsorbable sutures are not indicated for the repair of obstetric\nperineal lacerations. Nonabsorbable sutures are made of special silk (choice D) or the synthetics polypropylene (choice\nE), polyester or nylon."
- },
- {
   "id": "QB_qb-15874",
   "cat": "Obstetrics & Gynecology",
   "sub": "Normal Pregnancy & Prenatal Care",
@@ -1005,21 +825,6 @@
   "rationale": "In ectopic pregnancy, implantation occurs in a site other than the endometrial lining of the uterine cavity, in the\nfallopian tube, uterine interstitium, cervix, ovary, or abdominal or pelvic cavity. Ectopic pregnancies cannot be carried\nto term and eventually rupture or involute. Early symptoms and signs include pelvic pain, vaginal bleeding, and cervical\nmotion tenderness. Syncope or hemorrhagic shock can occur with rupture.Diagnosis is by beta-human chorionic gonadotropin measurement and ultrasonography. Treatment is with laparoscopic\nor open surgical resection or with IM methotrexate."
  },
  {
-  "id": "QB_qb-16030",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Normal Pregnancy & Prenatal Care",
-  "text": "Which factor brings the most increased risk for ectopic pregnancy?",
-  "options": [
-   "Use of fertility drugs or assisted reproductive technology",
-   "History of tubal surgery and conception after tubal ligation",
-   "Intrauterine device (IUD) in place",
-   "History of prior normal pregnancy and OCP use",
-   "Three successive episodes of PID"
-  ],
-  "correct": 4,
-  "rationale": "Risk factors for ectopic pregnancy include previous ectopic pregnancy, history of a sexually transmitted disease or\npelvic inflammatory disease, current use of an intrauterine device, prior pelvic (particularly tubal) surgery, and smoking.\n(In theory, anything that hampers the migration of the embryo to the endometrial cavity could predispose women to\nectopic gestation.)\nSome organisms causing PID, such as Neisseria gonorrhoeae, increase the risk of ectopic pregnancy. A history of\nsalpingitis increases the risk of ectopic pregnancy 4-fold. The incidence of tubal damage increases after successive\nepisodes of PID (ie, 13% after 1 episode, 35% after 2 episodes, 75% after 3 episodes).\nAfter one ectopic pregnancy, a patient incurs a 7- to 13-fold increase in the likelihood of another ectopic pregnancy.\nOverall, a patient with prior ectopic pregnancy has a 50-80% chance of having a subsequent intrauterine gestation, and a\n10-25% chance of a future tubal pregnancy.\nEctopic Pregnancy"
- },
- {
   "id": "QB_qb-17121",
   "cat": "Obstetrics & Gynecology",
   "sub": "Normal Pregnancy & Prenatal Care",
@@ -1048,21 +853,6 @@
   ],
   "correct": 3,
   "rationale": "The most likely site of an ectopic pregnancy is the ampulla. Cervical, ovarian, and abdominal ectopics are very rare.\nCornual ectopics often present later, and the rupture can be much more catastrophic due to the vascularity of this portion\nof the uterus.\n→ Cervical pregnancies (choice A) can lead to massive bleeding. The cervix will often feel very large and can be\ntender. Methotrexate therapy may decrease the need for hysterectomy.\n→ Ovarian pregnancies (choice B) are rare (0.5%)\n→ Isthmus (choice C) and infundibulum of the fallopian tube (choice E) are less common sites of ectopics than\nampulla of the fallopian tube."
- },
- {
-  "id": "QB_qb-15659",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Pregnancy Complications",
-  "text": "The most important factor in improving perinatal outcome in diabetic pregnancies is:",
-  "options": [
-   "Amniocentesis for fetal lung maturity",
-   "Serial biparietal diameter estimations",
-   "Intrapartum fetal monitoring",
-   "Control of maternal glucose levels",
-   "The use of nonstress tests"
-  ],
-  "correct": 3,
-  "rationale": "Poor control of preexisting or gestational diabetes that occurs during organogenesis (up to about 10 weeks gestation)\nincreases risk of major congenital malformations. Gestational diabetes can result in fetal macrosomia (fetal weight >\n4500 g at birth) even if plasma glucose is kept nearly normal.\nPreconception counseling and optimal control of diabetes before, during, and after pregnancy minimize maternal and\nfetal risks, including congenital malformations. Because malformations may develop before pregnancy is diagnosed, the\nneed for constant, strict control of glucose levels is stressed to women who have diabetes and who are considering\npregnancy (or not using contraception)."
  },
  {
   "id": "QB_qb-15559",
@@ -1110,36 +900,6 @@
   "rationale": "Uterine fibroids are benign uterine tumors of smooth muscle origin. Fibroids frequently cause abnormal vaginal\nbleeding (eg, menorrhagia, menometrorrhagia), pelvic pain and pressure, urinary and intestinal symptoms, and\npregnancy complications. Diagnosis is by pelvic examination and imaging. Treatment of symptomatic patients depends\non the patient's desire for fertility and desire to keep her uterus and may include oral contraceptives, brief presurgical\ngonadotropin-releasing hormone therapy to shrink fibroids, and more definitive surgical procedures (eg, myomectomy,\nhysterectomy, endometrial ablation).\nSome pregnant women will have fibroids, some of which occasionally interfere with the normal progress of a\npregnancy. Though fibroids tend to grow in size during pregnancy, it is unlikely that they will cause any symptoms.\nSome pregnant women do experience minor symptoms, particularly pelvic pain and light spotting.\nThe majority of fibroids are of no significance and have no effect upon a woman's fertility, her pregnancy or delivery.\nSome, however, impinge upon or distort the actual cavity of the uterus and may cause complications in pregnancy, as\nmay a very large fibroid which by virtue of its size distorts the uterus and the other pelvic organs."
  },
  {
-  "id": "QB_qb-16164",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "General Obstetrics & Gynecology",
-  "text": "What is the commonest type of bleeding encountered with uterine leiomyomas?",
-  "options": [
-   "Hypermenorrhea",
-   "Oligomenorrhea",
-   "Post-coital spotting",
-   "Mid-cycle bleeding",
-   "Post-coital staining"
-  ],
-  "correct": 0,
-  "rationale": "Uterine fibroids are benign uterine tumors of smooth muscle origin. Fibroids frequently cause abnormal vaginal\nbleeding (eg, menorrhagia, menometrorrhagia), pelvic pain and pressure, urinary and intestinal symptoms, and\npregnancy complications. Diagnosis is by pelvic examination and imaging.\nFibroids can cause hypermenorrhea, menorrhagia or menometrorrhagia. If fibroids grow, degenerate, or hemorrhage, or\nif pedunculated fibroids twist, severe acute or chronic pressure or pain can result. Urinary symptoms (eg, urinary\nfrequency or urgency) can result from bladder compression, and intestinal symptoms (eg, constipation) can result from\nintestinal compression."
- },
- {
-  "id": "QB_qb-17468",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "General Obstetrics & Gynecology",
-  "text": "The following statements are true about uterine leiomyomas, except:",
-  "options": [
-   "They are 5 times more common in African-American women when compared to Caucasian women",
-   "They can be diagnosed by ultrasound",
-   "They have been associated with infertility",
-   "They can be suppressed by estrogen therapy",
-   "They are asymptomatic in over 50% of those who have them"
-  ],
-  "correct": 3,
-  "rationale": "Leiomyomas are generally found only in the reproductive age group. Since they tend to regress after menopause and\noften grow during pregnancy, estrogen is felt to be stimulatory to their growth. GnRH analogs (choice D) can be used to\ncreate a pseudomenopausal state and suppress their growth.\n→ Leiomyomas are much more common in women of African-American descent. (choice A is incorrect)\n→ Ultrasound is the most common diagnostic test done. The classic whorl-shaped lesions can be easily seen by this\nmodality along with their location in the uterus. (choice B is incorrect)\n→ Most women with fibroids are not infertile, but there is an association with fibroids and infertility. (choice C is\nincorrect)\n→ Most women with fibroids do not have any problems with menorrhagia, pain, infertility, or other conditions. (choice\nE is incorrect)"
- },
- {
   "id": "QB_qb-17475",
   "cat": "Obstetrics & Gynecology",
   "sub": "Benign Gynecology",
@@ -1168,21 +928,6 @@
   ],
   "correct": 4,
   "rationale": "Management of an asymptomatic 40-year-old with leiomyomata: abdominal ultrasound at this time for diagnosis and\nreexamine in 6 months. Leiomyomas are a frequent finding in a reproductive age woman. If they are asympatomic\n(absence of pain, menorrhagia, urinary symptoms, gastrointestinal symptoms), and if they are small and not rapidly\nchanging in size, then they can be followed. Since her last exam 1 year ago was reportedly normal, reexamination in\nless than 1 year would be appropriate.\nA. Indicated for symptomatic fibroid uterus in a woman who does not desire fertility.\nB. Necessary only if the woman is having abnormal uterine bleeding.\nD. See answer to B.\nE. Can be used for symptomatic leiomyomas in a reproductive age woman, but no more than 6 months of continuous\ntherapy. This woman is without symptoms."
- },
- {
-  "id": "QB_qb-16516",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Pregnancy Complications",
-  "text": "Which one of the following is the strongest risk factor for preterm birth?",
-  "options": [
-   "Prior preterm delivery",
-   "Being overweight",
-   "First-trimester bleeding",
-   "Smoking before pregnancy",
-   "Blood pressure 130/85 mmHg"
-  ],
-  "correct": 0,
-  "rationale": "Preterm delivery (20-37 weeks gestation) is three to four times more likely in women who have had a prior preterm\ndelivery (choice A). Multiple gestation also makes preterm delivery more likely.\nThere are some known risk factors for premature birth:\n Second- or third-trimester bleeding\n Some chronic conditions, such as high blood pressure and diabetes\n Being underweight or overweight before pregnancy, or gaining too little or too much weight during pregnancy\n Cigarette smoking, alcohol use, or illicit drug use during pregnancy.\n→ Being overweight (choice B) is a risk factor of preterm birth but previous premature birth is a stronger risk factor.\n→ First trimester bleeding (choice C) is not as strong a risk factor as second and third trimester bleeding for preterm\nbirth. Natural pregnancy loss in the first trimester is not called preterm birth, it is called spontaneous abortion.Preterm birth applies to delivery occuring after the 20th week of gestation but before the 37th week.\n→ Smoking before pregnancy (choice D) is a risk factor of premature birth, but prior premature birth is the strongest\nrisk factor of all.\n→ Blood pressure 130/85 (choice E) is pre-hypertension but is not a strong risk factor for preterm delivery like prior\npreterm birth."
  },
  {
   "id": "QB_qb-15596",
@@ -1258,36 +1003,6 @@
   ],
   "correct": 4,
   "rationale": "With the hypercoagulable state of pregnancy combined with her history of antiphospholipid antibody syndrome, this\npatient most likely has developed a venous thrombosis leading to a pulmonary embolus.\nPerfusion scanning alone is recommended initially, and the ventilation scan is added when perfusion defects are noted.\nPulmonary angiography might be necessary if lung scan findings are of low probability or indeterminate and clinical\nsuspicion remains high.\nNote:\nSeveral studies show no increased risk of teratogenicity in patients undergoing radiological procedures in the diagnosis\nof maternal venous thromboembolic disease. A complete and adequate evaluation to document the presence or absence\nof PE requires less than 0.005 Gy. Obtaining the appropriate diagnostic study in pregnancies is mandatory.Although the\nchest radiograph, electrocardiogram, and arterial blood gas are part of the routine workup of chest pain, the diagnosis is\nmade by either a ventilation perfusions can, spiral CT scan, or pulmonary angiography. Since the thrombus may be in\nthe pelvis, Doppler studies of the lower extremities may miss the source of emboli."
- },
- {
-  "id": "QB_qb-16198",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Labour & Delivery",
-  "text": "Complications of cesarean section include each of the following, except:",
-  "options": [
-   "Subsequent rupture of the uterine scar",
-   "Infection",
-   "Hemorrhage",
-   "Laceration of the fetus",
-   "Inversion of the uterus"
-  ],
-  "correct": 4,
-  "rationale": "Cesarean complications, although rare, include infections, blood clots, and abdominal adhesions. While bleeding after c-section is normal, uncontrollable bleeding is not, and needs immediate treatment. An infection after cesarean section\noccurs in about 1 to 2 out of every 20 surgeries. Fetal injury during a c-section is rare but possible, such as nerve\ndamage or lacerations. Although rare, uterine rupture after cesarean section can occur, especially if a scar is already\npresent."
- },
- {
-  "id": "QB_qb-15624",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "General Obstetrics & Gynecology",
-  "text": "Oral contraceptive pills have been shown to raise the risk of which of the following?",
-  "options": [
-   "Ovarian cancer",
-   "Breast cancer",
-   "Endometrial cancer",
-   "Thromboembolic events",
-   "Ovarian cysts"
-  ],
-  "correct": 3,
-  "rationale": "Possible side effects of oral contraceptive pills (OCP’s) include vaginal discharge, changes in menstrual flow,\nbreakthrough bleeding, unusual build-up of the uterine lining, nausea, headaches, depression, vaginitis, urinary tract\ninfection, changes in the breasts, changes in blood pressure, skin problems, skin improvements, and gum inflammation.\nCautions and contraindications for OCP use are: coagulation, increasing the risk of deep venous thrombosis (DVT) and\npulmonary embolism (PE), stroke and heart attack.\nCombined oral contraceptives are generally accepted to be contraindicated in women with pre-existing cardiovascular\ndisease, in women who have a familial tendency to form blood clots (such as familial factor V Leiden), women with\nsevere obesity and/or hypercholesterolemia, and in smokers over age 35.\nEvidence shows that long-term use of OCPs (5 or more years) may be associated with an increased risk of cancer of the\ncervix.\nThe relationship between exogenous hormone use (OCP), and risk of breast cancer (choice B) is not conclusive.\nOral contraceptive pills decrease chance of getting endometrial cancer (choice C), ovarian cancer (choice A), and\novarian cysts (choice E).\nThe estrogen component of oral contraceptives has the capability of activating the blood clotting mechanism (choice D).\nUse of low-estrogen oral contraceptives is associated with a lower risk of thromboembolism than use of oral\ncontraceptives with higher levels of estrogen."
  },
  {
   "id": "QB_qb-16751",
@@ -1395,36 +1110,6 @@
   "rationale": "Currently, postcoital birth control can be done either with an IUD or with hormonal therapy. With OCPs, you need to\ngive two doses, each of at least 100 μg of ethinyl estradiol (Emergency Contraceptive Pill - Ovral). Less than 2% of\nwomen will become pregnant with this dose (prevents 75% of expected pregnancies), and it can be given up to 72 hours\nafter coitus. DES has a slightly higher success rate, but due to the significant side effect rate, compliance with this\nregimen is much less, making is less effective. An IUD is an option if there is no risk for sexually transmitted diseases,\nso it is not indicated after a sexual assault. Some countries also use two doses of 0.75 mg levonorgestrel, which has a\nsimilar success rate to the Emergency Contraceptive Pill (Ovral) regimen. Note that the clinical pregnancy rate of\nunprotected midcycle coitus is about 7%.\n→ IUDs can be used for emergency postcoital contraception, but are not indicated when the risk for a sexually\ntransmitted disease is present.\n→ A minimum of 100 μg of ethinyl estradiol in two divided doses needs to be given.\n→ Significant side effects (nausea) make compliance with this regimen much less, making it less effective.\n→ At this point, the fertilized ovum is still within the fallopian tube."
  },
  {
-  "id": "QB_qb-15637",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Normal Pregnancy & Prenatal Care",
-  "text": "Which one of the following hormones is responsible for the development of milk producing alveolar cells in breast\ntissue during pregnancy?",
-  "options": [
-   "Oxytocin",
-   "Progesterone",
-   "Prolactin",
-   "Estrogen",
-   "Human placental lactogen"
-  ],
-  "correct": 1,
-  "rationale": "During pregnancy, breast size increases, as epithelial cells of the alveoli differentiate into secretory cells for milk\nproduction.Progesterone (choice B) released by the corpus luteum, stimulates proliferation of gladular tissue by increasing the\ndevelopment of milk producing alveolar cells.\n→ Oxytocin (choice A) via the suckling reflex causes the contraction of the smooth-muscle cells in the ducts to eject\nthe milk from the nipple.\n→ Prolactin (choice C) is the primary hormone responsible for stimulating alveolar cells to produce milk. During\npregnancy, high levels of progesterone inhibit prolactin from milk synthesis. Therefore the role of progesterone and\nprolactin should not be confused as the first stimulates to development of glands while the latter make the glands\nproduce milk. The expulsion of the placenta at delivery initiates milk production and causes the drop in circulating\nestrogen and progesterone.\n→ Estrogen (choice D) released from the ovarian follicle, promotes growth ducts. During pregnancy estrogen\nantagonizes the positive effect of prolactin on milk production.\n→ Human placental lactogen (choice E) is chemically similar to the growth hormone and prolactin. It antangonizes the\ncellular action of insulin, decreasing insulin utilization, thereby contributing to the predisposition of pregnancy to\nglucose intolerance and diabetes."
- },
- {
-  "id": "QB_qb-15638",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "General Obstetrics & Gynecology",
-  "text": "Amniocentesis is used in all of the following conditions, except:",
-  "options": [
-   "Detection of metabolic errors",
-   "Identification of genitourinary anomalies",
-   "Identification of Trisomy 21 (Down syndrome)",
-   "Identification of Trisomy 18",
-   "Evaluate for neural tube defects"
-  ],
-  "correct": 1,
-  "rationale": "In amniocentesis, a needle is inserted transabdominally into the amniotic sac to withdraw amniotic fluid and fetal cells\nfor testing, including measurement of chemical markers (eg, alpha-fetoprotein, acetylcholinesterase). The safest time for\namniocentesis is after 14 weeks gestation. Immediately before amniocentesis, ultrasonography is done to assess fetal\ncardiac motion and determine gestational age, placental position, amniotic fluid location, and fetal number.\nAmniocentesis has traditionally been offered to pregnant women > 35 because their risk of having an infant with\nchromosomal abnormalities (eg Trisomy), neural tube defects and metabolic errors are increased. Amniocentesis is not a\nmethod used to diagnose genitourinary anomalies."
- },
- {
   "id": "QB_qb-15717",
   "cat": "Obstetrics & Gynecology",
   "sub": "General Obstetrics & Gynecology",
@@ -1483,21 +1168,6 @@
   ],
   "correct": 2,
   "rationale": "Placental abruption (choice C) is the most likely diagnosis of this patient. Please be aware that the absence of vaginal\nbleeding does not rule out placental abruption. This is a common trick on the Boards, don’t fall in this trap. 20 % of\nabruptio placentae cases occur in the retroplacental space and do not manifest by vaginal bleeding. Abdominal pain is\nalways present.\n→ In the absence of fever and risk factors (UTI or membrane rupture) chorioamnionitis (choice A) is unlikely.\n→ Placenta previa (choice B) can be ruled out in the absence of vaginal bleeding.\n→ Hypertension, proteinuria and edema are the classic triad of preeclampsia (choice D).\n→ Thromboembolism (choice E) usually manifests as unilateral limb pain, chest pain, dyspnea, ischemia."
- },
- {
-  "id": "QB_qb-16884",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Labour & Delivery",
-  "text": "A 24-year-old white gravida 2 para 1 at 39 weeks gestation who is currently not in active labor is seen in the labor and\ndelivery suite for evaluation of decreased fetal movement. Her blood pressure is 120/74 mmHg and she has a\ntemperature of 36.80C (98.4 F). A representative portion of her nonstress test is shown here. The best management at\nthis time is",
-  "options": [
-   "A biophysical profile",
-   "Urinary estriol determination",
-   "Immediate cesarean section",
-   "Human placental lactogen determination",
-   "A repeat nonstress test in 2 days"
-  ],
-  "correct": 0,
-  "rationale": "A reactive (negative; normal) nonstress test (NST) is characterized by the presence of 2 or more accelerations of the\nfetal heart rate in 20 minutes or less. The accelerations must be at least 15 beats per minute above the baseline. Reactive\nNST is reassuring for fetal well being for 3-4 days.\nA nonreactive NST is characterized by fewer than 2 accelerations in a 40-minute interval. This patient's NST does not\nyield adequate accelerations. If NST is abnormal, a complete biophysical profile (BPP) or a contraction stress test (CST)\nis performed.\n→ NSTs are commonly nonreactive and most CSTs and BPPs subsequently show normal results; therefore, an\nimmediate cesarean section is unwarranted.\n→ Estriol and human placental lactogen levels take time to complete and are difficult to interpret."
  },
  {
   "id": "QB_qb-15732",
@@ -1605,21 +1275,6 @@
   "rationale": "The number one reason for absence of periods in a sexually active woman is pregnancy. Although this is not yet by\ndefinition secondary amenorrhea (> 6 months of amenorrhea in a woman who has had prior menses), ruled out\npregnancy is the first step that should be taken (choice D).\n→ Prolactin (choice A) would be ordered in a patient with galactorrhea and oligomenorrhea or amenorrhea.\n→ Luteinizing hormone (choice B) is not a usual test in the workup of amenorrhea.\n→ Although abnormalities in thyroid function (choice C) can lead to amenorrhea, in a patient with normal cycles until 3\nmonths ago, this diagnosis would be unlikely.\n→ This patient has no other symptoms of premature menopause (hot flashes etc) to order FSH levels (choice E)."
  },
  {
-  "id": "QB_qb-17480",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "General Obstetrics & Gynecology",
-  "text": "Mixing vaginal discharge with potassium hydroxide (KOH) creates an odor that is helpful in diagnosing:",
-  "options": [
-   "Candidiasis",
-   "Chlamydia",
-   "Bacterial vaginosis",
-   "Gonorrhea",
-   "Trichomoniasis"
-  ],
-  "correct": 2,
-  "rationale": "Bacterial vaginosis is due to an overgrowth of anaerobic bacteria, replacing the normal peroxide-producing lactobacillus\nspecies. The discharge is described as thin and gray-white in color. It is mildly adherent to the vaginal walls on\nspeculum exam. In the presence of basic environment (semen, KOH), the aromatic amines are released, giving rise to\nthe characteristic fishy odor.\nB. In order to create an odor with a strong base, there must be aromatic amines present. These are created by certain\nanaerobic bacteria.\nC. See answer to B.D. See answer to B.\nE. See answer to B."
- },
- {
   "id": "QB_qb-17503",
   "cat": "Obstetrics & Gynecology",
   "sub": "Gynecologic Oncology",
@@ -1648,21 +1303,6 @@
   ],
   "correct": 3,
   "rationale": "Because the growth pattern of the fetus varies throughout pregnancy, the accuracy of measurements and their usefulness in determining gestational age and growth vary with each trimester. Crown-rump length (choice D) is the distance from\nthe top of the head to the bottom of the fetal spine. It is most accurate as a measure of gestational age at 7-14 weeks.\nAfter that, other measurements are more reliable. In the second trimester, biparietal diameter and femur length are used.\nDuring the third trimester, biparietal diameter, abdominal circumference, and femur length are best for estimating\ngestational age.\n→ Femur length (choice A) and Biparietal diameter (choice B) are used in the second trimester\n→ Abdominal circumference (choice C) is used in the third trimester\n→ Sacral length (choice E) has not been shown to improve assessment gestational age beyond the above biometries but\nit may be useful when other biometries are difficult to attain such as uteroplacental insufficiency or fetal abnormalities."
- },
- {
-  "id": "QB_qb-15679",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Pregnancy Complications",
-  "text": "Premature rupture of membrane is associated with all, except:",
-  "options": [
-   "Nulliparity",
-   "Cervical Incompetence",
-   "Previous preterm birth",
-   "Cigarette smoking during pregnancy",
-   "Sexually transmitted infections such as chlamydia and gonorrhea"
-  ],
-  "correct": 0,
-  "rationale": "Premature rupture of the membranes (PROM) near the end of pregnancy may be caused by a natural weakening of the\nmembranes or from the force of contractions.\nOther factors that may be linked to PROM include the following: multiparity, low socioeconomic conditions (as women\nin lower socioeconomic conditions are less likely to receive proper prenatal care), sexually transmitted infections such\nas chlamydia and gonorrhea, previous preterm birth, vaginal bleeding, cervical incompetence, cigarette smoking during\npregnancy."
  },
  {
   "id": "QB_qb-16631",
@@ -1725,36 +1365,6 @@
   "rationale": "Disseminated intravascular coagulation (DIC) begins with excessive clotting. The excessive clotting is usually\nstimulated by a substance that enters the blood as part of a disease (such as an infection or certain cancers) or as a\ncomplication of childbirth, retention of a dead fetus, or surgery. As the clotting factors and platelets are depleted,\nexcessive bleeding occurs.\nDIC may appear to develop suddenly and usually causes bleeding, which may be very severe. If the condition follows\nsurgery or childbirth, bleeding may be uncontrollable. Bleeding may occur at the site of an intravenous injection or in\nthe brain, digestive tract, skin, muscles, or cavities of the body. If DIC develops more slowly, as in people with cancer,\nthen clots in veins are more common than bleeding.\nBlood tests may show that the number of platelets in a blood sample has dropped and that the blood is taking a long\ntime to clot. The diagnosis of DIC is confirmed if test results show diminished amounts of clotting factors and large\nquantities of proteins that are produced when clots are broken up by the body (fibrin degradation products)."
  },
  {
-  "id": "QB_qb-16206",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Normal Pregnancy & Prenatal Care",
-  "text": "The commonest cause of disseminated intravascular coagulation during pregnancy is:",
-  "options": [
-   "Chorioamnionitis",
-   "Abruptio placentae",
-   "Placenta previa",
-   "Amniotic fluid embolism",
-   "Missed abortion"
-  ],
-  "correct": 1,
-  "rationale": "Disseminated intravascular coagulation (DIC) involves abnormal, excessive generation of thrombin and fibrin in the\ncirculating blood. During the process, increased platelet aggregation and coagulation factor consumption occur. DIC\nthat evolves slowly (over weeks or months) causes primarily venous thrombotic and embolic manifestations; DIC that\nevolves rapidly (over hours or days) causes primarily bleeding.\nDIC occurs in the following clinical circumstances:\nComplications of obstetrics, eg, abruptio placentae (most common), saline-induced therapeutic abortion, retained dead\nfetus or products of conception, or amniotic fluid embolism. Placental tissue with tissue factor activity enters or is\nexposed to the maternal circulation.\nInfection, particularly with gram-negative organisms. Gram-negative endotoxin causes generation of tissue factor\nactivity in phagocytic, endothelial, and tissue cells."
- },
- {
-  "id": "QB_qb-15970",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Normal Pregnancy & Prenatal Care",
-  "text": "Which of the following physiologic changes occurs during a normal pregnancy?",
-  "options": [
-   "Hypertension",
-   "A 40% increase in the glomerular filtration rate",
-   "Hyperuricemia",
-   "Proteinuria",
-   "Metabolic alkalosis"
-  ],
-  "correct": 1,
-  "rationale": "Compared with pre-pregnancy values uric acid concentrations decreased significantly by 8 weeks gestation and this\nreduced level was maintained until about 24 weeks. Proteinuria changes little during pregnancy and if more than\n500mg/24h is lost, a disease process should be suspected. Normally, the patient's blood pressure will not rise in\npregnancy.\nGlucosuria during pregnancy is not necessarily abnormal, may be explained by the increase in GFR with impairment of\ntubular reabsortion capacity for filtered glucose. Increased levels of urinary glucose also contribute to increased susceptibility of pregnant women to urinary tract infection. With increased minute ventilation, the gravida will have\nincreased alveolar ventilation, leading to respiratory alkalosis."
- },
- {
   "id": "QB_qb-16027",
   "cat": "Obstetrics & Gynecology",
   "sub": "Normal Pregnancy & Prenatal Care",
@@ -1815,21 +1425,6 @@
   "rationale": "Human chorionic gonadotropin (hCG) doubles every 1.2-3 days in early pregnancy. Serum total hCG concentration\npeaks at about 93,000 mIU/mL (range 27,300-233,000 mIU/mL) at 8-11 weeks of gestation. It then declines to a plateau\nlevel for the remainder of the gestation."
  },
  {
-  "id": "QB_qb-17490",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Normal Pregnancy & Prenatal Care",
-  "text": "During pregnancy, lactation is suppressed by the action of:",
-  "options": [
-   "Human placental lactogen",
-   "Insulin",
-   "Thyroid hormone (T4)",
-   "Estrogen",
-   "Inhibin"
-  ],
-  "correct": 3,
-  "rationale": "The high level of estrogen is inhibitory to the production of milk by the breast despite the extremely high level of\nprolactin. After delivery of the fetus and placenta, the level of estriol decreases until the inhibitory effect is removed, at\nwhich time significant milk production begins (2-3 days).\nA. Insulin levels elevate in pregnancy. This hormone, however, does not suppress lactation.\nC. Total T4 levels rise in pregnancy due to an increase in thyroid hormone binding globulin. Free T4 levels stay\nessentially unchanged.\nD. HPL increases free fatty acids, allowing glucose and amino acids to be conserved for use by the fetus.\nE. Inhibin is produced by the placenta. Levels rise during pregnancy, causing a suppression of maternal gonadotropins."
- },
- {
   "id": "QB_qb-17495",
   "cat": "Obstetrics & Gynecology",
   "sub": "Normal Pregnancy & Prenatal Care",
@@ -1843,36 +1438,6 @@
   ],
   "correct": 1,
   "rationale": "Maternal blood volume is up 40-50% by the start of the third trimester. Maternal stroke volume (choice B) and cardiac\noutput are up by a similar fraction, leading to an increase in turbulent flow with ventricular emptying. This gives rise to\na flow murmur at the aortic valve. The hematocrit in pregnancy should decrease since the red cell mass only goes up\n30% (physiologic anemia of pregnancy).\n→ Increased cardiac size (choice A) is an incorrect answer. Ejection murmurs are due to the increase in turbulent flow.→ Although peripheral resistance decreases (choice C), reaching a nadir in the second trimester, the murmur is still due\nto turbulent flow secondary to the 50% increase in cardiac output.\n→ Decreased cardiac valvular resistance (choice D) is incorrect. See answer to A.\n→ Increased hematocrit in pregnancy (choice E) is incorrect because the hematocrit decreases in pregnancy due to a\nrelative increase in plasma volume relative to red cell mass."
- },
- {
-  "id": "QB_qb-17496",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Normal Pregnancy & Prenatal Care",
-  "text": "During normal pregnancy, thyroid function is associated with an increase in:",
-  "options": [
-   "Free triiodothyronine (T3)",
-   "Basal metabolic rate of 50%",
-   "Thyroid stimulating hormone (TSH) transfer to the fetus",
-   "Protein binding of thyroid hormones",
-   "Elevated T3 resin uptake"
-  ],
-  "correct": 3,
-  "rationale": "TSH does not cross the placenta in significant amounts, but T4 transfer in early gestation may have a protective role in\nthe early neural development of the fetus. Thyroid-binding globulin levels are increased, leading to an increase in the\namount of bound thyroid hormone (choice D). Free thyroid hormone stays in the normal range, and total thyroid\nhormone levels are elevated. The T3 resin uptake is inversely proportional to the hormone binding capacity, so it\ndecreases in normal pregnancy.\n→ Free triiodothyronine (T3) (choice A) stays essentially unchanged.\n→ Basal metabolic rate (choice B) increases moderately. Some researches show that energy needs are different for each\ntrimester. An increase of 5%, 10% and 25% of pre-pregnancy Basal Metabolic Rate is the agreed figure.\n→ TSH (choice C) does not cross the placenta in significant amounts.\n→ The T3 resin uptake (choice E) decreases since the percent of thyroid hormone that is bound has increased."
- },
- {
-  "id": "QB_qb-17497",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Normal Pregnancy & Prenatal Care",
-  "text": "Which of the following maternal serum concentrations is increased during normal pregnancy?",
-  "options": [
-   "Fasting glucose",
-   "Albumin",
-   "Creatinine",
-   "Bicarbonate",
-   "Cholesterol"
-  ],
-  "correct": 4,
-  "rationale": "Albumin will decrease due to dilutional effects. Bicarbonate decreases due to increased renal excretion to correct for the\nrespiratory alkalosis (blowing off more CO2). Due to the 50% rise in GFR, the serum creatinine falls. Insulin levels are higher both in the fasting and postprandial states. By comparison, fasting glucose concentrations are 10 to 20% lower\nduring pregnancy. Plasma levels of lipids (choice E) increase during the latter part of pregnancy, the most marked rises\noccurring with triglycerides, cholesterol, and free fatty acids.\n→ Fasting glucose concentrations (choice A) are 10 to 20% lower during pregnancy due to: increased storage of tissue\nglycogen, increased peripheral glucose utilization, decreased hepatic glucose production, glucose consumption by the\nfetus (especially in late pregnancy).\n→ Serum albumin levels (choice B) fall due to dilutional effects.\n→ Creatinine (choice C) falls due to a 50% increase in glomerular filtration rate. This occurs as early as 12 weeks’\ngestation.\n→ Bicarbonate (choice D) decreases as the kidney excretes more the compensate for the drop in CO2 levels (due to\nincrease in minute ventilation; renal compensation for a respiratory alkalosis)."
  },
  {
   "id": "QB_qb-17500",
@@ -1965,21 +1530,6 @@
   "rationale": "These are examples of early decelerations and are felt to be due to head compression. Increased intracranial pressure\ncauses local changes in cerebral artery blood flow, leading to a reflexive bradycardia mediated by the vagal nerve.\nAlthough not all authors agree that this class of decelerations is distinct from variable decelerations, there is good\nevidence to suggest that early decelerations are not associated with fetal asphyxia. Early decelerations are most often\nseen around 4-6 cm of cervical dilation and should not have any associated tachycardia, loss of variability, or other heart\nrate changes.\n→ Instrumented vaginal delivery (choice A) is never indicated before the cervix is completely dilated.\n→ Cesarean delivery (choice B) would be indicated if evidence of uncorrectable fetal hypoxia should develop.\n→ Amnioinfusion (choice C) is appropriate for repetitive variable decelerations due to oligohydramnios. Its use for\ndiluting thick meconium to decrease the incidence of meconium aspiration syndrome is controversial.\n→ There is no evidence of uteroplacental insufficiency. Thus, no intervention (choice D) is required."
  },
  {
-  "id": "QB_qb-17760",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Labour & Delivery",
-  "text": "Late decelerations on fetal monitoring are thought to indicate which one of the following?",
-  "options": [
-   "Uterine hypotonus",
-   "Uteroplacental insufficiency",
-   "Umbilical cord compression",
-   "Fetal sleep",
-   "Fetal head compression"
-  ],
-  "correct": 1,
-  "rationale": "Late decelerations are thought to be associated with uteroplacental insufficiency and fetal hypoxia due to decreased\nblood flow in the placenta. This pattern is a warning sign and is associated with increasing fetal compromise, worsening\nfetal acidosis, fetal central nervous system depression, and/or direct myocardial hypoxia. Early decelerations are thought\nto result from vagus nerve response to fetal head compression, and are not associated with increased fetal mortality or morbidity. Variable decelerations are thought to be due to acute, intermittent compression of the umbilical cord between\nfetal parts and the contracting uterus."
- },
- {
   "id": "QB_qb-17485",
   "cat": "Obstetrics & Gynecology",
   "sub": "Sexually Transmitted Infections",
@@ -2053,21 +1603,6 @@
   ],
   "correct": 2,
   "rationale": "With extensive tubal disease on both the HSG and laparoscopy, operative assistance will be needed in order for an egg\nto reach the uterine cavity. Due to the tubal disease, GIFT is not possible. ICSI is the treatment of choice for\nazoospermia and severe oligospermia. The patient is ovulatory based on her basal body temperature chart, so ovulation\ninduction alone is not necessary. IVF with transcervical transfer of the embryo is the optimal treatment for this couple.\nWith blastocyst transfer, the current success rates are above 50%.\n→ The two tests of tubal function both demonstrate that it is highly unlikely for the egg to successfully transport down\nthe tube. Thus, IUI will be of no benefit, since the sperm and egg will not meet.\n→ ICSI is used for oligospermic and even some azospermic males to achieve fertilization.\n→ Again, ovulation induction alone will not be successful if the tubes are blocked bilaterally.\n→ This technique can only be used if there is tubal patency. The egg and sperm mixture is placed in the distal fallopian\ntube via laparoscopy. The tubes here are blocked.\nInfertility"
- },
- {
-  "id": "QB_qb-15806",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Normal Pregnancy & Prenatal Care",
-  "text": "Which of the following medications is contraindicated in the last trimester of pregnancy?",
-  "options": [
-   "Ampicillin",
-   "Metoclopramide",
-   "Heparin",
-   "Sulfonamide",
-   "Insulin"
-  ],
-  "correct": 3,
-  "rationale": "Sulfonamides (the \"sulfa\" drugs) are safe early in pregnancy, but their use in the last trimester might result in a\njaundiced infant. The other medications listed are safe in pregnancy."
  },
  {
   "id": "QB_qb-17053",
@@ -2370,21 +1905,6 @@
   "rationale": "Hypertension may be diagnosed for the first time during pregnancy. Gestational hypertension (choice C) is defined as\nsystolic blood pressure (SBP) > 140 mm Hg or diastolic blood pressure (DBP) > 90 mm Hg on at least two occasions\nduring a pregnancy. Chronic hypertension is diagnosed if blood pressure elevation persists ≥ 12 weeks postpartum.\nTransient hypertension of pregnancy is diagnosed if blood pressure returns to normal by 12 weeks postpartum.\n→ The presence of hypertension and proteinuria (> 300 mg/24 hours) indicates preeclampsia (choice A).\n→ Criteria for severe preeclampsia (choice B) include an SBP ≥ 160 mm Hg or a DBP ≥ 110 mm Hg; proteinuria ≥ 5\ng/24 hrs; oliguria; cerebral or visual symptoms; pulmonary edema; epigastric or right upper quadrant abdominal pain;\nimpaired liver function; thrombocytopenia; and intrauterine growth retardation.\n→ Eclampsia (choice D) is the new occurrence of seizures in women with preeclampsia. Edema is no longer part of the\ndiagnostic criteria for preeclampsia. Prehypertension is defined as an SBP of 130-140 mm Hg or a DBP of 80-90 mm\nHg.\n→ The HELLP syndrome (choice E) consists of hemolysis, elevated liver enzymes, and thrombocytopenia."
  },
  {
-  "id": "QB_qb-15936",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Normal Pregnancy & Prenatal Care",
-  "text": "What is the criterion standard for identifying both complete and partial molar pregnancies?",
-  "options": [
-   "Elevated beta sub-units of human chorionic gonadotropin",
-   "Urinary human chorionic gonadotropin in excess of 50,000 IU/24 hour",
-   "Ultrasound",
-   "Magnetic resonance imaging",
-   "Computed tomography"
-  ],
-  "correct": 2,
-  "rationale": "A molar pregnancy is a mass of abnormal tissue (hydatidiform mole) that comes from the placenta inside the uterus,\nwhich triggers symptoms of pregnancy. About 1 out of 1,000 women with early pregnancy symptoms has a molar\npregnancy.There are two types of molar pregnancy: complete and partial.\nComplete molar pregnancy - in place of a normal placenta and embryo, the hydatidiform mole is abnormal placental\ntissue that grows into a grapelike cluster that can fill the uterus.\nPartial molar pregnancy - the placenta grows abnormally into molar tissue. Any fetal tissue that develops is likely to\nhave severe defects.\nIf there are symptoms that suggest a molar pregnancy, one should do a pelvic exam, an hCG level, and a pelvic\nultrasound, which can confirm a molar pregnancy. Molar pregnancy may also be found during a routine ultrasound in\nearly pregnancy.\nUltrasonography is the criterion standard for identifying both complete and partial molar pregnancies. The classic\nimage, using older ultrasonographic technology, is of a snowstorm pattern representing the hydropic chorionic villi.\nHigh-resolution ultrasonography shows a complex intrauterine mass containing many small cysts."
- },
- {
   "id": "QB_qb-15941",
   "cat": "Obstetrics & Gynecology",
   "sub": "General Obstetrics & Gynecology",
@@ -2458,21 +1978,6 @@
   ],
   "correct": 2,
   "rationale": "Adnexal masses can be found in all age groups, though there are differences in the prevalence of certain conditions\nbased on the patient’s age. After menopause, the ovaries become nonpalpable, so any enlargement should make one\nsuspicious for cancer. In the reproductive age, functional cysts are common. These can be up to 6 cm or more, so any\nsimple cyst less than 6 cm can be observed for several cycles. If still present, a workup is indicated.\nA. Various etiologies for adnexal masses have different incidences depending on the patient’s age. Germ cell neoplasms\nare more likely to be found in younger women. Ectopics will be found only in reproductive age women. Epithelial\nmalignancies are more common in postmenopausal women.\nC. See answer to A.\nD. In postmenopausal women, an adnexal mass should be considered malignant until proven otherwise, Any adnexal\nmass, cystic or solid, in a postmenopausal woman requires immediate preparation and surgical removal.\nE. Any solid mass of the ovary needs to be evaluated to rule out a malignancy.\nAdnexal Torsion"
- },
- {
-  "id": "QB_qb-16495",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "General Obstetrics & Gynecology",
-  "text": "The antiphospholipid syndrome in women is commonly associated with:",
-  "options": [
-   "Metrorrhagia",
-   "Dysmenorrhea",
-   "Congenital syphilis in infants born to affected mothers",
-   "Secondary amenorrhea",
-   "Recurrent abortion"
-  ],
-  "correct": 4,
-  "rationale": "Women with antiphospholipid antibodies, including lupus anticoagulant and anticardiolipin antibodies, are at significant\nrisk for adverse pregnancy outcome. In primary antiphospholipid syndrome (APS), fetal loss is reported to be between\n50% and 75%. Recurrent spontaneous abortion, particularly in the second trimester, is one of the most consistent\nfeatures of this syndrome. Other pregnancy-related complications include intrauterine growth retardation, placental\nabruption, preeclampsia, and premature delivery. Dysmenorrhea, metrorrhagia, and amenorrhea are not commonly\nassociated with this condition. A false-positive test for syphilis does not fulfil the laboratory criteria for the diagnosis of\nAPS, and patients with APS are not known to be at increased risk for syphilis."
  },
  {
   "id": "QB_qb-17907",
@@ -2578,21 +2083,6 @@
   ],
   "correct": 1,
   "rationale": "Rupture of the membranes before onset of labor is considered premature; it sometimes results in infection. Diagnosis is\nclinical. If fetal lungs are immature and infection is absent, treatment is bed rest plus delay of delivery with Mg sulfate\nand other tocolytic drugs as needed. If fetal lungs are mature or if fetal compromise or infection is present, treatment is\nexpedited delivery (eg, by inducing labor).\nChorioamnionitis is infection of the chorion and amnion, usually occurring near term. Chorioamnionitis may result from\nan infection that ascends through the genital tract. Risk factors include premature rupture of membranes and prolonged\nlabor. Consequences of chorioamnionitis include premature rupture of membranes and premature labor, and increased\nrisk of neonatal pneumonia, bacteremia, meningitis, and death.\nDiagnosis is suggested by fever occurring late in pregnancy. Fetal heart rate monitoring is required. Fetal heart rate\nincreases during fever but, in the absence of chorioamnionitis, returns to baseline as fever resolves. Fetal tachycardia out\nof proportion to or in the absence of fever suggests chorioamnionitis."
- },
- {
-  "id": "QB_qb-16162",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "General Obstetrics & Gynecology",
-  "text": "Risk factors for shoulder dystocia include all the following, except:",
-  "options": [
-   "Maternal obesity",
-   "Operative vaginal delivery",
-   "Maternal diabetes",
-   "Preterm pregnancy",
-   "Fetal macrosomia"
-  ],
-  "correct": 3,
-  "rationale": "Antepartum risk factors for shoulder dystocia are listed below in order of importance:\n•History of shoulder dystocia in a prior vaginal delivery\n•Fetal macrosomia (having a disproportionately large body compared to head)\n•Diabetes/impaired glucose tolerance (false positive glucose challenge test)\n•Excessive weight gain (> 35 lb) during pregnancy\n•Obesity (body mass index > 25)\n•Postterm pregnancy\nIntrapartum risk factors are as follows:\n•Precipitous second stage (< 20 min)\n•Operative vaginal delivery (vacuum, forceps, or both)•Prolonged second stage\n•Without regional anesthesia (> 2 h for nulliparous patients, or > 1h for multiparous patients)\n•With regional anesthesia (> 3 h for nulliparous patient, > 2 h for others)\n•Induction of labor for impending macrosomia"
  },
  {
   "id": "QB_qb-16392",
@@ -2820,21 +2310,6 @@
   "rationale": "In a pregnancy complicated by bleeding at less than 8 weeks gestation, it is often difficult to determine whether there is\na viable intrauterine pregnancy, a nonviable intrauterine pregnancy, or an ecopic pregnancy.\nVaginal ultrasonography can be used to detect intrauterine pregnancy as early as 1 week after conception if the beta-hCG level is > 1500 mIU/mL. An empty uterus with a beta-hCG level > 1500 mIU/mL is highly suggestive of ecoptic\npregnancy. When the beta-hCG is < 1500 mIU/mL and vaginal ultrasonography is nondiagnostic, the beta-hCG should\nbe repeated in 2-3 days (choice D). Failure of the beta-hCG to double in 2-3 days suggests a blighted ovum or ectopic\npregnancy. The efficacy of progesterone in early pregnancy has not been proven, and there is some potential risk\n(virilization of the female fetus). An ectopic pregnancy is possible in this situation, but would be more like if the hCG\nwere higher in the presence of an empty uterus, or if there were an adnexal mass on physical examination or\nultrasonography."
  },
  {
-  "id": "QB_qb-16674",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Normal Pregnancy & Prenatal Care",
-  "text": "Which one of the following vaccines is contraindicated in pregnancy?",
-  "options": [
-   "Rabies",
-   "MMR",
-   "Influenza",
-   "Tetanus and diphtheria (Td)",
-   "Hepatitis B"
-  ],
-  "correct": 1,
-  "rationale": "Although the risk of transmitting a virus to a developing fetus is primarily theoretic, live-virus vaccines are generally\ncontraindicated in pregnancy. MMR is a live attenuated vaccine and thus should be avoided in pregnancy. If it is\ninadvertently given, or a woman becomes pregnant within 4 weeks of administration, the woman should be counseled\nregarding potential adverse effects on the fetus, but should not be advised that it is an indication for termination.\nTetanus and diphtheria vaccine (Td) should be routinely recommended for pregnant women who have not received Td\nin the past 10 years, or who have never been immunized. The influenza vaccine is a killed-virus preparation and is\nrecommended for all women who will be pregnant during the influenza season.\nRabies vaccination has not been associated with any fetal abnormalities. Due to the potential severe consequences of\nrabies exposure to the mother and fetus, the guidelines for postexposure prophylaxis in pregnancy are similar to those\nfor the nonpregnant patient. Hepatitis B vaccine is composed of a viral surface antigen made through recombinant DNA\ntechnology and poses no risk to the mother or fetus. It should be routinely recommended to women who have risk\nfactors including multiple sexual partners, a history of intravenous drug use or a partner with a history of intravenous\ndrug use, occupational exposure, or household contact with a chronic carrier or acutely infected person."
- },
- {
   "id": "QB_qb-16823",
   "cat": "Obstetrics & Gynecology",
   "sub": "Normal Pregnancy & Prenatal Care",
@@ -2848,21 +2323,6 @@
   ],
   "correct": 1,
   "rationale": "Immunizations that are safe during pregnancy include tetanus and diphtheria toxoids (Td), hepatitis B vaccine, influenza\nvaccine, meningococcal vaccine, and rabies vaccine. Those that are contraindicated, or whose safety has not yet been\nestablished, include mumps, measles, rubella, and varicella vaccines.\nVaccines to which special recommendations pertain include anthrax, hepatitis A, Japanese encephalitis, pneumococcal,\npolio (IPV), typhoid, vaccinia, and yellow fever vaccines. In the case of hepatitis A, the vaccine is produced from an\ninactivated virus and risk to the developing fetus is low. The risk of vaccination should be weighed against the risk of\nexposure to hepatitis A."
- },
- {
-  "id": "QB_qb-17232",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Normal Pregnancy & Prenatal Care",
-  "text": "Which one of the following vaccinations is contraindicated in pregnancy?",
-  "options": [
-   "Varicella",
-   "Diphtheria",
-   "Influenza",
-   "Hepatitis B",
-   "Tetanus"
-  ],
-  "correct": 0,
-  "rationale": "The varicella vaccine contains live attenuated varicella-zoster virus. Immunization during pregnancy is contraindicated\nbecause the effects on the fetus are unknown. Diphtheria, hepatitis B, influenza, and tetanus vaccines are not\ncontraindicated during pregnancy."
  },
  {
   "id": "QB_qb-17930",
@@ -3045,21 +2505,6 @@
   "rationale": "There has been an increase in vulvar cancer in women 35-65 years of age over the last decade. This increase is\nassociated with human papillomavirus infection, particularly involving subtypes 16 and 18. Lichen schlerosus is\nassociated with vulvar cancer in older women. Hypertension, diabetes mellitus, and obesity may coexist, but are not felt\nto be independent risk factors. Syphilis and other granulomatous diseases have been associated with vulvar cancer in the\npast; they are not currently considered to be significant risk factors, but are considered markers for sexual behavior\nassociated with increased risk."
  },
  {
-  "id": "QB_qb-16530",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Normal Pregnancy & Prenatal Care",
-  "text": "Which one of the following statements regarding nutrition during pregnancy is correct?",
-  "options": [
-   "Maternal age is not related to nutritional status",
-   "Vitamin B12 is the only vitamin supplementation required with the usual diet during pregnancy",
-   "In an uncomplicated pregnancy, iron supplementation is more important during the first trimester",
-   "In nonobese women, lack of weight gain is associated with an increased risk of fetal growth retardation",
-   "Adding extra salt to foods must be avoided"
-  ],
-  "correct": 3,
-  "rationale": "The greatest demand for iron is during the latter half of pregnancy. Only vegetarians and those with actual serum\nvitamin B12 deficiency require vitamin B12 supplementation. Unless there are complications, e.g., hypertension or\ncardiovascular disease, there is no reason the pregnant patient cannot salt her food to taste.\nObstetric risk factors for teenagers include poor nutrition, smoking, alcohol and drug abuse, and genital infections. In\nwomen of average or low weight, lack of weight gain throughout pregnancy is often associated with fetal growth\nretardation."
- },
- {
   "id": "QB_qb-16753",
   "cat": "Obstetrics & Gynecology",
   "sub": "Normal Pregnancy & Prenatal Care",
@@ -3088,21 +2533,6 @@
   ],
   "correct": 0,
   "rationale": "The most likely diagnosis is gestational thrombocytopenia, which accounts for 75% of all cases of thrombocytopenia in\npregnancy. Characteristic findings include an asymptomatic patient with a platelet count less than 150 x 10^9/L but\nusually above 70 x 10^9/L, no prior history of bleeding, no preconception history of thrombocytopenia, normal first-trimester or preconception platelet counts, and a platelet count that returns to normal 2-12 weeks post partum. no\ninterventions such as cesarean section or fetal platelet count monitoring are necessary. Periodic monitoring of maternal\nplatelet counts is recommended. These patients are not at risk for fetal thrombocytopenia or maternal bleeding\ncomplications."
- },
- {
-  "id": "QB_qb-17795",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "General Obstetrics & Gynecology",
-  "text": "An absolute contraindication to Hormone Replacement Therapy (HRT) is:",
-  "options": [
-   "Hypertriglyceridemia",
-   "Uncontrolled hypertension",
-   "Migraine headaches",
-   "Uterine fibroids",
-   "Acute/Severe liver disease"
-  ],
-  "correct": 4,
-  "rationale": "Due to hepatic metabolism, the daily dose of the estrogens contained in HRT’s must be approximately 10 to 20 times\nhigher than ovarian production of estrogens to render a comparable physiologic effect. Such concentrations increase the\nproduction of certain liver proteins (including coagulation factors) that are estrogen sensitive. This, in turn, may result in\na slight and dose dependent increase in blood coagulability. Active/severe liver disease along with any hypercoagulable\ncondition would serve to compound this effect. Concept: Hypercoagulable states are contraindications to HRT or OCPs.\nAbsolute contraindications to HRT include:\n• Severe liver disease (choice E)\n• Undiagnosed vaginal bleeding\n• Venous thrombosis\n• Known/suspected breast/uterine cancer\nRelative contraindications include:\n• Hypertriglyceridemia (choice A)\n• Uncontrolled hypertension (choice B)\n• Migraine headaches (choice C)\n• History of uterine fibroids (choice D)\n• History of breast cancer\n• Atypical ductal hyperplasia of the breast\n• Active gallbladder disease"
  },
  {
   "id": "QB_qb-18026",
@@ -3255,21 +2685,6 @@
   "rationale": "Postpartum depression is a highly prevalent disorder with consequences that can be profound. The “postpartum blues”\naffect up to 85% of women and typically resolve by the tenth postpartum day, whereas the onset of postpartum\ndepression may not occur until 6 months following delivery. Evidence regarding the benefit of hormonal therapy for\npatients with postpartum depression is lacking. Generally, postpartum depression can be managed on an outpatient basis\nunless the illness is severe. SSRIs are ideal first-line agents and should be used for similar periods of time and in\ndosages comparable to those prescribed to patients who suffer from nonpuerperal illness."
  },
  {
-  "id": "QB_qb-16887",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Postpartum Care",
-  "text": "The likelihood of postpartum depression is increased by which one of the following?",
-  "options": [
-   "Family history of a mood disorder",
-   "Postdelivery fall in levels of estrogen, progesterone, and cortisol",
-   "Cesarean delivery",
-   "Successful career",
-   "Low educational level"
-  ],
-  "correct": 0,
-  "rationale": "Women who report inadequate social supports, marital discord or dissatisfaction, or recent negative life events, such as\na death in the family, financial difficulties, or loss of employment, are more likely to experience postpartum depression.\nWomen with a previous history of depression, a family history of a mood disorder, or depression during the current\npregnancy are at increased risk for postpartum depression. Furthermore, women with a previous history of postpartum\ndepression or psychosis have a risk of recurrence of up to 90%.\nAlthough levels of estrogen, progesterone, and cortisol fall dramatically within 48 hours after delivery, women with\npostpartum depression do not differ significantly from nondepressed women with regard to levels of estrogen,\nprogesterone, prolactin, and cortisol or in the degree to which these hormone levels change."
- },
- {
   "id": "QB_qb-16743",
   "cat": "Obstetrics & Gynecology",
   "sub": "Normal Pregnancy & Prenatal Care",
@@ -3360,21 +2775,6 @@
   "rationale": "Erythema nodosum (EN) is a panniculitis most often appearing on the shins. In 35% - 55% of cases, no cause is found.\nEN has been associated with pregnancy and oral contraceptives (choice C). Other drugs including sulfonamides,\nbromides, iodides, and omeprazole have been associated with EN. Statins have not been associated with EN. Infectious\nagents associated with EN include beta-hemolytic streptococci, Mycobacterium, Yersinia, fungi, syphilis,\nCampylobacter, hepatitis C, and Epstein-Barr virus. Inflammatory conditions associated with EN include inflammatory\nbowel disease, sarcoidosis, Lofgren’s syndrome and Behçet’s syndrome.\nEN is usually self-limited or resolves with treatment of the underlying disorder. Glucocorticoids are usually not\nnecessary for idiopathic EN."
  },
  {
-  "id": "QB_qb-16889",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Labour & Delivery",
-  "text": "The two most common indicators for transcervical amnioinfusion in labor are:",
-  "options": [
-   "Hypertonic labor and low fetal scalp pH",
-   "Umbilical cord prolapse and amniotic fluid embolism",
-   "Oligohydramnios and intrauterine growth restriction",
-   "Variable decelerations and meconium-stained fluid",
-   "Late decelerations and placental abruption"
-  ],
-  "correct": 3,
-  "rationale": "Transcervical amnioinfusion is an effective treatment for severe variable decelerations in labor. Controlled prospective\ntrials have established that it relieves variable decelerations in a majority of cases and allows the parturient to continue\nin labor. Its use for preventing meconium aspiration is less well established, but a Cochrane review recently favored its\nuse for the patient in labor with a thick meconium.\nThe procedure is not indicated for oligohydramnios or fetal growth restriction, although pregnancies with these complications have a higher risk of developing indications for amnioinfusion. Umbilical cord prolapse and amniotic\nfluid embolism may be complications of amnioinfusion, but this is not fully established. Late decelerations, placental\nabruption, hypertonic labor, and low fetal scalp pH are all contraindications to the use of amnioinfusion."
- },
- {
   "id": "QB_qb-16910",
   "cat": "Obstetrics & Gynecology",
   "sub": "Normal Pregnancy & Prenatal Care",
@@ -3418,21 +2818,6 @@
   ],
   "correct": 4,
   "rationale": "The patient has a Bartholin’s abscess. Abscesses may present spontaneously or after a painless cyst with the following\nsymptoms:\n•Acute, painful unilateral labial swelling•Dyspareunia\n•Pain with walking and sitting\n•Sudden relief of pain followed by discharge (highly suggestive of spontaneous rupture)\nIncision of the lesion, followed by insertion of a Word catheter, creates a long-lasting drainage tract and usually cures\nthe problem permanently.\n→ Marsupialization can be used for a Bartholin’s cyst, but is not appropriate for an acutely infection lesion like the one\npresented. This procedure is reserved for recurrent abscesses.\n→ Surgical excision is used for recurrent, but not acutely infected, cysts.\n→ Incision and drainage alone relieves the immediate pain, but is associated with a very high recurrence rate.\n→ Surgical gland removal is rarely used."
- },
- {
-  "id": "QB_qb-17052",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Normal Pregnancy & Prenatal Care",
-  "text": "The most common cause of jaundice in pregnancy is:",
-  "options": [
-   "Acute cholelithiasis",
-   "Acute viral hepatitis",
-   "Intrahepatic cholestasis of pregnancy",
-   "Acute fatty liver of pregnancy",
-   "HELLP syndrome"
-  ],
-  "correct": 1,
-  "rationale": "Viral hepatitis is the most common cause of jaundice in pregnancy, accounting for 50% of all cases. This is important to\nrecognize, as it should be considered first in the differential diagnosis of jaundice and elevated transaminase levels, in\nparticular ALT. In this situation, the diagnosis can be made or excluded by ordering serologic tests for hepatitis. If these\nare negative, further evaluation for more infrequent causes of jaundice in pregnancy should be pursued.\nHELLP syndrome is associated with preeclampsia and is rare, occurring in 0.1% of all pregnancies. It presents with\nhemolysis, elevated liver enzymes, and low platelets. Acute fatty liver of pregnancy presents as a complication of\npreeclampsia and occurs in 1 in 13,000 pregnancies. Acute cholelithiasis usually does not present with jaundice, but\nwith right upper quadrant pain. Jaundice does occur, however, if choledocholithiasis is present. Intrahepatic cholestasis\nof pregnancy is also rare, occurring in 0.01% of all pregnancies. This presents with pruritis and/or jaundice."
  },
  {
   "id": "QB_qb-17059",
@@ -3583,36 +2968,6 @@
   ],
   "correct": 3,
   "rationale": "Complete androgen insensitivity syndrome (choice D) is due to a congenital lack of androgen receptors. The patient\nnever develops the Mullerian system since the gonad produces anti-Mullerian hormone (AMH or MIF) form the Sertoli\ncells during organogenesis. Although the patient has a male level of testosterone and male levels of estrogen, since the\nandrogens are not recognized, the breasts develop due to the presence of estrogens. Without androgens, these patients\noften have sparse to no sexual hair. As the gonad is an XY gonad, it must be removed to prevent the risk of malignant\ntransformation; this is rare prior to puberty, so it can be removed after normal pubertal development has occurred (most\ncommon malignancy is a gonadoblastoma).\n→ In androgenital syndrome (choice A) one would see the effects of excess androgen: hair growth, virilization, etc.\n→ In a case of imperforate hymen (choice B) the vagina would be behind the imperforate hymen and not visible. If\nmenses has begun, then there would be a bluish bulging mass (vagina full of old menstrual blood).\n→ A uterus is present in Turner syndrome (choice C).\n→ Although a uterus is absent in Mayer-Rokitansky-Küster-Hauser syndrome (choice E), sexual hair should be present\nsince there is no defect in either androgen production or in androgen receptors."
- },
- {
-  "id": "QB_qb-17471",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "General Obstetrics & Gynecology",
-  "text": "The most frequent cause of dyspareunia is:",
-  "options": [
-   "Endometriosis",
-   "Pelvic inflammatory disease",
-   "Inadequate vaginal lubrication",
-   "Retroverted uterus",
-   "Vaginismus"
-  ],
-  "correct": 2,
-  "rationale": "All of these conditions are associated with dyspareunia. Inadequate vaginal lubrication, however, is the most common\ncause of pain with intercourse and can be due to a wide variety of causes.\n→ Although a cause, it is not the most common.\n→ When the uterosacral ligaments and cul-de-sac are involved, or due to pelvic adhesive disease, then intercourse can\nbecome painful. It is not the most common cause.\n→ Has been associated with dyspareuina. Not a common cause.\n→ See answer to B."
- },
- {
-  "id": "QB_qb-17481",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "General Obstetrics & Gynecology",
-  "text": "Of the following, which is the most appropriate initial antibiotic treatment for a tuboovarian abscess?",
-  "options": [
-   "Clindamycin and ampicillin",
-   "Tetracycline and penicillin",
-   "Clindamycin and gentamicin",
-   "Ciprofloxacin and gentamicin",
-   "Ampicillin and gentamicin"
-  ],
-  "correct": 2,
-  "rationale": "The CDC recommendations for the treatment of PID with intravenous medications include (A) cefoxitin and\ndoxycycline, (B) clindamycin and gentamicin. In treating an abscess, it is necessary to have anaerobic coverage by\nagents such as clindamycin or metronidazole. Quinolones with clindamycin can also be used. Aminoglycosides do not\ncover against anaerobes since their transport into the bacterial cell is coupled with oxidative phosphorylation.\nA. With this regimen, Gram-negative coverage may not be appropriate.\nB. With this regimen, anaerobic coverage may not be appropriate.\nD. With this regimen, anaerobic coverage may not be appropriate.\nE. With this regimen, anaerobic coverage may not be appropriate."
  },
  {
   "id": "QB_qb-17484",
@@ -3823,21 +3178,6 @@
   ],
   "correct": 0,
   "rationale": "This patient’s symptoms and laboratory values are most consistent with intrahepatic cholestasis of pregnancy.\nUrsodeoxycholic acid has been shown to be highly effective in controlling the pruritus and decreased liver function and\nis safe for mother and fetus.\n→ Topical antipruritics and oral antihistamines are not very effective.\n→ Some researches showed that phenobarbital relieved pruritus in 50% of patients but showed no reduction of liver\nenzymes or bile salts."
- },
- {
-  "id": "QB_qb-17048",
-  "cat": "Obstetrics & Gynecology",
-  "sub": "Gynecologic Oncology",
-  "text": "Most individuals with polycystic ovarian syndrome have:",
-  "options": [
-   "Insulin resistance",
-   "Decreased androgen levels",
-   "Elevated FSH levels",
-   "Decreased estrogen levels",
-   "Elevated TSH levels"
-  ],
-  "correct": 0,
-  "rationale": "Polycystic ovarian syndrome, one of the most common endocrine disorders, is associated with insulin resistance and a\nhigher risk for development of glucose intolerance and type 2 diabetes mellitus.\nPatients may have abnormal hormone levels, such as higher androgen and estrogen levels and lower levels of\nprogesterone. FSH levels are within the reference range or low. LH levels are elevated for Tanner stage, sex, and age.\nThe LH:FSH ratio is usually greater than 3. Thyroid function tests are within the reference range."
  },
  {
   "id": "QB_qb-17465",
