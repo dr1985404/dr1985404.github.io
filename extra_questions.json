@@ -98,20 +98,6 @@
   "rationale": "Patients should receive accurate information about risks and outcomes."
  },
  {
-  "id": "ETH152",
-  "cat": "Ethics & Legal",
-  "sub": "Professionalism & Boundaries",
-  "text": "A patient refuses blood transfusion due to religious beliefs. What is the physician's ethical duty?",
-  "options": [
-   "Ask police intervention",
-   "Respect the patient's belief",
-   "Discharge immediately",
-   "Force transfusion"
-  ],
-  "correct": 1,
-  "rationale": "Respect for autonomy includes respecting religious beliefs."
- },
- {
   "id": "ETH271",
   "cat": "Ethics & Legal",
   "sub": "General Ethics & Legal",
@@ -306,20 +292,6 @@
   ],
   "correct": 1,
   "rationale": "Patient information cannot be disclosed without consent."
- },
- {
-  "id": "ETH292",
-  "cat": "Ethics & Legal",
-  "sub": "Research Ethics",
-  "text": "A researcher wants to use patient data from hospital charts for a study. What is required first?",
-  "options": [
-   "No approval needed",
-   "Family permission",
-   "Research ethics board approval",
-   "Physician approval only"
-  ],
-  "correct": 2,
-  "rationale": "Research involving patient data requires ethics approval."
  },
  {
   "id": "ETH293",
@@ -824,20 +796,6 @@
   ],
   "correct": 0,
   "rationale": "Justice requires fair and equal treatment for all patients."
- },
- {
-  "id": "ETH344",
-  "cat": "Ethics & Legal",
-  "sub": "Consent & Capacity",
-  "text": "A patient signs a consent form but was heavily sedated during the discussion. Is consent valid?",
-  "options": [
-   "Yes if nurse witnessed",
-   "No because capacity was impaired",
-   "Yes if family agrees",
-   "Yes because a signature exists"
-  ],
-  "correct": 1,
-  "rationale": "Consent requires capacity and understanding."
  },
  {
   "id": "ETH346",
@@ -1652,34 +1610,6 @@
   "rationale": "Absence seizures cause brief staring spells with immediate recovery."
  },
  {
-  "id": "PED093",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "A child falls on an outstretched hand and develops elbow pain. Which fracture is most common?",
-  "options": [
-   "Rib fracture",
-   "Femur fracture",
-   "Clavicle fracture",
-   "Supracondylar fracture"
-  ],
-  "correct": 3,
-  "rationale": "Supracondylar fracture is the most common elbow fracture in children."
- },
- {
-  "id": "PED094",
-  "cat": "Pediatrics",
-  "sub": "Growth & Development",
-  "text": "A child refuses to move the arm after being pulled by the hand. What is the likely diagnosis?",
-  "options": [
-   "Dislocation",
-   "Sprain",
-   "Nursemaid's elbow",
-   "Fracture"
-  ],
-  "correct": 2,
-  "rationale": "Radial head subluxation occurs after traction injury."
- },
- {
   "id": "PED098",
   "cat": "Pediatrics",
   "sub": "General Pediatrics",
@@ -1748,20 +1678,6 @@
   ],
   "correct": 0,
   "rationale": "Failure to pass meconium may indicate Hirschsprung disease."
- },
- {
-  "id": "PED140",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "A child wets the bed during sleep after being dry for months. What is the diagnosis?",
-  "options": [
-   "Kidney failure",
-   "Diabetes insipidus",
-   "Secondary enuresis",
-   "Normal infant urination"
-  ],
-  "correct": 2,
-  "rationale": "Secondary enuresis occurs after a period of dryness."
  },
  {
   "id": "PED151",
@@ -2058,20 +1974,6 @@
   "rationale": "Grandiosity involves exaggerated importance or identity."
  },
  {
-  "id": "PSY096",
-  "cat": "Psychiatry",
-  "sub": "Suicide & Emergency Psychiatry",
-  "text": "A patient with active suicidal plan presents to clinic. What is the most appropriate action?",
-  "options": [
-   "Ignore symptoms",
-   "Immediate psychiatric hospitalization",
-   "Routine follow-up",
-   "Give antidepressant and discharge"
-  ],
-  "correct": 1,
-  "rationale": "Active suicidal plan requires emergency psychiatric care."
- },
- {
   "id": "PSY101",
   "cat": "Psychiatry",
   "sub": "Mood Disorders",
@@ -2168,20 +2070,6 @@
   ],
   "correct": 1,
   "rationale": "Excessive distress when separated from caregivers suggests separation anxiety."
- },
- {
-  "id": "PSY118",
-  "cat": "Psychiatry",
-  "sub": "General Psychiatry",
-  "text": "A child develops repeated motor and vocal tics for more than one year. What is the diagnosis?",
-  "options": [
-   "Tourette syndrome",
-   "ADHD",
-   "Autism",
-   "OCD"
-  ],
-  "correct": 0,
-  "rationale": "Multiple motor and vocal tics define Tourette syndrome."
  },
  {
   "id": "PSY121",
@@ -2646,20 +2534,6 @@
   "rationale": "Septic shock involves infection with persistent hypotension and organ dysfunction."
  },
  {
-  "id": "EM007",
-  "cat": "Emergency Medicine",
-  "sub": "Resuscitation & Shock",
-  "text": "A patient is choking and cannot speak or cough effectively. What is the immediate action?",
-  "options": [
-   "Intubation immediately",
-   "Chest compressions",
-   "Heimlich maneuver",
-   "Oxygen mask"
-  ],
-  "correct": 2,
-  "rationale": "Abdominal thrusts relieve severe airway obstruction."
- },
- {
   "id": "EM011",
   "cat": "Emergency Medicine",
   "sub": "Neurologic Emergencies",
@@ -2686,20 +2560,6 @@
   ],
   "correct": 1,
   "rationale": "Thunderclap headache suggests subarachnoid hemorrhage."
- },
- {
-  "id": "EM019",
-  "cat": "Emergency Medicine",
-  "sub": "Respiratory Emergencies",
-  "text": "A patient presents with severe wheezing and shortness of breath. What is the first treatment?",
-  "options": [
-   "Inhaled beta agonist",
-   "Antibiotics",
-   "Insulin",
-   "Warfarin"
-  ],
-  "correct": 0,
-  "rationale": "Bronchodilators relieve airway obstruction."
  },
  {
   "id": "EM024",
@@ -11425,5 +11285,380 @@
   ],
   "correct": 0,
   "rationale": "Back pain, anemia, hypercalcemia, acute kidney injury, high total protein with low albumin, lytic lesions and a dipstick that under-detects light-chain proteinuria strongly suggest multiple myeloma with cast nephropathy. Urgent serum and urine protein electrophoresis, immunofixation and free light chains, blood counts, calcium, kidney function, bone imaging and hematology plus nephrology referral are needed, with hydration if tolerated, hypercalcemia treatment, stopping NSAIDs and other nephrotoxins, avoiding unnecessary contrast, and rapid myeloma-directed therapy to reduce light chains. Dipstick mainly detects albumin and can miss Bence Jones protein, so trace dipstick does not exclude heavy light-chain proteinuria. NSAIDs and dehydration worsen cast formation and kidney injury. Age does not explain this constellation. Iron alone delays a treatable emergency."
+ },
+ {
+  "id": "ENDO-2026-001",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 58-year-old woman with type 2 diabetes taking empagliflozin and metformin is two days post bowel surgery, eating poorly. She is tachypneic and nauseated. Glucose is 11.2 mmol/L, sodium 138 mmol/L, potassium 4.9 mmol/L, bicarbonate 11 mmol/L, anion gap 24 mmol/L, blood ketones are markedly elevated, lactate is normal, and creatinine has risen slightly. Which diagnosis and immediate management are most appropriate?",
+  "options": [
+   "Lactic acidosis from metformin; give bicarbonate and continue empagliflozin",
+   "Hyperosmolar hyperglycemic state; insulin is contraindicated because glucose is near normal",
+   "Euglycemic diabetic ketoacidosis precipitated by the SGLT2 inhibitor, surgery and poor intake; stop empagliflozin, give isotonic fluids and an insulin infusion with dextrose as needed, replace potassium, and monitor the anion gap and ketones",
+   "Starvation ketosis only; reassure and encourage oral intake without insulin or fluids",
+   "Respiratory alkalosis from pain; sedate and repeat blood gas in the morning"
+  ],
+  "correct": 2,
+  "rationale": "SGLT2 inhibitors lower glucose by urinary glucose loss while raising glucagon and ketogenesis, so ketoacidosis can occur with glucose below the usual diabetic ketoacidosis range, especially with surgery, fasting, illness or insulin reduction. A high anion gap metabolic acidosis with marked ketonemia, tachypnea and nausea fits euglycemic ketoacidosis. Treatment is to stop the SGLT2 inhibitor, restore volume, give insulin to suppress ketogenesis while adding dextrose so insulin can continue safely despite modest glucose, replace potassium, treat the precipitant, and follow ketones and the gap. Lactate is normal, so metformin lactic acidosis does not explain the picture, and continuing empagliflozin would perpetuate it. Hyperosmolar state needs severe hyperglycemia and hyperosmolality with minimal ketones. Starvation ketosis rarely causes bicarbonate this low with this gap. Sedation for presumed pain ignores a life-threatening acidosis."
+ },
+ {
+  "id": "ENDO-2026-002",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "An 82-year-old man with type 2 diabetes and chronic kidney disease taking glyburide is found sweaty and confused; glucose is 2.4 mmol/L. He recovers after intravenous dextrose but becomes hypoglycemic again three hours later, and again after a second dextrose bolus. He can swallow. Which management best prevents further recurrence?",
+  "options": [
+   "Admit for frequent glucose monitoring and a dextrose infusion, stop glyburide, consider octreotide to suppress insulin secretion, and review renal function, nutrition and interacting drugs",
+   "Discharge home once glucose exceeds 6 mmol/L, because one correction proves recovery",
+   "Give a single oral glucose tablet and stop monitoring",
+   "Start a glucagon infusion as definitive therapy for sulfonylurea toxicity",
+   "Give insulin to prevent rebound hyperglycemia from dextrose"
+  ],
+  "correct": 0,
+  "rationale": "Glyburide is long-acting, its active metabolites accumulate in kidney impairment and older age, and it keeps stimulating insulin release, so hypoglycemia characteristically recurs for many hours to days after apparent correction. Safe care is admission, stopping the drug, frequent monitoring, a dextrose infusion rather than repeated boluses alone, food when safe, and octreotide in recurrent sulfonylurea-induced hypoglycemia to suppress pancreatic insulin secretion, with review of dose, kidney function, meals, alcohol and interacting medicines. Discharge after one normal value risks severe nocturnal hypoglycemia. One glucose tablet without monitoring is inadequate for a long-acting agent. Glucagon can raise glucose briefly but also stimulates insulin release and is not definitive here. Insulin would worsen hypoglycemia."
+ },
+ {
+  "id": "ENDO-2026-003",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "An 88-year-old woman in long-term care has type 2 diabetes, dementia, recurrent falls and two hypoglycemic episodes last month on glyburide and metformin. A1C is 6.4%. She eats irregularly. Her daughter asks why the team wants to stop a diabetes pill when the number looks excellent. Which response and plan are most appropriate?",
+  "options": [
+   "Intensify therapy to A1C below 6.0% to prevent complications within months",
+   "Explain that in frail older adults avoiding hypoglycemia and falls matters more than tight control, aim for a higher individualized A1C range, stop or replace glyburide, simplify monitoring, and revisit goals with her substitute decision-maker",
+   "Stop all diabetes medicines and never check glucose again",
+   "Add basal insulin so glyburide can be continued safely",
+   "Tell the daughter A1C is meaningless and no discussion is needed"
+  ],
+  "correct": 1,
+  "rationale": "Diabetes Canada advises higher, individualized A1C targets in frail older adults with dementia, limited life expectancy and hypoglycemia risk, because tight control takes years to prevent microvascular complications while hypoglycemia causes immediate falls, fractures, cognitive worsening and death. An A1C of 6.4% on glyburide with irregular meals and documented lows is overtreatment. The right plan is shared decision-making with the patient as able and her substitute decision-maker, deprescribing the sulfonylurea, simplifying regimens and monitoring, and focusing on symptoms and safety. Intensifying to below 6.0% increases harm. Stopping everything with no monitoring risks symptomatic hyperglycemia. Adding insulin to protect a harmful drug compounds risk. Dismissing the daughter's concern fails communication and consent."
+ },
+ {
+  "id": "ENDO-2026-004",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 67-year-old man with type 2 diabetes, peripheral neuropathy and a plantar forefoot ulcer for six weeks has a probe that reaches bone, mild erythema, no fever, white cell count normal, C-reactive protein elevated, and plain radiograph shows cortical erosion under the ulcer. Pedal pulses are palpable. Which interpretation and next step are most appropriate?",
+  "options": [
+   "Neuropathic ulcer without infection; reassure because he has no fever and pulses are present",
+   "Cellulitis only; oral antibiotics for five days with no imaging, culture or offloading",
+   "Charcot arthropathy is proven; apply a cast over the open ulcer and avoid antibiotics",
+   "Critical limb ischemia is proven by the ulcer; book amputation without vascular assessment",
+   "Osteomyelitis is likely; obtain deep tissue or bone culture when feasible, arrange MRI if extent is uncertain, start empiric therapy covering likely pathogens after cultures, offload the foot, and involve wound, diabetes and surgical or infectious disease care"
+  ],
+  "correct": 4,
+  "rationale": "In a chronic diabetic foot ulcer, a positive probe-to-bone test, elevated inflammatory markers and cortical erosion on radiograph make osteomyelitis likely even without fever or leukocytosis, which are often absent in diabetes. Management needs deep cultures rather than superficial swabs, bone culture when feasible before or alongside antibiotics, MRI when diagnosis or extent is uncertain, empiric antibiotics guided by severity and local patterns, pressure offloading, glycemic and vascular assessment, and multidisciplinary care. Absence of fever and palpable pulses do not exclude bone infection. Five days of oral therapy without culture or offloading undertreats bone infection and the mechanical cause. Charcot change does not explain probe-to-bone with erosion, and casting an infected open ulcer is unsafe. Amputation decisions require vascular, infection and patient-goal assessment, not an ulcer alone."
+ },
+ {
+  "id": "ENDO-2026-005",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 52-year-old man with obesity and a parent with type 2 diabetes has no symptoms. Screening A1C is 6.8% and fasting glucose on the same sample is 7.4 mmol/L. He takes no steroids, has normal hemoglobin and no recent transfusion. Which statement about diagnosis and next steps in Canada is most accurate?",
+  "options": [
+   "Diabetes cannot be diagnosed without classic symptoms, so repeat screening in ten years",
+   "A1C is never used for diagnosis in Canada",
+   "One abnormal result in an asymptomatic person always requires a third test on a different day, even when two different tests are both in the diabetes range",
+   "Two different tests both in the diabetes range on the same sample confirm diabetes in an asymptomatic adult; assess complications and cardiovascular risk, counsel on lifestyle, and start guideline-based therapy and screening",
+   "Prediabetes is diagnosed and no follow-up is needed"
+  ],
+  "correct": 3,
+  "rationale": "Diabetes Canada accepts A1C for diagnosis in most adults, and in an asymptomatic person diabetes is confirmed when two tests are in the diabetes range, which can be two different tests from the same sample, such as A1C at or above 6.5% plus fasting glucose at or above 7.0 mmol/L, provided A1C is reliable. The next steps are complication and risk assessment: blood pressure, lipids, kidney function and urine albumin-to-creatinine ratio, eye and foot screening, smoking, mood and sleep apnea review, lifestyle counselling and pharmacotherapy as indicated. Symptoms are not required. A single abnormal test in an asymptomatic person would need repeat confirmation, but that rule does not force a third test when two different tests already agree. Calling this prediabetes understates both values."
+ },
+ {
+  "id": "ENDO-2026-006",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 31-year-old woman at 26 weeks of pregnancy has a 50 g glucose challenge result above the Canadian threshold, then a 75 g oral glucose tolerance test with fasting glucose 5.6 mmol/L and 2-hour glucose 9.4 mmol/L. She has no prior diabetes. Which plan is most appropriate?",
+  "options": [
+   "Reassure her that pregnancy glucose thresholds are the same as nonpregnant thresholds and no treatment is needed",
+   "Diagnose gestational diabetes, start nutrition therapy, activity as tolerated and glucose monitoring with pregnancy targets, add insulin or metformin if targets are not met, plan fetal growth surveillance, and arrange postpartum diabetes screening and long-term follow-up",
+   "Start a sulfonylurea as first-line therapy and avoid glucose monitoring",
+   "Induce labour now at 26 weeks because any hyperglycemia requires immediate delivery",
+   "Tell her diabetes risk ends at delivery so no postpartum testing is ever needed"
+  ],
+  "correct": 1,
+  "rationale": "These values meet Canadian gestational diabetes thresholds on the 75 g test, which are lower than nonpregnant diabetes thresholds because fetal risks rise at lower glucose levels. Care is nutrition therapy, physical activity when not contraindicated, self-monitoring against pregnancy fasting and postprandial targets, and insulin, with metformin an option in selected patients, when targets are not met, plus fetal growth and obstetric surveillance. After delivery she needs postpartum oral glucose tolerance testing and ongoing screening because gestational diabetes strongly predicts future type 2 diabetes. Reassurance using nonpregnant cutoffs misses the diagnosis. Sulfonylureas are not preferred first-line in pregnancy and monitoring is essential. Hyperglycemia at 26 weeks is managed medically, not by immediate preterm delivery. Risk does not end at delivery."
+ },
+ {
+  "id": "ENDO-2026-007",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 44-year-old woman with untreated Graves disease develops fever 39.6 C, heart rate 158/min with atrial fibrillation, agitation, tremor, diarrhea and jaundice after pneumonia. Free T4 and T3 are markedly elevated and TSH is suppressed. She has mild asthma. Which treatment sequence is most appropriate alongside intensive care and treating the precipitant?",
+  "options": [
+   "Give iodine first, then wait a week before any antithyroid drug",
+   "Give levothyroxine because TSH is suppressed",
+   "Give aspirin in high dose for fever and avoid beta blockade entirely",
+   "Give a thionamide such as propylthiouracil in storm, beta blockade cautiously with a short-acting agent such as esmolol given asthma, glucocorticoid, cooling and fluids, and inorganic iodine at least one hour after the thionamide",
+   "Book urgent thyroidectomy before any medical stabilization"
+  ],
+  "correct": 3,
+  "rationale": "Fever, tachyarrhythmia, agitation, gastrointestinal symptoms and jaundice in thyrotoxicosis define thyroid storm, a clinical diagnosis with high mortality. Treatment blocks synthesis with a thionamide, propylthiouracil often preferred in storm because it also blocks peripheral T4 to T3 conversion, controls adrenergic effects with cautious beta blockade, using a short-acting titratable agent such as esmolol when asthma or heart failure is a concern, gives glucocorticoid, cooling, fluids and treatment of the precipitant, and adds inorganic iodine only after the thionamide, at least about an hour later, to block hormone release without providing substrate for new hormone. Iodine first can worsen hormone synthesis. Levothyroxine would be catastrophic. Aspirin displaces thyroid hormone from binding proteins and is avoided; acetaminophen and cooling are used. Surgery before stabilization is dangerous."
+ },
+ {
+  "id": "ENDO-2026-008",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 76-year-old woman with Hashimoto thyroiditis who stopped levothyroxine months ago is found hypothermic at 34.5 C, bradycardic, hypotensive, hypoventilating with carbon dioxide retention, hyponatremic and obtunded. TSH is 92 mIU/L and free T4 is very low. Which management is most appropriate?",
+  "options": [
+   "Admit to intensive care, support airway and ventilation, give stress-dose hydrocortisone before or with intravenous levothyroxine until adrenal insufficiency is excluded, rewarm passively, treat precipitants such as infection, and correct electrolytes cautiously",
+   "Give oral levothyroxine and discharge once she wakes",
+   "Give high-dose levothyroxine only after a week of observation",
+   "Restrict fluids, give a thiazide for hyponatremia, and avoid steroids",
+   "Give methimazole because TSH is high"
+  ],
+  "correct": 0,
+  "rationale": "Hypothermia, bradycardia, hypotension, hypoventilation, hyponatremia and obtundation with severe primary hypothyroidism define myxedema coma, usually precipitated by infection, cold, sedatives or stopping therapy. It needs intensive care, airway and ventilatory support, passive rewarming, cautious fluids and electrolyte correction, treatment of precipitants, intravenous levothyroxine, and stress-dose hydrocortisone given before or with thyroid hormone until coexisting adrenal insufficiency is excluded, because thyroid hormone increases cortisol clearance and can precipitate adrenal crisis. Oral therapy and discharge ignore airway and mortality risk. Delaying levothyroxine for a week is lethal. Thiazides worsen hyponatremia and hypotension, and steroids are protective, not forbidden. Methimazole treats hyperthyroidism and would worsen this state; high TSH here signals primary thyroid failure."
+ },
+ {
+  "id": "ENDO-2026-009",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 38-year-old woman has three weeks of anterior neck pain radiating to the jaw after a viral illness, fever, tremor and palpitations. The thyroid is exquisitely tender. TSH is suppressed, free T4 is elevated, erythrocyte sedimentation rate is 84 mm/h, TSH receptor antibodies are negative, and radioactive iodine uptake is very low. Which treatment is most appropriate?",
+  "options": [
+   "Methimazole for at least 18 months as for Graves disease",
+   "Radioactive iodine ablation now",
+   "Total thyroidectomy this week",
+   "Levothyroxine to suppress the gland",
+   "Beta blocker for symptoms plus NSAID, or glucocorticoid if pain is severe, with monitoring for a later hypothyroid phase; antithyroid drugs are not effective"
+  ],
+  "correct": 4,
+  "rationale": "Painful tender thyroid after a viral illness, high inflammatory markers, negative TSH receptor antibodies and very low uptake indicate subacute granulomatous thyroiditis, where thyrotoxicosis comes from release of stored hormone, not new synthesis. Treatment is symptom control with a beta blocker and anti-inflammatory therapy, NSAID first and glucocorticoid for severe pain, plus follow-up through the possible transient hypothyroid phase. Methimazole blocks synthesis and does not help hormone leakage, so a Graves-length course is wrong. Radioactive iodine cannot work when uptake is very low and is not indicated for a self-limited illness. Surgery is not treatment for uncomplicated thyroiditis. Levothyroxine would add hormone during thyrotoxicosis, though temporary replacement may be needed later if hypothyroidism becomes symptomatic."
+ },
+ {
+  "id": "ENDO-2026-010",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 69-year-old man taking amiodarone for two years develops weight loss, tremor and recurrent atrial fibrillation. TSH is suppressed and free T4 is high. Thyroid ultrasound shows a small gland without nodules and absent vascularity on Doppler. He has no eye disease. Which type and treatment fit best?",
+  "options": [
+   "Type 1 disease from iodine-driven synthesis in nodular goitre; glucocorticoids alone are curative and thionamides are never used",
+   "Euthyroid sick syndrome; no thyroid treatment or follow-up is needed",
+   "Type 2 amiodarone-induced thyrotoxicosis, a destructive thyroiditis; glucocorticoid therapy is the mainstay, with cardiology input on amiodarone and rate control",
+   "Central hyperthyroidism; pituitary surgery is first-line",
+   "Subclinical hypothyroidism; start levothyroxine"
+  ],
+  "correct": 2,
+  "rationale": "Amiodarone-induced thyrotoxicosis type 2 is a destructive thyroiditis in a previously normal gland, suggested here by a small non-nodular gland with absent Doppler vascularity, and it responds mainly to glucocorticoids, with beta blockade and cardiology guidance about continuing amiodarone, which has a very long half-life. Type 1 occurs in underlying nodular goitre or latent Graves disease with increased synthesis from the iodine load and is treated with thionamides, sometimes combined therapy in mixed or severe cases, so steroids alone are not its cure. Suppressed TSH with high free T4 and symptoms is overt thyrotoxicosis, not euthyroid sick syndrome. Central hyperthyroidism would show non-suppressed TSH. Levothyroxine would worsen thyrotoxicosis."
+ },
+ {
+  "id": "ENDO-2026-011",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 29-year-old woman at eight weeks of pregnancy has newly diagnosed Graves disease with tremor, heat intolerance, suppressed TSH, elevated free T4 and positive TSH receptor antibodies. She has no liver disease. Which antithyroid plan is most appropriate?",
+  "options": [
+   "Propylthiouracil in the first trimester, then switch to methimazole for the rest of pregnancy, using the lowest effective dose and monitoring maternal thyroid function and fetal growth",
+   "Methimazole throughout pregnancy because it is always safer for the fetus",
+   "Radioactive iodine now, before organogenesis completes",
+   "No treatment until after delivery regardless of maternal symptoms",
+   "High-dose iodine drops daily for the whole pregnancy"
+  ],
+  "correct": 0,
+  "rationale": "Untreated maternal thyrotoxicosis risks miscarriage, preeclampsia, heart failure and fetal thyrotoxicosis from TSH receptor antibodies, so treatment is needed. Methimazole in the first trimester is associated with embryopathy, so propylthiouracil is preferred early; because propylthiouracil carries hepatotoxicity risk, guidelines switch to methimazole after the first trimester, using the lowest dose that keeps maternal free T4 near the upper reference range and monitoring fetal growth and heart rate. Radioactive iodine is contraindicated in pregnancy because it ablates the fetal thyroid. Withholding treatment ignores maternal and fetal risk. Chronic high-dose iodine can cause fetal goitre and hypothyroidism and is not maintenance therapy."
+ },
+ {
+  "id": "ENDO-2026-012",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 63-year-old woman with primary hypothyroidism stable for years on levothyroxine now has TSH 18 mIU/L three months after starting ferrous sulfate and calcium carbonate, both taken with her morning levothyroxine and breakfast. She reports taking every dose. Which explanation and plan are most appropriate?",
+  "options": [
+   "Nonadherence is proven; double the levothyroxine dose permanently today",
+   "Assay interference only; ignore TSH because she feels well",
+   "Switch to desiccated thyroid extract because synthetic hormone has stopped working",
+   "Stop iron and calcium permanently without checking why they were prescribed",
+   "Iron, calcium and food impair levothyroxine absorption; take levothyroxine alone on an empty stomach, separate iron and calcium by at least four hours, keep timing consistent, and recheck TSH in about six weeks before judging dose"
+  ],
+  "correct": 4,
+  "rationale": "Levothyroxine absorption is reduced by food, iron, calcium, bile acid sequestrants and some other drugs, so a rising TSH after starting iron and calcium taken at the same time is classic malabsorption from timing, not proof of nonadherence. The fix is levothyroxine alone with water on an empty stomach, consistent timing, separation from iron and calcium by at least four hours, review of other interacting medicines and gastrointestinal causes if TSH stays high, and repeat TSH in about six weeks, the time needed to reach steady state. Doubling the dose permanently risks thyrotoxicosis once timing is corrected. Ignoring a TSH of 18 leaves hypothyroidism untreated. Desiccated thyroid has variable hormone content and is not preferred. Stopping needed iron or calcium without review trades one problem for another."
+ },
+ {
+  "id": "ENDO-2026-013",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 41-year-old woman with autoimmune primary adrenal insufficiency on hydrocortisone and fludrocortisone develops gastroenteritis, vomiting, blood pressure 82/50 mmHg, sodium 128 mmol/L, potassium 5.6 mmol/L, glucose 3.1 mmol/L and hyperpigmentation of scars. She cannot keep tablets down. Which immediate management is most appropriate?",
+  "options": [
+   "Wait for a cosyntropin stimulation test before any steroid is given",
+   "Give fludrocortisone alone by mouth and reassess tomorrow",
+   "Give intravenous hydrocortisone and isotonic saline with dextrose immediately, treat the precipitant, monitor electrolytes and glucose, and do not delay treatment for confirmatory testing",
+   "Give insulin for potassium 5.6 mmol/L and restrict fluids because sodium is low",
+   "Give levothyroxine first because autoimmune thyroid disease may coexist"
+  ],
+  "correct": 2,
+  "rationale": "Vomiting illness with hypotension, hyponatremia, hyperkalemia, hypoglycemia and hyperpigmentation in known primary adrenal insufficiency is adrenal crisis, which is fatal if treatment waits for tests. Immediate therapy is stress-dose intravenous hydrocortisone, isotonic saline with dextrose for volume, sodium and glucose, treatment of the precipitant, and close monitoring; high-dose hydrocortisone also provides mineralocorticoid activity acutely. A stimulation test must never delay steroids in a crashing patient, and blood can be drawn first only if it causes no delay. Oral fludrocortisone alone is useless when she is vomiting and in shock. Insulin without volume and steroid ignores the cause of hyperkalemia, and fluid restriction worsens hypovolemia. Thyroid hormone before cortisol can precipitate or worsen crisis."
+ },
+ {
+  "id": "ENDO-2026-014",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 52-year-old man with a pituitary macroadenoma has fatigue, nausea, blood pressure 104/68 mmHg, sodium 131 mmol/L, potassium 4.2 mmol/L, pale skin without hyperpigmentation, low free T4 with inappropriately normal TSH, and low testosterone with low gonadotropins. Morning cortisol is low with low ACTH. Which interpretation and management are most appropriate?",
+  "options": [
+   "Primary adrenal failure; fludrocortisone is the essential missing therapy and pituitary hormones need no review",
+   "Secondary adrenal insufficiency from pituitary disease; start glucocorticoid replacement, assess and replace other pituitary axes in safe order, arrange pituitary imaging and visual fields, and fludrocortisone is usually not required",
+   "Syndrome of inappropriate antidiuresis only; restrict water and ignore cortisol",
+   "Adrenal crisis is excluded because potassium is normal, so no steroids are ever needed",
+   "Exogenous steroid excess; taper hydrocortisone he is not taking"
+  ],
+  "correct": 1,
+  "rationale": "Low cortisol with low ACTH, absence of hyperpigmentation, normal potassium because aldosterone is mainly regulated by the renin-angiotensin system, plus central hypothyroidism and hypogonadotropic hypogonadism point to secondary adrenal insufficiency from pituitary disease. Management is glucocorticoid replacement with sick-day education, evaluation of all pituitary axes, MRI and visual field testing, and replacing cortisol before levothyroxine to avoid precipitating crisis; fludrocortisone is usually unnecessary because mineralocorticoid function is preserved. Primary failure would show high ACTH, hyperpigmentation and often hyperkalemia, and would need fludrocortisone. Hyponatremia here reflects cortisol deficiency and impaired free water excretion, not isolated inappropriate antidiuresis. Normal potassium does not exclude secondary insufficiency or future crisis during illness. There is no steroid excess history."
+ },
+ {
+  "id": "ENDO-2026-015",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 36-year-old woman taking a combined oral contraceptive has weight gain, purple striae, proximal weakness, hypertension and new hyperglycemia. A 1 mg overnight dexamethasone suppression test shows cortisol not suppressed. Which next step is most appropriate before localizing any tumour?",
+  "options": [
+   "Book pituitary surgery because one non-suppressed test proves Cushing disease",
+   "Order bilateral adrenalectomy because striae prove adrenal Cushing syndrome",
+   "Start ketoconazole lifelong without confirmation",
+   "Confirm endogenous hypercortisolism with additional testing such as late-night salivary cortisol or 24-hour urine free cortisol, review exogenous glucocorticoid exposure and assay pitfalls including estrogen raising cortisol-binding globulin, then measure ACTH to classify",
+   "Reassure her that oral contraceptives explain striae, weakness and hyperglycemia"
+  ],
+  "correct": 3,
+  "rationale": "Cushing syndrome requires confirmation of endogenous hypercortisolism, ideally with two abnormal first-line tests, before ACTH measurement and imaging, because each test has false positives: estrogen raises cortisol-binding globulin and total cortisol, acute illness, depression, alcohol use and some medicines distort results, and exogenous glucocorticoids in any form must be excluded. Late-night salivary cortisol and 24-hour urine free cortisol complement dexamethasone suppression. Only after confirmation does ACTH separate ACTH-dependent from adrenal causes and guide imaging. Surgery on one screening test risks operating on a false positive or the wrong organ. Bilateral adrenalectomy is a last resort, not a diagnostic step. Lifelong steroidogenesis inhibitors without diagnosis risk adrenal insufficiency and miss a curable tumour. The clinical features are too specific to dismiss."
+ },
+ {
+  "id": "ENDO-2026-016",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 47-year-old man has paroxysmal headache, palpitations, sweating and blood pressure 210/120 mmHg during spells. Plasma free metanephrines are four times the upper limit and CT shows a 4.5 cm adrenal mass. Surgery is planned. Which preoperative preparation is most appropriate?",
+  "options": [
+   "Start a beta blocker first to control heart rate, then add alpha blockade if needed",
+   "Proceed to surgery tomorrow with no blockade because the mass is localized",
+   "Give a diuretic and salt restriction to shrink plasma volume before surgery",
+   "Alpha-adrenergic blockade first with volume expansion and liberal salt intake as tolerated, add beta blockade only after alpha blockade if tachyarrhythmia persists, and operate with an experienced anaesthesia and surgical team",
+   "Give high-dose glucocorticoid to suppress catecholamine release"
+  ],
+  "correct": 3,
+  "rationale": "Pheochromocytoma preparation requires alpha-adrenergic blockade, traditionally phenoxybenzamine or a selective alpha blocker, plus volume expansion with fluids and salt, because chronic vasoconstriction leaves patients volume depleted and tumour manipulation can release massive catecholamines. Beta blockade is added only after adequate alpha blockade for persistent tachyarrhythmia; beta blockade first leaves alpha vasoconstriction unopposed and can cause hypertensive crisis. Unprepared surgery risks fatal arrhythmia and blood pressure swings. Diuretics and salt restriction worsen volume depletion and post-resection hypotension. Glucocorticoids do not suppress catecholamine secretion and are not preparation, though adrenal insufficiency cover matters if bilateral adrenalectomy is planned."
+ },
+ {
+  "id": "ENDO-2026-017",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 55-year-old woman has resistant hypertension on three drugs, potassium 3.1 mmol/L, metabolic alkalosis and an adrenal nodule on CT. She takes spironolactone, started last month. Which approach to confirming primary aldosteronism and planning treatment is most appropriate?",
+  "options": [
+   "Diagnose an aldosterone-producing adenoma from the CT nodule alone and book adrenalectomy",
+   "Stop all antihypertensives for a month with no monitoring to get perfect tests",
+   "Measure aldosterone and renin with attention to interfering medicines, potassium correction and posture, confirm with a suppression test when needed, and use adrenal vein sampling to lateralize if she is a surgical candidate, because CT nodules can be nonfunctioning or bilateral disease can coexist",
+   "Give dexamethasone suppression testing as the confirmatory test for aldosteronism",
+   "Reassure her because potassium is only mildly low"
+  ],
+  "correct": 2,
+  "rationale": "Resistant hypertension with spontaneous hypokalemia and alkalosis strongly suggests primary aldosteronism, but diagnosis requires an elevated aldosterone-to-renin ratio interpreted with potassium corrected and interfering drugs accounted for, spironolactone and other mineralocorticoid antagonists being major confounders, followed by confirmatory suppression testing when results are not florid. CT cannot prove function: incidental nonfunctioning nodules are common and bilateral hyperplasia can hide behind a nodule, so adrenal vein sampling lateralizes disease in patients who want and can tolerate surgery, while mineralocorticoid receptor antagonists treat bilateral or non-surgical disease. Operating on imaging alone risks removing the wrong or a nonfunctioning gland. Stopping all therapy unmonitored is dangerous. Dexamethasone testing addresses cortisol, not aldosterone. Mild hypokalemia with resistant hypertension still warrants full workup because targeted treatment improves cardiovascular outcomes."
+ },
+ {
+  "id": "ENDO-2026-018",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 60-year-old man has a 3.2 cm homogeneous adrenal incidentaloma found on CT for kidney stones. Blood pressure is 152/94 mmHg, potassium 3.8 mmol/L, no Cushing features, no spells. Which evaluation is most appropriate?",
+  "options": [
+   "No hormone testing is needed for any incidentaloma under 4 cm",
+   "Biopsy the adrenal mass first to exclude pheochromocytoma",
+   "Start lifelong hydrocortisone because any adrenal mass causes insufficiency",
+   "Remove the kidney and adrenal together because stones were the original problem",
+   "Test for cortisol autonomy with a 1 mg dexamethasone suppression test, exclude pheochromocytoma with metanephrines, check aldosterone and renin given hypertension, assess imaging phenotype for malignancy risk, and plan surveillance or surgery based on size, growth and hormone results"
+  ],
+  "correct": 4,
+  "rationale": "Every adrenal incidentaloma needs assessment for hormone excess and malignancy risk: a 1 mg dexamethasone suppression test for mild autonomous cortisol secretion, plasma or urine metanephrines to exclude pheochromocytoma, and aldosterone-renin testing when hypertension or hypokalemia is present, alongside imaging characteristics such as size, homogeneity, lipid content and washout. Management then ranges from surveillance to surgery for large, growing, suspicious or functioning tumours. Size under 4 cm does not skip hormone testing. Adrenal biopsy is rarely indicated, can precipitate crisis in pheochromocytoma, and does not reliably distinguish adenoma from carcinoma. A unilateral incidentaloma does not cause adrenal insufficiency requiring lifelong steroids. Nephrectomy has no role for an incidental adrenal lesion found during stone imaging."
+ },
+ {
+  "id": "ENDO-2026-019",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 71-year-old woman with squamous cell lung cancer has confusion, constipation, polyuria and dehydration. Corrected calcium is 3.45 mmol/L, creatinine is elevated, PTH is suppressed, PTH-related protein is elevated, phosphate is low-normal, and ECG shows a shortened QT interval. Which management sequence is most appropriate?",
+  "options": [
+   "Aggressive isotonic saline rehydration if cardiac status allows, stop calcium-raising drugs and immobilization, give calcitonin for rapid effect and an intravenous bisphosphonate or denosumab for sustained control, treat the cancer, and monitor calcium, kidney function and electrolytes",
+   "Furosemide first, before any fluids, to force calcium excretion",
+   "Thiazide diuretic and calcium supplements to stabilize bone",
+   "Oral bisphosphonate alone and discharge, because it works within hours",
+   "Parathyroidectomy, because calcium this high always means parathyroid disease"
+  ],
+  "correct": 0,
+  "rationale": "Suppressed PTH with elevated PTH-related protein in squamous cell cancer is humoral hypercalcemia of malignancy, and calcium of 3.45 mmol/L with confusion and kidney injury is an emergency. Volume repletion with isotonic saline restores glomerular filtration and calcium excretion and comes first; calcitonin lowers calcium within hours but tachyphylaxes, while intravenous bisphosphonate, or denosumab in selected or refractory cases, provides sustained control over days, alongside cancer treatment, mobilization and stopping thiazides, lithium, vitamin D and calcium supplements. Furosemide before rehydration worsens volume depletion and kidney injury and is not routine even after fluids. Thiazides raise calcium further. Oral bisphosphonates act slowly and absorb poorly, so discharge is unsafe. Suppressed PTH excludes primary hyperparathyroidism as the driver, so parathyroid surgery has no role."
+ },
+ {
+  "id": "ENDO-2026-020",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "Two days after total thyroidectomy, a 49-year-old woman has perioral tingling, carpal spasm when the blood pressure cuff inflates, corrected calcium 1.78 mmol/L, phosphate high, PTH very low, magnesium 0.45 mmol/L and QT prolongation. Calcium gluconate infusion raises calcium only briefly. Which additional step is most important?",
+  "options": [
+   "Give a loop diuretic to raise calcium",
+   "Replace magnesium, continue monitored calcium replacement, start active vitamin D such as calcitriol and oral calcium as she recovers, and monitor for hungry bone and airway symptoms",
+   "Stop calcium because phosphate is high and wait a month",
+   "Give calcitonin to protect bone",
+   "Reassure her that tingling is anxiety and discharge her"
+  ],
+  "correct": 1,
+  "rationale": "Symptomatic hypocalcemia with high phosphate and very low PTH after total thyroidectomy is surgical hypoparathyroidism, and concurrent hypomagnesemia both impairs PTH secretion and causes end-organ PTH resistance, making hypocalcemia refractory until magnesium is replaced. Care is cardiac monitoring, intravenous calcium gluconate for symptoms or QT prolongation, magnesium repletion, then oral calcium plus active vitamin D such as calcitriol because absent PTH impairs renal calcitriol production, with monitoring of calcium, phosphate, magnesium, kidney function and urinary calcium to avoid nephrocalcinosis. Loop diuretics increase urinary calcium loss and worsen hypocalcemia. Waiting a month risks seizures, laryngospasm and arrhythmia. Calcitonin lowers calcium further. Carpal spasm with a cuff is Trousseau sign, not anxiety, and discharge would be dangerous."
+ },
+ {
+  "id": "ENDO-2026-021",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 74-year-old woman with postmenopausal osteoporosis and a prior vertebral fracture has taken denosumab every six months for four years. She wants to stop because she feels well and her bone density improved. Her last dose was five months ago. Which counselling and plan are most appropriate?",
+  "options": [
+   "Stop denosumab with no follow-up therapy, because improved density means risk is gone",
+   "Delay the next dose by a year to see whether fractures occur",
+   "Switch to calcium alone, which fully prevents rebound",
+   "Take a five-year drug holiday exactly as with oral bisphosphonates, with no transition needed",
+   "Explain that stopping or delaying denosumab causes rapid rebound bone loss and multiple vertebral fractures, so either continue on schedule or transition to a bisphosphonate with monitoring of bone density and turnover"
+  ],
+  "correct": 4,
+  "rationale": "Denosumab suppresses osteoclasts reversibly and is not stored in bone, so stopping or delaying it beyond the six-month interval triggers rebound bone turnover, rapid density loss and a cluster of vertebral fractures, especially in patients with prior vertebral fractures. Safe options are continuing denosumab on schedule with calcium, vitamin D and dental review, or transitioning to a bisphosphonate, often zoledronic acid timed as denosumab wears off, with bone density and sometimes turnover-marker monitoring. Feeling well and improved density reflect treatment effect, not cure. Deliberately delaying a year invites the rebound being warned about. Calcium alone does not prevent it. Drug holidays apply to bisphosphonates, which persist in bone, and cannot be copied to denosumab."
+ },
+ {
+  "id": "ENDO-2026-022",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 58-year-old woman with limited sun exposure and malabsorption has diffuse bone pain, proximal muscle weakness, waddling gait and a pseudofracture on imaging. Calcium is low-normal, phosphate is low, alkaline phosphatase is high, PTH is elevated, 25-hydroxyvitamin D is very low, and bone density is reduced. Which diagnosis and treatment are most appropriate?",
+  "options": [
+   "Postmenopausal osteoporosis only; start a bisphosphonate immediately and avoid vitamin D",
+   "Osteomalacia from vitamin D deficiency with secondary hyperparathyroidism; replete vitamin D and calcium, treat the malabsorption cause, monitor calcium, phosphate, PTH and alkaline phosphatase, and defer antiresorptive therapy until mineralization recovers",
+   "Paget disease; give calcitonin and ignore vitamin D",
+   "Primary hyperparathyroidism; book parathyroidectomy without checking vitamin D",
+   "Multiple myeloma is proven by bone pain; start chemotherapy without further tests"
+  ],
+  "correct": 1,
+  "rationale": "Diffuse bone pain, proximal weakness, pseudofractures, low phosphate, high alkaline phosphatase, secondary hyperparathyroidism and very low 25-hydroxyvitamin D define osteomalacia, a mineralization defect, rather than osteoporosis alone, where calcium, phosphate, alkaline phosphatase and PTH are typically normal and pain occurs mainly with fracture. Treatment is vitamin D repletion, adequate calcium, addressing malabsorption, diet and sun exposure, physiotherapy, and monitoring labs as bone remineralizes; antiresorptives are deferred until deficiency is corrected because they can worsen hypocalcemia and do not fix unmineralized osteoid. Starting a bisphosphonate while avoiding vitamin D treats the wrong disease. Paget disease shows focal high turnover with normal calcium, phosphate and vitamin D. Elevated PTH here is secondary to deficiency, not primary parathyroid disease. Myeloma needs protein studies, blood counts, kidney function and imaging, and is not proven by pain."
+ },
+ {
+  "id": "ENDO-2026-023",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 34-year-old woman has amenorrhea, galactorrhea, headaches and bitemporal hemianopia. Prolactin is 4,800 micrograms/L, pregnancy test is negative, TSH is normal, she takes no dopamine antagonists, and MRI shows a 2.4 cm pituitary macroadenoma compressing the optic chiasm. Which first-line treatment is most appropriate?",
+  "options": [
+   "Urgent transsphenoidal surgery as the only acceptable first step in every prolactinoma",
+   "Bromocriptine is forbidden and dopamine agonists never shrink macroadenomas",
+   "Levothyroxine, because hypothyroidism explains prolactin this high with normal TSH",
+   "Cabergoline, a dopamine agonist, with prolactin, visual field and MRI monitoring, plus pituitary hormone assessment and pregnancy counselling",
+   "Reassurance, because prolactinomas always regress without treatment"
+  ],
+  "correct": 3,
+  "rationale": "A prolactin level in the thousands with a macroadenoma, amenorrhea, galactorrhea and chiasmal compression is a prolactinoma, and dopamine agonists such as cabergoline are first-line even with visual field loss because they normalize prolactin and shrink most tumours rapidly, often improving vision without surgery. Care includes full pituitary function testing, formal visual fields, MRI follow-up, bone health, and counselling that fertility can return quickly and how therapy is adjusted in pregnancy. Surgery is reserved for dopamine agonist resistance or intolerance, apoplexy with deterioration, cerebrospinal fluid leak or patient preference in selected cases, not mandatory first-line. Dopamine agonists are precisely the drugs that shrink prolactinomas. Primary hypothyroidism can raise prolactin modestly but TSH is normal and levels this high indicate a prolactin-secreting tumour. Untreated macroadenomas threaten vision and pituitary function."
+ },
+ {
+  "id": "ENDO-2026-024",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 49-year-old man has enlarging hands and jaw, new sleep apnea, hypertension, hyperglycemia, carpal tunnel symptoms and a colon polyp. IGF-1 is elevated for age. Which confirmation and management plan is most appropriate?",
+  "options": [
+   "A single random growth hormone level excludes acromegaly if it is low",
+   "Start levothyroxine and recheck IGF-1 in five years",
+   "Failure of growth hormone to suppress during an oral glucose tolerance test confirms acromegaly; obtain pituitary MRI and visual fields, assess pituitary hormones, screen for diabetes, hypertension, sleep apnea, cardiac disease and colon neoplasia, and refer for transsphenoidal surgery as first-line treatment in most patients",
+   "Diagnose gigantism and close the growth plates surgically",
+   "Reassure him that acromegaly affects appearance only and needs no comorbidity screening"
+  ],
+  "correct": 2,
+  "rationale": "Acromegaly is screened with age-adjusted IGF-1 and confirmed by failure of growth hormone to suppress after oral glucose, because random growth hormone is pulsatile and a single low value does not exclude disease. A growth hormone secreting pituitary adenoma is the usual cause, so MRI, visual fields and pituitary hormone assessment follow, with screening and treatment of the complications that drive mortality: diabetes, hypertension, sleep apnea, cardiomyopathy, arthropathy and colon neoplasia. Transsphenoidal surgery is first-line for most patients, with somatostatin receptor ligands, dopamine agonists or growth hormone receptor antagonists for residual disease. Levothyroxine has no role. Gigantism occurs before growth plate closure in childhood, not at 49. Acromegaly is a systemic disease, not a cosmetic issue."
+ },
+ {
+  "id": "ENDO-2026-025",
+  "cat": "Internal Medicine",
+  "sub": "Endocrinology",
+  "text": "A 26-year-old woman has oligomenorrhea, hirsutism, acne, acanthosis nigricans and body mass index 34 kg/m2. Pregnancy test is negative. Which evaluation and long-term plan are most appropriate?",
+  "options": [
+   "Exclude thyroid disease, hyperprolactinemia and nonclassic congenital adrenal hyperplasia, assess androgens and metabolic risk including glucose tolerance, lipids, blood pressure, mood and sleep apnea, protect the endometrium, and counsel on lifestyle, contraception or fertility goals and diabetes prevention",
+   "Diagnose polycystic ovary syndrome from ultrasound alone and order no blood tests",
+   "Start testosterone to regulate cycles and improve energy",
+   "Book ovarian drilling as first-line therapy before any medical management",
+   "Reassure her that irregular menses need no follow-up because endometrial risk is lower than average"
+  ],
+  "correct": 0,
+  "rationale": "Polycystic ovary syndrome is a diagnosis of exclusion: pregnancy, thyroid disease, hyperprolactinemia, nonclassic congenital adrenal hyperplasia and, when virilization is rapid or severe, androgen-secreting tumours or Cushing syndrome must be considered, while ultrasound morphology alone neither makes nor excludes the diagnosis. Long-term care screens for type 2 diabetes with glucose tolerance testing, dyslipidemia, hypertension, fatty liver, sleep apnea, depression and anxiety, protects the endometrium against unopposed estrogen with combined hormonal contraception or progestin when pregnancy is not desired, supports weight and lifestyle measures, and aligns treatment with contraception or fertility goals. Testosterone worsens hyperandrogenism. Ovarian drilling is not first-line. Chronic anovulation raises, not lowers, endometrial hyperplasia and cancer risk, so reassurance without follow-up is unsafe."
  }
 ]
