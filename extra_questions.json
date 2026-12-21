@@ -280,20 +280,6 @@
   "rationale": "Physicians may have legal duty to report unsafe drivers."
  },
  {
-  "id": "ETH291",
-  "cat": "Ethics & Legal",
-  "sub": "Confidentiality & Privacy",
-  "text": "A journalist asks a physician about the condition of a hospitalized patient. What is the correct response?",
-  "options": [
-   "Share limited information",
-   "Refuse to disclose information",
-   "Ask family permission immediately",
-   "Provide brief summary"
-  ],
-  "correct": 1,
-  "rationale": "Patient information cannot be disclosed without consent."
- },
- {
   "id": "ETH293",
   "cat": "Ethics & Legal",
   "sub": "Professionalism & Boundaries",
@@ -306,20 +292,6 @@
   ],
   "correct": 0,
   "rationale": "Sharing identifiable patient information online violates confidentiality."
- },
- {
-  "id": "ETH294",
-  "cat": "Ethics & Legal",
-  "sub": "Professionalism & Boundaries",
-  "text": "A pharmaceutical company offers expensive travel to a physician who prescribes their drug. What ethical issue does this represent?",
-  "options": [
-   "Justice",
-   "Conflict of interest",
-   "Professional collaboration",
-   "Beneficence"
-  ],
-  "correct": 1,
-  "rationale": "Financial incentives from industry may bias prescribing decisions."
  },
  {
   "id": "ETH295",
@@ -476,20 +448,6 @@
   "rationale": "Falsifying records is serious professional misconduct."
  },
  {
-  "id": "ETH308",
-  "cat": "Ethics & Legal",
-  "sub": "Mandatory Reporting & Public Safety",
-  "text": "A patient with progressive dementia continues driving despite advice to stop. What should the physician consider?",
-  "options": [
-   "Discharging patient",
-   "Informing only family",
-   "Ignoring the issue",
-   "Reporting the unsafe driver to licensing authority"
-  ],
-  "correct": 3,
-  "rationale": "Physicians may have legal duty to report unsafe drivers."
- },
- {
   "id": "ETH309",
   "cat": "Ethics & Legal",
   "sub": "Consent & Capacity",
@@ -516,20 +474,6 @@
   ],
   "correct": 3,
   "rationale": "Previously expressed wishes must guide decisions."
- },
- {
-  "id": "ETH311",
-  "cat": "Ethics & Legal",
-  "sub": "Professionalism & Boundaries",
-  "text": "A physician receives payment from a company to promote a medication during patient visits. What ethical issue is present?",
-  "options": [
-   "Beneficence",
-   "Professional courtesy",
-   "Justice",
-   "Conflict of interest"
-  ],
-  "correct": 3,
-  "rationale": "Financial incentives influencing clinical decisions represent conflicts of interest."
  },
  {
   "id": "ETH312",
@@ -630,48 +574,6 @@
   "rationale": "Treating close family members may compromise objectivity."
  },
  {
-  "id": "ETH322",
-  "cat": "Ethics & Legal",
-  "sub": "Professionalism & Boundaries",
-  "text": "A physician owns shares in a diagnostic imaging center and refers most patients there. What ethical issue is present?",
-  "options": [
-   "Beneficence",
-   "Justice",
-   "Autonomy",
-   "Conflict of interest"
-  ],
-  "correct": 3,
-  "rationale": "Financial interests may bias clinical decision making."
- },
- {
-  "id": "ETH323",
-  "cat": "Ethics & Legal",
-  "sub": "Consent & Capacity",
-  "text": "A patient signs a consent form but clearly states they do not understand the procedure. Is consent valid?",
-  "options": [
-   "Yes if physician decides",
-   "Yes because the form is signed",
-   "No because understanding is required",
-   "Yes if family agrees"
-  ],
-  "correct": 2,
-  "rationale": "Signing alone does not equal informed consent."
- },
- {
-  "id": "ETH325",
-  "cat": "Ethics & Legal",
-  "sub": "Consent & Capacity",
-  "text": "A substitute decision maker requests withdrawal of life support consistent with the patient's wishes. What is appropriate?",
-  "options": [
-   "Ignore the request",
-   "Withdraw life-sustaining treatment",
-   "Continue treatment indefinitely",
-   "Call police"
-  ],
-  "correct": 1,
-  "rationale": "Withdrawal of treatment is ethical when consistent with patient wishes."
- },
- {
   "id": "ETH327",
   "cat": "Ethics & Legal",
   "sub": "Confidentiality & Privacy",
@@ -686,34 +588,6 @@
   "rationale": "Even de-identified cases online may risk confidentiality breaches."
  },
  {
-  "id": "ETH328",
-  "cat": "Ethics & Legal",
-  "sub": "Mandatory Reporting & Public Safety",
-  "text": "A psychiatric patient threatens to seriously harm a specific individual. What action may be necessary?",
-  "options": [
-   "Maintain absolute confidentiality",
-   "Discharge patient",
-   "Warn authorities or the potential victim",
-   "Ignore the threat"
-  ],
-  "correct": 2,
-  "rationale": "Duty to warn may override confidentiality when serious threats exist."
- },
- {
-  "id": "ETH331",
-  "cat": "Ethics & Legal",
-  "sub": "End of Life & MAiD",
-  "text": "A competent patient with terminal cancer requests Medical Assistance in Dying. What is the physician’s first responsibility?",
-  "options": [
-   "Contact family for permission",
-   "Refuse discussion",
-   "Confirm decision-making capacity and voluntary request",
-   "Schedule the procedure immediately"
-  ],
-  "correct": 2,
-  "rationale": "MAID requires confirmation that the patient has capacity and is making a voluntary request."
- },
- {
   "id": "ETH333",
   "cat": "Ethics & Legal",
   "sub": "Confidentiality & Privacy",
@@ -726,20 +600,6 @@
   ],
   "correct": 0,
   "rationale": "Mature minors can consent to confidential medical care."
- },
- {
-  "id": "ETH335",
-  "cat": "Ethics & Legal",
-  "sub": "Research Ethics",
-  "text": "A clinical trial enrolls patients but does not explain potential side effects. Which ethical principle is violated?",
-  "options": [
-   "Beneficence",
-   "Informed consent",
-   "Confidentiality",
-   "Justice"
-  ],
-  "correct": 1,
-  "rationale": "Participants must understand risks before joining research."
  },
  {
   "id": "ETH338",
@@ -11660,5 +11520,380 @@
   ],
   "correct": 0,
   "rationale": "Polycystic ovary syndrome is a diagnosis of exclusion: pregnancy, thyroid disease, hyperprolactinemia, nonclassic congenital adrenal hyperplasia and, when virilization is rapid or severe, androgen-secreting tumours or Cushing syndrome must be considered, while ultrasound morphology alone neither makes nor excludes the diagnosis. Long-term care screens for type 2 diabetes with glucose tolerance testing, dyslipidemia, hypertension, fatty liver, sleep apnea, depression and anxiety, protects the endometrium against unopposed estrogen with combined hormonal contraception or progestin when pregnancy is not desired, supports weight and lifestyle measures, and aligns treatment with contraception or fertility goals. Testosterone worsens hyperandrogenism. Ovarian drilling is not first-line. Chronic anovulation raises, not lowers, endometrial hyperplasia and cancer risk, so reassurance without follow-up is unsafe."
+ },
+ {
+  "id": "GI-2026-001",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 58-year-old man with alcohol-related cirrhosis presents with large-volume hematemesis, blood pressure 92/58 mmHg, heart rate 118/min, hemoglobin 74 g/L, platelets 62 x10^9/L and INR 1.8. He is alert, airway protected, two large-bore IVs placed and blood sent for crossmatch. Which combination is most appropriate before urgent endoscopy?",
+  "options": [
+   "Fresh frozen plasma to normalize INR, platelet transfusion to above 150, then endoscopy next morning",
+   "High-dose IV pantoprazole alone and transfusion to hemoglobin 100 g/L to protect the liver",
+   "Octreotide infusion, ceftriaxone, and restrictive transfusion targeting hemoglobin about 70 g/L",
+   "Terlipressin only after endoscopy proves varices, and no antibiotics unless fever develops",
+   "Immediate TIPS before any endoscopy because INR 1.8 predicts failure of band ligation"
+  ],
+  "correct": 2,
+  "rationale": "Suspected variceal bleeding is treated on suspicion: a vasoactive drug such as octreotide started as early as possible, prophylactic antibiotics (ceftriaxone in advanced cirrhosis) which reduce infection and mortality, resuscitation and endoscopy within 12 hours after stabilization. Restrictive transfusion around 70 g/L avoids raising portal pressure and rebleeding. INR in cirrhosis does not predict procedural bleeding the way it does with warfarin, so plasma to normalize it adds volume without benefit, and platelets are not pushed to 150. PPI does not treat varices. Waiting for proof before vasoactive therapy or antibiotics loses the mortality benefit. Early TIPS is for selected high-risk patients after endoscopy, not a substitute for it."
+ },
+ {
+  "id": "GI-2026-002",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 64-year-old woman with cirrhosis and ascites on spironolactone and furosemide presents with 2 days of diffuse abdominal pain, temperature 38.4 C, blood pressure 98/60 mmHg and creatinine risen from 90 to 168 umol/L. Diagnostic paracentesis shows ascitic neutrophils 420 cells/mm3, total protein 12 g/L, Gram stain negative. What is the most appropriate management?",
+  "options": [
+   "Cefotaxime plus IV albumin, hold diuretics and nephrotoxins, and assess for secondary peritonitis if she fails to improve",
+   "Repeat paracentesis in 48 hours before antibiotics because the Gram stain is negative",
+   "Oral ciprofloxacin at home because ascitic protein is low and she has no rigidity",
+   "Large-volume paracentesis of 8 L without albumin to remove infected fluid quickly",
+   "Metronidazole plus vancomycin for presumed polymicrobial bowel perforation as first therapy"
+  ],
+  "correct": 0,
+  "rationale": "Ascitic neutrophils at or above 250 cells/mm3 define spontaneous bacterial peritonitis and mandate immediate empiric therapy, usually a third-generation cephalosporin such as cefotaxime, without waiting for culture; Gram stain is often negative. IV albumin, especially with renal dysfunction, reduces hepatorenal syndrome and death. Diuretics and nephrotoxins are held during AKI and hypotension. Low ascitic protein is a risk factor, not reassurance, and outpatient oral therapy is unsafe with AKI. Large-volume paracentesis without albumin worsens circulatory dysfunction and does not treat infection. Polymicrobial coverage and surgical thinking are for secondary peritonitis, suggested by very high protein, low glucose, multiple organisms or failure to improve."
+ },
+ {
+  "id": "GI-2026-003",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 70-year-old man with cirrhosis is brought in confused, disoriented and asterixic 3 days after starting lactulose was stopped by family because of diarrhea. He had melena yesterday, hemoglobin fell 22 g/L, potassium 2.9 mmol/L on furosemide, and he took zopiclone for sleep. CT head is normal. Which approach best addresses his encephalopathy?",
+  "options": [
+   "Protein restriction to 20 g/day until mentation clears, then slow reintroduction",
+   "Search for and treat precipitants including GI bleeding, hypokalemia and sedatives, restart lactulose titrated to 2-3 soft stools daily, and add rifaximin if recurrent",
+   "Neomycin as first-line therapy and avoidance of lactulose because it caused diarrhea",
+   "Flumazenil infusion and discharge once awake, since zopiclone explains the presentation",
+   "Ammonia level to grade severity and guide hourly lactulose dosing until ammonia normalizes"
+  ],
+  "correct": 1,
+  "rationale": "Hepatic encephalopathy is usually precipitated: GI bleeding loads gut protein, hypokalemia and alkalosis increase ammonia generation, constipation, infection, dehydration and sedatives all contribute. Management is to find and correct precipitants, stop sedatives, replete potassium, evaluate the bleed, and use lactulose titrated to two to three soft stools daily; rifaximin is added for recurrent episodes despite lactulose. Protein restriction is outdated and worsens sarcopenia; adequate protein is recommended. Neomycin is not first-line due to oto- and nephrotoxicity. Flumazenil is not routine therapy and risks seizures. Venous ammonia correlates poorly with grade and should not drive dosing."
+ },
+ {
+  "id": "GI-2026-004",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 61-year-old woman with decompensated cirrhosis, refractory ascites and mean arterial pressure 62 mmHg develops oliguria. Creatinine rises from 110 to 245 umol/L over 4 days despite stopping diuretics and beta-blocker, holding nephrotoxins, and 2 days of IV albumin. Urinalysis is bland, urine sodium is very low, ultrasound shows no obstruction and kidneys are normal sized. What is the most appropriate next step?",
+  "options": [
+   "Start furosemide infusion to force urine output and protect the kidneys",
+   "Give a large saline bolus repeatedly until creatinine normalizes, avoiding albumin",
+   "Begin maintenance hemodialysis immediately because creatinine above 200 in cirrhosis is irreversible",
+   "Restart propranolol at higher dose to reduce portal pressure and improve renal perfusion",
+   "Diagnose hepatorenal syndrome-AKI and start a vasoconstrictor such as terlipressin with albumin while arranging transplant-centre assessment"
+  ],
+  "correct": 4,
+  "rationale": "This is hepatorenal syndrome-AKI: cirrhosis with ascites, AKI unresponsive to diuretic withdrawal and albumin expansion, no shock, nephrotoxins, obstruction or parenchymal disease clues. Splanchnic vasodilation leaves the kidney underperfused despite total-body overload, so treatment pairs albumin with a splanchnic vasoconstrictor, terlipressin where available and not contraindicated, or norepinephrine in ICU, plus urgent transplant assessment. Furosemide does not reverse the physiology and worsens intravascular depletion. Repeated saline worsens ascites without fixing vasodilation. Dialysis is a bridge in selected transplant candidates, not automatic. Beta-blockers are held in hypotension and AKI because they blunt compensatory cardiac output."
+ },
+ {
+  "id": "GI-2026-005",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 55-year-old man with hepatitis B cirrhosis, Child-Pugh A, feels well. His last liver ultrasound was 14 months ago. AFP is 9 ng/mL (normal). He asks whether the normal AFP means he can skip imaging this year. What is the most appropriate advice?",
+  "options": [
+   "Yes, normal AFP excludes hepatocellular carcinoma for at least 2 years",
+   "Annual CT abdomen with contrast is preferred screening for all patients with cirrhosis",
+   "Screen only if he develops pain, weight loss or a palpable mass",
+   "Screen with liver ultrasound every 6 months, with or without AFP; normal AFP does not replace imaging",
+   "Stop screening because Child-Pugh A cirrhosis carries negligible cancer risk"
+  ],
+  "correct": 3,
+  "rationale": "Patients with cirrhosis, including compensated Child-Pugh A, and certain high-risk hepatitis B patients without cirrhosis, should undergo hepatocellular carcinoma surveillance with ultrasound every 6 months, with or without AFP. AFP alone has inadequate sensitivity and a normal value does not exclude cancer, which is why imaging remains essential. Routine CT screening adds radiation, contrast risk and cost without being the recommended modality, reserving multiphasic CT or MRI for characterizing lesions found on surveillance. Waiting for symptoms misses curable-stage disease. Compensated cirrhosis is precisely when detection can lead to resection, ablation or transplant."
+ },
+ {
+  "id": "GI-2026-006",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 47-year-old woman with chronic hepatitis C, genotype 1, fibrosis stage F2, is ready to start a direct-acting antiviral regimen. Labs show HBsAg negative, anti-HBc positive, anti-HBs positive, HIV negative, creatinine normal. Which additional step is most important before or during therapy?",
+  "options": [
+   "No hepatitis B testing is needed because HBsAg is negative",
+   "Assess hepatitis B reactivation risk, counsel and monitor HBV DNA and ALT during and after therapy, treating HBV if reactivation occurs",
+   "Delay hepatitis C treatment until anti-HBc becomes negative",
+   "Give hepatitis B immune globulin before the first antiviral dose",
+   "Start entecavir for life in every anti-HBc positive patient regardless of HBV DNA"
+  ],
+  "correct": 1,
+  "rationale": "Direct-acting antivirals cure hepatitis C in most patients, but rapid HCV clearance can allow hepatitis B reactivation in patients with current or past HBV infection, including HBsAg-negative, anti-HBc-positive patients. Guidelines therefore require HBV screening before therapy and monitoring of ALT and HBV DNA during and after treatment in those at risk, with antiviral treatment if reactivation occurs. A negative HBsAg does not remove the risk. Anti-HBc does not need to disappear and delaying cure harms the patient. Immune globulin has no role here. Universal lifelong entecavir overtreats; prophylaxis is reserved for higher-risk situations such as HBsAg positivity, guided by hepatology advice."
+ },
+ {
+  "id": "GI-2026-007",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 29-year-old pregnant woman at 26 weeks has chronic hepatitis B, HBeAg positive, HBV DNA 8.2 log10 IU/mL, ALT normal, no cirrhosis. She has never taken antivirals. What is the most appropriate plan to reduce perinatal transmission, in addition to newborn vaccine and hepatitis B immune globulin?",
+  "options": [
+   "No maternal therapy is ever indicated if ALT is normal",
+   "Start interferon now because it is preferred in pregnancy",
+   "Recommend elective caesarean delivery solely to prevent hepatitis B transmission",
+   "Start tenofovir disoproxil in the third trimester because viral load is very high, coordinated with specialist care",
+   "Withhold newborn immune globulin if maternal tenofovir is given"
+  ],
+  "correct": 3,
+  "rationale": "Newborn hepatitis B vaccine plus immune globulin within 12 hours prevents most perinatal transmission, but failure rises when maternal HBV DNA is very high, above about 200,000 IU/mL. In that setting, maternal tenofovir disoproxil started in the third trimester, typically around 28 to 32 weeks, further reduces transmission and is the preferred agent in pregnancy, with specialist follow-up and postpartum monitoring for flare if stopped. Normal ALT does not remove transmission risk when viremia is extreme. Interferon is avoided in pregnancy. Caesarean delivery is not recommended solely for hepatitis B. Maternal therapy supplements, never replaces, newborn prophylaxis."
+ },
+ {
+  "id": "GI-2026-008",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 34-year-old man presents 30 hours after ingesting about 25 g of acetaminophen in a suicide attempt. He now has nausea, right upper quadrant pain, ALT 4,200 U/L, INR 2.1, creatinine 140 umol/L and acetaminophen level 18 umol/L. He is alert. What is the most appropriate management?",
+  "options": [
+   "Start IV N-acetylcysteine now, involve toxicology and a liver transplant centre early, and monitor for acute liver failure",
+   "Withhold N-acetylcysteine because the level is below the treatment line at 30 hours",
+   "Give activated charcoal now as the main therapy because ingestion was large",
+   "Discharge with repeat ALT in 1 week because he is alert and level is low",
+   "Start lactulose and rifaximin for presumed hepatic encephalopathy prophylaxis"
+  ],
+  "correct": 0,
+  "rationale": "The acetaminophen nomogram applies to a single acute ingestion with a level drawn 4 to 24 hours after ingestion; it does not rule out toxicity in a late presenter who already has hepatotoxicity. With ALT in the thousands, coagulopathy and renal injury 30 hours after a large ingestion, N-acetylcysteine is indicated and still beneficial, alongside toxicology input, serial labs, glucose and acid-base monitoring, and early contact with a transplant centre before encephalopathy or multiorgan failure develops. Charcoal is far too late and risks aspiration. Alertness now does not predict a benign course. Lactulose treats encephalopathy, which he does not have, and does not treat poisoning."
+ },
+ {
+  "id": "GI-2026-009",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 52-year-old woman has 2 years of pruritus, fatigue, dry eyes, alkaline phosphatase 3 times normal, GGT elevated, bilirubin normal, anti-mitochondrial antibody strongly positive, and ultrasound without biliary dilation. She also has hypothyroidism. What is the most appropriate initial disease-directed therapy?",
+  "options": [
+   "Prednisone 40 mg daily as first-line therapy for presumed autoimmune hepatitis",
+   "ERCP with sphincterotomy to relieve presumed common bile duct obstruction",
+   "Cholestyramine alone, which modifies disease progression",
+   "Watchful waiting until bilirubin rises, because treatment only helps jaundiced patients",
+   "Ursodeoxycholic acid, with fat-soluble vitamin and bone health assessment and monitoring of biochemical response"
+  ],
+  "correct": 4,
+  "rationale": "Pruritus, cholestatic enzymes, positive anti-mitochondrial antibody and a non-dilated biliary tree in a middle-aged woman with another autoimmune disease fit primary biliary cholangitis. Ursodeoxycholic acid is first-line disease-directed therapy and biochemical response predicts transplant-free survival; care also includes pruritus management, fat-soluble vitamins, osteoporosis screening, lipids and surveillance for portal hypertension and associated autoimmune disease. Corticosteroids are for autoimmune hepatitis, which is hepatocellular with different serology, though overlap can occur. ERCP has no target without obstruction. Cholestyramine helps itch but does not modify disease. Waiting for jaundice misses the window where therapy works best."
+ },
+ {
+  "id": "GI-2026-010",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 19-year-old man presents with tremor, dysarthria, declining school performance, Coombs-negative hemolytic anemia, ALT 180 U/L and Kayser-Fleischer rings. Ceruloplasmin is low and 24-hour urine copper is markedly elevated. What is the most appropriate next step?",
+  "options": [
+   "Reassure and repeat ceruloplasmin in 1 year because liver enzymes are only mildly elevated",
+   "Start high-dose zinc plus chelator together at maximum dose without monitoring to clear copper fastest",
+   "Start copper chelation such as trientine with specialist care, screen siblings, and avoid copper-rich supplements",
+   "Phlebotomy program for presumed hemochromatosis",
+   "Emergency liver transplant listing for every patient with neurologic Wilson disease"
+  ],
+  "correct": 2,
+  "rationale": "Neurologic and psychiatric features in a young person with liver disease, hemolytic anemia, Kayser-Fleischer rings, low ceruloplasmin and high urine copper establish Wilson disease, a disorder of copper excretion. Treatment is lifelong copper chelation, often trientine or penicillamine, or zinc in selected maintenance or presymptomatic settings, under specialist supervision with monitoring of copper indices, blood counts and neurology, because early neurologic worsening can occur. Siblings need screening given autosomal recessive inheritance. Combining maximal chelator and zinc without monitoring risks copper deficiency and toxicity. Phlebotomy treats iron overload, not copper. Transplant is for acute liver failure or decompensated disease unresponsive to therapy, not routine neurologic disease."
+ },
+ {
+  "id": "GI-2026-011",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 50-year-old man of Northern European ancestry has ferritin 1,450 ug/L, transferrin saturation 78%, ALT 92 U/L, HbA1c 7.4%, arthralgia of the second and third MCP joints and bronze skin. HFE testing shows C282Y homozygosity. MRI shows hepatic iron overload without cirrhosis. What is the most appropriate long-term management?",
+  "options": [
+   "Regular therapeutic phlebotomy to target ferritin about 50-100 ug/L, screen for liver fibrosis, diabetes complications and family members",
+   "Iron chelation with deferoxamine as first-line therapy",
+   "Low-iron diet alone, which reliably normalizes iron stores",
+   "Vitamin C supplements with meals to improve iron handling",
+   "No follow-up needed once ferritin falls, because cancer risk returns to zero even if cirrhosis later develops"
+  ],
+  "correct": 0,
+  "rationale": "C282Y homozygous hemochromatosis with high transferrin saturation, very high ferritin, diabetes, characteristic arthropathy and hepatic iron overload is treated with regular phlebotomy, the most effective and safest iron removal method when hemoglobin permits, targeting ferritin roughly 50 to 100 ug/L, then maintenance. Assessment includes fibrosis staging, diabetes and cardiac and endocrine complications, alcohol counselling, avoidance of iron and high-dose vitamin C supplements and raw shellfish risk, and family screening. Chelation is reserved for patients who cannot undergo phlebotomy, such as significant anemia. Diet alone cannot unload established iron. If cirrhosis develops, hepatocellular carcinoma surveillance continues even after iron depletion."
+ },
+ {
+  "id": "GI-2026-012",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 58-year-old woman with type 2 diabetes, obesity and hypertension has ALT 58 U/L and ultrasound showing hepatic steatosis. She drinks minimal alcohol. Platelets 168 x10^9/L, AST 44 U/L, albumin normal. FIB-4 is in the indeterminate range. What is the most appropriate next step in primary care?",
+  "options": [
+   "Reassure her that steatosis with near-normal enzymes never progresses",
+   "Order a liver biopsy for every patient with steatosis and diabetes",
+   "Start vitamin E for all patients with steatosis regardless of fibrosis or diabetes status",
+   "Repeat ultrasound in 5 years only, without addressing diabetes or cardiovascular risk",
+   "Arrange second-line fibrosis assessment such as transient elastography, intensify metabolic risk management and weight-loss therapy, and refer if advanced fibrosis is suggested"
+  ],
+  "correct": 4,
+  "rationale": "Metabolic dysfunction-associated steatotic liver disease progresses according to fibrosis stage, not ALT or steatosis alone, and type 2 diabetes is a strong risk factor for advanced fibrosis. A FIB-4 in the indeterminate range should trigger second-line testing, typically transient elastography or an enhanced liver fibrosis panel where available, while aggressively treating diabetes, lipids, blood pressure and weight, including GLP-1 based therapy or bariatric referral when indicated, and counselling on alcohol. Biopsy is selective, not universal. Vitamin E is not routine therapy, particularly in diabetes. Cardiovascular disease is the leading cause of death, so ignoring metabolic risk while watching the liver is unsafe."
+ },
+ {
+  "id": "GI-2026-013",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 46-year-old woman with gallstones presents with epigastric pain radiating to the back, vomiting, lipase 2,400 U/L, blood pressure 104/66 mmHg, creatinine 118 umol/L and hematocrit 47%. CT is not yet done. She has no hypoxia or organ failure. What is the most appropriate initial management?",
+  "options": [
+   "Prophylactic meropenem, bowel rest for at least 7 days, and CT abdomen immediately to confirm diagnosis",
+   "Aggressive fluids at 5 mL/kg/hour for 48 hours regardless of response to prevent necrosis",
+   "Moderate goal-directed IV fluids, analgesia, antiemetics, early oral feeding as tolerated, and plan same-admission cholecystectomy if mild gallstone pancreatitis resolves",
+   "Urgent ERCP in all gallstone pancreatitis even without cholangitis or obstruction",
+   "Octreotide infusion to suppress pancreatic secretion as primary therapy"
+  ],
+  "correct": 2,
+  "rationale": "Acute pancreatitis is diagnosed by characteristic pain with lipase more than three times normal; early CT is not needed without diagnostic uncertainty or deterioration. Care is supportive: moderate, goal-directed fluid resuscitation reassessed frequently, analgesia, antiemetics and early oral feeding as tolerated, which maintains gut barrier function. Prophylactic antibiotics do not prevent infected necrosis and prolonged bowel rest harms recovery. Overly aggressive fixed-rate fluids increase respiratory and abdominal complications. Urgent ERCP is for cholangitis or persistent biliary obstruction, not every gallstone case. In mild gallstone pancreatitis, same-admission cholecystectomy prevents recurrence. Octreotide has no established role."
+ },
+ {
+  "id": "GI-2026-014",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 63-year-old man with severe necrotizing pancreatitis improves initially, then on day 24 develops fever 39.2 C, rising CRP, new vasopressor requirement and gas bubbles within a pancreatic fluid collection on CT. He is on no antibiotics. What is the most appropriate approach?",
+  "options": [
+   "Immediate open necrosectomy today because gas proves infected necrosis",
+   "Start broad-spectrum antibiotics with pancreatic penetration, ICU support, and a step-up approach beginning with image-guided drainage rather than immediate open surgery",
+   "Withhold antibiotics until fine-needle aspiration culture returns positive",
+   "Start antifungal therapy alone because gas indicates fungal infection",
+   "Discharge planning because deterioration after 3 weeks is expected and self-limited"
+  ],
+  "correct": 1,
+  "rationale": "New sepsis after initial improvement with gas in a necrotic collection strongly suggests infected pancreatic necrosis, a high-mortality complication. Management is ICU support, broad-spectrum antibiotics that penetrate pancreatic tissue, and source control by a step-up strategy: percutaneous or endoscopic drainage first, escalating to minimally invasive necrosectomy only if needed, ideally delayed until collections wall off. Immediate open necrosectomy carries high mortality and is avoided when a step-up path is feasible. Fine-needle aspiration is not required when clinical and imaging features fit and should not delay antibiotics. Gas usually reflects gas-forming bacteria or fistula, not proof of fungal infection requiring antifungal monotherapy."
+ },
+ {
+  "id": "GI-2026-015",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "An 78-year-old woman presents with fever 39.5 C, rigors, jaundice, right upper quadrant pain, blood pressure 88/54 mmHg, bilirubin 142 umol/L, alkaline phosphatase 640 U/L and WBC 19 x10^9/L. Ultrasound shows a dilated common bile duct with a stone. What is the most appropriate management?",
+  "options": [
+   "Oral antibiotics and outpatient MRCP in 2 weeks because she is elderly",
+   "Cholecystectomy first, then reassess the duct stone postoperatively",
+   "Ursodeoxycholic acid and observation because Charcot triad is incomplete without confusion",
+   "IV fluids, broad-spectrum antibiotics, and urgent biliary drainage, usually ERCP, after initial resuscitation",
+   "High-dose steroids for presumed autoimmune cholangitis before any drainage"
+  ],
+  "correct": 3,
+  "rationale": "Fever, jaundice and right upper quadrant pain with hypotension, leukocytosis and a dilated duct containing a stone is acute cholangitis with sepsis, potentially Reynolds pentad physiology. Antibiotics and fluids alone cannot sterilize an obstructed biliary tree; urgent biliary drainage, usually by ERCP with sphincterotomy and stone extraction or stent, is required after initial resuscitation, with ICU care as needed. Outpatient imaging delays source control and risks death. Cholecystectomy does not drain the obstructed duct and is deferred until recovery. Charcot triad is often incomplete; its absence never excludes cholangitis. Steroids have no role and worsen sepsis."
+ },
+ {
+  "id": "GI-2026-016",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 59-year-old man has biliary colic, bilirubin 68 umol/L, alkaline phosphatase 320 U/L, ALT 210 U/L and ultrasound showing gallstones with common bile duct 11 mm but no definite duct stone. He is afebrile and hemodynamically stable. What is the most appropriate next step?",
+  "options": [
+   "Proceed directly to diagnostic ERCP in all such patients to look for a stone",
+   "Reassure and discharge without follow-up because he has no fever",
+   "Start antibiotics for cholangitis despite no fever or hypotension",
+   "MRCP or endoscopic ultrasound to confirm a duct stone before therapeutic ERCP, given intermediate probability",
+   "Order AFP and liver biopsy to explain cholestasis"
+  ],
+  "correct": 3,
+  "rationale": "With abnormal liver enzymes and a dilated duct but no stone seen and no cholangitis, probability of choledocholithiasis is intermediate. MRCP or endoscopic ultrasound confirms the diagnosis noninvasively or minimally invasively, reserving ERCP, which carries pancreatitis, bleeding and perforation risk, for therapy when a stone is confirmed or probability is high. Diagnostic ERCP for everyone exposes many stone-free patients to harm. Discharge without a plan risks cholangitis and pancreatitis. Antibiotics are not indicated without infection. The pattern is obstructive, not a primary liver tumour or parenchymal disease requiring biopsy."
+ },
+ {
+  "id": "GI-2026-017",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 28-year-old man with moderate-to-severe Crohn disease with perianal fistula is to start anti-TNF therapy. He immigrated from a high tuberculosis prevalence country 5 years ago and had hepatitis B vaccination in childhood, records unavailable. Which screening is most appropriate before starting?",
+  "options": [
+   "No screening needed if he feels well and chest is clear",
+   "Give live vaccines on the same day as the first anti-TNF dose to catch up quickly",
+   "Test for latent tuberculosis, hepatitis B serologies including HBsAg and anti-HBc, HIV and other infections as indicated, update non-live vaccines, and involve IBD specialist care",
+   "Screen only for tuberculosis because hepatitis B cannot reactivate with anti-TNF therapy",
+   "Start anti-TNF immediately and screen later if fever develops"
+  ],
+  "correct": 2,
+  "rationale": "Anti-TNF and other advanced IBD therapies increase risk of tuberculosis reactivation, hepatitis B reactivation, serious and opportunistic infections. Before starting, patients need latent tuberculosis testing with chest imaging as indicated, hepatitis B serologies, HIV and other risk-based screening, malignancy and heart failure review, and vaccination updated ideally before immunosuppression. Live vaccines are avoided during significant immunosuppression and should be given well before therapy if needed. Feeling well does not exclude latent infection. Hepatitis B reactivation with anti-TNF therapy is well described and preventable with prophylaxis or monitoring. Screening after fever is too late."
+ },
+ {
+  "id": "GI-2026-018",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 33-year-old woman with ulcerative colitis presents with 10 bloody stools daily, temperature 38.6 C, heart rate 112/min, hemoglobin 92 g/L, albumin 28 g/L and CRP 96 mg/L. Stool studies including C. difficile are negative. Abdominal X-ray shows colonic dilation 5.5 cm without perforation. She has received 3 days of IV corticosteroids without improvement. What is the most appropriate next step?",
+  "options": [
+   "Add loperamide and oral mesalamine and discharge when stool frequency falls",
+   "Continue IV steroids alone for 2 more weeks before considering other therapy",
+   "Start oral vancomycin for presumed C. difficile despite negative testing as sole therapy",
+   "Colonoscopy with full bowel preparation to grade severity before any treatment change",
+   "Urgent gastroenterology and colorectal surgery involvement for rescue therapy such as infliximab or ciclosporin versus colectomy, VTE prophylaxis, and avoidance of antimotility drugs"
+  ],
+  "correct": 4,
+  "rationale": "Frequent bloody stools with fever, tachycardia, anemia and high CRP meet acute severe ulcerative colitis criteria, and failure to improve after about 3 days of IV corticosteroids predicts colectomy unless rescue therapy succeeds. Care requires joint gastroenterology and colorectal surgery management, discussion of infliximab or ciclosporin rescue versus colectomy, VTE prophylaxis, transfusion and electrolyte correction, exclusion of infection including C. difficile and CMV in refractory cases, and avoidance of antimotility and opioid drugs that can precipitate toxic megacolon. Prolonged steroids alone increase infection and mortality. Full colonoscopy with preparation risks perforation; limited flexible sigmoidoscopy is used if needed."
+ },
+ {
+  "id": "GI-2026-019",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 76-year-old woman develops profuse watery diarrhea 8 days after ceftriaxone for pneumonia. WBC 24 x10^9/L, creatinine 210 umol/L from baseline 95, albumin 26 g/L, blood pressure 102/64 mmHg. Stool toxin assay is positive. She takes pantoprazole without clear indication. What is the most appropriate management?",
+  "options": [
+   "Stop unnecessary antibiotics and acid suppression if possible, start oral vancomycin or fidaxomicin for severe disease, give fluids and monitor for ileus or megacolon, involving specialists if fulminant features develop",
+   "Metronidazole alone because it is first-line for all C. difficile infection",
+   "Loperamide to reduce stool frequency and protect the kidneys",
+   "IV vancomycin, which reaches the colonic lumen reliably",
+   "No treatment because toxin-positive diarrhea after antibiotics is expected colonization"
+  ],
+  "correct": 0,
+  "rationale": "Leukocytosis above 15 and creatinine rise define severe C. difficile infection. Preferred therapy is oral vancomycin or fidaxomicin, with fidaxomicin favoured where available for lower recurrence; metronidazole is no longer first-line for severe disease. Inciting antibiotics and unnecessary proton pump inhibitors should be stopped when feasible, with fluid and electrolyte support and monitoring for ileus, toxic megacolon and perforation, where rectal vancomycin, IV metronidazole combinations and surgical consultation enter the plan. Antimotility agents risk megacolon and mask output. IV vancomycin does not achieve colonic luminal levels. Toxin positivity with this syndrome is infection, not colonization."
+ },
+ {
+  "id": "GI-2026-020",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 54-year-old asymptomatic man with no family history of colorectal cancer asks about screening. He had a normal fecal immunochemical test 3 years ago. He is average risk and prefers to avoid colonoscopy if possible. What is the most appropriate recommendation consistent with Canadian guidance?",
+  "options": [
+   "No screening until age 65 because he is asymptomatic",
+   "Fecal immunochemical test every 2 years from age 50 to 74 for average-risk adults, with colonoscopy if positive",
+   "Colonoscopy every year from age 50 for all average-risk adults",
+   "CT colonography every 10 years as the only acceptable test",
+   "Stop screening because one normal FIT excludes future cancer"
+  ],
+  "correct": 1,
+  "rationale": "For average-risk adults aged 50 to 74, Canadian guidance recommends screening with fecal immunochemical testing every 2 years, or flexible sigmoidoscopy every 10 years where offered, with colonoscopy to investigate a positive FIT. A single normal FIT does not end screening because lesions develop over time and FIT detects bleeding intermittently. Waiting until 65 misses preventable cancers in the 50s. Annual colonoscopy for average-risk adults is excessive in harm, cost and capacity. CT colonography is not the standard population screening recommendation in Canada. Family history, inflammatory bowel disease, hereditary syndromes or symptoms would change the pathway entirely."
+ },
+ {
+  "id": "GI-2026-021",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 67-year-old man has fatigue, hemoglobin 98 g/L, MCV 72 fL, ferritin 9 ug/L and no overt bleeding. He takes no NSAIDs. Digital rectal exam is normal. He eats a regular diet including gluten. What is the most appropriate investigation plan?",
+  "options": [
+   "Iron supplements alone and recheck in 1 year because ferritin confirms the diagnosis",
+   "Colonoscopy only, because upper GI sources do not cause iron deficiency in men",
+   "Fecal immunochemical test, and endoscopy only if positive",
+   "Bone marrow biopsy first to exclude marrow failure",
+   "Bidirectional endoscopy with gastroscopy and colonoscopy, celiac serology while on gluten, urinalysis and medication review, plus iron replacement"
+  ],
+  "correct": 4,
+  "rationale": "Iron deficiency anemia in an older man is gastrointestinal blood loss or malabsorption until proven otherwise and warrants bidirectional endoscopy, gastroscopy and colonoscopy, because lesions are found in both tracts and synchronous pathology occurs. Celiac serology should be drawn while he still eats gluten, alongside urinalysis, medication and diet review, and iron replacement with monitoring of response. Iron alone without investigation risks missing colorectal or gastric cancer. Colonoscopy only misses upper GI cancers, ulcers and celiac disease. FIT does not replace endoscopy once iron deficiency anemia is established. Marrow biopsy is not first-line with clear iron deficiency."
+ },
+ {
+  "id": "GI-2026-022",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 30-year-old woman has chronic diarrhea, bloating, iron deficiency, dermatitis herpetiformis on elbows and weight loss. Tissue transglutaminase IgA is negative, but total IgA is undetectable. She eats gluten daily. What is the most appropriate next step?",
+  "options": [
+   "Exclude celiac disease because transglutaminase IgA is negative",
+   "Test IgG-based celiac serologies such as deamidated gliadin peptide IgG or transglutaminase IgG and refer for duodenal biopsies while she remains on gluten",
+   "Start a strict gluten-free diet immediately and never test further",
+   "Order HLA testing and diagnose celiac disease if DQ2 is present",
+   "Treat with antibiotics for presumed small intestinal bacterial overgrowth as the sole explanation"
+  ],
+  "correct": 1,
+  "rationale": "Selective IgA deficiency is associated with celiac disease and makes IgA-based serology falsely negative. With a compelling presentation including dermatitis herpetiformis, the next step is IgG-based celiac serology and gastroenterology referral for duodenal biopsies, taken while she continues eating gluten, because starting a gluten-free diet first heals mucosa and serology and can make diagnosis impossible. A negative transglutaminase IgA with absent total IgA excludes nothing. HLA DQ2 or DQ8 is common in the general population and only useful when negative to argue against celiac disease. Antibiotics without testing miss the unifying diagnosis and its bone, fertility and lymphoma implications."
+ },
+ {
+  "id": "GI-2026-023",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 24-year-old man with asthma and eczema has intermittent solid-food dysphagia, two food impactions requiring endoscopy, and heartburn poorly responsive to high-dose PPI. Endoscopy shows esophageal rings, linear furrows and white exudates; biopsies show 28 eosinophils per high-power field. What is the most appropriate management direction?",
+  "options": [
+   "Reassure him this is reflux and continue PPI indefinitely without follow-up",
+   "Esophagectomy referral because rings indicate irreversible disease",
+   "Antibiotics for presumed candida based on white exudates alone",
+   "Diagnose eosinophilic esophagitis and arrange gastroenterology and allergy-informed care with dietary therapy, swallowed topical steroids or other approved therapy, and dilation only for strictures",
+   "Botulinum toxin injection as first-line therapy for all patients"
+  ],
+  "correct": 3,
+  "rationale": "Young atopic man, solid-food dysphagia and food impaction, rings, furrows and exudates, and dense esophageal eosinophilia define eosinophilic esophagitis, an immune-mediated disease distinct from reflux, though PPI therapy is one treatment option within specialist care. Management includes dietary elimination approaches, swallowed topical corticosteroids, biologic therapy for selected refractory patients, and dilation for fibrostenotic strictures, with monitoring for recurrence and nutritional impact. Dismissing it as reflux leaves impaction and stricture risk. Esophagectomy is not indicated. White exudates here are eosinophilic microabscesses, not proof of candida. Botulinum toxin is not first-line maintenance therapy."
+ },
+ {
+  "id": "GI-2026-024",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 72-year-old man taking low-dose aspirin after a drug-eluting coronary stent 8 months ago presents with melena, hemoglobin 86 g/L and a duodenal ulcer with a visible vessel treated endoscopically with clips and epinephrine. He is now stable on high-dose IV PPI. Biopsies and stool antigen for H. pylori are pending. What is the most appropriate plan?",
+  "options": [
+   "Stop aspirin permanently because ulcer bleeding outweighs stent risk in all cases",
+   "Switch aspirin to an NSAID for pain and stop PPI after 48 hours",
+   "Resume aspirin promptly once hemostasis is secured, generally within days, continue PPI, test and treat H. pylori, and coordinate cardiology and gastroenterology input",
+   "Start dual antiplatelet therapy to protect the stent regardless of bleeding",
+   "Repeat endoscopy daily until the ulcer heals before restarting any antiplatelet drug"
+  ],
+  "correct": 2,
+  "rationale": "A visible vessel is high-risk stigmata requiring endoscopic hemostasis and high-dose PPI therapy. In a patient with a coronary stent, stopping aspirin increases stent thrombosis and death, so aspirin is resumed as soon as hemostasis is secured, usually within 1 to 3 days and by 7 days at latest, with PPI co-therapy, in coordination with cardiology and gastroenterology. H. pylori should be tested for and eradicated if present, noting false negatives during acute bleeding and PPI use may need retesting. NSAIDs worsen ulcer risk. Adding dual therapy without cardiology indication increases rebleeding. Daily repeat endoscopy is not routine without rebleeding."
+ },
+ {
+  "id": "GI-2026-025",
+  "cat": "Internal Medicine",
+  "sub": "Gastroenterology",
+  "text": "A 61-year-old woman had a positive fecal immunochemical test 14 months ago. The result was filed without action due to a clinic inbox error. She now presents with iron deficiency anemia and colonoscopy shows a sigmoid cancer. She asks why she was not called last year. What is the most appropriate response?",
+  "options": [
+   "Disclose the error honestly, express regret, explain what is known and not yet known about impact, outline her treatment and follow-up plan, document the discussion and report through patient safety systems",
+   "Tell her the delay certainly made no difference and avoid mentioning the inbox error",
+   "Blame the laboratory and advise her to pursue them directly",
+   "Wait until staging is complete and legal counsel approves every word before saying anything",
+   "Ask her family to decide whether she should be told about the delay"
+  ],
+  "correct": 0,
+  "rationale": "Canadian professional obligations require disclosure of adverse events and errors that affect a patient's care: a factual, compassionate explanation, expression of regret, what is known and unknown about harm, the plan going forward, documentation and reporting through safety systems so the process is fixed. Claiming the delay made no difference before staging and review is speculation and erodes trust. Blaming the laboratory when the clinic filed the result is inaccurate and evasive. Waiting for legal approval of every word delays a duty owed to the patient, though institutional disclosure support should be involved promptly. A capable patient decides for herself what she is told; family does not gatekeep disclosure."
  }
 ]
