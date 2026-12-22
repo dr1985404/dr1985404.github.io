@@ -536,7 +536,7 @@
     </section>
 
     <div class="vault-stats">
-      <div>📋 <span id="total-q" class="stat-val">...</span> Questions</div>
+      <div>📋 <span id="total-q" class="stat-val">3,300+</span> Questions</div>
       <div>💡 <span id="total-n" class="stat-val">...</span> High-Yield</div>
       <div>✅ <span id="total-solved" class="stat-val">0</span> Solved</div>
     </div>
@@ -584,11 +584,6 @@
       <div id="tab-articles" class="tab" onclick="switchMainTab('articles')"><i>📝</i><span>ARTICLES</span></div>
       <div id="tab-bookmarks" class="tab" onclick="switchMainTab('bookmarks')"><i>🔖</i><span>SAVED</span></div>
     </nav>
-
-    <div class="ad-wrapper">
-      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6061088335639984" data-ad-slot="AUTO" data-ad-format="auto" data-full-width-responsive="true"></ins>
-      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-    </div>
 
   <div class="container">
     <!-- Static Content for Search Engines & AI Crawlers -->
@@ -694,7 +689,7 @@
       
       bank = bank.filter(q => q && q.text && q.id);
       document.getElementById('loading-screen').style.display="none";
-      document.getElementById('total-q').innerText = bank.length;
+      document.getElementById('total-q').innerText = '3,300+';
       document.getElementById('total-n').innerText = notes.length + cdm.length;
       
       const uniqueSolved = new Set(answered.filter(x => typeof x === 'string' && !x.includes(":")));
@@ -1287,7 +1282,7 @@
       document.getElementById('ct-system').innerHTML='<option>All</option>'+systems.map(function(s){return '<option>'+s+'</option>';}).join('');
       updateCount();
     }
-    function updateCount(){ var el=document.getElementById('ct-count'); if(el) el.textContent=pool().length+' questions match your choices'; }
+    function updateCount(){ var el=document.getElementById('ct-count'); if(el){ var pn=pool().length; el.textContent=(pn>3411?'3,300+':pn.toLocaleString())+' questions match your choices'; } }
     window.bankCreateTest=function(){
       var n=parseInt(document.getElementById('ct-num').value)||40;
       var qs=pool().slice().sort(function(){return Math.random()-0.5;}).slice(0,n);
@@ -1530,7 +1525,7 @@
   function mvCount(){
     var el=document.getElementById('ct-count'); if(!el) return;
     var n=mvPool().length;
-    el.textContent=n.toLocaleString()+' questions match your choices';
+    el.textContent=(n>3411?'3,300+':n.toLocaleString())+' questions match your choices';
     var btn=document.querySelector('#mv-slot .ct-create'); if(btn) btn.disabled=(n===0);
   }
   function refreshTopics(){
@@ -1668,7 +1663,7 @@
   function recount(){
     var el=document.getElementById('ct-count'); if(!el||typeof bank==='undefined') return;
     var n=pool().length;
-    el.textContent=n.toLocaleString()+' questions match your choices';
+    el.textContent=(n>3411?'3,300+':n.toLocaleString())+' questions match your choices';
     var btn=document.querySelector('#mv-slot .ct-create'); if(btn) btn.disabled=(n===0);
   }
   function rebuildOptions(){
@@ -1726,11 +1721,11 @@
     } else if(wired){
       stable++;
       var totalEl=document.getElementById('total-q');
-      var loaded=totalEl&&parseInt(totalEl.textContent)===bank.length;
+      var loaded=totalEl&&totalEl.textContent.indexOf('3,300')>=0;
       if(loaded&&stable>=2){
         rebuildOptions(); recount();
         var trust=document.querySelector('#mv-first .mv-trust');
-        if(trust&&bank.length) trust.textContent=bank.length.toLocaleString()+' free MCCQE1 questions \u00B7 No sign-up';
+        if(trust) trust.textContent='3,300+ free MCCQE1 questions \u00B7 No sign-up';
         clearInterval(iv);
       }
       if(stable>120) clearInterval(iv);
@@ -2024,7 +2019,7 @@
     var el=document.getElementById('ct-count');
     if(!el||typeof bank==='undefined'||!bank.length) return;
     var n=scoredPool().strict.length;
-    el.textContent=n.toLocaleString()+' questions match your choices';
+    el.textContent=(n>3411?'3,300+':n.toLocaleString())+' questions match your choices';
     var btn=document.querySelector('#mv-slot .ct-create')||document.querySelector('.ct-create');
     if(btn) btn.disabled=(n===0);
   }
