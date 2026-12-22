@@ -378,20 +378,6 @@
   "rationale": "When a patient lacks capacity decisions must be made by the substitute decision maker."
  },
  {
-  "id": "ETH303",
-  "cat": "Ethics & Legal",
-  "sub": "Mandatory Reporting & Public Safety",
-  "text": "A patient tells his psychiatrist that he intends to seriously harm a specific coworker. What is the physician's most appropriate action?",
-  "options": [
-   "Maintain confidentiality",
-   "Warn authorities or the potential victim",
-   "Ignore the threat",
-   "Discharge the patient"
-  ],
-  "correct": 1,
-  "rationale": "Physicians may have a duty to warn when a credible threat to an identifiable person exists."
- },
- {
   "id": "ETH304",
   "cat": "Ethics & Legal",
   "sub": "Mandatory Reporting & Public Safety",
@@ -404,20 +390,6 @@
   ],
   "correct": 3,
   "rationale": "Physicians are required to report suspected child abuse even without definitive proof."
- },
- {
-  "id": "ETH305",
-  "cat": "Ethics & Legal",
-  "sub": "End of Life & MAiD",
-  "text": "A competent adult patient with a grievous and irremediable illness requests Medical Assistance in Dying. What must be confirmed first?",
-  "options": [
-   "Family approval",
-   "Insurance approval",
-   "Hospital administration approval",
-   "Decision-making capacity and voluntary request"
-  ],
-  "correct": 3,
-  "rationale": "MAID requires voluntary request and confirmed capacity."
  },
  {
   "id": "ETH306",
@@ -446,20 +418,6 @@
   ],
   "correct": 1,
   "rationale": "Falsifying records is serious professional misconduct."
- },
- {
-  "id": "ETH309",
-  "cat": "Ethics & Legal",
-  "sub": "Consent & Capacity",
-  "text": "A competent adult refuses blood transfusion due to religious beliefs during surgery. What should the physician do?",
-  "options": [
-   "Administer blood anyway",
-   "Seek police assistance",
-   "Respect the refusal",
-   "Ignore patient preference"
-  ],
-  "correct": 2,
-  "rationale": "Competent adults may refuse treatment for religious reasons."
  },
  {
   "id": "ETH310",
@@ -574,20 +532,6 @@
   "rationale": "Treating close family members may compromise objectivity."
  },
  {
-  "id": "ETH327",
-  "cat": "Ethics & Legal",
-  "sub": "Confidentiality & Privacy",
-  "text": "A medical student wants to discuss a patient case on social media for learning purposes. What should the physician advise?",
-  "options": [
-   "Post without patient name",
-   "Do not post patient information online",
-   "Share freely",
-   "Ask patient friends"
-  ],
-  "correct": 1,
-  "rationale": "Even de-identified cases online may risk confidentiality breaches."
- },
- {
   "id": "ETH333",
   "cat": "Ethics & Legal",
   "sub": "Confidentiality & Privacy",
@@ -602,76 +546,6 @@
   "rationale": "Mature minors can consent to confidential medical care."
  },
  {
-  "id": "ETH338",
-  "cat": "Ethics & Legal",
-  "sub": "Justice & Resource Allocation",
-  "text": "Two patients require ICU beds but only one is available. What should guide the decision?",
-  "options": [
-   "Patient wealth",
-   "Social status",
-   "Family influence",
-   "Clinical prognosis"
-  ],
-  "correct": 3,
-  "rationale": "Resource allocation must rely on medical criteria and prognosis."
- },
- {
-  "id": "ETH339",
-  "cat": "Ethics & Legal",
-  "sub": "General Ethics & Legal",
-  "text": "A physician alters a chart entry after realizing a mistake without documenting the change. What is this considered?",
-  "options": [
-   "Autonomy",
-   "Professional misconduct",
-   "Justice",
-   "Beneficence"
-  ],
-  "correct": 1,
-  "rationale": "Altering records without documentation is unethical and illegal."
- },
- {
-  "id": "ETH341",
-  "cat": "Ethics & Legal",
-  "sub": "Confidentiality & Privacy",
-  "text": "A patient’s spouse calls asking about test results. The patient has not given permission. What should the physician do?",
-  "options": [
-   "Refuse to disclose information",
-   "Discuss freely",
-   "Provide the results",
-   "Share partial information"
-  ],
-  "correct": 0,
-  "rationale": "Patient information cannot be disclosed without consent."
- },
- {
-  "id": "ETH342",
-  "cat": "Ethics & Legal",
-  "sub": "Justice & Resource Allocation",
-  "text": "A physician refuses to treat a patient because of the patient’s ethnicity. Which ethical principle is violated?",
-  "options": [
-   "Justice",
-   "Autonomy",
-   "Confidentiality",
-   "Beneficence"
-  ],
-  "correct": 0,
-  "rationale": "Justice requires fair and equal treatment for all patients."
- },
- {
-  "id": "ETH346",
-  "cat": "Ethics & Legal",
-  "sub": "Confidentiality & Privacy",
-  "text": "A hospital employee accesses a patient chart out of curiosity. What ethical issue does this represent?",
-  "options": [
-   "Beneficence",
-   "Breach of confidentiality",
-   "Justice",
-   "Autonomy"
-  ],
-  "correct": 1,
-  "rationale": "Accessing charts without clinical need violates privacy rules."
- },
- {
   "id": "ETH347",
   "cat": "Ethics & Legal",
   "sub": "End of Life & MAiD",
@@ -684,20 +558,6 @@
   ],
   "correct": 2,
   "rationale": "Advance directives guide care when patients lose capacity."
- },
- {
-  "id": "ETH350",
-  "cat": "Ethics & Legal",
-  "sub": "Professionalism & Boundaries",
-  "text": "A physician recommends treatment because it provides the greatest benefit for the patient. Which ethical principle is applied?",
-  "options": [
-   "Autonomy",
-   "Beneficence",
-   "Confidentiality",
-   "Justice"
-  ],
-  "correct": 1,
-  "rationale": "Beneficence focuses on acting in the patient's best interest."
  },
  {
   "id": "ETH351",
@@ -11895,5 +11755,380 @@
   ],
   "correct": 0,
   "rationale": "Canadian professional obligations require disclosure of adverse events and errors that affect a patient's care: a factual, compassionate explanation, expression of regret, what is known and unknown about harm, the plan going forward, documentation and reporting through safety systems so the process is fixed. Claiming the delay made no difference before staging and review is speculation and erodes trust. Blaming the laboratory when the clinic filed the result is inaccurate and evasive. Waiting for legal approval of every word delays a duty owed to the patient, though institutional disclosure support should be involved promptly. A capable patient decides for herself what she is told; family does not gatekeep disclosure."
+ },
+ {
+  "id": "HEME-2026-001",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 29-year-old at 30 weeks' gestation has fatigue and pica. Hemoglobin is 92 g/L, MCV 71 fL, ferritin 8 µg/L. She vomits with oral iron despite alternate-day dosing and antiemetics, and has no vaginal bleeding. She is hemodynamically stable and the fetus is well. What is the most appropriate next step?",
+  "options": [
+   "Red-cell transfusion to hemoglobin 120 g/L",
+   "Folic acid alone and recheck after delivery",
+   "Intravenous iron infusion",
+   "Daily oral iron at double dose on an empty stomach",
+   "Erythropoietin injections"
+  ],
+  "correct": 2,
+  "rationale": "Ferritin 8 µg/L confirms iron deficiency, and intolerance of optimized oral iron in the third trimester makes IV iron appropriate to replete stores before delivery. Transfusion is not indicated in a stable patient at 92 g/L and carries alloimmunization risk important in pregnancy. Folate alone does not treat iron deficiency, doubling oral iron worsens intolerance without better absorption, and erythropoietin is not first-line when iron can be given intravenously."
+ },
+ {
+  "id": "HEME-2026-002",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 68-year-old vegan has 4 months of tingling in both feet, unsteady gait in the dark, and a sore tongue. Hemoglobin is 118 g/L, MCV 104 fL, vitamin B12 is borderline low, folate is normal, and methylmalonic acid is elevated. Examination shows loss of vibration and proprioception in the feet. What is the most appropriate management?",
+  "options": [
+   "Parenteral vitamin B12 replacement promptly",
+   "High-dose folic acid first, then recheck in 3 months",
+   "Oral multivitamin and reassurance",
+   "Iron infusion",
+   "Lumbar puncture before any treatment"
+  ],
+  "correct": 0,
+  "rationale": "Dorsal column signs with elevated methylmalonic acid indicate B12 deficiency with neurologic involvement, which needs prompt parenteral replacement to prevent irreversible cord damage; anemia may be mild or absent. Folic acid can correct the blood count while neurology worsens, so it must never precede B12. A multivitamin is inadequate dosing, iron does not address the cause, and lumbar puncture should not delay treatment."
+ },
+ {
+  "id": "HEME-2026-003",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 74-year-old with active rheumatoid arthritis has hemoglobin 101 g/L, MCV 78 fL, ferritin 210 µg/L, transferrin saturation 11%, and CRP 86 mg/L. There is no overt bleeding. Which interpretation is most accurate?",
+  "options": [
+   "Iron deficiency is excluded because ferritin is high",
+   "Functional iron deficiency from inflammation is likely; iron studies must be read with CRP and clinical context",
+   "Thalassemia trait is proven by the low MCV",
+   "Vitamin B12 deficiency explains the picture",
+   "Hemolysis is confirmed by the low transferrin saturation"
+  ],
+  "correct": 1,
+  "rationale": "Ferritin is an acute-phase reactant, so a normal or high ferritin during active inflammation does not exclude iron-restricted erythropoiesis; a transferrin saturation of 11% supports functional iron deficiency. Thalassemia trait needs hemoglobin analysis and usually a higher red-cell count, B12 deficiency is macrocytic, and hemolysis is not diagnosed from transferrin saturation."
+ },
+ {
+  "id": "HEME-2026-004",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 56-year-old woman has jaundice, fatigue, hemoglobin 74 g/L falling from 128 g/L over 2 weeks, reticulocytes 9%, LDH markedly elevated, haptoglobin undetectable, spherocytes on smear, and a direct antiglobulin test positive for IgG. She is tachycardic but normotensive with no chest pain. What is the most appropriate initial therapy?",
+  "options": [
+   "Splenectomy today",
+   "Platelet transfusion",
+   "Vitamin K",
+   "Therapeutic plasma exchange",
+   "Corticosteroids, with transfusion only if clinically indicated using least-incompatible blood"
+  ],
+  "correct": 4,
+  "rationale": "Warm autoimmune hemolytic anemia is treated first with corticosteroids; transfusion is reserved for symptomatic or unstable patients and should not be withheld when needed, using least-incompatible units with blood-bank guidance. Splenectomy is a later option for refractory disease, platelets and vitamin K do not treat hemolysis, and plasma exchange is for thrombotic thrombocytopenic purpura, not warm AIHA."
+ },
+ {
+  "id": "HEME-2026-005",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 38-year-old has pancytopenia, dark morning urine, LDH three times normal, low haptoglobin, and a new hepatic vein thrombosis. Iron studies show iron deficiency. Which test best confirms the underlying diagnosis?",
+  "options": [
+   "Osmotic fragility test",
+   "Hemoglobin electrophoresis",
+   "Direct antiglobulin test",
+   "Flow cytometry for GPI-anchor–deficient blood cells (CD55/CD59)",
+   "Bone marrow iron stain alone"
+  ],
+  "correct": 3,
+  "rationale": "Hemolysis with pancytopenia, hemoglobinuria causing iron loss, and thrombosis in an unusual site is classic for paroxysmal nocturnal hemoglobinuria, confirmed by flow cytometry showing loss of GPI-anchored proteins such as CD55 and CD59. Osmotic fragility tests hereditary spherocytosis, electrophoresis tests hemoglobinopathies, the DAT tests autoimmune hemolysis, and marrow iron does not identify the clone."
+ },
+ {
+  "id": "HEME-2026-006",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 44-year-old presents with confusion, fever, hemoglobin 82 g/L with schistocytes, platelets 14 ×10⁹/L, creatinine 168 µmol/L, and normal PT/INR and aPTT. ADAMTS13 activity has been sent. What is the most appropriate immediate action?",
+  "options": [
+   "Platelet transfusion to above 50 ×10⁹/L before any procedure",
+   "Urgent therapeutic plasma exchange and corticosteroids without waiting for ADAMTS13",
+   "Wait for the ADAMTS13 result before treating",
+   "Heparin infusion for presumed clotting",
+   "Desmopressin"
+  ],
+  "correct": 1,
+  "rationale": "Microangiopathic hemolytic anemia with severe thrombocytopenia, neurologic symptoms, and normal coagulation studies is thrombotic thrombocytopenic purpura until proven otherwise; plasma exchange is life-saving and must not wait for ADAMTS13. Platelet transfusion can worsen microthrombosis and is avoided unless life-threatening bleeding or an essential procedure, heparin does not treat TTP, and desmopressin has no role."
+ },
+ {
+  "id": "HEME-2026-007",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "On day 8 after hip replacement, a patient receiving unfractionated heparin has platelets fall from 262 to 96 ×10⁹/L and develops a new painful swollen leg with ultrasound-confirmed deep vein thrombosis. There is no bleeding. What is the most appropriate management?",
+  "options": [
+   "Continue heparin because the platelet count is still above 50",
+   "Switch to warfarin alone today",
+   "Give platelet transfusion and continue heparin",
+   "Stop all heparin and start a non-heparin anticoagulant such as argatroban",
+   "Stop anticoagulation entirely because of thrombocytopenia"
+  ],
+  "correct": 3,
+  "rationale": "A greater than 50% platelet fall on days 5–10 of heparin with new thrombosis is high-probability heparin-induced thrombocytopenia: stop all heparin including flushes and start a non-heparin anticoagulant such as argatroban or fondaparinux per protocol. Warfarin alone can worsen thrombosis and skin necrosis before platelet recovery, platelet transfusion can fuel clotting, and stopping anticoagulation leaves HIT thrombosis untreated."
+ },
+ {
+  "id": "HEME-2026-008",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 70-year-old with septic shock has oozing from line sites, platelets 38 ×10⁹/L, INR 2.1, fibrinogen 0.9 g/L, and markedly elevated D-dimer. Antibiotics and vasopressors have been started. Which additional management is most appropriate?",
+  "options": [
+   "Treat the underlying sepsis and replace platelets, plasma, and cryoprecipitate guided by bleeding and planned procedures",
+   "Heparin infusion as the main therapy",
+   "Vitamin K alone will normalize all parameters within an hour",
+   "Tranexamic acid as sole therapy",
+   "No blood products under any circumstances in DIC"
+  ],
+  "correct": 0,
+  "rationale": "DIC management is treating the trigger — here sepsis with source control and antibiotics — plus blood-product support guided by active bleeding and procedures: platelets, plasma, and cryoprecipitate for low fibrinogen. Heparin is only for thrombosis-predominant DIC without bleeding, vitamin K does not reverse consumptive coagulopathy, tranexamic acid alone can worsen microthrombosis, and withholding products during active bleeding is unsafe."
+ },
+ {
+  "id": "HEME-2026-009",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 31-year-old woman has petechiae, gum bleeding, and platelets 11 ×10⁹/L. Hemoglobin, white-cell count, smear, and coagulation studies are normal, with no splenomegaly or new drugs. She has heavy menstrual bleeding but is hemodynamically stable. What is the most appropriate initial treatment?",
+  "options": [
+   "Platelet transfusion alone and discharge",
+   "Splenectomy as first-line therapy",
+   "Therapeutic plasma exchange",
+   "Observation only because she is stable",
+   "Corticosteroids, with IVIG if bleeding is significant or a rapid rise is needed"
+  ],
+  "correct": 4,
+  "rationale": "Isolated severe thrombocytopenia with mucocutaneous bleeding and an otherwise normal smear is immune thrombocytopenia; corticosteroids are first-line and IVIG is added for significant bleeding or when a rapid platelet rise is required. Transfused platelets are rapidly destroyed and are reserved for life-threatening bleeding alongside therapy, splenectomy is not first-line, plasma exchange treats TTP, and platelets of 11 with bleeding need treatment, not observation alone."
+ },
+ {
+  "id": "HEME-2026-010",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 47-year-old presents with gum bleeding and bruising. WBC is 3.1 ×10⁹/L, hemoglobin 88 g/L, platelets 24 ×10⁹/L, fibrinogen low, D-dimer high, and the smear shows blasts with Auer rods in bundles. Flow cytometry and genetics are pending. What is the most appropriate immediate step?",
+  "options": [
+   "Wait for genetic confirmation before any leukemia therapy",
+   "Start hydroxyurea only",
+   "Start all-trans retinoic acid (ATRA) immediately on morphologic suspicion, with aggressive blood-product support",
+   "Give leukapheresis",
+   "Reassure and repeat CBC in one week"
+  ],
+  "correct": 2,
+  "rationale": "Bundles of Auer rods (faggot cells) with DIC-type coagulopathy suggest acute promyelocytic leukemia, a hematologic emergency where ATRA is started on suspicion before genetic confirmation because early hemorrhagic death is the main risk; platelets and fibrinogen are supported aggressively. Waiting for genetics, hydroxyurea alone, or leukapheresis (which can worsen bleeding) are dangerous, and reassurance is inappropriate."
+ },
+ {
+  "id": "HEME-2026-011",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 59-year-old receiving chemotherapy for acute myeloid leukemia has temperature 38.6 °C, absolute neutrophil count 0.1 ×10⁹/L, blood pressure 104/66 mmHg, and no localizing symptoms. A central line is in place. What is the most appropriate immediate management?",
+  "options": [
+   "Blood cultures including from the line, then empiric antipseudomonal beta-lactam within one hour",
+   "Oral amoxicillin and outpatient follow-up in 48 hours",
+   "Wait for culture results before antibiotics",
+   "Acetaminophen only and recheck temperature in the morning",
+   "Rectal examination and rectal thermometer to confirm fever"
+  ],
+  "correct": 0,
+  "rationale": "Febrile neutropenia with ANC below 0.5 ×10⁹/L is an emergency: cultures first if they do not delay therapy, then an empiric antipseudomonal beta-lactam such as piperacillin-tazobactam or cefepime within one hour. Oral amoxicillin lacks pseudomonal coverage and outpatient care is unsafe in AML induction, waiting for cultures risks septic shock, antipyretics alone mask fever, and rectal instrumentation is avoided because of mucosal injury and bacteremia risk."
+ },
+ {
+  "id": "HEME-2026-012",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 71-year-old with chronic lymphocytic leukemia stable for 6 years now has rapid enlargement of one cervical node, night sweats, weight loss, rising LDH, and new anemia. Other nodes are unchanged. What is the most appropriate next step?",
+  "options": [
+   "Reassure that CLL always progresses slowly",
+   "Start antibiotics for presumed infection only",
+   "Repeat CBC in 6 months",
+   "Splenectomy",
+   "Excisional or core biopsy of the rapidly enlarging node"
+  ],
+  "correct": 4,
+  "rationale": "Rapid asymmetric nodal growth with B symptoms and rising LDH in CLL suggests Richter transformation to aggressive lymphoma, which requires biopsy of the enlarging node to confirm and direct therapy. Reassurance or a 6-month delay misses a transformed lymphoma, antibiotics alone do not explain the pattern, and splenectomy does not diagnose nodal transformation."
+ },
+ {
+  "id": "HEME-2026-013",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 52-year-old with chronic-phase chronic myeloid leukemia has taken imatinib for 12 months with normal blood counts. Which test best assesses depth of response and guides ongoing management?",
+  "options": [
+   "Repeat bone marrow biopsy every month",
+   "Serum protein electrophoresis",
+   "Quantitative BCR::ABL1 transcript monitoring by PCR in peripheral blood",
+   "Direct antiglobulin test",
+   "CT scan of the spleen every 3 months"
+  ],
+  "correct": 2,
+  "rationale": "CML response is monitored with quantitative peripheral-blood BCR::ABL1 PCR on the International Scale, with milestones at 3, 6, and 12 months guiding continuation or switching of tyrosine kinase inhibitors. Monthly marrows are unnecessary once in chronic phase with hematologic response, SPEP and DAT test unrelated conditions, and serial spleen CT does not measure molecular response."
+ },
+ {
+  "id": "HEME-2026-014",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 26-year-old man has biopsy-proven classical Hodgkin lymphoma with cervical and mediastinal nodes, night sweats, and no infradiaphragmatic disease on PET-CT. Before chemotherapy, which counselling and planning point is most important to address?",
+  "options": [
+   "No follow-up is needed after chemotherapy ends",
+   "Fertility preservation options before gonadotoxic therapy, alongside staging and baseline organ assessment",
+   "Radiation alone is always preferred regardless of stage",
+   "He must avoid all vaccinations for life",
+   "Sperm banking is never relevant in Hodgkin lymphoma"
+  ],
+  "correct": 1,
+  "rationale": "Young patients facing chemotherapy need pre-treatment fertility counselling and sperm banking offered, plus staging, cardiac and pulmonary baseline assessment depending on regimen, and long-term follow-up for late effects. Follow-up remains essential, treatment choice depends on stage and bulk rather than radiation always, and vaccinations are planned around immunosuppression rather than banned for life."
+ },
+ {
+  "id": "HEME-2026-015",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 76-year-old has back pain, fatigue, calcium 3.24 mmol/L, creatinine 214 µmol/L, hemoglobin 94 g/L, total protein high with low albumin, and lytic lesions on imaging. Which set of investigations best confirms the diagnosis and its end-organ effects?",
+  "options": [
+   "TSH and cortisol only",
+   "Hemoglobin electrophoresis and iron studies only",
+   "Colonoscopy as the first test",
+   "Serum protein electrophoresis with immunofixation, serum free light chains, CBC, calcium, creatinine, and skeletal imaging, with bone marrow examination",
+   "No further tests; treat calcium and discharge"
+  ],
+  "correct": 3,
+  "rationale": "CRAB features — hypercalcemia, renal impairment, anemia, and bone lesions — with a protein gap suggest multiple myeloma, confirmed with SPEP/immunofixation, free light chains, marrow examination, and skeletal imaging alongside calcium and renal monitoring. Thyroid or adrenal tests, hemoglobin electrophoresis, and colonoscopy do not establish a plasma-cell disorder, and treating calcium without diagnosis misses the underlying disease."
+ },
+ {
+  "id": "HEME-2026-016",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 69-year-old woman has an incidental IgG kappa monoclonal protein of 11 g/L. Hemoglobin, calcium, and creatinine are normal, there are no bone lesions or symptoms, and marrow plasma cells are 6%. What is the most appropriate management?",
+  "options": [
+   "Start anti-myeloma chemotherapy now",
+   "Plasma exchange",
+   "High-dose steroids",
+   "Periodic monitoring with CBC, calcium, creatinine, and monoclonal protein, with education about warning symptoms",
+   "No follow-up ever because it is benign"
+  ],
+  "correct": 3,
+  "rationale": "A small monoclonal protein without CRAB features and marrow plasma cells under 10% is monoclonal gammopathy of undetermined significance, managed with periodic laboratory monitoring and symptom education, not chemotherapy. Plasma exchange and steroids have no role, and although progression risk is about 1% per year, lifelong follow-up is still required rather than discharge without monitoring."
+ },
+ {
+  "id": "HEME-2026-017",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 63-year-old man has hemoglobin 184 g/L, hematocrit 0.56, platelets 512 ×10⁹/L, low erythropoietin, aquagenic pruritus, and splenomegaly. JAK2 V617F is positive. He has no thrombosis history. What is the core long-term management?",
+  "options": [
+   "Iron supplementation to normalize ferritin",
+   "Therapeutic anticoagulation for all patients",
+   "Phlebotomy to hematocrit below 0.45 plus low-dose aspirin, with cytoreduction if high risk",
+   "Erythropoietin injections",
+   "Observation without treatment"
+  ],
+  "correct": 2,
+  "rationale": "Polycythemia vera management targets hematocrit below 0.45 by phlebotomy plus low-dose aspirin, adding cytoreduction such as hydroxyurea for high-risk patients (older age or prior thrombosis). Iron repletion can fuel erythropoiesis, anticoagulation is not routine without thrombosis, erythropoietin would worsen the erythrocytosis, and untreated PV carries significant thrombosis risk."
+ },
+ {
+  "id": "HEME-2026-018",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 58-year-old woman with essential thrombocythemia has platelets 1,480 ×10⁹/L and now has gum bleeding and heavy bruising despite the very high platelet count. What best explains the bleeding and what should be checked?",
+  "options": [
+   "Platelet count this high always prevents bleeding; check vitamin K",
+   "Hemophilia A; check factor VIII only",
+   "DIC; check fibrinogen only",
+   "Vitamin B12 deficiency; check methylmalonic acid",
+   "Acquired von Willebrand syndrome from loss of large von Willebrand multimers; check von Willebrand factor activity/antigen"
+  ],
+  "correct": 4,
+  "rationale": "Extreme thrombocytosis can cause acquired von Willebrand syndrome as large multimers are adsorbed and cleared, producing mucocutaneous bleeding despite a high platelet count; von Willebrand testing guides aspirin safety and cytoreduction decisions. Vitamin K, factor VIII alone, fibrinogen alone, and B12 testing do not explain this paradoxical bleeding pattern."
+ },
+ {
+  "id": "HEME-2026-019",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 22-year-old with sickle cell disease admitted for vaso-occlusive pain develops fever, hypoxemia, tachypnea, and a new pulmonary infiltrate on day 3, with hemoglobin falling below baseline. What is the most appropriate management?",
+  "options": [
+   "Oxygen, antibiotics, incentive spirometry, and urgent hematology involvement for transfusion, with exchange transfusion if hypoxemia is severe or progressing",
+   "Discharge home with oral analgesia",
+   "Platelet transfusion",
+   "Iron infusion",
+   "Therapeutic plasma exchange"
+  ],
+  "correct": 0,
+  "rationale": "New infiltrate with fever and hypoxemia in sickle cell disease is acute chest syndrome, a leading cause of death, requiring oxygen, empiric antibiotics, incentive spirometry, careful fluids and analgesia, and transfusion — exchange if severe or progressing — with hematology guidance. Discharge, platelets, iron, and plasma exchange do not treat acute chest syndrome."
+ },
+ {
+  "id": "HEME-2026-020",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 27-year-old of Mediterranean ancestry has lifelong mild anemia: hemoglobin 112 g/L, MCV 63 fL, red-cell count elevated, ferritin normal, and hemoglobin A2 elevated on analysis. She has taken iron for years without change. What is the most appropriate advice?",
+  "options": [
+   "Continue high-dose iron indefinitely",
+   "Beta-thalassemia trait: stop unnecessary iron, offer genetic counselling and partner testing before pregnancy",
+   "Start erythropoietin",
+   "Transfuse to normal hemoglobin",
+   "Vitamin B12 injections"
+  ],
+  "correct": 1,
+  "rationale": "Microcytosis with elevated red-cell count, normal ferritin, and raised HbA2 indicates beta-thalassemia trait, which does not respond to iron; unnecessary iron risks overload. Genetic counselling and partner testing matter because two carriers risk a child with thalassemia major. Erythropoietin, transfusion for mild trait anemia, and B12 do not address the diagnosis."
+ },
+ {
+  "id": "HEME-2026-021",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 19-year-old woman has lifelong heavy menstrual bleeding, frequent nosebleeds, and prolonged bleeding after dental extraction. Platelet count and PT are normal; aPTT is mildly prolonged. Von Willebrand factor activity is low. Which treatment plan is most appropriate for future dental surgery and menses?",
+  "options": [
+   "Aspirin for pain and no prophylaxis",
+   "Platelet transfusion before every procedure",
+   "Vitamin K",
+   "Warfarin",
+   "Desmopressin or von Willebrand factor concentrate per hematology guidance, plus tranexamic acid for mucosal bleeding; avoid NSAIDs and IM injections"
+  ],
+  "correct": 4,
+  "rationale": "Von Willebrand disease causes mucocutaneous bleeding with normal platelet count; desmopressin (in responsive type 1 disease) or VWF concentrate provides prophylaxis, tranexamic acid helps mucosal bleeding, and NSAIDs and intramuscular injections are avoided. Aspirin worsens bleeding, platelet transfusion is not first-line, and vitamin K and warfarin do not treat VWD — warfarin would worsen it."
+ },
+ {
+  "id": "HEME-2026-022",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A 9-year-old boy with known severe hemophilia A falls at school and has a painful, swollen knee with limited movement. He is otherwise well. What is the most appropriate immediate action?",
+  "options": [
+   "MRI of the knee before any treatment",
+   "Factor VIII replacement as soon as possible, ideally before imaging, plus rest, ice, and analgesia avoiding NSAIDs",
+   "Aspirin for pain",
+   "Joint aspiration to confirm blood",
+   "Reassurance and physiotherapy tomorrow"
+  ],
+  "correct": 1,
+  "rationale": "In severe hemophilia, a painful swollen joint after trauma is a hemarthrosis until proven otherwise and factor replacement should be given immediately, before imaging, to limit joint damage. MRI first delays treatment, aspirin and NSAIDs impair platelet function, joint aspiration risks infection and further bleeding, and reassurance risks permanent arthropathy."
+ },
+ {
+  "id": "HEME-2026-023",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "An 81-year-old on warfarin for atrial fibrillation falls and CT shows an intracerebral hemorrhage with INR 3.4. Neurosurgery is being consulted. What is the most appropriate reversal strategy?",
+  "options": [
+   "Oral vitamin K alone and recheck INR tomorrow",
+   "Fresh frozen plasma only, given slowly over 24 hours",
+   "Platelet transfusion as the main therapy",
+   "Four-factor prothrombin complex concentrate plus intravenous vitamin K immediately",
+   "Protamine sulfate"
+  ],
+  "correct": 3,
+  "rationale": "Warfarin-associated intracranial hemorrhage needs immediate reversal with four-factor PCC plus IV vitamin K to sustain the effect as PCC factors wear off. Oral vitamin K alone is far too slow, plasma is slower, larger volume, and less complete than PCC, platelets do not reverse warfarin, and protamine reverses heparin, not warfarin."
+ },
+ {
+  "id": "HEME-2026-024",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "Two hours after a red-cell transfusion, a 74-year-old develops acute hypoxemia and bilateral pulmonary infiltrates. Blood pressure is 92/58 mmHg, there is no jugular venous distension or gallop, and BNP is not elevated. Which diagnosis is most likely and what is the immediate management?",
+  "options": [
+   "Transfusion-associated circulatory overload; give large-volume IV fluids",
+   "Allergic reaction; give antihistamine and restart the unit",
+   "Transfusion-related acute lung injury; stop the transfusion, give oxygen and supportive care, notify the blood bank",
+   "Hemolytic reaction; restart slowly",
+   "Bacterial contamination; continue transfusion and give oral antibiotics"
+  ],
+  "correct": 2,
+  "rationale": "Hypoxemia with bilateral infiltrates within 6 hours of transfusion, hypotension, and no signs of volume overload indicate transfusion-related acute lung injury: stop the transfusion, support oxygenation (often ventilatory support), and notify the blood bank for donor investigation. TACO shows hypertension, raised JVP, and elevated BNP and is treated with diuretics, not fluids; restarting the unit in any serious reaction is unsafe, and antihistamines or oral antibiotics do not treat TRALI."
+ },
+ {
+  "id": "HEME-2026-025",
+  "cat": "Internal Medicine",
+  "sub": "Hematology",
+  "text": "A competent 46-year-old Jehovah's Witness needs elective surgery with significant expected blood loss and clearly refuses allogeneic blood transfusion after discussion. Which approach best reflects Canadian ethical and legal practice?",
+  "options": [
+   "Respect the informed refusal, document the discussion, explore acceptable alternatives such as iron optimization, cell salvage, and tranexamic acid, and involve anesthesia and hematology in planning",
+   "Transfuse anyway if hemoglobin falls, without telling her",
+   "Refuse to perform the surgery under any circumstances",
+   "Ask family members to override her decision",
+   "Obtain a court order routinely for competent adults"
+  ],
+  "correct": 0,
+  "rationale": "A competent adult may refuse transfusion even if refusal risks death; the team should confirm capacity and understanding, document the informed refusal, clarify which alternatives are acceptable to the individual, and plan blood-conservation strategies. Secret transfusion violates autonomy and trust, blanket refusal of surgery without exploring options is inappropriate, family cannot override a competent adult, and courts do not routinely override competent refusals."
  }
 ]
