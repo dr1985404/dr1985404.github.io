@@ -499,7 +499,7 @@
 <body>
   <div id="loading-screen" class="loading-screen" style="display:none">
     <div class="spinner"></div>
-    <div style="font-weight:800; letter-spacing:0.05em;">Loading questions...</div>
+    <div style="font-weight:800; letter-spacing:0.05em;">LOADING 3,300+ HIGH-YIELD QUESTIONS...</div>
   </div>
 
   <!-- Floating Share Button -->
@@ -659,7 +659,7 @@
   <footer>
     <a href="/privacy.html">Privacy Policy</a><a href="/about.html">About Us</a><a href="/contact.html">Contact</a><a href="/terms.html">Terms</a><a href="/mccqe1-study-guide-2026.html">Study Guide</a>
     <p>This bank is free. If it helped you, <a href="https://www.buymeacoffee.com/MediVaultPro" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700;">buy us a coffee ☕</a></p>
-    <p>&copy; 2025 MediVault Pro.</p>
+    <p>&copy; 2026 MediVault Pro.</p>
   </footer>
 
   <script>
@@ -723,7 +723,7 @@
       
       if(tricks.length > 0) {
         const dailyT = tricks[daySeed % tricks.length];
-        document.getElementById('daily-t-text').innerText = dailyT.title + ": " + dailyT.mnemonic;
+        document.getElementById('daily-t-text').innerText = (dailyT.title||'High-yield pearl') + ": " + (dailyT.mnemonic||dailyT.content||'');
       }
       
       document.getElementById('daily-challenge-container').style.display = "block";
@@ -790,11 +790,11 @@
       if(activeMainTab==="tricks"){ renderTricks(); return; }
       if(activeMainTab==="articles"){ renderArticles(); return; }
       const data=(activeMainTab==="questions"?bank:(activeMainTab==="cdm"?cdm:notes));
-      window.__ansSet=new Set(answered); const cats=[...new Set(data.map(x=>x.cat))].sort();
+      window.__ansSet=new Set(answered); const cats=[...new Set(data.map(x=>x.cat||'General'))].sort();
       const db=document.getElementById("main-dashboard"); db.style.display="grid";
       db.innerHTML=cats.map(c=>{
-        const count=data.filter(x=>x.cat===c).length;
-        const solved=activeMainTab==="questions"?data.filter(x=>x.cat===c&&window.__ansSet.has(x.id)).length:0;
+        const count=data.filter(x=>(x.cat||'General')===c).length;
+        const solved=activeMainTab==="questions"?data.filter(x=>(x.cat||'General')===c&&window.__ansSet.has(x.id)).length:0;
         const pct=count?Math.round(solved/count*100):0;
         return `<div class="sub-card" onclick="openCat('${c}')"><i>${getIcon(c)}</i><h2>${c}</h2><p>${count} items</p>${activeMainTab==="questions"?`<div style="width:100%; background:var(--line); border-radius:999px; height:4px; margin-top:10px;"><div style="height:4px; border-radius:999px; background:var(--blue); width:${pct}%"></div></div>`:''}</div>`;
       }).join("");
@@ -858,7 +858,7 @@
 
     function openCat(c){
       hideAll(); currentCategory=c; const data=(activeMainTab==="questions"?bank:(activeMainTab==="cdm"?cdm:notes));
-      const subs=[...new Set(data.filter(x=>x.cat===c).map(x=>x.sub||"General"))].sort();
+      const subs=[...new Set(data.filter(x=>(x.cat||'General')===c).map(x=>x.sub||"General"))].sort();
       const sdb=document.getElementById("sub-dashboard"); sdb.style.display="grid";
       sdb.innerHTML=`<div class="sub-card" onclick="start('All')"><i>📂</i><h2>All Items</h2></div>` + subs.map(s=>`<div class="sub-card" onclick="start('${s}')"><i>🧩</i><h2>${s}</h2></div>`).join("") + `<div class="sub-card" onclick="renderMain()" style="background:#fff1f2; border-color:#fecdd3;"><i>↩️</i><h2>Back</h2></div>`;
     }
@@ -868,11 +868,11 @@
       document.getElementById("view-area").style.display="block";
       if(activeMainTab==="questions"){
         document.getElementById("mode-panel").style.display="flex"; document.getElementById("progress-section").style.display="block";
-        filteredQuestions=bank.filter(q=>q.cat===currentCategory&&(s==="All"||q.sub===s)); 
+        filteredQuestions=bank.filter(q=>(q.cat||'General')===currentCategory&&(s==="All"||(q.sub||'General')===s)); 
         setModeUI(examMode ? 'exam' : 'study'); 
         showQ();
       } else {
-        filteredNotes=(activeMainTab==="cdm"?cdm:notes).filter(n=>n.cat===currentCategory&&(s==="All"||n.sub===s)); showNote();
+        filteredNotes=(activeMainTab==="cdm"?cdm:notes).filter(n=>(n.cat||'General')===currentCategory&&(s==="All"||(n.sub||'General')===s)); showNote();
       }
     }
 
@@ -1303,7 +1303,7 @@
     function build(){
       if(document.getElementById('create-test') || typeof bank==='undefined' || !bank.length) return;
       var dash=document.getElementById('main-dashboard'); if(!dash) return;
-      var subjects=[...new Set(bank.map(function(q){return q.cat;}))].sort();
+      var subjects=[...new Set(bank.map(function(q){return q.cat||'General';}))].sort();
       var div=document.createElement('div'); div.id='create-test'; div.className='create-test';
       div.innerHTML='<h2>Create Test</h2><div class="ct-grid">'
         +'<div><label>Question Mode<select id="ct-mode"><option value="all">All</option><option value="unanswered">Unanswered</option><option value="answered">Answered</option><option value="incorrect">Incorrect</option><option value="flagged">Flagged</option><option value="bookmarked">Bookmarked</option></select></label></div>'
@@ -1344,7 +1344,6 @@
     function fixCounts(){
       document.querySelectorAll('body *').forEach(function(el){
         if(el.children.length===0 && el.textContent){
-          if(el.textContent.indexOf('4,689')>=0) el.textContent=el.textContent.replace(/4,689\+?/g,'5,594');
           if(el.textContent.indexOf('3,300+ free questions')>=0) el.textContent=el.textContent.replace('3,300+ free questions','3,300+ free questions, new hard questions daily');
         }
       });
@@ -1472,7 +1471,7 @@
     +'<p class="mv-sub">Canadian-style questions with explained answers. Pick your test and start now.</p>'
     +'<div class="mv-trust">3,300+ free MCCQE1 questions &middot; No sign-up</div>'
     +'<div id="mv-card"><h2>Create your test</h2><p class="mv-hint">Choose Subject, System, Topic and number of questions &mdash; or just tap Start.</p>'
-    +'<div id="mv-slot"><p style="text-align:center;font-weight:800;color:#64748b;margin:18px 0;">Loading question bank&hellip;</p></div></div>'
+    +'<div id="mv-slot"><p style="text-align:center;font-weight:800;color:#64748b;margin:18px 0;">Loading 3,300+ high-yield questions&hellip;</p></div></div>'
     +'<div id="mv-chips" aria-label="Quick subjects">'
     +'<button type="button" data-mv-subject="Internal Medicine">Internal Medicine</button>'
     +'<button type="button" data-mv-subject="Family Medicine">Family Medicine</button>'
@@ -1593,12 +1592,6 @@
       if(opt){ sel.value=opt.value; sel.dispatchEvent(new Event('change')); }
       document.getElementById('mv-card').scrollIntoView({behavior:'smooth',block:'center'});
     });
-  });
-  // Honest visible count everywhere on the page
-  document.querySelectorAll('body *:not(script):not(style)').forEach(function(el){
-    if(el.children.length===0&&el.textContent&&el.textContent.indexOf('6,000')>=0){
-      el.textContent=el.textContent.replace(/6,000\+?/g,'3,300+');
-    }
   });
   // Returning to the main list brings the first screen back
   var oldRender=window.renderMain;
@@ -3499,6 +3492,9 @@
     window.setMode=function(m){ var r=orig.apply(this,arguments); sync(); setTimeout(sync,60); return r; };
   }
 })();
+</script>
+<script>
+(function(){function clean(){var f=document.querySelector('footer');if(!f)return;var w=document.createTreeWalker(f,NodeFilter.SHOW_TEXT);var n;while(n=w.nextNode()){if(n.nodeValue.trim()==='undefined')n.nodeValue='';}}clean();setTimeout(clean,1000);setTimeout(clean,4000);})();
 </script>
 <!-- Light coffee link, 2026-12-18: static anchor only, no widget script, no hang risk -->
 <a href="https://www.buymeacoffee.com/MediVaultPro" target="_blank" rel="noopener" aria-label="Buy us a coffee" title="This bank is free — buy us a coffee" style="position:fixed;right:14px;bottom:186px;z-index:9998;width:48px;height:48px;border-radius:50%;background:#fbbf24;color:#111827;display:flex;align-items:center;justify-content:center;font-size:24px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);">☕</a>
