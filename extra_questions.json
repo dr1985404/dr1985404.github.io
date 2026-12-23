@@ -98,20 +98,6 @@
   "rationale": "Patients should receive accurate information about risks and outcomes."
  },
  {
-  "id": "ETH271",
-  "cat": "Ethics & Legal",
-  "sub": "General Ethics & Legal",
-  "text": "A 16-year-old girl requests contraception and asks that her parents not be informed. She understands the risks and benefits. What is the most appropriate action?",
-  "options": [
-   "Inform parents immediately",
-   "Report to authorities",
-   "Refuse treatment",
-   "Provide contraception and maintain confidentiality"
-  ],
-  "correct": 3,
-  "rationale": "In Canada a mature minor who demonstrates understanding can consent to medical care and confidentiality should be respected."
- },
- {
   "id": "ETH272",
   "cat": "Ethics & Legal",
   "sub": "Consent & Capacity",
@@ -168,20 +154,6 @@
   "rationale": "Mature minors are entitled to confidential healthcare."
  },
  {
-  "id": "ETH282",
-  "cat": "Ethics & Legal",
-  "sub": "Confidentiality & Privacy",
-  "text": "A celebrity patient is admitted to hospital. Staff members access the chart out of curiosity. This action represents:",
-  "options": [
-   "A breach of confidentiality",
-   "Administrative procedure",
-   "Educational review",
-   "Normal hospital practice"
-  ],
-  "correct": 0,
-  "rationale": "Medical records must only be accessed for patient care."
- },
- {
   "id": "ETH283",
   "cat": "Ethics & Legal",
   "sub": "Consent & Capacity",
@@ -222,20 +194,6 @@
   ],
   "correct": 2,
   "rationale": "Advance directives must be respected when the patient loses decision-making capacity."
- },
- {
-  "id": "ETH287",
-  "cat": "Ethics & Legal",
-  "sub": "End of Life & MAiD",
-  "text": "A patient with severe incurable illness requests Medical Assistance in Dying (MAID). What is the first step?",
-  "options": [
-   "Refer to family",
-   "Administer medication immediately",
-   "Assess eligibility and decision-making capacity",
-   "Call police"
-  ],
-  "correct": 2,
-  "rationale": "MAID requires strict eligibility assessment including capacity and informed request."
  },
  {
   "id": "ETH288",
@@ -280,20 +238,6 @@
   "rationale": "Physicians may have legal duty to report unsafe drivers."
  },
  {
-  "id": "ETH293",
-  "cat": "Ethics & Legal",
-  "sub": "Professionalism & Boundaries",
-  "text": "A physician posts a clinical case with identifiable patient details on social media. This represents:",
-  "options": [
-   "A confidentiality breach",
-   "Educational sharing",
-   "Standard practice",
-   "Professional communication"
-  ],
-  "correct": 0,
-  "rationale": "Sharing identifiable patient information online violates confidentiality."
- },
- {
   "id": "ETH295",
   "cat": "Ethics & Legal",
   "sub": "Consent & Capacity",
@@ -320,34 +264,6 @@
   ],
   "correct": 1,
   "rationale": "Withdrawal of treatment is ethical when consistent with patient's wishes or best interests."
- },
- {
-  "id": "ETH298",
-  "cat": "Ethics & Legal",
-  "sub": "Justice & Resource Allocation",
-  "text": "During a disaster multiple patients require surgery but only one operating room is available. What should guide the decision?",
-  "options": [
-   "Patient wealth",
-   "Clinical urgency and survival likelihood",
-   "Social status",
-   "Family influence"
-  ],
-  "correct": 1,
-  "rationale": "Justice requires allocation based on medical criteria."
- },
- {
-  "id": "ETH300",
-  "cat": "Ethics & Legal",
-  "sub": "Professionalism & Boundaries",
-  "text": "A patient requests detailed explanation of treatment options before making a decision. What should the physician do?",
-  "options": [
-   "Make decision for patient",
-   "Provide clear information about all options",
-   "Ask family to decide",
-   "Delay discussion"
-  ],
-  "correct": 1,
-  "rationale": "Patient autonomy requires full information for decision-making."
  },
  {
   "id": "ETH301",
@@ -404,20 +320,6 @@
   ],
   "correct": 0,
   "rationale": "Unauthorized chart access is a confidentiality violation that must be reported."
- },
- {
-  "id": "ETH307",
-  "cat": "Ethics & Legal",
-  "sub": "Professionalism & Boundaries",
-  "text": "A physician falsifies medical documentation to cover a mistake. What ethical issue does this represent?",
-  "options": [
-   "Autonomy",
-   "Professional misconduct",
-   "Justice",
-   "Beneficence"
-  ],
-  "correct": 1,
-  "rationale": "Falsifying records is serious professional misconduct."
  },
  {
   "id": "ETH310",
@@ -490,20 +392,6 @@
   "rationale": "Patients posing danger to themselves or others may require involuntary psychiatric admission."
  },
  {
-  "id": "ETH319",
-  "cat": "Ethics & Legal",
-  "sub": "End of Life & MAiD",
-  "text": "A patient previously documented a do-not-resuscitate (DNR) order. The patient now experiences cardiac arrest in hospital. What should the physician do?",
-  "options": [
-   "Ignore documentation",
-   "Start CPR immediately",
-   "Respect the DNR order",
-   "Ask family permission first"
-  ],
-  "correct": 2,
-  "rationale": "DNR orders must be respected when clearly documented."
- },
- {
   "id": "ETH320",
   "cat": "Ethics & Legal",
   "sub": "General Ethics & Legal",
@@ -532,20 +420,6 @@
   "rationale": "Treating close family members may compromise objectivity."
  },
  {
-  "id": "ETH333",
-  "cat": "Ethics & Legal",
-  "sub": "Confidentiality & Privacy",
-  "text": "A teenager asks for contraception but requests that parents not be informed. The patient understands the risks. What should the physician do?",
-  "options": [
-   "Provide care confidentially",
-   "Refuse treatment",
-   "Call social services",
-   "Inform parents immediately"
-  ],
-  "correct": 0,
-  "rationale": "Mature minors can consent to confidential medical care."
- },
- {
   "id": "ETH347",
   "cat": "Ethics & Legal",
   "sub": "End of Life & MAiD",
@@ -572,20 +446,6 @@
   ],
   "correct": 3,
   "rationale": "In emergencies when consent cannot be obtained physicians must act to save life or prevent serious harm."
- },
- {
-  "id": "ETH354",
-  "cat": "Ethics & Legal",
-  "sub": "Confidentiality & Privacy",
-  "text": "A physician discusses a patient's condition in an elevator where others can hear. What ethical issue is present?",
-  "options": [
-   "Beneficence",
-   "Autonomy",
-   "Breach of confidentiality",
-   "Justice"
-  ],
-  "correct": 2,
-  "rationale": "Patient information must not be discussed in public areas."
  },
  {
   "id": "ETH356",
@@ -12130,5 +11990,380 @@
   ],
   "correct": 0,
   "rationale": "A competent adult may refuse transfusion even if refusal risks death; the team should confirm capacity and understanding, document the informed refusal, clarify which alternatives are acceptable to the individual, and plan blood-conservation strategies. Secret transfusion violates autonomy and trust, blanket refusal of surgery without exploring options is inappropriate, family cannot override a competent adult, and courts do not routinely override competent refusals."
+ },
+ {
+  "id": "ID-2026-001",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A 19-year-old university student in residence has fever, severe headache, neck stiffness, photophobia and a spreading petechial rash. Blood pressure is 88/54 mmHg. Blood cultures are drawn and lumbar puncture will be delayed for imaging because of reduced consciousness. What is the most appropriate immediate management?",
+  "options": [
+   "Wait for lumbar puncture results before antibiotics",
+   "Give oral amoxicillin and reassess in 24 hours",
+   "Give empiric ceftriaxone and vancomycin immediately, resuscitate, use droplet precautions, and arrange chemoprophylaxis assessment for close contacts",
+   "Give dexamethasone alone and observe",
+   "Start acyclovir only because rash excludes bacterial infection"
+  ],
+  "correct": 2,
+  "rationale": "Fever, meningism, petechiae and hypotension suggest invasive meningococcal disease, a treat-first emergency. Antibiotics must not wait for imaging or lumbar puncture, shock needs resuscitation, droplet precautions apply, and public health should assess close contacts for chemoprophylaxis. Oral therapy and observation are unsafe, dexamethasone is only an adjunct in selected bacterial meningitis and never a substitute for antibiotics, and a petechial rash points toward, not away from, bacterial disease."
+ },
+ {
+  "id": "ID-2026-002",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A 54-year-old has 3 days of fever, confusion, personality change and a focal seizure. MRI is pending. Cerebrospinal fluid shows lymphocytic pleocytosis, normal glucose and red cells; Gram stain is negative. What is the most appropriate next step?",
+  "options": [
+   "Start intravenous acyclovir immediately while PCR and imaging proceed",
+   "Wait for herpes simplex PCR before treatment",
+   "Start oral valacyclovir at a genital-herpes dose",
+   "Give corticosteroids alone for presumed autoimmune encephalitis",
+   "Discharge with antiepileptic therapy only"
+  ],
+  "correct": 0,
+  "rationale": "Fever, temporal-lobe behaviour change, focal seizure and lymphocytic cerebrospinal fluid make herpes simplex encephalitis likely, and delay in acyclovir worsens death and disability, so treatment starts before PCR confirmation. Oral valacyclovir is inadequate for encephalitis, steroids alone would miss a treatable infection, and discharge ignores an evolving encephalitis."
+ },
+ {
+  "id": "ID-2026-003",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A 67-year-old with a central venous catheter has fever and rigors. Two of two blood-culture sets grow Staphylococcus aureus. The catheter is removed and he improves on cefazolin for methicillin-susceptible infection. What is the most appropriate ongoing plan?",
+  "options": [
+   "Stop antibiotics after 48 hours because he feels better",
+   "Repeat blood cultures until clearance, obtain echocardiography, search for metastatic infection, and give a prolonged intravenous course with infectious-diseases input",
+   "Treat as a contaminant and repeat cultures only if fever returns",
+   "Switch to oral ciprofloxacin for 5 days",
+   "Keep the original catheter because cultures may be false positives"
+  ],
+  "correct": 1,
+  "rationale": "S. aureus in blood is almost never a contaminant and carries high risks of endocarditis and metastatic abscess, even when the patient improves quickly. Management requires source removal, repeat cultures to document clearance, echocardiography, a search for deep foci and weeks of intravenous therapy, with duration counted from clearance. Short oral courses, stopping at 48 hours, dismissing the result, or retaining the line invite relapse and endocarditis."
+ },
+ {
+  "id": "ID-2026-004",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A 72-year-old with native mitral-valve endocarditis due to Streptococcus gallolyticus develops acute pulmonary edema. Echocardiography shows a large vegetation with severe mitral regurgitation from a flail leaflet. Blood cultures cleared 2 days ago on appropriate antibiotics. What is the most appropriate next step?",
+  "options": [
+   "Complete 6 weeks of antibiotics before considering surgery",
+   "Add gentamicin and reassess in 2 weeks",
+   "Stop antibiotics because cultures cleared",
+   "Perform colonoscopy before any cardiac decision",
+   "Urgent cardiac-surgery consultation for valve surgery"
+  ],
+  "correct": 4,
+  "rationale": "Heart failure from valve destruction is the strongest indication for urgent surgery in infective endocarditis and should not wait for a full antibiotic course. Adding gentamicin does not repair a flail leaflet, stopping antibiotics risks relapse, and although S. gallolyticus warrants colonic evaluation, that must not delay treatment of life-threatening valve failure."
+ },
+ {
+  "id": "ID-2026-005",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "An 81-year-old in hospital develops profuse watery diarrhea after ceftriaxone. Testing confirms Clostridioides difficile toxin. White-cell count is 22 x 10^9/L, creatinine has doubled, and blood pressure is borderline. What is the most appropriate treatment?",
+  "options": [
+   "Oral metronidazole alone",
+   "Intravenous vancomycin alone",
+   "Loperamide and continue ceftriaxone",
+   "Oral vancomycin or fidaxomicin, stop the inciting antibiotic if possible, give fluids, and monitor for ileus or perforation",
+   "No treatment because diarrhea will clear toxin"
+  ],
+  "correct": 3,
+  "rationale": "Marked leukocytosis, kidney injury and borderline blood pressure define severe C. difficile infection. Oral vancomycin or fidaxomicin is preferred, the provoking antibiotic should be stopped when feasible, and volume and abdominal status need close monitoring. Metronidazole is inferior for severe disease, intravenous vancomycin does not reach the colonic lumen reliably, antimotility agents can worsen ileus and toxic megacolon, and untreated severe disease can perforate."
+ },
+ {
+  "id": "ID-2026-006",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A 58-year-old with diabetes has severe leg pain out of proportion to examination, rapidly spreading erythema, bullae, crepitus and hypotension 12 hours after minor trauma. What is the most appropriate immediate management?",
+  "options": [
+   "MRI to confirm fascial necrosis before treatment",
+   "Urgent surgical exploration and debridement with broad-spectrum antibiotics and resuscitation",
+   "Oral cephalexin and elevation at home",
+   "Ultrasound-guided aspiration only, then reassess tomorrow",
+   "Hyperbaric oxygen instead of surgery"
+  ],
+  "correct": 1,
+  "rationale": "Pain out of proportion, bullae, crepitus and shock indicate necrotizing soft-tissue infection, where survival depends on immediate debridement plus broad-spectrum antibiotics and resuscitation. Imaging must not delay the operating room, oral therapy and aspiration are grossly inadequate, and hyperbaric oxygen is never a substitute for removing dead tissue."
+ },
+ {
+  "id": "ID-2026-007",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A 76-year-old with pneumonia has temperature 39.2 C, respiratory rate 30/min, lactate 4.6 mmol/L and blood pressure 82/48 mmHg after 1 L of crystalloid. What is the most appropriate next step?",
+  "options": [
+   "Wait for sputum culture before antibiotics",
+   "Give furosemide for crackles before fluids or pressors",
+   "Give oral antibiotics and observe on a ward without monitoring",
+   "Draw cultures, give broad-spectrum antibiotics promptly, continue balanced crystalloid, and start norepinephrine for persistent hypotension targeting mean arterial pressure at least 65 mmHg",
+   "Restrict fluids because the patient is elderly"
+  ],
+  "correct": 3,
+  "rationale": "This is septic shock: infection, lactate above 4 mmol/L and fluid-refractory hypotension. Cultures should be drawn without delaying prompt broad-spectrum antibiotics, balanced crystalloid resuscitation and early norepinephrine to a mean arterial pressure of at least 65 mmHg. Waiting for cultures, diuresing a shocked patient, oral therapy without monitoring, or blanket fluid restriction all worsen tissue perfusion."
+ },
+ {
+  "id": "ID-2026-008",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A nurse sustains a deep needlestick injury from a hollow-bore needle used on a patient with untreated HIV and a high viral load. She presents 10 hours later, is not pregnant, and baseline tests are sent. What is the most appropriate management?",
+  "options": [
+   "Start a 28-day three-drug antiretroviral post-exposure regimen as soon as possible, with baseline and follow-up HIV, hepatitis and safety testing",
+   "Reassure her because occupational transmission is impossible",
+   "Give a single dose of zidovudine only",
+   "Wait 2 weeks for her HIV test before deciding",
+   "Give hepatitis B immune globulin as the only prophylaxis"
+  ],
+  "correct": 0,
+  "rationale": "A deep hollow-bore injury from a source with untreated HIV is high risk, and post-exposure prophylaxis works best when started immediately and within 72 hours, continued for 28 days with baseline and follow-up testing. Reassurance is false, single-dose zidovudine is obsolete, waiting loses the treatment window, and hepatitis B prophylaxis does not prevent HIV."
+ },
+ {
+  "id": "ID-2026-009",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A 34-year-old man who has sex with men requests HIV pre-exposure prophylaxis. HIV testing is negative, creatinine is normal, and hepatitis B surface antigen is positive with normal liver enzymes. He plans to use daily tenofovir/emtricitabine. What counselling is most important?",
+  "options": [
+   "No follow-up is needed once prophylaxis starts",
+   "Pre-exposure prophylaxis prevents syphilis and gonorrhea",
+   "He should take prophylaxis only after exposures",
+   "A positive hepatitis B surface antigen means he is immune and needs no monitoring",
+   "Tenofovir/emtricitabine also suppresses hepatitis B, so stopping it abruptly can trigger a hepatitis flare; he needs hepatitis B care, regular HIV, renal and sexually transmitted infection testing"
+  ],
+  "correct": 4,
+  "rationale": "Tenofovir and emtricitabine are active against hepatitis B, so interruption in a surface-antigen-positive person can cause a serious flare; hepatitis B assessment and planned follow-up are essential, along with repeat HIV, creatinine and sexually transmitted infection screening. Prophylaxis does not prevent bacterial sexually transmitted infections, post-exposure-only use is a different strategy, and surface antigen indicates infection, not immunity."
+ },
+ {
+  "id": "ID-2026-010",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A healthy 28-year-old who immigrated from a high-incidence country has a positive interferon-gamma release assay. She has no cough, fever, night sweats or weight loss, and chest radiography is normal. HIV testing is negative. What is the most appropriate management?",
+  "options": [
+   "Start four-drug therapy for active tuberculosis",
+   "Repeat the assay monthly until it becomes negative",
+   "Offer treatment for latent tuberculosis infection, such as a short rifamycin-based regimen after checking interactions and liver risk, and explain symptoms that should prompt review",
+   "Isolate her at home for 2 weeks",
+   "Give BCG vaccination to clear infection"
+  ],
+  "correct": 2,
+  "rationale": "A positive interferon-gamma release assay with no symptoms and a normal chest radiograph is latent tuberculosis infection, and short rifamycin-based preventive treatment lowers future active disease after active disease is excluded and interactions are checked. Four-drug therapy and isolation are for active disease, the assay often stays positive and is not a test of cure, and BCG does not treat established infection."
+ },
+ {
+  "id": "ID-2026-011",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A 45-year-old has 6 weeks of cough, hemoptysis, night sweats and weight loss. Chest imaging shows a cavitary right-upper-lobe infiltrate and sputum smear is acid-fast bacilli positive. What is the most appropriate immediate plan?",
+  "options": [
+   "Airborne isolation, sputum nucleic-acid testing and cultures, prompt four-drug therapy with pyridoxine, HIV testing, and urgent public-health notification for contact tracing",
+   "Outpatient amoxicillin and review in a month",
+   "Start isoniazid alone to confirm the diagnosis",
+   "Reassure him that cavitation excludes tuberculosis",
+   "Delay notification until culture speciation in several weeks"
+  ],
+  "correct": 0,
+  "rationale": "Cavitary upper-lobe disease with acid-fast bacilli is infectious pulmonary tuberculosis until proven otherwise. It requires airborne precautions, confirmatory molecular testing and cultures, standard four-drug therapy with pyridoxine to prevent isoniazid neuropathy, HIV testing, and immediate public-health notification so contacts can be assessed. Monotherapy breeds resistance, amoxicillin and reassurance endanger the patient and contacts, and notification must not wait weeks for culture."
+ },
+ {
+  "id": "ID-2026-012",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A 26-year-old at 22 weeks' gestation has a painless genital ulcer and a reactive syphilis test with a high rapid plasma reagin titre. She reports prior anaphylaxis to penicillin. What is the most appropriate management?",
+  "options": [
+   "Oral doxycycline, which is equally effective in pregnancy",
+   "Azithromycin single dose",
+   "Delay treatment until after delivery",
+   "Treat only if the newborn has symptoms",
+   "Penicillin desensitization in a monitored setting followed by benzathine penicillin G, with partner treatment and titre follow-up"
+  ],
+  "correct": 4,
+  "rationale": "Penicillin is the only therapy proven to treat both maternal syphilis and prevent congenital syphilis, so a pregnant patient with true anaphylaxis needs desensitization and benzathine penicillin rather than substitution. Doxycycline is avoided in pregnancy and does not reliably treat the fetus, azithromycin resistance and failures occur, and delaying until delivery or waiting for newborn symptoms risks stillbirth and congenital disease. Partners need treatment and titres need follow-up."
+ },
+ {
+  "id": "ID-2026-013",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A 23-year-old has purulent urethral discharge and dysuria. Nucleic-acid testing is positive for Neisseria gonorrhoeae and Chlamydia trachomatis. He has no drug allergy. What is the most appropriate management?",
+  "options": [
+   "Treat him only and advise condoms for 2 days",
+   "Oral ciprofloxacin alone",
+   "Ceftriaxone for gonorrhea plus doxycycline for chlamydia, abstinence until treatment is complete and partners are treated, partner notification and treatment, HIV and syphilis testing, and retesting for reinfection",
+   "Wait for culture because nucleic-acid tests are unreliable",
+   "Treat chlamydia only because gonorrhea resolves spontaneously"
+  ],
+  "correct": 2,
+  "rationale": "Co-infection needs therapy for both organisms, typically ceftriaxone for gonorrhea and doxycycline for chlamydia, plus partner notification and treatment, abstinence until therapy is complete and partners are treated, screening for HIV and syphilis, and later retesting because reinfection is common. Treating only the patient guarantees reinfection, fluoroquinolone resistance makes ciprofloxacin unreliable, nucleic-acid tests are the diagnostic standard, and untreated gonorrhea causes ongoing transmission and complications."
+ },
+ {
+  "id": "ID-2026-014",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A 31-year-old has a painful, fluctuant 4 cm forearm abscess with surrounding cellulitis and fever. He previously had methicillin-resistant Staphylococcus aureus colonization. What is the most appropriate management?",
+  "options": [
+   "Warm compresses only because abscesses never need drainage",
+   "Incision and drainage with culture, plus an MRSA-active oral agent such as trimethoprim-sulfamethoxazole or doxycycline given fever and cellulitis",
+   "Oral amoxicillin alone",
+   "Intravenous vancomycin for 6 weeks without drainage",
+   "Topical mupirocin inside the abscess"
+  ],
+  "correct": 1,
+  "rationale": "A fluctuant abscess needs incision and drainage, which is the definitive therapy, with culture; fever, surrounding cellulitis and prior MRSA colonization justify an MRSA-active oral antibiotic. Compresses alone, amoxicillin without MRSA or drainage, prolonged intravenous therapy without source control, and topical treatment all leave pus undrained."
+ },
+ {
+  "id": "ID-2026-015",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A 29-year-old at 26 weeks' gestation has fever, flank pain, vomiting and costovertebral-angle tenderness. Urinalysis shows pyuria and bacteriuria. What is the most appropriate management?",
+  "options": [
+   "Oral nitrofurantoin at home",
+   "Single-dose fosfomycin and routine follow-up",
+   "No antibiotics until culture returns in 48 hours",
+   "Hospital admission for intravenous ceftriaxone, fluids, cultures and fetal monitoring, then an oral step-down guided by culture",
+   "Trimethoprim-sulfamethoxazole as first choice in pregnancy"
+  ],
+  "correct": 3,
+  "rationale": "Pyelonephritis in pregnancy risks sepsis, preterm labour and fetal harm, so admission, cultures, fluids, intravenous beta-lactam therapy and fetal monitoring are appropriate, with culture-guided step-down. Nitrofurantoin and fosfomycin do not achieve reliable renal tissue levels for pyelonephritis, waiting untreated invites sepsis, and trimethoprim-sulfamethoxazole is generally avoided in pregnancy when safer options exist."
+ },
+ {
+  "id": "ID-2026-016",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "Two urine cultures are reviewed. An 84-year-old nursing-home resident with chronic confusion at baseline, no fever, dysuria or suprapubic pain, has bacteriuria and pyuria. A healthy 24-year-old at 14 weeks' gestation with no symptoms also has significant bacteriuria. What is the most appropriate approach?",
+  "options": [
+   "Treat both with antibiotics",
+   "Treat neither because both are asymptomatic",
+   "Treat the older resident and observe the pregnant patient",
+   "Do not treat the older resident for asymptomatic bacteriuria; treat the pregnant patient and confirm clearance",
+   "Give both intravenous antibiotics"
+  ],
+  "correct": 3,
+  "rationale": "Asymptomatic bacteriuria should not be treated in older adults, even with pyuria or baseline confusion, because treatment does not improve outcomes and drives resistance and C. difficile infection. Pregnancy is the key exception: treatment prevents pyelonephritis and adverse pregnancy outcomes, with follow-up culture. Treating both, neither, or the reverse gets both decisions wrong, and intravenous therapy is unnecessary."
+ },
+ {
+  "id": "ID-2026-017",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A 32-year-old at 30 weeks' gestation is admitted with influenza A, fever, cough and hypoxemia requiring oxygen. Symptoms began 4 days ago. What is the most appropriate antiviral decision?",
+  "options": [
+   "Withhold oseltamivir because more than 48 hours have passed",
+   "Give amantadine",
+   "Start oseltamivir now; hospitalized and pregnant patients benefit even when treatment begins after 48 hours",
+   "Give antibiotics alone because influenza is untreatable",
+   "Wait for repeat testing next week"
+  ],
+  "correct": 2,
+  "rationale": "Pregnancy and hospitalization with hypoxemia place her at high risk of influenza complications, and oseltamivir should be started as soon as possible even beyond 48 hours in hospitalized or severe disease. The 48-hour window mainly guides uncomplicated outpatient illness. Amantadine faces widespread resistance, antibiotics do not treat influenza unless bacterial superinfection is present, and waiting loses benefit."
+ },
+ {
+  "id": "ID-2026-018",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A 40-year-old who hikes in an endemic region of Canada develops an expanding annular rash with central clearing 10 days after a tick bite, with fatigue and myalgias. There is no facial palsy, meningism, carditis or arthritis. What is the most appropriate management?",
+  "options": [
+   "Wait for Lyme serology before any treatment",
+   "Order tick testing to decide treatment",
+   "Give intravenous ceftriaxone for 28 days",
+   "Reassure her that the rash is ringworm and give antifungal cream",
+   "Diagnose erythema migrans clinically and start oral doxycycline"
+  ],
+  "correct": 4,
+  "rationale": "Classic erythema migrans in an endemic area is a clinical diagnosis, and early oral doxycycline prevents disseminated Lyme disease; serology can be negative early and must not delay treatment. Testing the tick does not guide patient care, intravenous therapy is reserved for neurologic or cardiac disease, and antifungal treatment misses a treatable bacterial infection."
+ },
+ {
+  "id": "ID-2026-019",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A 12-year-old is bitten on the hand by a stray dog that cannot be found, in a region where rabies circulates in animals. She has never received rabies vaccination. The wound is washed immediately. What is the most appropriate prophylaxis?",
+  "options": [
+   "Rabies immune globulin infiltrated around the wound plus a full rabies vaccine series, started urgently",
+   "Wound washing only",
+   "A single vaccine dose with no immune globulin",
+   "Oral antibiotics only",
+   "Wait 10 days to see whether symptoms develop"
+  ],
+  "correct": 0,
+  "rationale": "A bite from an unavailable stray dog in a rabies region is high risk, and a previously unvaccinated child needs urgent wound care, rabies immune globulin infiltrated around the wound, and a full vaccine series because rabies is almost invariably fatal once symptomatic. Washing or antibiotics alone, a single vaccine dose, or waiting for symptoms would be catastrophic."
+ },
+ {
+  "id": "ID-2026-020",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A 36-year-old returns from rural sub-Saharan Africa 8 days ago and now has fever, rigors, thrombocytopenia and mild jaundice. He took no malaria prophylaxis. What is the most appropriate immediate step?",
+  "options": [
+   "Reassure him that fever within 2 weeks of travel is viral",
+   "Urgent same-day malaria testing with thick and thin smears and/or rapid antigen test, full blood count, and assessment for severe falciparum disease without delaying treatment if he deteriorates",
+   "Book outpatient testing next week",
+   "Start oral amoxicillin and review if fever persists",
+   "Test only for dengue because malaria causes no jaundice"
+  ],
+  "correct": 1,
+  "rationale": "Fever after travel to a malaria-endemic region is malaria until proven otherwise, and Plasmodium falciparum can progress to cerebral malaria, hemolysis and death within days. Same-day parasitologic testing, severity assessment and readiness to treat are mandatory. Reassurance, delayed testing, empiric amoxicillin, or dengue-only testing all risk missing a lethal but treatable infection, and jaundice with thrombocytopenia fits malaria well."
+ },
+ {
+  "id": "ID-2026-021",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A health-care worker has hepatitis B surface antigen negative, anti-hepatitis B surface antibody positive, and anti-hepatitis B core antibody negative. Liver enzymes are normal. Which interpretation is correct?",
+  "options": [
+   "Chronic hepatitis B infection",
+   "Resolved natural infection with immunity",
+   "Acute hepatitis B in the window period",
+   "Susceptible and needs urgent immune globulin",
+   "Vaccine-induced immunity without prior natural infection"
+  ],
+  "correct": 4,
+  "rationale": "Anti-surface antibody alone, with negative surface antigen and negative anti-core antibody, is the pattern of vaccine-induced immunity, because the vaccine contains surface antigen only. Chronic infection requires positive surface antigen, resolved natural infection adds positive anti-core antibody, the window period typically shows anti-core IgM, and she is immune rather than susceptible."
+ },
+ {
+  "id": "ID-2026-022",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A 49-year-old has chronic hepatitis C with detectable RNA and compensated liver disease. He wants curative direct-acting antiviral therapy. What is the most appropriate preparation?",
+  "options": [
+   "No testing is needed because therapy is harmless",
+   "Assess fibrosis, test for HIV and hepatitis B before therapy because hepatitis B can reactivate, review drug interactions, vaccinate against hepatitis A and B if non-immune, and counsel that cure does not prevent reinfection",
+   "Wait until cirrhosis develops before treating",
+   "Give interferon for a year as first-line therapy",
+   "Tell him a hepatitis C vaccine will protect him after cure"
+  ],
+  "correct": 1,
+  "rationale": "Direct-acting antivirals cure most hepatitis C, but safe prescribing requires fibrosis staging, HIV and hepatitis B screening because hepatitis B reactivation can occur during therapy, interaction review, hepatitis A and B vaccination when non-immune, and counselling that reinfection remains possible. Waiting for cirrhosis, obsolete interferon, and a non-existent hepatitis C vaccine are all wrong."
+ },
+ {
+  "id": "ID-2026-023",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A patient receiving chemotherapy is exposed to measles in a waiting room 4 days ago. She has no documented measles immunity. She is currently well. What is the most appropriate management?",
+  "options": [
+   "Give measles-mumps-rubella vaccine now",
+   "Reassure her because she has no rash yet",
+   "Start oseltamivir",
+   "Give immune globulin as post-exposure prophylaxis, arrange airborne precautions and public-health notification, and monitor for symptoms",
+   "Give oral antibiotics to prevent measles"
+  ],
+  "correct": 3,
+  "rationale": "A severely immunocompromised, non-immune patient exposed to measles needs immune globulin within 6 days of exposure, airborne precautions, public-health involvement and close monitoring, because measles can be fatal in this group. Live measles vaccine is contraindicated during chemotherapy and is also too late at day 4 for reliable post-exposure protection, reassurance ignores the incubation period, and oseltamivir and antibiotics do not prevent measles."
+ },
+ {
+  "id": "ID-2026-024",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A 62-year-old who lived in Southeast Asia for decades is about to start high-dose corticosteroids for vasculitis. He has intermittent abdominal pain and eosinophilia. What infection must be addressed before or alongside immunosuppression?",
+  "options": [
+   "No screening is needed because eosinophilia excludes parasites",
+   "Give albendazole for pinworm only",
+   "Screen for Strongyloides stercoralis serologically and treat with ivermectin if positive or if risk is high and treatment cannot wait, because steroids can trigger fatal hyperinfection",
+   "Delay all vasculitis treatment for 6 months regardless of organ threat",
+   "Test only for malaria"
+  ],
+  "correct": 2,
+  "rationale": "Strongyloides can persist for decades after leaving an endemic region, and corticosteroids can trigger hyperinfection and disseminated disease with high mortality. Serologic screening and ivermectin treatment, given empirically when immunosuppression is urgent and risk is high, prevent this complication. Eosinophilia supports rather than excludes helminth infection, pinworm therapy is inadequate, blanket delay endangers organs threatened by vasculitis, and malaria testing misses the key risk."
+ },
+ {
+  "id": "ID-2026-025",
+  "cat": "Internal Medicine",
+  "sub": "Infectious Disease",
+  "text": "A 38-year-old is newly diagnosed with HIV. He refuses to tell his regular partner, continues unprotected sex, and asks you to keep the diagnosis completely secret. Counselling has not changed his position. What is the most appropriate approach in Canada?",
+  "options": [
+   "Explain the limits of confidentiality, involve public health for partner notification, which can often be done without naming him, document counselling, and follow provincial reporting requirements",
+   "Promise absolute secrecy and take no further action",
+   "Tell the partner yourself immediately without informing the patient or public health",
+   "Discharge him from care for non-compliance",
+   "Inform his employer so the workplace can protect others"
+  ],
+  "correct": 0,
+  "rationale": "HIV is reportable in Canadian provinces, and a partner at ongoing risk has a right to protection. The physician should explain confidentiality limits, keep counselling, involve public health for partner notification that can usually protect the index patient's identity, document the discussion and meet provincial reporting duties. Absolute secrecy abandons the partner, unilateral disclosure without process breaches trust and procedure, discharging him removes care, and informing an employer is an unjustified breach."
  }
 ]
