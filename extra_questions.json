@@ -98,20 +98,6 @@
   "rationale": "Patients should receive accurate information about risks and outcomes."
  },
  {
-  "id": "ETH272",
-  "cat": "Ethics & Legal",
-  "sub": "Consent & Capacity",
-  "text": "A patient is unconscious after trauma and has no advance directive. Who should make medical decisions?",
-  "options": [
-   "Police officer",
-   "The treating nurse",
-   "Hospital administrator",
-   "The legally recognized substitute decision maker"
-  ],
-  "correct": 3,
-  "rationale": "When a patient lacks capacity the substitute decision maker makes decisions based on the patient's best interests."
- },
- {
   "id": "ETH273",
   "cat": "Ethics & Legal",
   "sub": "Mandatory Reporting & Public Safety",
@@ -182,34 +168,6 @@
   "rationale": "Financial incentives from industry may create conflicts of interest."
  },
  {
-  "id": "ETH286",
-  "cat": "Ethics & Legal",
-  "sub": "End of Life & MAiD",
-  "text": "A patient with terminal illness previously signed an advance directive refusing mechanical ventilation. The patient is now unconscious and develops respiratory failure. What should the physician do?",
-  "options": [
-   "Ignore the document",
-   "Ask family to override directive",
-   "Follow the advance directive",
-   "Intubate immediately"
-  ],
-  "correct": 2,
-  "rationale": "Advance directives must be respected when the patient loses decision-making capacity."
- },
- {
-  "id": "ETH288",
-  "cat": "Ethics & Legal",
-  "sub": "Consent & Capacity",
-  "text": "A patient lacks capacity and has no advance directive. The spouse and adult children disagree about treatment. What should guide the final decision?",
-  "options": [
-   "Hospital policy only",
-   "Patient's known wishes and best interests",
-   "Family majority vote",
-   "Physician preference"
-  ],
-  "correct": 1,
-  "rationale": "Substitute decisions must reflect patient's known wishes or best interests."
- },
- {
   "id": "ETH289",
   "cat": "Ethics & Legal",
   "sub": "General Ethics & Legal",
@@ -252,20 +210,6 @@
   "rationale": "Understanding risks is essential for valid consent."
  },
  {
-  "id": "ETH296",
-  "cat": "Ethics & Legal",
-  "sub": "Consent & Capacity",
-  "text": "A patient on life support has no chance of recovery. The substitute decision maker requests withdrawal of treatment. What is appropriate?",
-  "options": [
-   "Transfer patient",
-   "Withdraw life-sustaining treatment",
-   "Continue treatment indefinitely",
-   "Ignore request"
-  ],
-  "correct": 1,
-  "rationale": "Withdrawal of treatment is ethical when consistent with patient's wishes or best interests."
- },
- {
   "id": "ETH301",
   "cat": "Ethics & Legal",
   "sub": "General Ethics & Legal",
@@ -278,20 +222,6 @@
   ],
   "correct": 0,
   "rationale": "In Canada mature minors who demonstrate understanding can consent to care and confidentiality should be respected."
- },
- {
-  "id": "ETH302",
-  "cat": "Ethics & Legal",
-  "sub": "Consent & Capacity",
-  "text": "A patient with advanced dementia requires surgery but cannot understand the procedure. Who should provide consent?",
-  "options": [
-   "The nurse",
-   "The surgeon",
-   "The hospital administrator",
-   "The legally designated substitute decision maker"
-  ],
-  "correct": 3,
-  "rationale": "When a patient lacks capacity decisions must be made by the substitute decision maker."
  },
  {
   "id": "ETH304",
@@ -320,20 +250,6 @@
   ],
   "correct": 0,
   "rationale": "Unauthorized chart access is a confidentiality violation that must be reported."
- },
- {
-  "id": "ETH310",
-  "cat": "Ethics & Legal",
-  "sub": "General Ethics & Legal",
-  "text": "A patient with terminal illness previously stated they did not want life-sustaining treatment. The patient is now unconscious and requires ventilation. What should be done?",
-  "options": [
-   "Provide ventilation anyway",
-   "Ask hospital administration",
-   "Ignore previous statement",
-   "Follow the patient's prior wishes"
-  ],
-  "correct": 3,
-  "rationale": "Previously expressed wishes must guide decisions."
  },
  {
   "id": "ETH312",
@@ -420,34 +336,6 @@
   "rationale": "Treating close family members may compromise objectivity."
  },
  {
-  "id": "ETH347",
-  "cat": "Ethics & Legal",
-  "sub": "End of Life & MAiD",
-  "text": "A patient writes an advance directive refusing intubation. Later the patient becomes unconscious. What should physicians do?",
-  "options": [
-   "Ignore it",
-   "Start treatment",
-   "Respect the directive",
-   "Ask family only"
-  ],
-  "correct": 2,
-  "rationale": "Advance directives guide care when patients lose capacity."
- },
- {
-  "id": "ETH351",
-  "cat": "Ethics & Legal",
-  "sub": "Consent & Capacity",
-  "text": "An unconscious patient arrives with life-threatening bleeding and no family is present. What should the physician do?",
-  "options": [
-   "Wait for family consent",
-   "Call the hospital lawyer first",
-   "Delay treatment until consent is signed",
-   "Provide emergency treatment immediately"
-  ],
-  "correct": 3,
-  "rationale": "In emergencies when consent cannot be obtained physicians must act to save life or prevent serious harm."
- },
- {
   "id": "ETH356",
   "cat": "Ethics & Legal",
   "sub": "Justice & Resource Allocation",
@@ -488,34 +376,6 @@
   ],
   "correct": 1,
   "rationale": "Patient information cannot be shared without consent unless legally required."
- },
- {
-  "id": "ETH372",
-  "cat": "Ethics & Legal",
-  "sub": "Professionalism & Boundaries",
-  "text": "A competent patient refuses a recommended surgery despite understanding the consequences. What should the physician do?",
-  "options": [
-   "Respect the patient's decision",
-   "Seek court order",
-   "Force treatment",
-   "Ignore refusal"
-  ],
-  "correct": 0,
-  "rationale": "Competent adults have the right to refuse treatment."
- },
- {
-  "id": "ETH381",
-  "cat": "Ethics & Legal",
-  "sub": "Consent & Capacity",
-  "text": "If a patient lacks capacity and has no advance directive, decisions should be made by:",
-  "options": [
-   "The hospital director",
-   "The substitute decision maker",
-   "The physician alone",
-   "The nurse"
-  ],
-  "correct": 1,
-  "rationale": "Substitute decision makers represent the patient’s interests."
  },
  {
   "id": "PED001",
@@ -12365,5 +12225,380 @@
   ],
   "correct": 0,
   "rationale": "HIV is reportable in Canadian provinces, and a partner at ongoing risk has a right to protection. The physician should explain confidentiality limits, keep counselling, involve public health for partner notification that can usually protect the index patient's identity, document the discussion and meet provincial reporting duties. Absolute secrecy abandons the partner, unilateral disclosure without process breaches trust and procedure, discharging him removes care, and informing an employer is an unjustified breach."
+ },
+ {
+  "id": "RHEUM-2026-001",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 38-year-old woman has 10 weeks of symmetric swelling of the metacarpophalangeal and proximal interphalangeal joints, morning stiffness for 90 minutes, positive anti-cyclic citrullinated peptide antibodies and elevated C-reactive protein. Hand radiographs show no erosions. She hopes to conceive in the next year. What is the most appropriate management?",
+  "options": [
+   "Reassure her that absence of erosions excludes rheumatoid arthritis and review in a year",
+   "Start NSAIDs alone and wait for erosions before disease-modifying therapy",
+   "Urgent rheumatology referral and early disease-modifying therapy chosen with pregnancy plans in mind, avoiding methotrexate and leflunomide while she plans conception",
+   "Start high-dose prednisone indefinitely as sole therapy",
+   "Order HLA-B27 testing to confirm rheumatoid arthritis"
+  ],
+  "correct": 2,
+  "rationale": "Persistent symmetric small-joint synovitis with prolonged morning stiffness and anti-CCP antibodies is early rheumatoid arthritis; erosions are a late damage marker and must not be awaited. Early DMARD therapy within the window of opportunity prevents damage, but methotrexate and leflunomide are teratogenic, so drug choice must be planned around conception with rheumatology. NSAIDs and indefinite steroids control symptoms without preventing erosions, and HLA-B27 is associated with axial spondyloarthritis, not rheumatoid arthritis."
+ },
+ {
+  "id": "RHEUM-2026-002",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 72-year-old man with stage 3b chronic kidney disease, heart failure and hypertension on furosemide develops an exquisitely painful, red first metatarsophalangeal joint overnight. He has had two similar episodes. Temperature is 37.4 C and he can bear no weight. What is the most appropriate acute approach?",
+  "options": [
+   "Aspirate if septic arthritis is a concern, then use a kidney- and heart-failure-conscious anti-inflammatory such as a short glucocorticoid course or carefully dosed colchicine, and plan urate-lowering therapy after assessing indications",
+   "Start allopurinol today as the only treatment for the acute attack",
+   "Give high-dose NSAIDs despite kidney disease and heart failure",
+   "Stop furosemide permanently and give no anti-inflammatory therapy",
+   "Give antibiotics for presumed cellulitis without joint assessment"
+  ],
+  "correct": 0,
+  "rationale": "Podagra with prior identical episodes favours gout, but a first or atypical hot joint still requires considering septic arthritis and aspiration when doubt exists. NSAIDs risk kidney injury, sodium retention and heart-failure decompensation; glucocorticoids or renally adjusted colchicine are safer acute options here. Allopurinol prevents future attacks and is not acute analgesia, although it may be started during an attack in selected patients with anti-inflammatory cover; it is never the sole acute treatment. Stopping needed diuretic therapy or treating as cellulitis misses the joint diagnosis."
+ },
+ {
+  "id": "RHEUM-2026-003",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 64-year-old woman with known gout on allopurinol presents with fever 39.1 C, rigors and a hot, swollen knee she cannot move. She takes prednisone 10 mg daily for polymyalgia rheumatica. Synovial fluid is turbid with 68,000 leukocytes, mostly neutrophils, and needle-shaped negatively birefringent crystals. What is the most appropriate next step?",
+  "options": [
+   "Diagnose gout from the crystals and discharge on colchicine",
+   "Send synovial culture and Gram stain, start empiric intravenous antibiotics promptly, admit, and arrange urgent joint drainage assessment",
+   "Inject intra-articular corticosteroid immediately",
+   "Increase prednisone and reassess in one week",
+   "Start allopurinol dose escalation and avoid antibiotics until culture is final"
+  ],
+  "correct": 1,
+  "rationale": "Crystals do not exclude coexistent septic arthritis. Fever, rigors, immunosuppression, inability to move the joint and very inflammatory turbid fluid demand cultures, prompt empiric antibiotics, admission and drainage evaluation. Intra-articular steroid into a possibly infected joint is dangerous, escalating systemic steroids or urate-lowering therapy delays source control, and waiting for final culture risks cartilage destruction and sepsis."
+ },
+ {
+  "id": "RHEUM-2026-004",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 29-year-old woman with systemic lupus erythematosus has rising creatinine, blood pressure 158/96 mmHg, 2.4 g/day proteinuria, dysmorphic red cells and red-cell casts. Complement C3 is low and anti-double-stranded DNA is rising. What is the most appropriate next step?",
+  "options": [
+   "Attribute this to urinary infection and repeat urinalysis in 3 months",
+   "Start an ACE inhibitor alone and avoid biopsy because serology already proves the class",
+   "Give NSAIDs for presumed musculoskeletal pain",
+   "Stop hydroxychloroquine because it causes lupus nephritis",
+   "Order kidney biopsy urgently with rheumatology and nephrology input to classify lupus nephritis and guide immunosuppression, while controlling blood pressure"
+  ],
+  "correct": 4,
+  "rationale": "Active urinary sediment with casts, significant proteinuria, hypertension and rising creatinine indicate lupus nephritis, and biopsy class determines intensity and type of immunosuppression. Serology supports activity but cannot replace histology. ACE inhibition helps proteinuria and blood pressure but is insufficient alone, NSAIDs can worsen kidney function, delay risks irreversible loss, and hydroxychloroquine is protective in lupus and generally continued."
+ },
+ {
+  "id": "RHEUM-2026-005",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 31-year-old woman with systemic lupus erythematosus, anti-Ro/SSA positive, is 10 weeks pregnant and in remission on hydroxychloroquine. She asks about stopping it and about risk to the baby. What is the most appropriate counselling and plan?",
+  "options": [
+   "Stop hydroxychloroquine because it is teratogenic and no fetal monitoring is needed",
+   "Start methotrexate to prevent flare during pregnancy",
+   "Recommend termination solely because anti-Ro is positive",
+   "Continue hydroxychloroquine, arrange high-risk obstetric and rheumatology care, and discuss fetal echocardiographic monitoring for congenital heart block and neonatal lupus risk",
+   "Give live vaccines now to protect the newborn"
+  ],
+  "correct": 3,
+  "rationale": "Hydroxychloroquine reduces lupus flares and adverse pregnancy outcomes and is generally continued in pregnancy. Maternal anti-Ro/SSA is associated with neonatal lupus and congenital heart block, so counselling and fetal cardiac monitoring in a high-risk setting are appropriate. Methotrexate is teratogenic, anti-Ro positivity alone is not an indication for termination, and live vaccines are avoided in pregnancy."
+ },
+ {
+  "id": "RHEUM-2026-006",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 58-year-old man has 6 weeks of sinus congestion with bloody crusting, cough with hemoptysis, dyspnea, purpuric rash, creatinine rising from 90 to 310 micromol/L, hematuria with red-cell casts and positive proteinase-3 ANCA. Chest imaging shows bilateral infiltrates. What is the most appropriate immediate approach?",
+  "options": [
+   "Treat as bacterial sinusitis with oral antibiotics and review in a month",
+   "Urgent admission, kidney and respiratory evaluation, and prompt high-dose glucocorticoids with rituximab or cyclophosphamide planning with specialists for likely granulomatosis with polyangiitis",
+   "Start allopurinol for presumed gout",
+   "Reassure him that ANCA positivity is diagnostic of infection",
+   "Give NSAIDs and avoid immunosuppression until all biopsies return weeks later"
+  ],
+  "correct": 1,
+  "rationale": "Upper-airway destructive symptoms, pulmonary hemorrhage, rapidly progressive glomerulonephritis, purpura and PR3-ANCA form a pulmonary-renal vasculitis syndrome, most likely granulomatosis with polyangiitis. Organ-threatening disease needs urgent specialist care and induction immunosuppression; biopsy and infection exclusion proceed in parallel but must not delay treatment in a deteriorating patient. Oral sinusitis therapy, NSAIDs or waiting weeks risk dialysis and respiratory failure."
+ },
+ {
+  "id": "RHEUM-2026-007",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 76-year-old woman has 3 weeks of new temporal headache, scalp tenderness, jaw pain on chewing, shoulder aches, ESR 92 mm/h and CRP 140 mg/L. Today she had 10 minutes of monocular vision loss that resolved. What is the most appropriate immediate management?",
+  "options": [
+   "Book temporal artery biopsy in 2 weeks and withhold steroids until histology is available",
+   "Give low-dose aspirin alone",
+   "Treat as migraine with a triptan",
+   "Start high-dose glucocorticoids immediately, arrange urgent ophthalmology and rheumatology assessment and temporal artery ultrasound or biopsy without delaying treatment",
+   "Order HLA-B27 and reassure her"
+  ],
+  "correct": 3,
+  "rationale": "New headache, jaw claudication, scalp tenderness, polymyalgic symptoms, very high inflammatory markers and transient monocular vision loss in a patient over 50 is giant cell arteritis with threatened permanent blindness. High-dose glucocorticoids start immediately; imaging and biopsy follow urgently but never precede treatment. Aspirin alone, migraine therapy or reassurance leave the optic nerve at risk."
+ },
+ {
+  "id": "RHEUM-2026-008",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 70-year-old man has 2 months of bilateral shoulder and hip-girdle pain with morning stiffness over an hour, difficulty rising from a chair, ESR 68 mm/h and CRP 55 mg/L. Strength is normal, creatine kinase is normal, and there is no headache or jaw pain. What is the most appropriate approach?",
+  "options": [
+   "Consider polymyalgia rheumatica, screen for giant cell arteritis symptoms, start moderate-dose prednisone with bone, glucose, blood-pressure and mood monitoring, and plan a slow taper",
+   "Diagnose polymyositis because girdle symptoms mean muscle inflammation and start methotrexate alone",
+   "Give indefinite opioids without anti-inflammatory therapy",
+   "Order muscle biopsy before any treatment in all such patients",
+   "Reassure him that normal creatine kinase excludes inflammatory disease"
+  ],
+  "correct": 0,
+  "rationale": "Age over 50, bilateral girdle pain and prolonged morning stiffness, high inflammatory markers, normal strength and normal creatine kinase fit polymyalgia rheumatica. Giant cell arteritis must be asked about at every visit. Moderate-dose prednisone usually gives rapid improvement, with monitoring for steroid harms and a slow taper to prevent relapse. Polymyositis causes true weakness and usually elevated creatine kinase; opioids do not treat inflammation."
+ },
+ {
+  "id": "RHEUM-2026-009",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 27-year-old man has 3 years of low back pain that wakes him in the second half of the night, improves with movement and NSAIDs, and worsens with rest. He has alternating buttock pain, Achilles enthesitis and one episode of anterior uveitis. Radiographs are normal. What is the most appropriate next step?",
+  "options": [
+   "Diagnose mechanical back pain because radiographs are normal and advise bed rest",
+   "Order lumbar spine surgery referral for presumed disc disease",
+   "Start long-term opioids as first-line therapy",
+   "Test anti-CCP to confirm ankylosing spondylitis",
+   "Assess for axial spondyloarthritis with inflammatory-back-pain history, examination, CRP and MRI of sacroiliac joints as indicated, encourage exercise, and refer to rheumatology"
+  ],
+  "correct": 4,
+  "rationale": "Onset before 45, night pain, improvement with movement, alternating buttock pain, enthesitis and uveitis are classic for axial spondyloarthritis, which can be non-radiographic for years. MRI can show sacroiliac inflammation before radiographic damage. Exercise and NSAIDs are foundational, with rheumatology referral for confirmation and escalation if needed. Bed rest worsens stiffness, opioids and surgery do not address inflammation, and anti-CCP points to rheumatoid arthritis."
+ },
+ {
+  "id": "RHEUM-2026-010",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 45-year-old man with plaque psoriasis and nail pitting has asymmetric swelling of a whole toe, distal interphalangeal joint pain and heel pain at the Achilles insertion. He has obesity, hypertension and smokes. What is the most appropriate assessment and plan?",
+  "options": [
+   "Diagnose osteoarthritis only and ignore cardiovascular risk",
+   "Start long-term prednisone as sole therapy",
+   "Assess for psoriatic arthritis including enthesitis and dactylitis, screen and treat cardiovascular and metabolic risk, support smoking cessation and weight management, and refer for disease-modifying therapy assessment",
+   "Order anti-CCP and exclude psoriatic arthritis if negative",
+   "Advise no follow-up because skin disease is mild"
+  ],
+  "correct": 2,
+  "rationale": "Dactylitis, distal interphalangeal involvement, nail disease and enthesitis with psoriasis indicate psoriatic arthritis, which is often anti-CCP negative. Cardiovascular and metabolic comorbidity drive mortality, so blood pressure, lipids, diabetes, smoking and weight must be addressed alongside joint and skin therapy. Steroids alone do not prevent damage and worsen metabolic risk; mild skin disease does not exclude destructive joint disease."
+ },
+ {
+  "id": "RHEUM-2026-011",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 66-year-old woman with knee osteoarthritis, body mass index 34, has pain climbing stairs and brief morning stiffness under 20 minutes. Radiographs show medial joint-space narrowing and osteophytes. She requests arthroscopy and oxycodone. What is the most appropriate plan?",
+  "options": [
+   "Structured exercise and physiotherapy, weight management, topical NSAIDs, assistive measures and education; reserve referral for joint replacement assessment if disabling pain persists despite conservative care",
+   "Book arthroscopic lavage and debridement for degenerative meniscal findings",
+   "Start long-term oxycodone as first-line therapy",
+   "Order repeated MRI scans monthly to monitor cartilage",
+   "Advise complete rest and avoidance of all walking"
+  ],
+  "correct": 0,
+  "rationale": "Osteoarthritis care centres on exercise therapy, weight management, education, topical NSAIDs and functional aids. Arthroscopy for degenerative knee osteoarthritis does not improve long-term outcomes, opioids carry harm without disease benefit, repeated MRI does not change management, and rest deconditions muscle and worsens pain. Persistent disabling symptoms despite optimized conservative care warrant orthopedic assessment."
+ },
+ {
+  "id": "RHEUM-2026-012",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 42-year-old woman has 2 years of widespread pain, fatigue, unrefreshing sleep, cognitive fog and multiple tender areas. Examination shows no synovitis, weakness or rash. CBC, ESR, CRP, creatine kinase and TSH are normal. She requests opioids and repeated ANA testing. What is the most appropriate approach?",
+  "options": [
+   "Start prednisone for presumed lupus based on pain alone",
+   "Order ANA monthly until positive",
+   "Start long-term opioids because pain is severe",
+   "Refer for joint replacement assessment",
+   "Diagnose fibromyalgia clinically after excluding inflammatory disease, explain the condition, and build graded exercise, sleep, psychological and self-management strategies, considering agents such as duloxetine or pregabalin in selected patients while avoiding opioids"
+  ],
+  "correct": 4,
+  "rationale": "Widespread pain with fatigue, sleep disturbance and cognitive symptoms without synovitis or abnormal inflammatory markers fits fibromyalgia, a clinical diagnosis of altered pain processing. Education, graded aerobic exercise, sleep and cognitive-behavioural strategies are core; selected medications may help some patients. Steroids, opioids and repeated autoantibody fishing cause harm and delay effective care."
+ },
+ {
+  "id": "RHEUM-2026-013",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 74-year-old woman with a prior vertebral fragility fracture has taken denosumab for 4 years. She moves to a new city and misses doses; 14 months after her last injection she develops acute back pain and imaging shows multiple new vertebral fractures. What best explains this and what is the key prevention lesson?",
+  "options": [
+   "Denosumab permanently cures osteoporosis, so fractures must be traumatic",
+   "Calcium supplements alone prevent rebound fractures",
+   "Stopping or delaying denosumab causes rebound bone turnover and multiple vertebral fractures; it must not be stopped without transition to another antiresorptive such as a bisphosphonate",
+   "Denosumab should always be stopped after 1 year without follow-on therapy",
+   "Vertebral fractures prove she never had osteoporosis"
+  ],
+  "correct": 2,
+  "rationale": "Denosumab suppresses osteoclasts reversibly; delayed or stopped doses lead to rapid rebound bone loss and clustered vertebral fractures. Any discontinuation requires planned transition, usually to a bisphosphonate, with specialist input. Calcium alone does not prevent rebound, and fragility fractures confirm, rather than refute, osteoporosis."
+ },
+ {
+  "id": "RHEUM-2026-014",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 59-year-old woman with limited sun exposure and malabsorption has diffuse bone pain, proximal muscle weakness, low calcium, low phosphate, high alkaline phosphatase, high parathyroid hormone and very low 25-hydroxyvitamin D. DXA shows low bone density. What is the most appropriate diagnosis and initial treatment direction?",
+  "options": [
+   "Postmenopausal osteoporosis only; start a bisphosphonate immediately without correcting vitamin D",
+   "Osteomalacia from severe vitamin D deficiency; replete vitamin D and calcium, investigate malabsorption, and defer antiresorptive decisions until mineralization is corrected",
+   "Paget disease; give calcitonin alone",
+   "Multiple myeloma is proven by low DXA alone",
+   "Hyperparathyroidism requires parathyroidectomy before checking vitamin D"
+  ],
+  "correct": 1,
+  "rationale": "Bone pain, proximal weakness, low calcium and phosphate, raised alkaline phosphatase and secondary hyperparathyroidism with very low vitamin D indicate osteomalacia, defective mineralization, not simply low bone mass. Vitamin D and calcium repletion and finding the malabsorption cause come first; bisphosphonates before correction can worsen hypocalcemia and do not mineralize osteoid. DXA cannot distinguish osteomalacia from osteoporosis."
+ },
+ {
+  "id": "RHEUM-2026-015",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 52-year-old woman with diffuse systemic sclerosis on prednisone 20 mg daily for 2 months presents with blood pressure 210/120 mmHg, headache, blurred vision, creatinine doubling, thrombocytopenia and schistocytes. What is the most appropriate immediate treatment?",
+  "options": [
+   "Stop all antihypertensives and give high-dose steroids",
+   "Give NSAIDs for headache",
+   "Reassure her that normal urine output excludes renal crisis",
+   "Start an ACE inhibitor urgently, admit for hypertensive emergency and scleroderma renal crisis management, and taper steroids as specialists advise",
+   "Start allopurinol and discharge"
+  ],
+  "correct": 3,
+  "rationale": "Abrupt severe hypertension, acute kidney injury and microangiopathic features in diffuse systemic sclerosis, especially after higher-dose glucocorticoids, is scleroderma renal crisis. ACE inhibition is life-saving and must start urgently even as creatinine rises, with admission and specialist care. More steroids can precipitate or worsen crisis, NSAIDs harm kidneys and blood pressure, and preserved urine output does not exclude it."
+ },
+ {
+  "id": "RHEUM-2026-016",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 63-year-old woman has years of dry eyes and mouth, parotid swelling, positive anti-Ro/SSA, low C4, cryoglobulins and now persistent unilateral parotid enlargement with lymphadenopathy and weight loss. What is the most appropriate concern and next step?",
+  "options": [
+   "Reassure her that Sjogren syndrome never has systemic complications",
+   "Start methotrexate for dryness alone and avoid biopsy",
+   "Attribute all findings to dehydration",
+   "Evaluate urgently for lymphoma with examination, labs, imaging and tissue diagnosis as indicated, alongside rheumatology care",
+   "Order HLA-B27 to stage disease"
+  ],
+  "correct": 3,
+  "rationale": "Primary Sjogren syndrome carries increased B-cell lymphoma risk, signalled by persistent parotid enlargement, lymphadenopathy, weight loss, low complement and cryoglobulinemia. These red flags need prompt lymphoma evaluation and tissue diagnosis. Dryness therapies do not address malignancy risk, and dehydration does not explain this constellation."
+ },
+ {
+  "id": "RHEUM-2026-017",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 61-year-old man has heliotrope rash, Gottron papules, proximal weakness, creatine kinase 4,800 U/L, dysphagia and new dyspnea with crackles. What is the most appropriate evaluation alongside urgent rheumatology referral?",
+  "options": [
+   "Skin disease only; no internal evaluation needed",
+   "Start statin therapy to lower creatine kinase",
+   "Assess swallowing and aspiration risk, screen for interstitial lung disease and age- and risk-appropriate malignancy, and evaluate muscle disease severity before immunosuppression planning",
+   "Order anti-CCP as the key test",
+   "Advise vigorous exercise through weakness and ignore dysphagia"
+  ],
+  "correct": 2,
+  "rationale": "Dermatomyositis combines characteristic rash and proximal myopathy with risks of dysphagia and aspiration, interstitial lung disease and associated malignancy, especially in older adults. Evaluation must cover swallowing, lungs, malignancy screening and muscle severity. Statins do not treat inflammatory myopathy and can confound it, anti-CCP is irrelevant, and ignoring dysphagia risks aspiration."
+ },
+ {
+  "id": "RHEUM-2026-018",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 39-year-old woman with systemic lupus erythematosus has a prior unprovoked deep vein thrombosis, an ischemic stroke at age 37, and persistently positive lupus anticoagulant, anticardiolipin and anti-beta-2 glycoprotein I antibodies on tests 14 weeks apart. What is the most appropriate long-term anticoagulation approach?",
+  "options": [
+   "Direct oral anticoagulant is preferred for triple-positive arterial antiphospholipid syndrome",
+   "Aspirin alone is sufficient after stroke and venous thrombosis",
+   "Stop anticoagulation after 3 months because antibodies may disappear",
+   "Give estrogen contraception to stabilize hormones",
+   "Warfarin with specialist guidance is preferred over direct oral anticoagulants in triple-positive and arterial antiphospholipid syndrome, with cardiovascular risk control"
+  ],
+  "correct": 4,
+  "rationale": "Persistent triple positivity with both venous and arterial thrombosis is high-risk antiphospholipid syndrome. Warfarin remains preferred; direct oral anticoagulants have shown higher arterial event rates in triple-positive disease. Aspirin alone is inadequate after major thrombosis, anticoagulation is generally long-term, and estrogen increases thrombotic risk."
+ },
+ {
+  "id": "RHEUM-2026-019",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 26-year-old man develops asymmetric knee and ankle arthritis, Achilles enthesitis, conjunctivitis and dysuria 3 weeks after chlamydial urethritis. Synovial fluid is inflammatory and sterile. What is the most appropriate management?",
+  "options": [
+   "NSAIDs and physiotherapy, treat any active genitourinary infection and partners, screen for other sexually transmitted infections, and refer if persistent; antibiotics do not shorten established reactive arthritis",
+   "Long-term antibiotics for months to sterilize the joints",
+   "Start methotrexate immediately in all cases",
+   "Inject all joints with steroid before excluding infection",
+   "Reassure him that eye symptoms are unrelated and need no assessment"
+  ],
+  "correct": 0,
+  "rationale": "Reactive arthritis follows genitourinary or gastrointestinal infection with asymmetric lower-limb arthritis, enthesitis and sometimes conjunctivitis or urethritis. NSAIDs, physiotherapy and treating active infection and partners are central; prolonged antibiotics do not improve established reactive joint disease. Septic arthritis must be excluded before intra-articular steroid, methotrexate is for persistent disease under specialists, and eye inflammation needs assessment."
+ },
+ {
+  "id": "RHEUM-2026-020",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 78-year-old woman has acute knee swelling with rhomboid positively birefringent crystals and chondrocalcinosis on radiographs. She also has fatigue, bronze skin, diabetes and arthropathy of the second and third metacarpophalangeal joints. What associated condition should be evaluated?",
+  "options": [
+   "Rheumatoid arthritis proven by crystal shape",
+   "Hemochromatosis, with iron studies and related organ assessment",
+   "Acute HIV infection as the sole cause",
+   "Vitamin B12 deficiency causing crystals",
+   "Hypothyroidism is the only association to check"
+  ],
+  "correct": 1,
+  "rationale": "Calcium pyrophosphate deposition disease is associated with aging, hyperparathyroidism, hypomagnesemia, hypophosphatasia and hemochromatosis. Bronze skin, diabetes and second/third metacarpophalangeal arthropathy point to iron overload, so ferritin, transferrin saturation and organ assessment are indicated. Crystal shape identifies CPPD, not rheumatoid arthritis, and the other options miss the systemic clue."
+ },
+ {
+  "id": "RHEUM-2026-021",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 29-year-old woman has arm claudication, absent left radial pulse, blood pressure 160/90 mmHg in the right arm and 105/70 mmHg in the left, a subclavian bruit, fever, weight loss and elevated CRP. What is the most appropriate next step?",
+  "options": [
+   "Diagnose anxiety and reassure her",
+   "Start thrombolysis for presumed arm deep vein thrombosis",
+   "Order anti-CCP and treat as rheumatoid arthritis",
+   "Give NSAIDs alone and recheck pulses in a year",
+   "Evaluate for large-vessel vasculitis such as Takayasu arteritis with vascular imaging and urgent rheumatology referral, assessing end-organ ischemia and planning immunosuppression"
+  ],
+  "correct": 4,
+  "rationale": "Young woman with pulse loss, inter-arm blood-pressure difference, bruit, claudication and systemic inflammation suggests Takayasu arteritis, a large-vessel vasculitis of aorta and branches. Vascular imaging and urgent rheumatology assessment guide immunosuppression and ischemia evaluation. Reassurance, thrombolysis or NSAIDs alone risk stroke, vision loss and limb or organ ischemia."
+ },
+ {
+  "id": "RHEUM-2026-022",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 58-year-old woman with rheumatoid arthritis on weekly methotrexate is prescribed trimethoprim-sulfamethoxazole for urinary infection. One week later she has mouth ulcers, pancytopenia and rising creatinine. She also drinks alcohol daily and takes no folic acid. What is the most appropriate action?",
+  "options": [
+   "Continue both drugs because interactions are theoretical",
+   "Hold methotrexate, stop the interacting antibiotic, give folinic acid rescue and supportive care with urgent specialist and hematology input, and review alcohol, folate supplementation and monitoring",
+   "Increase methotrexate dose to overcome cytopenia",
+   "Add NSAIDs and reassess in a month",
+   "Switch to daily methotrexate for convenience"
+  ],
+  "correct": 1,
+  "rationale": "Trimethoprim adds antifolate effect and reduces methotrexate clearance, precipitating myelosuppression and mucositis, especially with kidney injury, alcohol use and no folate supplementation. Methotrexate must be held, the culprit stopped, and folinic acid rescue with urgent specialist care given. Daily methotrexate is a classic fatal error; weekly dosing, folic acid, alcohol counselling and blood monitoring are safety essentials."
+ },
+ {
+  "id": "RHEUM-2026-023",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 47-year-old man with rheumatoid arthritis inadequately controlled on methotrexate is being considered for a tumour necrosis factor inhibitor. He had treated latent tuberculosis years ago, hepatitis B core antibody positive with negative surface antigen, and is due for influenza and shingles vaccination. What is the most appropriate preparation?",
+  "options": [
+   "Start the biologic today without screening because joints are active",
+   "Give live intranasal influenza vaccine after starting the biologic",
+   "Ignore hepatitis B core antibody because surface antigen is negative",
+   "Screen and plan for latent tuberculosis and hepatitis B reactivation risk, update inactivated and recombinant vaccines ideally before immunosuppression, avoid live vaccines once immunosuppressed, and counsel on infection warning signs",
+   "Stop all vaccines permanently once any DMARD is used"
+  ],
+  "correct": 3,
+  "rationale": "TNF inhibition can reactivate latent tuberculosis and hepatitis B, including in core-antibody-positive patients, so screening, prophylaxis planning and specialist input precede therapy. Inactivated influenza and recombinant zoster vaccines are recommended and best given before immunosuppression; live vaccines are generally avoided during significant immunosuppression. Active joints do not justify skipping safety screening."
+ },
+ {
+  "id": "RHEUM-2026-024",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 52-year-old woman with erosive rheumatoid arthritis wants to stop methotrexate because she read it is chemotherapy and fears cancer, although her disease is controlled and monitoring is normal. She is considering an unproven supplement instead. What is the most appropriate response?",
+  "options": [
+   "Tell her she has no choice and document noncompliance",
+   "Agree the supplement is equivalent and stop monitoring",
+   "Explore her concerns, explain dose differences, benefits, real risks and monitoring in plain language, discuss consequences of uncontrolled inflammation and supplement uncertainty, and reach a shared plan with rheumatology follow-up and safety-netting",
+   "Threaten discharge from care if she asks questions",
+   "Double the methotrexate dose to prove it is safe"
+  ],
+  "correct": 2,
+  "rationale": "Fear about methotrexate is common and deserves respectful exploration, clear explanation that weekly low-dose therapy differs from cancer chemotherapy, honest discussion of infection, liver, lung, marrow and teratogenic risks, monitoring, and the damage and cardiovascular risk of uncontrolled rheumatoid arthritis. Shared decision-making with follow-up preserves trust and safety; coercion, false equivalence for supplements or abandoning monitoring do not."
+ },
+ {
+  "id": "RHEUM-2026-025",
+  "cat": "Internal Medicine",
+  "sub": "Rheumatology",
+  "text": "A 68-year-old woman falls from standing height and fractures her wrist. She has parental hip fracture, body mass index 19, smokes, and takes a proton pump inhibitor. DXA T-score is -2.1 at the femoral neck. What is the most appropriate interpretation?",
+  "options": [
+   "A fragility fracture with multiple clinical risk factors indicates high fracture risk; assess with Canadian fracture-risk tools, correct vitamin D and calcium, address falls, smoking and medications, and offer pharmacotherapy assessment rather than relying on T-score alone",
+   "Osteopenia means no treatment is ever needed despite fragility fracture",
+   "Repeat DXA in 10 years only",
+   "Start opioids and bed rest to protect bone",
+   "Order ANA to explain the fracture"
+  ],
+  "correct": 0,
+  "rationale": "Fracture risk is clinical, not T-score alone. A fragility wrist fracture, parental hip fracture, low body mass, smoking and acid suppression raise risk substantially, and Canadian guidance supports risk stratification, vitamin D and calcium adequacy, fall prevention, smoking cessation, medication review and pharmacotherapy assessment. Waiting a decade or bed rest increases further fracture and disability."
  }
 ]
