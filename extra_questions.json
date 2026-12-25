@@ -14,20 +14,6 @@
   "rationale": "A competent adult may refuse treatment even if the refusal may result in death. Confirm capacity, explain consequences, and document informed refusal."
  },
  {
-  "id": "ETH003",
-  "cat": "Ethics & Legal",
-  "sub": "Confidentiality & Privacy",
-  "text": "Police request medical records without a warrant. What should the physician do?",
-  "options": [
-   "Give the records immediately",
-   "Refuse without legal authority",
-   "Ask a nurse to decide",
-   "Discuss the case with the media"
-  ],
-  "correct": 1,
-  "rationale": "Patient information should only be disclosed with patient consent or legal authority unless a clear exception applies."
- },
- {
   "id": "ETH006",
   "cat": "Ethics & Legal",
   "sub": "Confidentiality & Privacy",
@@ -40,62 +26,6 @@
   ],
   "correct": 0,
   "rationale": "Canadian ethics allows confidential care for capable adolescents regarding sexual health."
- },
- {
-  "id": "ETH022",
-  "cat": "Ethics & Legal",
-  "sub": "Confidentiality & Privacy",
-  "text": "A physician receives a request from an employer for patient medical details. What should the physician do?",
-  "options": [
-   "Call the police",
-   "Provide full report immediately",
-   "Release information only with patient consent",
-   "Share minimal details without consent"
-  ],
-  "correct": 2,
-  "rationale": "Patient medical information cannot be released to employers without explicit patient consent."
- },
- {
-  "id": "ETH042",
-  "cat": "Ethics & Legal",
-  "sub": "Confidentiality & Privacy",
-  "text": "A physician is asked about a celebrity patient by the media. What is the correct response?",
-  "options": [
-   "Refuse to disclose any information",
-   "Discuss medical condition",
-   "Share minimal information",
-   "Confirm patient admission only"
-  ],
-  "correct": 0,
-  "rationale": "Physicians must maintain confidentiality regardless of the patient's public status."
- },
- {
-  "id": "ETH061",
-  "cat": "Ethics & Legal",
-  "sub": "Consent & Capacity",
-  "text": "A patient asks about alternative treatments before surgery. What is the physician ethically required to do?",
-  "options": [
-   "Explain reasonable alternatives",
-   "Tell patient to decide later",
-   "Refer patient immediately",
-   "Refuse discussion"
-  ],
-  "correct": 0,
-  "rationale": "Informed consent requires discussing reasonable alternatives."
- },
- {
-  "id": "ETH081",
-  "cat": "Ethics & Legal",
-  "sub": "Consent & Capacity",
-  "text": "A patient asks about the success rate of a surgery. What should the physician do?",
-  "options": [
-   "Ignore question",
-   "Provide honest information",
-   "Refuse discussion",
-   "Give vague answer"
-  ],
-  "correct": 1,
-  "rationale": "Patients should receive accurate information about risks and outcomes."
  },
  {
   "id": "ETH273",
@@ -154,20 +84,6 @@
   "rationale": "Professional interpreters ensure accurate communication."
  },
  {
-  "id": "ETH285",
-  "cat": "Ethics & Legal",
-  "sub": "Professionalism & Boundaries",
-  "text": "A physician receives expensive gifts from a pharmaceutical company in exchange for prescribing their drug. This represents:",
-  "options": [
-   "Professional courtesy",
-   "Beneficence",
-   "Conflict of interest",
-   "Justice"
-  ],
-  "correct": 2,
-  "rationale": "Financial incentives from industry may create conflicts of interest."
- },
- {
   "id": "ETH289",
   "cat": "Ethics & Legal",
   "sub": "General Ethics & Legal",
@@ -194,20 +110,6 @@
   ],
   "correct": 3,
   "rationale": "Physicians may have legal duty to report unsafe drivers."
- },
- {
-  "id": "ETH295",
-  "cat": "Ethics & Legal",
-  "sub": "Consent & Capacity",
-  "text": "A patient agrees to surgery but does not understand the potential complications. Is the consent valid?",
-  "options": [
-   "Yes if doctor decides",
-   "Yes because consent was signed",
-   "Yes if family agrees",
-   "No because understanding is required"
-  ],
-  "correct": 3,
-  "rationale": "Understanding risks is essential for valid consent."
  },
  {
   "id": "ETH301",
@@ -250,20 +152,6 @@
   ],
   "correct": 0,
   "rationale": "Unauthorized chart access is a confidentiality violation that must be reported."
- },
- {
-  "id": "ETH312",
-  "cat": "Ethics & Legal",
-  "sub": "Research Ethics",
-  "text": "A researcher wants to enroll hospitalized patients into a study without explaining the risks. What ethical principle is violated?",
-  "options": [
-   "Justice",
-   "Beneficence",
-   "Professionalism",
-   "Informed consent"
-  ],
-  "correct": 3,
-  "rationale": "Participants must understand risks before joining research."
  },
  {
   "id": "ETH316",
@@ -336,20 +224,6 @@
   "rationale": "Treating close family members may compromise objectivity."
  },
  {
-  "id": "ETH356",
-  "cat": "Ethics & Legal",
-  "sub": "Justice & Resource Allocation",
-  "text": "A hospital allocates treatment based only on medical need and prognosis. Which ethical principle is applied?",
-  "options": [
-   "Non-maleficence",
-   "Autonomy",
-   "Justice",
-   "Confidentiality"
-  ],
-  "correct": 2,
-  "rationale": "Justice focuses on fair allocation of healthcare resources."
- },
- {
   "id": "ETH358",
   "cat": "Ethics & Legal",
   "sub": "Professionalism & Boundaries",
@@ -362,20 +236,6 @@
   ],
   "correct": 3,
   "rationale": "Patient autonomy allows informed patients to make their own choices."
- },
- {
-  "id": "ETH371",
-  "cat": "Ethics & Legal",
-  "sub": "Confidentiality & Privacy",
-  "text": "A patient asks the physician not to share medical information with family members. What should the physician do?",
-  "options": [
-   "Inform the family anyway",
-   "Respect the patient's confidentiality",
-   "Share partial information",
-   "Discuss with hospital staff only"
-  ],
-  "correct": 1,
-  "rationale": "Patient information cannot be shared without consent unless legally required."
  },
  {
   "id": "PED001",
@@ -12600,5 +12460,380 @@
   ],
   "correct": 0,
   "rationale": "Fracture risk is clinical, not T-score alone. A fragility wrist fracture, parental hip fracture, low body mass, smoking and acid suppression raise risk substantially, and Canadian guidance supports risk stratification, vitamin D and calcium adequacy, fall prevention, smoking cessation, medication review and pharmacotherapy assessment. Waiting a decade or bed rest increases further fracture and disability."
+ },
+ {
+  "id": "PSYCH-2026-001",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 27-year-old man is brought to the emergency department after 6 days of almost no sleep, pressured speech, grandiose plans to buy three businesses, reckless spending and irritability when challenged. He has no prior psychiatric history, takes no medications, and urine drug screen is pending. He is pacing, intrusive and threatening staff. Vital signs are stable. What is the most appropriate immediate management?",
+  "options": [
+   "Discharge him with outpatient follow-up in one month because he is energetic, not depressed",
+   "Start an antidepressant alone to prevent a depressive crash",
+   "Ensure safety with a calm low-stimulation setting, assess medical and substance causes, and begin antimanic treatment such as lithium or valproate plus a second-generation antipsychotic, with short-term benzodiazepine for agitation if needed",
+   "Order electroconvulsive therapy as the first step before any medication or medical workup",
+   "Reassure the family that this is normal ambition and no assessment is needed"
+  ],
+  "correct": 2,
+  "rationale": "Decreased need for sleep, pressured speech, grandiosity, reckless spending and irritability for 6 days with functional impairment and risk is acute mania until proven otherwise. Safety, de-escalation, medical/substance screening and antimanic therapy are first; combination mood stabilizer plus antipsychotic works faster in severe mania, and benzodiazepines help acute agitation. Antidepressant monotherapy can worsen mania, discharge is unsafe, and ECT is reserved for refractory, malignant or medication-intolerant cases, not before basic assessment."
+ },
+ {
+  "id": "PSYCH-2026-002",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 44-year-old woman with major depression tells her family physician she has bought a rope, written a note, and plans to hang herself tonight when her partner is at work. She begs the physician not to tell anyone and says she will deny everything if sent to hospital. She has a prior overdose, drinks heavily, and recently lost her job. What is the most appropriate action?",
+  "options": [
+   "Arrange urgent emergency psychiatric assessment, do not leave her alone, involve emergency services as needed, and breach confidentiality to the extent necessary to protect her life",
+   "Respect confidentiality absolutely and book routine follow-up in 2 weeks",
+   "Ask her to promise not to act and document a no-suicide contract as the safety plan",
+   "Tell her partner only if she signs written consent first",
+   "Prescribe a sedative and send her home to sleep it off"
+  ],
+  "correct": 0,
+  "rationale": "A specific plan, means, timeframe, note, prior attempt, alcohol use and recent loss place her at imminent high risk. Imminent danger overrides confidentiality; she needs continuous observation and urgent emergency assessment, including involuntary measures under provincial mental health law if she refuses. A no-suicide contract does not predict or prevent suicide, routine follow-up is unsafe, and sedatives at home increase risk."
+ },
+ {
+  "id": "PSYCH-2026-003",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 63-year-old woman taking sertraline and tramadol starts linezolid for a resistant infection. Within a day she develops agitation, fever 38.9 C, diaphoresis, tremor, hyperreflexia and inducible ankle clonus, with dilated pupils and hyperactive bowel sounds. What is the most likely diagnosis and next step?",
+  "options": [
+   "Neuroleptic malignant syndrome; give bromocriptine and continue serotonergic drugs",
+   "Serotonin syndrome; stop all serotonergic agents, give benzodiazepines and supportive cooling, and consider cyproheptadine",
+   "Anticholinergic toxicity; give physostigmine and continue linezolid",
+   "Malignant hyperthermia; give dantrolene as sole therapy",
+   "Simple anxiety; reassure and increase sertraline"
+  ],
+  "correct": 1,
+  "rationale": "Sertraline plus tramadol plus linezolid, a monoamine oxidase inhibitor, precipitates serotonin syndrome: mental status change, autonomic hyperactivity, tremor, hyperreflexia and clonus, especially in the legs. Stop serotonergic agents, sedate with benzodiazepines, cool and support; cyproheptadine may help. Neuroleptic malignant syndrome follows dopamine blockade with lead-pipe rigidity and bradyreflexia, anticholinergic toxicity has dry skin and absent bowel sounds, and malignant hyperthermia follows volatile anesthetics or succinylcholine."
+ },
+ {
+  "id": "PSYCH-2026-004",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 58-year-old man stable on lithium for bipolar disorder develops gastroenteritis, keeps taking lithium and ibuprofen, and presents with coarse tremor, ataxia, slurred speech, confusion and polyuria. Lithium level is 2.4 mmol/L, creatinine is elevated. What is the most appropriate management?",
+  "options": [
+   "Continue lithium and add a diuretic to remove fluid",
+   "Give activated charcoal 12 hours after the last dose as definitive therapy",
+   "Switch immediately to a thiazide diuretic to increase lithium excretion",
+   "Reassure him that tremor is expected and review in a month",
+   "Stop lithium and NSAID, give aggressive isotonic saline, monitor electrolytes and neurology, and arrange urgent nephrology assessment for hemodialysis given severe neurologic symptoms and renal impairment"
+  ],
+  "correct": 4,
+  "rationale": "Dehydration and NSAIDs reduce lithium clearance, causing toxicity: coarse tremor, ataxia, dysarthria, confusion and renal impairment at 2.4 mmol/L. Stop lithium and offending drugs, restore volume with saline, and seek urgent dialysis assessment because severe neurologic signs, renal failure or very high levels are indications. Thiazides increase lithium reabsorption and worsen toxicity, charcoal does not adsorb lithium usefully, and continuing lithium risks permanent cerebellar injury."
+ },
+ {
+  "id": "PSYCH-2026-005",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 21-year-old university student has 4 months of social withdrawal, suspiciousness, hearing voices commenting on his actions, and declining grades. He denies substance use. Examination shows no focal neurology. What is the most appropriate initial approach?",
+  "options": [
+   "Diagnose schizophrenia immediately and start lifelong antipsychotic without any investigations",
+   "Order only a CT head and discharge if normal",
+   "Start a benzodiazepine alone and review in 6 months",
+   "Take a full psychiatric and substance history, assess safety, screen for medical causes with examination and basic labs including thyroid function and urine drug screen, and refer urgently to early-psychosis/psychiatry services",
+   "Tell the family this is normal adolescence and no follow-up is needed"
+  ],
+  "correct": 3,
+  "rationale": "First-episode psychosis requires safety assessment, substance and medical screening, and urgent early-psychosis referral because duration of untreated psychosis worsens outcomes. Schizophrenia requires 6 months including prodrome and exclusion of medical/substance causes, so instant lifelong labeling without workup is wrong. Imaging is for focal signs, atypical features or red flags, not a substitute for psychiatric assessment, and benzodiazepine monotherapy does not treat psychosis."
+ },
+ {
+  "id": "PSYCH-2026-006",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "Five days after delivering her first baby, a 31-year-old woman has not slept for 3 nights, believes the baby is possessed, hears voices telling her to save the baby by harming herself, and is agitated and disorganized. She has a history of bipolar disorder. What is the most appropriate action?",
+  "options": [
+   "Reassure her that baby blues are normal and review at the 6-week visit",
+   "Treat as a psychiatric emergency: urgent psychiatric admission, ensure mother and baby are not left alone together, assess safety, and start antimanic/antipsychotic treatment with specialist input",
+   "Prescribe an antidepressant alone and send her home with the baby",
+   "Advise her to stop breastfeeding and take over-the-counter sleep aids only",
+   "Book routine counselling in 3 months"
+  ],
+  "correct": 1,
+  "rationale": "Insomnia, delusions about the baby, command hallucinations, agitation and disorganization within days of delivery, especially with bipolar history, is postpartum psychosis, a psychiatric emergency with risk to mother and infant. Urgent admission, constant supervision, separation until safe, and antimanic/antipsychotic therapy are required. Baby blues are mild, transient tearfulness without psychosis; antidepressant monotherapy can worsen mania/psychosis, and routine follow-up is dangerous."
+ },
+ {
+  "id": "PSYCH-2026-007",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 52-year-old man with heavy daily alcohol use is admitted with pneumonia. On day 2 he is tremulous, sweating, tachycardic, agitated, sees insects on the wall, and is disoriented. He last drank 36 hours ago. What is the most appropriate management?",
+  "options": [
+   "Give glucose before thiamine and restrain him without medication",
+   "Start an antipsychotic alone as first-line for withdrawal",
+   "Discharge him to drink at home to prevent withdrawal",
+   "Give thiamine before glucose, start symptom-triggered benzodiazepine therapy with close monitoring, correct electrolytes including magnesium, and treat the pneumonia",
+   "Give phenytoin to prevent withdrawal seizures"
+  ],
+  "correct": 3,
+  "rationale": "Delirium tremens presents 48 to 96 hours after last drink with autonomic hyperactivity, agitation, hallucinations and disorientation, and can be fatal. Benzodiazepines are first-line, thiamine must precede glucose to avoid precipitating Wernicke encephalopathy, and electrolytes and the precipitating illness need treatment. Antipsychotics lower seizure threshold and do not treat withdrawal, phenytoin does not prevent alcohol withdrawal seizures, and discharge is unsafe."
+ },
+ {
+  "id": "PSYCH-2026-008",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "An 78-year-old man with mild cognitive impairment refuses a recommended hip replacement after a fracture, saying he understands he may never walk again and could die from complications, but he fears surgery more. He can repeat the risks, benefits and alternatives and gives consistent reasons. His daughter demands surgery. What is the most appropriate action?",
+  "options": [
+   "Assess capacity for this specific decision; if he understands, appreciates consequences, can reason and communicate a choice, respect his refusal and offer alternatives and palliative/supportive care",
+   "Proceed because his daughter is next of kin",
+   "Declare him incapable solely because he has cognitive impairment and refuses recommended treatment",
+   "Sedate him and obtain consent from the daughter",
+   "Refuse all further care because he declined surgery"
+  ],
+  "correct": 0,
+  "rationale": "Capacity is decision-specific and presumed; it requires understanding, appreciation, reasoning and communication, not agreement with the physician or absence of cognitive impairment. A capable refusal must be respected even if unwise, while offering alternatives, analgesia and support. Family cannot override a capable adult, and disagreement alone is not incapacity."
+ },
+ {
+  "id": "PSYCH-2026-009",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 29-year-old woman at 10 weeks gestation has recurrent major depression, now with anhedonia, insomnia, weight loss and passive suicidal thoughts. She previously responded well to sertraline and relapsed when she stopped it. She asks about medication safety. What is the most appropriate counselling and plan?",
+  "options": [
+   "Tell her all antidepressants must be stopped in pregnancy regardless of severity",
+   "Start valproate for mood stabilization",
+   "Advise alcohol at night for sleep",
+   "Reassure her depression in pregnancy never affects the baby and no follow-up is needed",
+   "Recommend restarting sertraline after discussing risks of untreated depression versus small absolute medication risks, arrange close follow-up, psychotherapy and safety planning, and avoid paroxetine if alternatives exist"
+  ],
+  "correct": 4,
+  "rationale": "Untreated depression in pregnancy carries maternal and obstetric risks, including suicide, poor self-care and preterm birth. Sertraline has the most reassuring reproductive safety data among SSRIs and she previously responded, so restarting with shared decision-making, therapy and safety planning is appropriate. Paroxetine has a small cardiac signal and is generally avoided if alternatives exist; valproate is highly teratogenic, and alcohol is harmful."
+ },
+ {
+  "id": "PSYCH-2026-010",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 35-year-old man with treatment-resistant schizophrenia started clozapine 5 weeks ago. He now has fever, sore throat and malaise. Absolute neutrophil count is 0.4 x 10^9/L. What is the most appropriate action?",
+  "options": [
+   "Continue clozapine and add an antibiotic, recheck in a month",
+   "Increase clozapine dose to overcome infection",
+   "Stop clozapine immediately, urgent hematology/infectious assessment, neutropenic precautions and antibiotics as indicated, and do not rechallenge without specialist direction",
+   "Switch to lithium alone the same day",
+   "Reassure him sore throat is unrelated to clozapine"
+  ],
+  "correct": 2,
+  "rationale": "Fever and sore throat with ANC 0.4 on clozapine is agranulocytosis until proven otherwise, a potentially fatal adverse effect requiring immediate discontinuation, urgent assessment and infection management. Clozapine requires regular ANC monitoring precisely for this risk, and also vigilance for myocarditis early in treatment. Continuing or increasing clozapine can be lethal."
+ },
+ {
+  "id": "PSYCH-2026-011",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 26-year-old man requests stimulants for poor concentration at work. He reports childhood inattention and hyperactivity documented in school reports, symptoms in multiple settings, and current impairment. He also snores loudly, drinks 6 coffees daily, and has untreated anxiety. What is the most appropriate next step?",
+  "options": [
+   "Complete a structured ADHD assessment confirming childhood onset, cross-setting symptoms and impairment, screen for sleep apnea, anxiety, substance use and cardiovascular risk, and discuss behavioural strategies plus medication options if criteria are met",
+   "Prescribe a stimulant immediately on request without assessment",
+   "Diagnose ADHD from a single online quiz score alone",
+   "Tell him adult ADHD does not exist",
+   "Start a benzodiazepine for concentration"
+  ],
+  "correct": 0,
+  "rationale": "Adult ADHD requires childhood onset before age 12, persistent cross-setting symptoms and impairment, and exclusion of mimics such as sleep apnea, anxiety, depression, thyroid disease and substance use. Cardiovascular history and misuse risk must be assessed before stimulants. A quiz alone is not diagnosis, adult ADHD is real, and benzodiazepines worsen attention."
+ },
+ {
+  "id": "PSYCH-2026-012",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 38-year-old veteran has nightmares, hypervigilance, avoidance of crowds and emotional numbing 8 months after a combat explosion. He drinks to sleep and asks for a sleeping pill. What is the most appropriate first-line treatment plan?",
+  "options": [
+   "Benzodiazepine nightly as first-line long-term therapy",
+   "Tell him to avoid all reminders forever and no therapy is needed",
+   "Start an antipsychotic alone",
+   "Recommend cannabis as proven first-line treatment",
+   "Trauma-focused psychotherapy such as trauma-focused CBT or EMDR, address alcohol use and sleep hygiene, and consider an SSRI such as sertraline or paroxetine; avoid benzodiazepines"
+  ],
+  "correct": 4,
+  "rationale": "Trauma-focused psychotherapies are first-line for PTSD, with SSRIs as pharmacologic options; alcohol use and sleep must be addressed. Benzodiazepines worsen PTSD outcomes, increase dependence and interfere with trauma processing, so they are avoided. Antipsychotic monotherapy and cannabis are not first-line, and avoidance maintains symptoms."
+ },
+ {
+  "id": "PSYCH-2026-013",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 17-year-old girl with anorexia nervosa has BMI 14.2, heart rate 42, blood pressure 88/54, temperature 35.4 C, potassium 3.0 mmol/L and phosphate low-normal. She insists she is fine and wants to go home to exercise. What is the most appropriate management?",
+  "options": [
+   "Discharge home with advice to eat more",
+   "Start a stimulant to increase energy",
+   "Admit for medical stabilization and supervised refeeding with electrolyte monitoring for refeeding syndrome, cardiac monitoring, psychiatric and dietitian involvement, and restrict exercise",
+   "Prescribe a diuretic for bloating",
+   "Reassure her bradycardia means athletic fitness"
+  ],
+  "correct": 2,
+  "rationale": "Severe underweight with bradycardia, hypotension, hypothermia and hypokalemia is medical instability in anorexia nervosa requiring admission, cardiac and electrolyte monitoring, and careful refeeding because phosphate, potassium and magnesium can crash in refeeding syndrome. Discharge, exercise, stimulants and diuretics are dangerous; bradycardia here is starvation adaptation, not fitness."
+ },
+ {
+  "id": "PSYCH-2026-014",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "An 84-year-old woman is brought in 2 days after starting oxybutynin and tramadol for back pain. She fluctuates between drowsiness and agitation, cannot sustain attention, is disoriented, and sees people in the room. Her family says she was sharp last week. What is the most likely diagnosis and next step?",
+  "options": [
+   "Alzheimer dementia; start donepezil and discharge",
+   "Delirium precipitated by anticholinergic and opioid medications; stop offending drugs, search for infection, dehydration, pain, retention and metabolic causes, ensure orientation, hydration, mobilization and sleep-wake support, and avoid routine antipsychotics unless severe agitation endangers safety",
+   "Schizophrenia; start lifelong antipsychotic",
+   "Normal aging; no workup needed",
+   "Depression only; start an SSRI and discharge"
+  ],
+  "correct": 1,
+  "rationale": "Acute fluctuating inattention and disorientation with hallucinations after new anticholinergic/opioid drugs is delirium, a medical emergency with an underlying cause. Remove precipitants, investigate and support with nonpharmacologic measures; antipsychotics do not shorten delirium and are reserved for dangerous agitation. Dementia is chronic and progressive without fluctuating inattention of this tempo."
+ },
+ {
+  "id": "PSYCH-2026-015",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 33-year-old woman with bipolar I disorder, stable on lithium, develops a depressive episode with hypersomnia, anhedonia and suicidal thoughts without psychosis. Her family physician considers adding fluoxetine alone and stopping lithium to reduce pill burden. What is the most appropriate plan?",
+  "options": [
+   "Stop lithium and start fluoxetine monotherapy",
+   "Start valproate in pregnancy planning without counselling",
+   "Add a benzodiazepine alone as antidepressant",
+   "Continue mood stabilization, assess safety, and use bipolar-depression treatments such as quetiapine, lurasidone or lamotrigine-based strategies with psychiatry input; avoid antidepressant monotherapy because of switch risk",
+   "Tell her bipolar depression needs no treatment"
+  ],
+  "correct": 3,
+  "rationale": "Antidepressant monotherapy in bipolar disorder risks manic switch and cycle acceleration, and stopping lithium risks relapse and suicide. Bipolar depression is treated while maintaining mood stabilization, with agents such as quetiapine or lurasidone and specialist input, plus safety planning. Valproate is teratogenic and needs explicit counselling and contraception planning in women of childbearing potential."
+ },
+ {
+  "id": "PSYCH-2026-016",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 29-year-old man using daily fentanyl wants treatment after a nonfatal overdose reversed with naloxone. He is in moderate withdrawal, motivated, and has no severe liver disease. What is the most appropriate offer?",
+  "options": [
+   "Tell him to stop cold turkey without support because agonist therapy is replacing one addiction with another",
+   "Prescribe benzodiazepines to help him quit opioids",
+   "Require 30 days abstinence before any treatment",
+   "Offer opioid agonist therapy such as buprenorphine-naloxone started in withdrawal or methadone via appropriate program, provide take-home naloxone and harm-reduction counselling, screen for HIV/hepatitis and offer vaccination",
+   "Report him to police as the treatment plan"
+  ],
+  "correct": 3,
+  "rationale": "Opioid agonist therapy with buprenorphine-naloxone or methadone reduces mortality, overdose and illicit use; buprenorphine is started when in moderate withdrawal to avoid precipitated withdrawal. Take-home naloxone, harm reduction and infectious screening are standard. Forced abstinence without treatment has high relapse and death rates, and benzodiazepines increase overdose risk."
+ },
+ {
+  "id": "PSYCH-2026-017",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 40-year-old man with schizophrenia has stopped medication, believes neighbours are poisoning him, has barricaded his apartment, is not eating, and threatened a neighbour with a knife yesterday. He refuses assessment and says he is fine. What is the most appropriate action?",
+  "options": [
+   "Respect refusal because he is calm at this moment and leave",
+   "Ask the neighbour to manage the risk",
+   "Use provincial mental health legislation for involuntary assessment/admission given mental disorder with risk of harm to others and self-neglect, arrange safe transport with police/EMS as needed, and reassess capacity and treatment consent separately",
+   "Start antipsychotic in his food without telling him",
+   "Wait 6 months to see if he improves"
+  ],
+  "correct": 2,
+  "rationale": "Mental disorder plus risk of serious harm to others, self-neglect and refusal of assessment generally meets criteria for involuntary assessment under provincial mental health acts, though exact forms and timelines vary by province. Covert medication violates consent and trust, and leaving a weapon threat unaddressed is unsafe. Admission for assessment and capacity to consent to treatment are related but distinct legal questions."
+ },
+ {
+  "id": "PSYCH-2026-018",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 45-year-old man has recurrent sudden episodes of palpitations, chest tightness, dyspnea, tingling and fear of dying, peaking in 10 minutes, with normal ECG and troponin during an episode and fear of the next attack. He now avoids driving. What is the most appropriate long-term management after medical causes are excluded?",
+  "options": [
+   "Daily benzodiazepine indefinitely as first-line",
+   "Reassure him panic attacks cause heart attacks and advise complete rest",
+   "Order repeated coronary angiography for every episode",
+   "Start an antipsychotic",
+   "Cognitive behavioural therapy with interoceptive exposure plus an SSRI as first-line long-term therapy, limit caffeine/alcohol, and use benzodiazepines only short-term if at all"
+  ],
+  "correct": 4,
+  "rationale": "Panic disorder is recurrent unexpected panic attacks with anticipatory anxiety and avoidance; first-line long-term treatment is CBT and/or an SSRI. Benzodiazepines cause dependence, tolerance and interfere with exposure learning, so they are not first-line maintenance. Cardiac causes must be excluded appropriately once, but repeated invasive testing reinforces anxiety; panic itself does not cause myocardial infarction."
+ },
+ {
+  "id": "PSYCH-2026-019",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 24-year-old man with schizophrenia gains 9 kg in 4 months on olanzapine, with fasting glucose 7.4 mmol/L, triglycerides elevated and blood pressure 142/90. His psychosis is controlled. What is the most appropriate management?",
+  "options": [
+   "Monitor weight, waist, blood pressure, glucose/A1C and lipids, counsel lifestyle, treat cardiometabolic risk, consider switching to a lower metabolic-risk antipsychotic with psychiatry input, and consider metformin where appropriate",
+   "Ignore metabolic changes because psychosis control is all that matters",
+   "Stop antipsychotic abruptly without a plan",
+   "Add a stimulant for weight loss",
+   "Tell him diabetes is unrelated to antipsychotics"
+  ],
+  "correct": 0,
+  "rationale": "Second-generation antipsychotics, especially olanzapine and clozapine, cause weight gain, diabetes and dyslipidemia; people with schizophrenia die early from cardiovascular disease. Structured metabolic monitoring, lifestyle intervention, risk-factor treatment and considering a switch or metformin balance psychiatric stability with physical health. Abrupt discontinuation risks relapse."
+ },
+ {
+  "id": "PSYCH-2026-020",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 28-year-old woman spends 3 hours daily checking locks and washing hands until they bleed, knows it is excessive, and is late for work. She asks for reassurance that she locked the door. What is the most appropriate first-line treatment?",
+  "options": [
+   "Repeated reassurance and benzodiazepine",
+   "Exposure and response prevention, a form of CBT, plus a high-dose SSRI as first-line options, with adequate duration before judging response",
+   "Antipsychotic monotherapy first-line",
+   "Tell her to simply stop the rituals by willpower",
+   "Psychoanalysis alone as proven first-line"
+  ],
+  "correct": 1,
+  "rationale": "OCD first-line treatments are exposure and response prevention and SSRIs, often at higher doses and for 8 to 12 weeks. Reassurance maintains compulsions, benzodiazepines do not treat core OCD, and antipsychotics are augmentation strategies in refractory cases, not monotherapy. Insight is often preserved, unlike psychosis."
+ },
+ {
+  "id": "PSYCH-2026-021",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 23-year-old woman with intense fear of abandonment, unstable relationships, impulsivity and recurrent superficial self-cutting after conflicts presents after cutting her forearm, now medically stable. She says staff do not care and demands discharge or admission alternately. What is the most appropriate approach?",
+  "options": [
+   "Long inpatient admission as the main long-term treatment",
+   "Prescribe multiple sedatives for personality symptoms",
+   "Tell her she is manipulative and refuse care",
+   "Start an antipsychotic as curative therapy",
+   "Validate distress, assess suicide intent and safety, set clear consistent boundaries, avoid reinforcing escalation, and arrange evidence-based psychotherapy such as dialectical behaviour therapy; medication only for comorbid disorders"
+  ],
+  "correct": 4,
+  "rationale": "Borderline personality disorder is treated primarily with structured psychotherapies such as dialectical behaviour therapy; hospitalization is brief and safety-focused, not curative, and can reinforce regression. Validation, consistent boundaries, careful risk assessment distinguishing self-harm from suicide intent, and treating comorbidity are key. No medication is approved to treat core personality features, and dismissive labelling harms care."
+ },
+ {
+  "id": "PSYCH-2026-022",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 19-year-old man using high-potency cannabis daily develops paranoia and auditory hallucinations over 2 weeks, worse after use, with a family history of schizophrenia. Symptoms persist during 10 days of observed abstinence in hospital. What is the most appropriate interpretation and plan?",
+  "options": [
+   "Cannabis is harmless and symptoms must be unrelated",
+   "High-potency cannabis can precipitate psychosis, especially with family risk; advise abstinence, refer to early-psychosis services, assess safety and other substances, and monitor whether symptoms persist, which may indicate a primary psychotic disorder",
+   "Recommend switching to higher-potency cannabis for sleep",
+   "Start lifelong antipsychotic without follow-up assessment",
+   "Discharge without follow-up because abstinence cures all psychosis"
+  ],
+  "correct": 1,
+  "rationale": "Daily high-potency cannabis increases psychosis risk, particularly in adolescence and with family history, and can unmask schizophrenia. Persistence despite abstinence raises concern for a primary psychotic disorder and needs early-psychosis follow-up, abstinence counselling and safety planning. Neither dismissal nor instant lifelong labelling without longitudinal assessment is appropriate."
+ },
+ {
+  "id": "PSYCH-2026-023",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 67-year-old woman whose husband died 6 weeks ago has waves of sadness triggered by reminders, yearning, insomnia and reduced appetite, but she can laugh with grandchildren, self-esteem is intact, and she denies suicidal intent. What is the most appropriate assessment?",
+  "options": [
+   "Diagnose major depression automatically because symptoms exceed 2 weeks",
+   "Start an antipsychotic",
+   "Tell her grief should be finished by now",
+   "Recognize normal grief while screening for major depression, prolonged grief, suicide risk, substance use and medical causes; offer support, grief resources and close follow-up, and treat if a depressive syndrome emerges",
+   "Prescribe a benzodiazepine indefinitely"
+  ],
+  "correct": 3,
+  "rationale": "Grief comes in waves tied to reminders, with preserved capacity for positive emotion and self-esteem, whereas major depression is pervasive anhedonia, worthlessness and suicidal ideation. Both can coexist, so screening and follow-up are essential, but normal grief is not automatically medicated. Prolonged grief disorder involves persistent intense yearning and impairment beyond expected cultural norms over many months."
+ },
+ {
+  "id": "PSYCH-2026-024",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 70-year-old man with metastatic cancer requests medical assistance in dying. He also has untreated major depression with hopelessness and says he is a burden. He understands his prognosis and options. What is the most appropriate approach in Canada?",
+  "options": [
+   "Approve immediately without assessing depression because cancer is terminal",
+   "Refuse to discuss MAiD at all and end the conversation",
+   "Explore his suffering and request respectfully, assess capacity, voluntariness and treatable depression, ensure informed discussion of palliative and supportive options, and follow federal and provincial MAiD eligibility and safeguard assessments with qualified assessors",
+   "Ask his family to decide for him",
+   "Tell him depression automatically makes him ineligible forever without assessment"
+  ],
+  "correct": 2,
+  "rationale": "A MAiD request requires careful assessment of capacity, voluntariness, grievous and irremediable condition, enduring suffering and informed consent, including whether treatable depression is driving the request and whether palliative options have been offered. Neither reflexive approval nor refusal to discuss is appropriate, family cannot substitute for a capable patient, and depression requires assessment and treatment offers rather than assumptions in either direction."
+ },
+ {
+  "id": "PSYCH-2026-025",
+  "cat": "Psychiatry",
+  "sub": "General Psychiatry",
+  "text": "A 30-year-old man in therapy says he has bought a gun and will shoot his ex-partner tonight at her workplace, naming the address. He refuses to let you warn her. What is the most appropriate action?",
+  "options": [
+   "Warn the identifiable victim and notify police/emergency services, breaching confidentiality to the extent necessary to prevent serious foreseeable harm, and arrange urgent risk assessment",
+   "Maintain absolute confidentiality because therapy is private",
+   "Document and review next week",
+   "Tell his employer only",
+   "Ask him to promise not to go and end the session"
+  ],
+  "correct": 0,
+  "rationale": "A credible threat against an identifiable victim with means, plan and timeframe triggers a duty to protect: warn the victim and notify police, disclosing only necessary information. Confidentiality has limits where serious foreseeable harm exists, a principle reflected in Canadian law and ethics. Documentation alone or a promise does not protect the victim."
  }
 ]
