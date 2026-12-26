@@ -252,48 +252,6 @@
   "rationale": "Physiologic jaundice commonly appears on day 2–3 due to immature bilirubin metabolism."
  },
  {
-  "id": "PED004",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Pulmonology",
-  "text": "A 6-month-old infant presents with wheezing, cough, and respiratory distress after a viral illness. What is the most common cause?",
-  "options": [
-   "Respiratory syncytial virus",
-   "Streptococcus pneumoniae",
-   "Adenovirus",
-   "Influenza virus"
-  ],
-  "correct": 0,
-  "rationale": "RSV is the most common cause of bronchiolitis in infants."
- },
- {
-  "id": "PED005",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Pulmonology",
-  "text": "A toddler presents with barking cough, hoarseness, and inspiratory stridor. What is the most likely diagnosis?",
-  "options": [
-   "Croup",
-   "Epiglottitis",
-   "Pneumonia",
-   "Asthma"
-  ],
-  "correct": 0,
-  "rationale": "Croup causes barking cough and inspiratory stridor due to upper airway inflammation."
- },
- {
-  "id": "PED006",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Gastroenterology",
-  "text": "A child with vomiting and diarrhea shows dry mucous membranes and decreased urine output. What is the first step in management?",
-  "options": [
-   "Steroids",
-   "Surgery",
-   "Oral rehydration therapy",
-   "Antibiotics"
-  ],
-  "correct": 2,
-  "rationale": "Oral rehydration is first-line treatment for mild to moderate dehydration."
- },
- {
   "id": "PED007",
   "cat": "Pediatrics",
   "sub": "Pediatric Neurology",
@@ -306,104 +264,6 @@
   ],
   "correct": 3,
   "rationale": "Simple febrile seizures are common between 6 months and 5 years."
- },
- {
-  "id": "PED008",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Infectious Disease",
-  "text": "A child presents with ear pain, fever, and a bulging tympanic membrane. What is the most likely diagnosis?",
-  "options": [
-   "Acute otitis media",
-   "Pharyngitis",
-   "Otitis externa",
-   "Sinusitis"
-  ],
-  "correct": 0,
-  "rationale": "A bulging tympanic membrane is typical of acute otitis media."
- },
- {
-  "id": "PED012",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Cardiology",
-  "text": "A child presents with fever for 5 days, conjunctivitis, strawberry tongue, and rash. What is the most likely diagnosis?",
-  "options": [
-   "Measles",
-   "Kawasaki disease",
-   "Rubella",
-   "Scarlet fever"
-  ],
-  "correct": 1,
-  "rationale": "Kawasaki disease presents with prolonged fever and mucocutaneous inflammation."
- },
- {
-  "id": "PED013",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Gastroenterology",
-  "text": "A child presents with intermittent abdominal pain and currant jelly stools. What is the likely diagnosis?",
-  "options": [
-   "Constipation",
-   "Intussusception",
-   "Gastroenteritis",
-   "Appendicitis"
-  ],
-  "correct": 1,
-  "rationale": "Currant jelly stool is classic for intussusception."
- },
- {
-  "id": "PED014",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "A school-aged child shows persistent inattention and hyperactivity affecting school performance. What is the most likely diagnosis?",
-  "options": [
-   "ADHD",
-   "Depression",
-   "Autism",
-   "Learning disability"
-  ],
-  "correct": 0,
-  "rationale": "ADHD involves attention deficit and hyperactivity."
- },
- {
-  "id": "PED016",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Infectious Disease",
-  "text": "A child presents with fever, neck stiffness, and altered mental status. What is the most concerning diagnosis?",
-  "options": [
-   "Otitis media",
-   "Meningitis",
-   "Bronchiolitis",
-   "Sinusitis"
-  ],
-  "correct": 1,
-  "rationale": "Meningitis presents with fever and meningeal signs."
- },
- {
-  "id": "PED021",
-  "cat": "Pediatrics",
-  "sub": "Neonatology",
-  "text": "A 2-day-old newborn presents with poor feeding, temperature instability, and lethargy. What is the most concerning diagnosis?",
-  "options": [
-   "Normal newborn transition",
-   "Physiologic jaundice",
-   "Breastfeeding difficulty",
-   "Neonatal sepsis"
-  ],
-  "correct": 3,
-  "rationale": "Poor feeding, lethargy, and temperature instability in neonates suggest sepsis."
- },
- {
-  "id": "PED023",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Cardiology",
-  "text": "A newborn presents with cyanosis that does not improve with oxygen. Which condition should be suspected?",
-  "options": [
-   "Congenital heart disease",
-   "Bronchiolitis",
-   "Asthma",
-   "Pneumonia"
-  ],
-  "correct": 0,
-  "rationale": "Persistent cyanosis unresponsive to oxygen suggests congenital heart disease."
  },
  {
   "id": "PED025",
@@ -12835,5 +12695,380 @@
   ],
   "correct": 0,
   "rationale": "A credible threat against an identifiable victim with means, plan and timeframe triggers a duty to protect: warn the victim and notify police, disclosing only necessary information. Confidentiality has limits where serious foreseeable harm exists, a principle reflected in Canadian law and ethics. Documentation alone or a promise does not protect the victim."
+ },
+ {
+  "id": "PED-2026-001",
+  "cat": "Pediatrics",
+  "sub": "Neonatology",
+  "text": "A 19-day-old term infant is brought to a Canadian emergency department with a rectal temperature of 38.6°C, poor feeding and irritability. He was born vaginally after an uncomplicated pregnancy, mother was group B Streptococcus negative, and he has had no sick contacts. He is tachycardic, capillary refill is 3 seconds, and there is no rash or focal source. What is the most appropriate management?",
+  "options": [
+   "Discharge home with acetaminophen and return precautions because he looks only mildly unwell",
+   "Give a single dose of intramuscular ceftriaxone and discharge if the temperature falls",
+   "Obtain blood culture, catheterized urinalysis and urine culture, and lumbar puncture; start empiric ampicillin plus gentamicin (or cefotaxime) and admit",
+   "Order a chest radiograph and stool culture only, then observe without antibiotics",
+   "Start oral amoxicillin and arrange family-physician follow-up in 3 days"
+  ],
+  "correct": 2,
+  "rationale": "Any febrile infant 28 days or younger needs a full septic workup including lumbar puncture, empiric parenteral antibiotics covering group B Streptococcus, Escherichia coli and Listeria, and admission; appearance does not safely rule out invasive bacterial infection at this age. Ceftriaxone is avoided in neonates because of bilirubin displacement and calcium precipitation. Oral therapy, partial workup or discharge risks missing meningitis and sepsis."
+ },
+ {
+  "id": "PED-2026-002",
+  "cat": "Pediatrics",
+  "sub": "Pediatric Pulmonology",
+  "text": "A 5-month-old infant has 2 days of coryza followed by cough, wheeze, subcostal retractions and poor feeding. Oxygen saturation is 89% in room air, temperature 37.8°C, and chest examination shows diffuse crackles and wheeze without focal consolidation. She was born at term and immunizations are up to date. What is the most appropriate management?",
+  "options": [
+   "Supportive care with oxygen to maintain saturation, suctioning, hydration support and monitoring; no routine bronchodilator, steroid or antibiotic",
+   "Nebulized salbutamol every hour until wheeze resolves",
+   "Oral prednisolone for 5 days plus amoxicillin",
+   "Nebulized hypertonic saline and chest physiotherapy as definitive therapy",
+   "Immediate intubation because any saturation below 90% requires ventilation"
+  ],
+  "correct": 0,
+  "rationale": "This is viral bronchiolitis, most often respiratory syncytial virus. Care is supportive: oxygen, nasal suction, feeding/hydration support and monitoring for apnea and respiratory failure. Salbutamol, corticosteroids, antibiotics, hypertonic saline and physiotherapy do not improve outcomes in typical bronchiolitis and add harm or cost. Intubation is for respiratory failure, apnea or exhaustion, not a single saturation number alone."
+ },
+ {
+  "id": "PED-2026-003",
+  "cat": "Pediatrics",
+  "sub": "Pediatric Pulmonology",
+  "text": "A 3-year-old boy wakes at night with a barking cough, hoarse voice and inspiratory stridor at rest. He is alert but has suprasternal retractions and decreased air entry; oxygen saturation is 94% in room air. There is no drooling, fever is low grade, and immunizations are complete. What is the most appropriate treatment now?",
+  "options": [
+   "Intramuscular epinephrine and immediate discharge if stridor improves",
+   "Oral dexamethasone plus nebulized epinephrine, with observation for rebound stridor before discharge",
+   "Oral amoxicillin-clavulanate for bacterial tracheitis",
+   "Sedation and direct laryngoscopy in the emergency department without airway support",
+   "Reassurance only, because stridor at rest is expected and benign"
+  ],
+  "correct": 1,
+  "rationale": "Barking cough, hoarseness and stridor at rest with retractions is moderate-to-severe viral croup. Dexamethasone reduces severity and return visits, and nebulized epinephrine gives rapid temporary relief; the child must be observed because epinephrine wears off. Intramuscular epinephrine is for anaphylaxis, antibiotics do not treat viral croup, and instrumentation without an airway plan can precipitate obstruction. Stridor at rest is never simply reassured away."
+ },
+ {
+  "id": "PED-2026-004",
+  "cat": "Pediatrics",
+  "sub": "Pediatric Cardiology",
+  "text": "A 4-year-old girl has 6 days of fever to 39.5°C unresponsive to antipyretics, bilateral non-exudative conjunctivitis, cracked red lips, strawberry tongue, a polymorphous rash, swollen red hands and a 2-cm unilateral cervical lymph node. C-reactive protein is markedly elevated and she is irritable. What is the most appropriate next step?",
+  "options": [
+   "Wait until day 10 to see whether fever resolves spontaneously",
+   "Start oral antibiotics and repeat assessment in one week",
+   "Start high-dose corticosteroids alone and avoid echocardiography",
+   "Reassure the parents that this is scarlet fever and give penicillin",
+   "Give intravenous immunoglobulin plus aspirin and obtain an echocardiogram, ideally within 10 days of fever onset"
+  ],
+  "correct": 4,
+  "rationale": "Fever for at least 5 days plus four principal features is classic Kawasaki disease. Intravenous immunoglobulin within 10 days, with aspirin and echocardiography, markedly reduces coronary artery aneurysms. Waiting or treating as scarlet fever or bacterial lymphadenitis loses the treatment window; steroids are adjunctive in selected high-risk or refractory cases, not a substitute for IVIG and cardiac imaging."
+ },
+ {
+  "id": "PED-2026-005",
+  "cat": "Pediatrics",
+  "sub": "Pediatric Endocrinology",
+  "text": "A 9-year-old boy with new polyuria, weight loss and vomiting is found to have glucose 32 mmol/L, pH 7.05, bicarbonate 6 mmol/L and ketones present. Six hours into fluids and insulin infusion he develops severe headache, bradycardia, hypertension and a decreased level of consciousness. What is the most appropriate immediate action?",
+  "options": [
+   "Give a rapid 20 mL/kg normal saline bolus and increase the insulin infusion",
+   "Give sodium bicarbonate to correct the acidosis quickly",
+   "Stop insulin permanently because insulin caused the deterioration",
+   "Treat suspected cerebral edema: elevate head of bed, reduce fluid rate, give hyperosmolar therapy such as mannitol or hypertonic saline, and obtain urgent critical-care help and neuroimaging after stabilization",
+   "Give oral glucose because headache means hypoglycemia"
+  ],
+  "correct": 3,
+  "rationale": "Headache, bradycardia, hypertension and falling consciousness during treatment of pediatric diabetic ketoacidosis is cerebral edema until proven otherwise, the leading cause of death in this setting. Management is head elevation, fluid reduction, hyperosmolar therapy and urgent critical care; imaging follows stabilization. Extra rapid fluids worsen edema, bicarbonate is not routine and may increase risk, insulin must continue with dextrose as glucose falls, and hypoglycemia does not explain this picture."
+ },
+ {
+  "id": "PED-2026-006",
+  "cat": "Pediatrics",
+  "sub": "Pediatric Gastroenterology",
+  "text": "A 5-week-old first-born boy has 4 days of increasingly forceful non-bilious vomiting after feeds, hunger between episodes, weight loss and fewer wet diapers. Examination shows visible gastric peristalsis and a firm olive-shaped mass in the right upper quadrant. Sodium is 132 mmol/L, potassium 3.0 mmol/L, chloride 88 mmol/L and bicarbonate 34 mmol/L. What is the most appropriate management?",
+  "options": [
+   "Immediate pyloromyotomy before any intravenous fluids",
+   "Ultrasound to confirm, then intravenous rehydration and correction of hypochloremic metabolic alkalosis before pyloromyotomy",
+   "Oral rehydration and discharge with reflux precautions",
+   "Barium enema to reduce an intussusception",
+   "Start a proton pump inhibitor and thicken feeds"
+  ],
+  "correct": 1,
+  "rationale": "Projectile non-bilious vomiting, an olive mass and hypochloremic, hypokalemic metabolic alkalosis is hypertrophic pyloric stenosis. Ultrasound confirms the diagnosis, but surgery waits until dehydration and electrolytes are corrected, because anesthesia with alkalosis and hypokalemia risks apnea and arrhythmia. This is not reflux, and a barium enema treats intussusception, a different obstruction with bilious or bloody features."
+ },
+ {
+  "id": "PED-2026-007",
+  "cat": "Pediatrics",
+  "sub": "Pediatric Gastroenterology",
+  "text": "A 14-month-old boy has episodic severe abdominal pain with drawing up of the legs, vomiting, lethargy between episodes and one currant-jelly stool. A sausage-shaped mass is palpable in the right upper quadrant. He is tachycardic but normotensive, abdomen is soft without peritonitis, and ultrasound shows a target sign. What is the most appropriate management?",
+  "options": [
+   "Discharge with laxatives for constipation",
+   "Immediate laparotomy without imaging or resuscitation in all cases",
+   "Oral antibiotics and observation at home",
+   "Intravenous fluids, nasogastric decompression, surgical consultation and air-contrast enema reduction",
+   "Colonoscopy with biopsy"
+  ],
+  "correct": 3,
+  "rationale": "Colicky pain, currant-jelly stool, a sausage mass and a target sign is ileocolic intussusception. After resuscitation and surgical involvement, air enema is both diagnostic and therapeutic in a stable child without peritonitis or perforation. Surgery is for failed reduction, peritonitis, perforation or a pathologic lead point. Laxatives or home observation risk bowel ischemia."
+ },
+ {
+  "id": "PED-2026-008",
+  "cat": "Pediatrics",
+  "sub": "Pediatric Gastroenterology",
+  "text": "A 5-week-old term infant has persistent jaundice since the second week of life, pale acholic stools, dark urine and poor weight gain. Total bilirubin is 180 micromol/L with a direct fraction of 140 micromol/L, and gamma-glutamyl transferase is markedly elevated. What is the most appropriate next step?",
+  "options": [
+   "Urgent referral to pediatric gastroenterology/hepatology for evaluation for biliary atresia, including ultrasound and further cholestasis workup",
+   "Reassure the parents that this is breast-milk jaundice and recheck in 2 months",
+   "Stop breastfeeding for 48 hours and repeat bilirubin",
+   "Start phototherapy at home",
+   "Give vitamin K only and arrange routine follow-up"
+  ],
+  "correct": 0,
+  "rationale": "Conjugated hyperbilirubinemia with acholic stools and dark urine in a young infant is cholestasis, and biliary atresia must be excluded urgently because Kasai portoenterostomy works best when performed early, ideally before about 60 days. Breast-milk jaundice is unconjugated with normally pigmented stools. Phototherapy treats unconjugated bilirubin, and delay costs liver function."
+ },
+ {
+  "id": "PED-2026-009",
+  "cat": "Pediatrics",
+  "sub": "Neonatology",
+  "text": "A 3-day-old infant born at 37 weeks to a mother with blood group O positive is blood group A positive, direct antiglobulin test positive, with rapidly rising total bilirubin now well above the phototherapy threshold for age and risk, poor feeding and lethargy. Hemoglobin is falling. What is the most appropriate management?",
+  "options": [
+   "Discharge with sunlight exposure and repeat bilirubin in one week",
+   "Stop breastfeeding permanently because breast milk causes hemolysis",
+   "Give phenobarbital and observe at home",
+   "Transfuse packed red cells immediately regardless of bilirubin level",
+   "Intensive phototherapy, hydration/feeding support, serial bilirubin and hemoglobin, and prepare for possible exchange transfusion if bilirubin approaches exchange threshold or neurologic signs appear"
+  ],
+  "correct": 4,
+  "rationale": "ABO incompatibility with a positive direct antiglobulin test, rapid bilirubin rise, anemia and lethargy is hemolytic disease with risk of bilirubin encephalopathy. Intensive phototherapy, close monitoring and readiness for exchange transfusion follow age- and risk-based thresholds. Sunlight and delayed follow-up are unsafe, breastfeeding is generally continued, phenobarbital is obsolete, and red-cell transfusion treats severe anemia, not bilirubin neurotoxicity by itself."
+ },
+ {
+  "id": "PED-2026-010",
+  "cat": "Pediatrics",
+  "sub": "Pediatric Cardiology",
+  "text": "A 2-day-old newborn develops severe cyanosis with oxygen saturation 68% that barely improves with 100% oxygen. Lungs are clear, pulses are palpable, and there is a single second heart sound without a loud murmur. Chest radiograph shows increased pulmonary vascular markings and an egg-on-string cardiac silhouette. What is the most appropriate immediate treatment while arranging urgent echocardiography and transfer?",
+  "options": [
+   "Give furosemide and restrict fluids for heart failure",
+   "Start inhaled nitric oxide as definitive therapy",
+   "Start prostaglandin E1 infusion to maintain ductal patency and avoid unnecessary high inspired oxygen",
+   "Perform immediate cardiac catheterization in the community hospital",
+   "Reassure the parents that cyanosis will resolve as the ductus closes"
+  ],
+  "correct": 2,
+  "rationale": "Cyanosis unresponsive to oxygen with increased pulmonary markings suggests transposition of the great arteries or another duct-dependent mixing lesion. Prostaglandin E1 keeps the ductus arteriosus open to allow mixing until echocardiography, possible balloon atrial septostomy and surgery at a cardiac centre. Ductal closure worsens, not improves, these lesions; diuretics and nitric oxide do not correct parallel circulations."
+ },
+ {
+  "id": "PED-2026-011",
+  "cat": "Pediatrics",
+  "sub": "Pediatric Cardiology",
+  "text": "A 9-day-old infant presents with poor feeding, tachypnea, mottled cool legs, weak femoral pulses compared with strong brachial pulses, metabolic acidosis and hepatomegaly. Blood pressure is higher in the arms than the legs. What is the most likely diagnosis and immediate therapy?",
+  "options": [
+   "Coarctation of the aorta with ductal closure; start prostaglandin E1, resuscitate, and arrange urgent cardiology transfer",
+   "Septic shock; antibiotics alone will correct the pulse discrepancy",
+   "Bronchiolitis; give nebulized salbutamol",
+   "Hypoplastic left heart is impossible after the first day of life",
+   "Gastroenteritis; give oral rehydration and discharge"
+  ],
+  "correct": 0,
+  "rationale": "Shock at about 1 week of age with arm-leg blood pressure and pulse discrepancy is critical coarctation unmasked by ductal closure. Prostaglandin E1 reopens the ductus to perfuse the lower body while resuscitation and transfer for repair proceed. Sepsis can coexist and cultures/antibiotics may be given, but antibiotics alone will not restore lower-body perfusion; bronchiolitis and gastroenteritis do not explain the pulse findings."
+ },
+ {
+  "id": "PED-2026-012",
+  "cat": "Pediatrics",
+  "sub": "Pediatric Infectious Disease",
+  "text": "A 3-year-old girl has fever, headache, neck stiffness, photophobia, vomiting and a petechial rash. She is drowsy but hemodynamically stable, with no focal neurologic deficit, papilledema or coagulopathy. Blood cultures are drawn. What is the most appropriate management?",
+  "options": [
+   "Delay antibiotics until lumbar puncture and CT head are completed",
+   "Give oral amoxicillin and observe at home",
+   "Give acyclovir alone because meningitis is usually viral",
+   "Withhold antibiotics until cerebrospinal fluid Gram stain returns",
+   "Start empiric ceftriaxone plus vancomycin promptly, perform lumbar puncture if no contraindication, and give adjunctive dexamethasone according to local guidance"
+  ],
+  "correct": 4,
+  "rationale": "Fever, meningism and petechiae is bacterial meningitis, possibly meningococcal, until proven otherwise. Empiric third-generation cephalosporin plus vancomycin should not wait for imaging or lumbar puncture when those would delay therapy; lumbar puncture proceeds promptly if safe. Oral therapy, acyclovir alone or waiting for Gram stain risks death and neurologic injury. Droplet precautions and public-health notification and contact prophylaxis follow."
+ },
+ {
+  "id": "PED-2026-013",
+  "cat": "Pediatrics",
+  "sub": "Pediatric Infectious Disease",
+  "text": "A 7-month-old uncircumcised boy has fever 39.2°C for 2 days without cough, rash or diarrhea. He is well hydrated and non-toxic. A catheterized urine specimen shows pyuria and bacteriuria, and culture is pending. What is the most appropriate management?",
+  "options": [
+   "Diagnose urinary tract infection from a bag specimen alone and give no antibiotics",
+   "Order voiding cystourethrography for every first febrile urinary tract infection before antibiotics",
+   "Start empiric antibiotics after the catheterized culture, arrange renal and bladder ultrasound, and reserve voiding cystourethrography for abnormal ultrasound, recurrent infection or atypical course",
+   "Withhold antibiotics until culture returns in 48 hours despite pyuria",
+   "Give a single dose of nitrofurantoin because it concentrates in urine"
+  ],
+  "correct": 2,
+  "rationale": "Fever without source plus pyuria/bacteriuria on a catheterized specimen is a febrile urinary tract infection needing prompt empiric therapy and culture confirmation; bag specimens contaminate and cannot diagnose. Renal-bladder ultrasound is recommended after a first febrile infection in young infants, while voiding cystourethrography is selective rather than routine. Nitrofurantoin does not achieve renal tissue levels and is inappropriate for febrile infection/pyelonephritis."
+ },
+ {
+  "id": "PED-2026-014",
+  "cat": "Pediatrics",
+  "sub": "General Pediatrics",
+  "text": "A 4-year-old boy develops periorbital edema worse in the mornings, generalized edema, frothy urine, weight gain and ascites. Urinalysis shows 4+ protein without blood, serum albumin is low, cholesterol is high, and blood pressure and creatinine are normal. Two weeks later on prednisone he develops fever and diffuse abdominal tenderness. What is the most important concern now?",
+  "options": [
+   "Steroid-induced gastritis; stop prednisone abruptly",
+   "Spontaneous bacterial peritonitis, often pneumococcal; obtain cultures and start empiric antibiotics urgently",
+   "Constipation from edema; give laxatives only",
+   "Relapse is impossible while on steroids, so reassure",
+   "Acute glomerulonephritis; restrict protein and observe"
+  ],
+  "correct": 1,
+  "rationale": "Edema, heavy proteinuria, hypoalbuminemia and hypercholesterolemia without hematuria, hypertension or renal failure is nephrotic syndrome, most often minimal change disease in this age group, treated with corticosteroids. Children with nephrotic syndrome lose immunoglobulin and complement in urine and are at high risk of pneumococcal peritonitis and sepsis; fever with abdominal pain is an emergency. Stopping steroids abruptly risks adrenal insufficiency and relapse."
+ },
+ {
+  "id": "PED-2026-015",
+  "cat": "Pediatrics",
+  "sub": "General Pediatrics",
+  "text": "A 6-year-old boy has palpable purpura over the buttocks and legs, knee and ankle arthralgia, colicky abdominal pain and microscopic hematuria with mild proteinuria. Platelet count and coagulation studies are normal. What is the most appropriate management and follow-up?",
+  "options": [
+   "Start high-dose steroids for all cases and discharge without urine follow-up",
+   "Give platelet transfusion because purpura means thrombocytopenia",
+   "Start antibiotics for meningococcemia despite a well child and normal platelets",
+   "Supportive care with analgesia and hydration, monitor blood pressure and urinalysis for months for nephritis, and evaluate severe abdominal pain for intussusception",
+   "Reassure that renal involvement never occurs after the rash fades"
+  ],
+  "correct": 3,
+  "rationale": "Palpable purpura with normal platelets, arthralgia, abdominal pain and hematuria is IgA vasculitis (Henoch-Schonlein purpura). Most cases are self-limited with supportive care; steroids help severe abdominal or joint pain but do not reliably prevent nephritis. Blood pressure and urine monitoring for at least 6 to 12 months is essential because nephritis can appear later, and severe abdominal pain may be intussusception, often ileoileal. Normal platelets exclude immune thrombocytopenia as the cause of purpura."
+ },
+ {
+  "id": "PED-2026-016",
+  "cat": "Pediatrics",
+  "sub": "General Pediatrics",
+  "text": "A previously healthy 5-year-old girl develops petechiae and bruising 2 weeks after a viral illness. She has no mucosal bleeding, no lymphadenopathy or hepatosplenomegaly, hemoglobin and white cell count are normal, and platelet count is 12 x 10^9/L. What is the most appropriate management?",
+  "options": [
+   "Platelet transfusion to raise the count above 100 x 10^9/L",
+   "Bone marrow biopsy before any observation",
+   "Splenectomy",
+   "Observation with bleeding precautions, avoidance of NSAIDs and intramuscular injections, and hematology follow-up; reserve IVIG or steroids for significant bleeding",
+   "Start chemotherapy for leukemia"
+  ],
+  "correct": 3,
+  "rationale": "Isolated thrombocytopenia in a well child after a viral illness, without organomegaly or other cytopenias, is immune thrombocytopenia. Management is driven by bleeding, not the platelet number alone; most children recover spontaneously. Platelet transfusion is rapidly destroyed and reserved for life-threatening bleeding, bone marrow examination is not routine in a classic presentation, and splenectomy and chemotherapy are inappropriate."
+ },
+ {
+  "id": "PED-2026-017",
+  "cat": "Pediatrics",
+  "sub": "General Pediatrics",
+  "text": "A 4-year-old boy has 3 weeks of fatigue, pallor, intermittent fever, bone pain with refusal to walk, bruising, lymphadenopathy and hepatosplenomegaly. Blood work shows anemia, thrombocytopenia, leukocytosis with blasts on smear, and elevated lactate dehydrogenase. What is the most appropriate next step?",
+  "options": [
+   "Start corticosteroids in the emergency department to shrink lymph nodes before referral",
+   "Give iron supplements and recheck in 3 months",
+   "Urgent pediatric oncology referral, avoid starting steroids before diagnostic bone marrow evaluation unless directed, check electrolytes, uric acid and renal function for tumour lysis risk, and transfuse only as clinically indicated",
+   "Start antibiotics alone and discharge because fever explains all findings",
+   "Perform splenectomy for diagnosis"
+  ],
+  "correct": 2,
+  "rationale": "Pancytopenia-type features with blasts, bone pain, lymphadenopathy and hepatosplenomegaly is acute lymphoblastic leukemia until proven otherwise. Steroids before marrow diagnosis can obscure classification and risk tumour lysis, so urgent oncology involvement comes first, with tumour-lysis labs and supportive care. Iron, antibiotics alone or splenectomy delay diagnosis and add harm."
+ },
+ {
+  "id": "PED-2026-018",
+  "cat": "Pediatrics",
+  "sub": "Pediatric Pulmonology",
+  "text": "A 7-year-old girl with asthma presents with severe wheeze, accessory muscle use, inability to speak in sentences, oxygen saturation 90% on oxygen, and poor response to repeated inhaled salbutamol and ipratropium plus systemic corticosteroid. She is becoming drowsy with a rising carbon dioxide level. What is the most appropriate escalation?",
+  "options": [
+   "Give oral antihistamine and discharge with a spacer",
+   "Give antibiotics as the main therapy because wheeze means pneumonia",
+   "Sedate her to reduce work of breathing without airway support",
+   "Repeat chest radiograph hourly instead of treating",
+   "Intravenous magnesium sulfate, consider intravenous salbutamol or aminophylline in a monitored setting, and prepare for high-dependency care and possible ventilatory support"
+  ],
+  "correct": 4,
+  "rationale": "Severe asthma unresponsive to inhaled bronchodilators, ipratropium and systemic steroids, with drowsiness and hypercapnia, needs escalation: intravenous magnesium, monitored second-line bronchodilator therapy and critical-care involvement with readiness for non-invasive or invasive ventilation. Antihistamines and antibiotics do not treat bronchospasm, and sedation without airway support can precipitate respiratory arrest."
+ },
+ {
+  "id": "PED-2026-019",
+  "cat": "Pediatrics",
+  "sub": "General Pediatrics",
+  "text": "A 10-year-old boy with peanut allergy eats a cookie at school and within minutes develops urticaria, lip swelling, wheeze, stridor and hypotension. What is the most appropriate immediate treatment?",
+  "options": [
+   "Intramuscular epinephrine into the mid-outer thigh, call emergency services, position supine with legs raised if hypotensive, and repeat epinephrine as needed",
+   "Oral antihistamine and observe for 30 minutes",
+   "Inhaled salbutamol alone because wheeze is the main problem",
+   "Intravenous corticosteroid as first-line therapy",
+   "Subcutaneous epinephrine into the arm and discharge once hives fade"
+  ],
+  "correct": 0,
+  "rationale": "Airway, breathing and circulation involvement after allergen exposure is anaphylaxis. Intramuscular epinephrine in the vastus lateralis is the only first-line treatment and should not be delayed for antihistamines, steroids or bronchodilators, which are adjuncts at best. Observation for biphasic reaction, an epinephrine auto-injector prescription, action plan and allergy referral follow."
+ },
+ {
+  "id": "PED-2026-020",
+  "cat": "Pediatrics",
+  "sub": "Pediatric Pulmonology",
+  "text": "A 2-year-old toddler suddenly coughs and chokes while eating peanuts, then seems better but has persistent monophonic wheeze and decreased air entry on the right. Chest radiograph shows right-sided hyperinflation with air trapping. He is stable without stridor. What is the most appropriate management?",
+  "options": [
+   "Discharge because the choking episode resolved",
+   "Rigid bronchoscopy in the operating room for removal, keeping him nil by mouth",
+   "Blind finger sweep and back blows while he is breathing effectively",
+   "Oral steroids and antibiotics for presumed croup",
+   "Flexible bronchoscopy at the bedside without anesthesia planning"
+  ],
+  "correct": 1,
+  "rationale": "Sudden choking followed by unilateral wheeze and air trapping is foreign body aspiration, classically right main bronchus. Rigid bronchoscopy under general anesthesia is diagnostic and therapeutic and controls the airway. Apparent improvement is common and dangerous to trust; blind sweeps can push the object deeper, and steroids or antibiotics do not remove an obstructing peanut, which also causes chemical inflammation."
+ },
+ {
+  "id": "PED-2026-021",
+  "cat": "Pediatrics",
+  "sub": "General Pediatrics",
+  "text": "A 4-month-old non-mobile infant presents with irritability, vomiting and a bulging fontanelle. Imaging shows subdural hemorrhages of differing ages, retinal hemorrhages are present, and skeletal survey later shows posterior rib fractures. Parents give changing explanations inconsistent with the injuries. What is the most appropriate action?",
+  "options": [
+   "Accept the explanation of a short fall from a couch and discharge",
+   "Wait for proof beyond reasonable doubt before reporting",
+   "Order genetic testing only and take no protective action",
+   "Document nothing to avoid biasing the family",
+   "Report suspected child abuse to child protection services as required by law, admit for medical stabilization and full evaluation, involve social work and ophthalmology, and do not confront parents accusatorially"
+  ],
+  "correct": 4,
+  "rationale": "Subdural and retinal hemorrhages with posterior rib fractures in a non-mobile infant and inconsistent history is abusive head trauma until proven otherwise. Physicians in Canada must report suspected child abuse to child protection authorities; certainty is not required. Medical stabilization, skeletal survey, ophthalmology, social work and careful documentation proceed in parallel. A short household fall does not explain this injury pattern."
+ },
+ {
+  "id": "PED-2026-022",
+  "cat": "Pediatrics",
+  "sub": "Growth & Development",
+  "text": "Parents of a 24-month-old boy report he had about 10 words at 15 months but now uses none, avoids eye contact, lines up toys repetitively, and does not respond consistently to his name. Hearing has not been tested. Growth and neurologic examination are otherwise normal. What is the most appropriate next step?",
+  "options": [
+   "Reassure the parents that boys talk late and review at age 4",
+   "Arrange formal audiology, standardized developmental/autism screening, and referral to developmental pediatrics and early intervention without waiting for a definitive diagnosis",
+   "Order brain MRI and genetic testing before any developmental referral",
+   "Start risperidone for repetitive behaviours",
+   "Advise removing all toys he lines up as behaviour therapy"
+  ],
+  "correct": 1,
+  "rationale": "Language regression, poor eye contact, repetitive play and inconsistent response to name raise concern for autism spectrum disorder, but hearing loss must always be excluded. Early intervention improves outcomes and should not wait for every test or a final label; standardized screening and developmental referral proceed alongside audiology. Reassurance until age 4 loses the early-intervention window, MRI is not first-line without focal signs, and medication does not treat core features in a toddler."
+ },
+ {
+  "id": "PED-2026-023",
+  "cat": "Pediatrics",
+  "sub": "General Pediatrics",
+  "text": "A 12-month-old girl with egg allergy that caused hives is due for her first measles-mumps-rubella vaccine. She is otherwise well, has no immunodeficiency, and had no reaction to prior vaccines. Her parents ask whether egg allergy prevents vaccination. What is the most appropriate advice in Canada?",
+  "options": [
+   "MMR is contraindicated for life because it is grown in eggs",
+   "Give half a dose now and half in one month",
+   "Delay MMR until school entry",
+   "Give MMR in the usual setting with routine post-vaccination observation; egg allergy, even severe, is not a contraindication to MMR",
+   "Give immunoglobulin instead of vaccine"
+  ],
+  "correct": 3,
+  "rationale": "MMR vaccine is produced in chick embryo fibroblast culture and contains negligible egg protein; Canadian guidance states egg allergy, including anaphylaxis to egg, is not a contraindication and no special precautions beyond routine observation are needed. Splitting doses, delaying to school age or substituting immunoglobulin leaves the child unprotected against measles, which is far riskier."
+ },
+ {
+  "id": "PED-2026-024",
+  "cat": "Pediatrics",
+  "sub": "General Pediatrics",
+  "text": "A 15-year-old girl in Canada asks her family physician for contraception and sexually transmitted infection testing, and begs that her parents not be told. She demonstrates understanding of options, risks and benefits, has a consensual partner of similar age, and there are no concerns for coercion, exploitation or safety. What is the most appropriate approach?",
+  "options": [
+   "Refuse contraception until a parent consents in all cases",
+   "Inform her parents immediately because she is under 18",
+   "Provide confidential care if she is capable of consenting, encourage but do not require parental involvement, screen for safety and sexually transmitted infections, and document capacity assessment",
+   "Provide contraception but refuse STI testing without parental consent",
+   "Report the consensual relationship to police automatically"
+  ],
+  "correct": 2,
+  "rationale": "In Canada, a capable mature minor can consent to health care, including contraception and STI testing, and confidentiality should be maintained with encouragement of trusted-adult involvement. Capacity is decision-specific, not a fixed age of 18. Disclosure without consent, refusal of care or automatic police reporting for a consensual similar-age relationship would breach trust and deter care; coercion, exploitation or significant age/power imbalance would change the analysis and trigger protection duties."
+ },
+ {
+  "id": "PED-2026-025",
+  "cat": "Pediatrics",
+  "sub": "General Pediatrics",
+  "text": "A 6-year-old boy with sickle cell disease presents with fever 39°C, cough, chest pain, tachypnea and oxygen saturation 91% in room air. Chest radiograph shows a new infiltrate. Hemoglobin is below his baseline. What is the most appropriate management?",
+  "options": [
+   "Admit, give oxygen, broad-spectrum antibiotics promptly after cultures, analgesia, incentive spirometry, cautious hydration, and involve hematology regarding transfusion",
+   "Oral analgesia at home because pain crises are expected",
+   "Give high-volume intravenous fluids rapidly to dilute sickle cells",
+   "Withhold antibiotics until culture results because fever is from pain",
+   "Start hydroxyurea as the only acute therapy and discharge"
+  ],
+  "correct": 0,
+  "rationale": "Fever with respiratory symptoms, hypoxemia and a new infiltrate in sickle cell disease is acute chest syndrome, a leading cause of death, often triggered by infection or vaso-occlusion. It needs admission, oxygen, prompt antibiotics, analgesia that permits deep breathing, incentive spirometry and hematology input on simple versus exchange transfusion. Aggressive fluids can worsen pulmonary edema, and hydroxyurea is long-term disease modification, not acute rescue."
  }
 ]
