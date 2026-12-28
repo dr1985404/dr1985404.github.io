@@ -238,104 +238,6 @@
   "rationale": "Patient autonomy allows informed patients to make their own choices."
  },
  {
-  "id": "PED054",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Gastroenterology",
-  "text": "A child with type 1 diabetes presents with vomiting, abdominal pain, deep breathing, and dehydration. What is the most likely diagnosis?",
-  "options": [
-   "Gastroenteritis",
-   "Asthma exacerbation",
-   "Appendicitis",
-   "Diabetic ketoacidosis"
-  ],
-  "correct": 3,
-  "rationale": "Vomiting, abdominal pain, dehydration, and Kussmaul breathing suggest diabetic ketoacidosis."
- },
- {
-  "id": "PED055",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Infectious Disease",
-  "text": "A child presents with fever, cracked lips, conjunctivitis, cervical lymphadenopathy, and swollen hands. What complication is most feared?",
-  "options": [
-   "Coronary artery aneurysm",
-   "Pulmonary fibrosis",
-   "Renal failure",
-   "Meningitis"
-  ],
-  "correct": 0,
-  "rationale": "Kawasaki disease can cause coronary artery aneurysms if untreated."
- },
- {
-  "id": "PED056",
-  "cat": "Pediatrics",
-  "sub": "Neonatology",
-  "text": "A 6-week-old infant has forceful non-bilious vomiting after feeds and a palpable olive-shaped mass in the abdomen. What is the diagnosis?",
-  "options": [
-   "Intussusception",
-   "Gastroenteritis",
-   "Malrotation",
-   "Pyloric stenosis"
-  ],
-  "correct": 3,
-  "rationale": "Projectile non-bilious vomiting with an olive mass is classic for pyloric stenosis."
- },
- {
-  "id": "PED057",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "A 5-year-old child develops sudden facial droop on one side but can close the eye incompletely. What is the most likely diagnosis?",
-  "options": [
-   "Epilepsy",
-   "Stroke",
-   "Meningitis",
-   "Bell palsy"
-  ],
-  "correct": 3,
-  "rationale": "Peripheral facial weakness with incomplete eye closure suggests Bell palsy."
- },
- {
-  "id": "PED059",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "A 4-year-old presents with vesicular rash in different stages of healing. What is the most likely diagnosis?",
-  "options": [
-   "Scarlet fever",
-   "Measles",
-   "Varicella",
-   "Rubella"
-  ],
-  "correct": 2,
-  "rationale": "Lesions in different stages are typical of varicella."
- },
- {
-  "id": "PED060",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Pulmonology",
-  "text": "A child suddenly begins choking while playing and now has unilateral wheeze. What should be suspected?",
-  "options": [
-   "Croup",
-   "Bronchiolitis",
-   "Foreign body aspiration",
-   "Asthma"
-  ],
-  "correct": 2,
-  "rationale": "Sudden onset choking with unilateral wheeze suggests foreign body aspiration."
- },
- {
-  "id": "PED061",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "A child presents with periorbital edema, frothy urine, and heavy proteinuria. What is the most likely diagnosis?",
-  "options": [
-   "Diabetes",
-   "UTI",
-   "Nephritic syndrome",
-   "Nephrotic syndrome"
-  ],
-  "correct": 3,
-  "rationale": "Edema with heavy proteinuria suggests nephrotic syndrome."
- },
- {
   "id": "PED062",
   "cat": "Pediatrics",
   "sub": "General Pediatrics",
@@ -348,48 +250,6 @@
   ],
   "correct": 0,
   "rationale": "Isolated thrombocytopenia after viral illness is classic for ITP."
- },
- {
-  "id": "PED063",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Cardiology",
-  "text": "A child has a harsh holosystolic murmur at the left lower sternal border. What is the most likely diagnosis?",
-  "options": [
-   "Atrial septal defect",
-   "Coarctation of the aorta",
-   "Patent ductus arteriosus",
-   "Ventricular septal defect"
-  ],
-  "correct": 3,
-  "rationale": "A harsh holosystolic murmur at the left lower sternal border suggests VSD."
- },
- {
-  "id": "PED065",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Infectious Disease",
-  "text": "A limping child has hip pain and limited abduction. Fever is absent. What diagnosis should be considered first?",
-  "options": [
-   "Transient synovitis",
-   "Appendicitis",
-   "Otitis media",
-   "Nephrotic syndrome"
-  ],
-  "correct": 0,
-  "rationale": "Hip pain with limp and limited motion without fever often suggests transient synovitis."
- },
- {
-  "id": "PED066",
-  "cat": "Pediatrics",
-  "sub": "Neonatology",
-  "text": "A child with fever, refusal to bear weight, and severe hip pain should be evaluated urgently for:",
-  "options": [
-   "Transient synovitis",
-   "Septic arthritis",
-   "Growing pains",
-   "Osgood-Schlatter disease"
-  ],
-  "correct": 1,
-  "rationale": "Fever with inability to bear weight raises concern for septic arthritis."
  },
  {
   "id": "PED067",
@@ -13305,5 +13165,380 @@
   ],
   "correct": 0,
   "rationale": "Stable typical angina without acute features needs risk-stratified non-invasive evaluation (coronary CTA is favoured for many intermediate-risk patients without known CAD; functional testing is an alternative) plus secondary-prevention style therapy: antiplatelet, high-intensity statin, anti-anginals and aggressive risk-factor control. Negative troponin excludes infarction, not obstructive coronary disease; emergent angiography is for unstable/high-risk presentations."
+ },
+ {
+  "id": "OBG-2026-001",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Pregnancy Complications",
+  "text": "A 29-year-old woman at 6 weeks by last menstrual period has light spotting and mild unilateral pelvic pain. She is hemodynamically stable with no peritoneal signs. Beta-hCG is 2,400 IU/L, hemoglobin and liver and renal function are normal, and transvaginal ultrasound shows a 2.6 cm unruptured tubal mass with no fetal cardiac activity and no significant free fluid. She has no immunodeficiency, peptic ulcer disease, or breastfeeding, understands follow-up, and can return urgently. What is the most appropriate management?",
+  "options": [
+   "Immediate salpingectomy because any tubal pregnancy requires surgery",
+   "Expectant management with no follow-up because she is pain-free at triage",
+   "Single-dose intramuscular methotrexate with serial beta-hCG follow-up and explicit rupture precautions",
+   "Uterine curettage as definitive treatment for the tubal mass",
+   "Oral methotrexate at home without laboratory monitoring"
+  ],
+  "correct": 2,
+  "rationale": "She meets favourable criteria for single-dose methotrexate: stable, unruptured, small mass under 3.5 cm, no cardiac activity, relatively low beta-hCG, normal organ function, no contraindications, and reliable follow-up. Beta-hCG is rechecked on days 4 and 7, expecting at least a 15% fall between those days, with surgery if pain worsens, rupture is suspected, or hCG plateaus. Surgery is reserved for rupture, instability, contraindications, or failed medical therapy, and is not mandatory here. Expectant care without follow-up risks rupture, curettage does not treat a tubal implantation, and oral methotrexate without monitoring is unsafe and not standard."
+ },
+ {
+  "id": "OBG-2026-002",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Pregnancy Complications",
+  "text": "A 34-year-old primigravida at 34 weeks and 2 days has blood pressure 168/112 mmHg repeated after 15 minutes, severe headache, visual scotomata, epigastric pain, platelets 82 x 10^9/L, AST three times the upper limit of normal, and creatinine 118 micromol/L. Fetal heart tracing is reassuring. She has received one dose of betamethasone. What is the most appropriate next step?",
+  "options": [
+   "Magnesium sulfate seizure prophylaxis, acute antihypertensive therapy, and expedited delivery planning",
+   "Discharge home on oral labetalol with review in one week",
+   "Delay delivery for a full 7 days to complete fetal lung maturity regardless of maternal status",
+   "Give sublingual nifedipine and restrict fluids aggressively without monitoring",
+   "Perform amniocentesis for fetal lung maturity before any treatment"
+  ],
+  "correct": 0,
+  "rationale": "This is preeclampsia with severe features: severe hypertension, cerebral and visual symptoms, epigastric pain, thrombocytopenia, transaminitis, and renal dysfunction. At or beyond 34 weeks, severe features mandate delivery after maternal stabilization rather than prolonged expectant care. Magnesium sulfate prevents eclamptic seizures, and severe hypertension is treated promptly with agents such as labetalol, hydralazine, or immediate-release oral nifedipine under monitoring. Discharge is dangerous, waiting a week risks eclampsia, stroke, abruption, and HELLP progression, sublingual nifedipine can cause precipitous hypotension, and amniocentesis must not delay stabilization and delivery."
+ },
+ {
+  "id": "OBG-2026-003",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Normal Pregnancy & Prenatal Care",
+  "text": "A 36-year-old woman at 11 weeks has chronic hypertension, pregestational type 2 diabetes, and a prior pregnancy complicated by preeclampsia with delivery at 33 weeks. Blood pressure is controlled, urine protein is absent, and she has no aspirin allergy or bleeding disorder. Which preventive measure is most appropriate in Canada?",
+  "options": [
+   "No prophylaxis because aspirin only works after hypertension develops",
+   "Low-dose aspirin, commonly 162 mg orally at bedtime, started before 16 weeks and continued until delivery planning near term",
+   "Calcium supplementation alone instead of any antiplatelet therapy",
+   "Full anticoagulation with therapeutic low-molecular-weight heparin throughout pregnancy",
+   "Vitamin C and vitamin E to prevent endothelial injury"
+  ],
+  "correct": 1,
+  "rationale": "Prior early preeclampsia, chronic hypertension, and pregestational diabetes place her at high risk. Canadian guidance supports low-dose aspirin started before 16 weeks, ideally in the evening; 162 mg at bedtime is commonly used in Canada for high-risk patients, with stopping planned around delivery according to local protocol. Waiting until hypertension develops loses the preventive window. Calcium helps mainly when dietary intake is low and does not replace aspirin in this high-risk patient. Therapeutic heparin is not preeclampsia prophylaxis and adds bleeding risk, and antioxidant vitamins do not prevent preeclampsia."
+ },
+ {
+  "id": "OBG-2026-004",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Normal Pregnancy & Prenatal Care",
+  "text": "A 31-year-old woman at 26 weeks has a 50 g glucose challenge test result of 9.4 mmol/L one hour after the load. A subsequent 75 g oral glucose tolerance test shows fasting 5.4 mmol/L, one-hour 9.8 mmol/L, and two-hour 8.4 mmol/L. She feels well. How should these results be interpreted under Diabetes Canada criteria?",
+  "options": [
+   "Normal, because all three values must be abnormal to diagnose gestational diabetes",
+   "Overt diabetes in pregnancy requiring immediate insulin regardless of symptoms",
+   "Impaired glucose tolerance only, with repeat testing postpartum and no pregnancy management",
+   "Normal, because the 50 g challenge was below 11.1 mmol/L",
+   "Gestational diabetes, because the fasting value meets the diagnostic threshold on the 75 g test"
+  ],
+  "correct": 4,
+  "rationale": "In the preferred two-step Canadian approach, a 50 g challenge of 7.8 to 11.0 mmol/L prompts a 75 g oral glucose tolerance test, while 11.1 mmol/L or higher diagnoses gestational diabetes directly. On the 75 g test, one abnormal value is enough: fasting at least 5.3, one-hour at least 10.6, or two-hour at least 9.0 mmol/L. Her fasting 5.4 mmol/L therefore diagnoses gestational diabetes needing nutrition therapy, glucose monitoring, and escalation if targets are not met. It is not overt diabetes, which uses higher non-pregnancy thresholds, and it must not be deferred until postpartum."
+ },
+ {
+  "id": "OBG-2026-005",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Pregnancy Complications",
+  "text": "A 33-year-old woman at 31 weeks presents with painless bright-red vaginal bleeding that has now slowed. She is hemodynamically stable, the uterus is soft and non-tender, fetal heart rate is reassuring, and ultrasound shows a complete placenta previa covering the internal os. Hemoglobin is stable and she is Rh(D) positive. What is the most appropriate management?",
+  "options": [
+   "Digital vaginal examination to assess cervical dilation before ultrasound review",
+   "Immediate cesarean delivery despite stability and a reassuring fetus at 31 weeks",
+   "Discharge home with instructions to return only if contractions begin",
+   "Admission, continuous maternal and fetal monitoring, large-bore access, blood availability, antenatal corticosteroids, and avoidance of digital vaginal examination",
+   "Induction of labour with oxytocin to deliver vaginally before further bleeding"
+  ],
+  "correct": 3,
+  "rationale": "Painless bleeding with a complete previa requires admission, resuscitation readiness, fetal monitoring, blood group and crossmatch, corticosteroids for fetal lung maturity, and pelvic rest, while avoiding digital vaginal examination that can provoke major hemorrhage. A speculum examination may be considered cautiously in selected stable patients, but digital examination is avoided until placental location is known and is inappropriate here. Immediate cesarean is for uncontrolled bleeding, instability, or fetal compromise; a stable 31-week patient is managed expectantly with planned cesarean if previa persists. Discharge and vaginal induction are unsafe with a placenta covering the os."
+ },
+ {
+  "id": "OBG-2026-006",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Pregnancy Complications",
+  "text": "A 38-year-old woman at 36 weeks with chronic hypertension presents with sudden severe constant abdominal pain, a tense tender uterus, dark vaginal bleeding, blood pressure 92/58 mmHg, pulse 124, and a category III fetal heart tracing. Fibrinogen is 0.9 g/L, platelets are falling, and oozing is noted at venipuncture sites. What is the most appropriate management?",
+  "options": [
+   "Tocolysis and expectant management to gain fetal maturity",
+   "Immediate resuscitation with blood products including fibrinogen replacement and urgent delivery, usually by cesarean",
+   "Reassurance because visible bleeding is modest relative to pain",
+   "Oxytocin induction over 24 hours without correcting coagulopathy",
+   "Magnesium sulfate as primary therapy for uterine tenderness"
+  ],
+  "correct": 1,
+  "rationale": "Painful bleeding, a tense tender uterus, maternal instability, fetal compromise, and low fibrinogen indicate placental abruption with disseminated intravascular coagulation. Concealed hemorrhage can greatly exceed visible loss. Management is simultaneous maternal resuscitation, large-bore access, type and crossmatch, balanced blood products with early fibrinogen replacement, correction of coagulopathy, and urgent delivery, usually cesarean given fetal distress and instability. Tocolysis, reassurance, or slow induction delays definitive treatment and worsens maternal and fetal outcomes. Magnesium does not treat abruption or coagulopathy."
+ },
+ {
+  "id": "OBG-2026-007",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Pregnancy Complications",
+  "text": "A 27-year-old woman at 29 weeks has confirmed preterm prelabour rupture of membranes with clear fluid, no contractions, no fever, no uterine tenderness, and a reassuring fetal tracing. Group B streptococcus status is unknown. What is the most appropriate inpatient plan?",
+  "options": [
+   "Immediate induction because membranes are ruptured at any gestation",
+   "Prolonged tocolysis for two weeks as the main therapy, without antibiotics",
+   "Digital cervical examinations every four hours to track dilation",
+   "Latency antibiotics, antenatal corticosteroids, magnesium sulfate for fetal neuroprotection if preterm birth is anticipated, fetal surveillance, and avoidance of digital vaginal examinations",
+   "Discharge home because she is afebrile and not contracting"
+  ],
+  "correct": 3,
+  "rationale": "At 29 weeks without infection, abruption, or fetal compromise, expectant inpatient management prolongs latency and improves neonatal outcomes. Latency antibiotics, corticosteroids, magnesium for fetal neuroprotection when birth is anticipated at early preterm gestation, and close surveillance for chorioamnionitis and fetal compromise are standard. Digital examinations increase infection risk and are avoided; sterile speculum assessment is used when needed. Immediate delivery is indicated for chorioamnionitis, abruption, advanced labour, or fetal compromise, not for uncomplicated PPROM at 29 weeks. Prolonged tocolysis is not primary therapy, and discharge is unsafe."
+ },
+ {
+  "id": "OBG-2026-008",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Labour & Delivery",
+  "text": "A 30-year-old woman in active labour at 39 weeks had a positive group B streptococcus rectovaginal screen at 36 weeks. She reports prior anaphylaxis to penicillin with airway swelling. The isolate's clindamycin susceptibility is unknown. She has no fever. What intrapartum antibiotic prophylaxis is most appropriate?",
+  "options": [
+   "Vancomycin intravenously, dosed by weight and renal function, started as early as possible in labour",
+   "No prophylaxis because she is afebrile",
+   "Oral amoxicillin because cross-reactivity is negligible in labour",
+   "Cefazolin despite a history of penicillin anaphylaxis",
+   "Clindamycin without susceptibility testing"
+  ],
+  "correct": 0,
+  "rationale": "A positive screen requires intrapartum prophylaxis to reduce early-onset neonatal group B streptococcal disease, ideally at least four hours before delivery, regardless of fever. Penicillin G is first-line, and cefazolin suits low-risk penicillin allergy, but a history of anaphylaxis makes beta-lactams unsafe without specialist assessment. Clindamycin is used only when susceptibility is proven because resistance is common. With high-risk allergy and unknown susceptibility, weight-based intravenous vancomycin is the recommended alternative. Oral therapy does not achieve reliable intrapartum levels for prophylaxis."
+ },
+ {
+  "id": "OBG-2026-009",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Labour & Delivery",
+  "text": "Minutes after vaginal delivery, a 32-year-old woman has brisk bleeding estimated at 1,100 mL, a soft boggy uterus, blood pressure 96/60 mmHg, and pulse 118. The placenta is delivered and appears complete, and no major laceration is seen. Oxytocin infusion and uterine massage have begun. What additional step is most appropriate now?",
+  "options": [
+   "Wait one hour to see whether bleeding stops spontaneously",
+   "Give prophylactic antibiotics as the primary hemostatic therapy",
+   "Pack the vagina and discharge to postpartum ward for observation",
+   "Restrict intravenous fluids to avoid diluting clotting factors while hypotensive",
+   "Give tranexamic acid 1 g intravenously as soon as possible and within three hours of birth, while escalating uterotonics, resuscitation, and blood-product readiness"
+  ],
+  "correct": 4,
+  "rationale": "Uterine atony is the leading cause of postpartum hemorrhage. Alongside massage, oxytocin, additional uterotonics as indicated, large-bore access, laboratory studies, and blood availability, tranexamic acid 1 g intravenously reduces death from bleeding when given early, ideally within one hour and no later than three hours after birth. Waiting risks shock and coagulopathy. Antibiotics do not stop atonic bleeding, packing without correcting atony and resuscitating is inadequate, and withholding fluids from a hypotensive bleeding patient worsens perfusion; balanced resuscitation and early blood products are guided by ongoing loss and physiology."
+ },
+ {
+  "id": "OBG-2026-010",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Labour & Delivery",
+  "text": "After delivery of the fetal head, the shoulders do not deliver with gentle traction and the head retracts against the perineum. The mother has an epidural, the bladder is empty, and help has been called. What is the most appropriate immediate maneuver sequence?",
+  "options": [
+   "Strong fundal pressure combined with forceful downward traction on the head",
+   "Immediate cesarean delivery without attempting vaginal maneuvers",
+   "McRoberts positioning with hyperflexion of the maternal hips plus suprapubic pressure, avoiding fundal pressure",
+   "Oxytocin bolus to increase contraction strength against the impacted shoulder",
+   "Episiotomy alone as the definitive treatment for bony impaction"
+  ],
+  "correct": 2,
+  "rationale": "Shoulder dystocia is a bony impaction of the anterior shoulder behind the pubic symphysis. First-line maneuvers are McRoberts positioning and suprapubic pressure, with gentle traction only, followed by internal rotational maneuvers or delivery of the posterior arm if needed, while documenting timing and calling for neonatal and anesthesia help. Fundal pressure worsens impaction and risks uterine rupture and fetal injury, and forceful traction risks brachial plexus injury. Cesarean after the head is delivered is not the immediate route, oxytocin does not relieve impaction, and episiotomy does not solve a bony obstruction, though it may aid access for internal maneuvers."
+ },
+ {
+  "id": "OBG-2026-011",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Normal Pregnancy & Prenatal Care",
+  "text": "An Rh(D)-negative woman with a negative antibody screen delivers an Rh(D)-positive infant after a traumatic delivery. Kleihauer-Betke testing estimates fetomaternal hemorrhage of 45 mL of fetal whole blood. She received routine antenatal Rh(D) immune globulin at 28 weeks. What is most appropriate postpartum?",
+  "options": [
+   "Rh(D) immune globulin dosed to cover the estimated fetomaternal hemorrhage, given within 72 hours, with additional vials beyond the standard dose",
+   "No further immune globulin because the 28-week dose covers delivery",
+   "One standard 300 microgram dose only, regardless of hemorrhage volume",
+   "Transfuse Rh(D)-positive blood to neutralize fetal cells",
+   "Delay immune globulin until the six-week postpartum visit"
+  ],
+  "correct": 0,
+  "rationale": "An unsensitized Rh(D)-negative mother of an Rh(D)-positive infant needs postpartum Rh(D) immune globulin within 72 hours, in addition to routine antenatal prophylaxis. A standard 300 microgram vial covers about 30 mL of fetal whole blood, so an estimated 45 mL hemorrhage requires additional dosing calculated from the Kleihauer-Betke result, often rounded up with an extra vial per local protocol. One vial alone would under-dose her and risk alloimmunization affecting future pregnancies. Transfusion does not prevent sensitization, and waiting six weeks misses the effective window."
+ },
+ {
+  "id": "OBG-2026-012",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Normal Pregnancy & Prenatal Care",
+  "text": "A 39-year-old woman at 12 weeks has cell-free DNA screening reported as high risk for trisomy 21. Ultrasound shows no major anomaly. She asks whether this confirms Down syndrome and whether she can make irreversible decisions based on it. What is the most appropriate counselling and next step?",
+  "options": [
+   "Confirm the diagnosis, because cell-free DNA testing is diagnostic",
+   "Reassure her that a normal ultrasound excludes trisomy 21",
+   "Repeat cell-free DNA testing in four weeks as confirmation",
+   "Order maternal serum alpha-fetoprotein to confirm trisomy 21",
+   "Offer diagnostic testing with chorionic villus sampling or amniocentesis, explaining that cell-free DNA is a screening test with false positives"
+  ],
+  "correct": 4,
+  "rationale": "Cell-free DNA, or non-invasive prenatal testing, is a highly sensitive screening test, not a diagnostic test. Positive results require confirmation with chorionic villus sampling or amniocentesis before irreversible decisions, with counselling about procedure-related loss, timing, and the possibility of confined placental mosaicism or other causes of false positives. A normal ultrasound does not exclude trisomy 21. Repeating the same screening test does not confirm the result, and alpha-fetoprotein screens mainly for open neural tube defects and does not diagnose trisomy 21."
+ },
+ {
+  "id": "OBG-2026-013",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Normal Pregnancy & Prenatal Care",
+  "text": "A 28-year-old woman planning pregnancy had a prior child with an open neural tube defect. She takes no antiseizure medication and has no diabetes. She asks about folic acid. What supplementation is most appropriate?",
+  "options": [
+   "No folic acid, because neural tube defects are purely genetic",
+   "Folic acid 0.4 mg daily starting after the first trimester",
+   "High-dose folic acid, commonly 5 mg daily in Canada, starting at least three months before conception through the first 12 weeks, then standard prenatal dosing",
+   "Folic acid only on the days she remembers, starting at the positive pregnancy test",
+   "Vitamin A supplementation instead of folate"
+  ],
+  "correct": 2,
+  "rationale": "A prior pregnancy affected by a neural tube defect confers high recurrence risk, and high-dose folic acid substantially reduces recurrence. Canadian practice commonly uses 5 mg daily beginning at least three months before conception and continuing through 12 weeks, after which a standard prenatal supplement containing 0.4 to 1 mg folic acid continues. Starting after the first trimester misses neural tube closure, which occurs by about 28 days after conception. Low-dose folate alone is insufficient for this high-risk history, and excess vitamin A is teratogenic, not protective."
+ },
+ {
+  "id": "OBG-2026-014",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Normal Pregnancy & Prenatal Care",
+  "text": "A healthy 30-year-old woman at 28 weeks in October has no record of tetanus-diphtheria-pertussis vaccination in this pregnancy and has not had this season's influenza vaccine. She is non-immune to rubella. Which immunization plan is most appropriate?",
+  "options": [
+   "Defer all vaccines until after delivery to avoid fetal exposure",
+   "Give Tdap now and inactivated influenza vaccine, and defer MMR until postpartum",
+   "Give MMR now because rubella risk outweighs live-vaccine concerns",
+   "Give live intranasal influenza vaccine and varicella vaccine now",
+   "Give Tdap only if a pertussis outbreak is declared in her community"
+  ],
+  "correct": 1,
+  "rationale": "Tdap is recommended in every pregnancy, ideally between 27 and 32 weeks, to protect the newborn against pertussis through transplacental antibody transfer. Inactivated influenza vaccine is recommended in pregnancy because influenza carries higher maternal morbidity and vaccination also protects the infant. Live vaccines such as MMR, varicella, and live intranasal influenza vaccine are avoided in pregnancy; rubella non-immunity is addressed with MMR postpartum, with advice to avoid pregnancy for about one month after that dose. Deferring Tdap and influenza vaccine leaves mother and newborn unprotected."
+ },
+ {
+  "id": "OBG-2026-015",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Benign Gynecology",
+  "text": "A 47-year-old woman with obesity and type 2 diabetes reports eight months of heavy, irregular menstrual bleeding with intermenstrual spotting. Pregnancy test is negative, thyroid function and prolactin are normal, and pelvic ultrasound shows a thickened heterogeneous endometrium without a discrete polyp. Hemoglobin is 104 g/L. What is the most appropriate next diagnostic step?",
+  "options": [
+   "Reassure her that perimenopause explains all bleeding and review in a year",
+   "Combined oral contraceptives without any tissue diagnosis",
+   "Hysterectomy as the first diagnostic step",
+   "Endometrial sampling for histology, alongside iron studies and management of blood loss",
+   "Cervical cytology alone to exclude endometrial disease"
+  ],
+  "correct": 3,
+  "rationale": "Abnormal uterine bleeding after age 45, especially with obesity, diabetes, irregular cycles suggesting chronic anovulation, and intermenstrual bleeding, requires endometrial sampling to exclude hyperplasia and carcinoma, using the PALM-COEIN framework to consider structural and non-structural causes. Reassurance risks missing malignancy. Hormonal therapy may later control bleeding but must not precede tissue diagnosis in this risk profile. Hysterectomy is treatment, not a first diagnostic step, and cervical cytology screens the cervix, not the endometrium. Iron deficiency from chronic loss also needs treatment."
+ },
+ {
+  "id": "OBG-2026-016",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Benign Gynecology",
+  "text": "A 26-year-old woman has severe dysmenorrhea, deep dyspareunia, and chronic pelvic pain, with normal examination and transvaginal ultrasound. She is not seeking pregnancy. Non-steroidal anti-inflammatory drugs alone give inadequate relief, and she has no contraindication to hormonal therapy. What is the most appropriate next step?",
+  "options": [
+   "Insist on diagnostic laparoscopy before any treatment can begin",
+   "Opioid therapy as first-line long-term management",
+   "Hysterectomy with bilateral oophorectomy as initial therapy",
+   "Empiric hormonal suppression, such as continuous combined hormonal contraception or a progestin, with pain management and follow-up",
+   "Reassurance that normal ultrasound excludes endometriosis"
+  ],
+  "correct": 3,
+  "rationale": "Endometriosis can be diagnosed clinically, and normal ultrasound does not exclude superficial disease. In a patient not seeking pregnancy, empiric hormonal suppression with continuous combined hormonal contraception or progestin therapy, plus non-steroidal anti-inflammatory drugs and multidisciplinary pain care, is appropriate first-line management. Laparoscopy is reserved for diagnostic uncertainty, failure of medical therapy, suspicious masses, or infertility contexts, and is not a prerequisite for treatment. Long-term opioids are not first-line for chronic pelvic pain, and definitive surgery is disproportionate as initial therapy in a 26-year-old."
+ },
+ {
+  "id": "OBG-2026-017",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Reproductive Endocrinology & Infertility",
+  "text": "A 29-year-old woman with polycystic ovary syndrome, body mass index 32, irregular cycles every 45 to 90 days, and hirsutism wishes to conceive. Her partner's semen analysis is normal, and tubal patency is documented. Fasting glucose is in the impaired range. What is the most appropriate fertility and health plan?",
+  "options": [
+   "Clomiphene as the preferred first-line ovulation induction agent, with no metabolic follow-up",
+   "Combined oral contraceptives to regulate cycles while trying to conceive",
+   "Letrozole for ovulation induction, with lifestyle measures and screening for diabetes, lipids, blood pressure, and mood and sleep disorders",
+   "Immediate in vitro fertilization without attempting ovulation induction",
+   "Metformin alone as the primary fertility treatment"
+  ],
+  "correct": 2,
+  "rationale": "Letrozole is first-line ovulation induction in polycystic ovary syndrome, with higher live-birth rates than clomiphene. Care also requires metabolic and psychological screening, because PCOS carries increased risks of type 2 diabetes, dyslipidemia, hypertension, depression, and sleep apnea, plus folic acid and weight and lifestyle support. Combined contraceptives prevent conception and are used only when pregnancy is not desired. In vitro fertilization is not the first step when ovulation induction is feasible and tubes and semen are normal. Metformin may help metabolic features but is not the primary fertility agent."
+ },
+ {
+  "id": "OBG-2026-018",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Reproductive Endocrinology & Infertility",
+  "text": "A 36-year-old woman and her 38-year-old partner have had regular unprotected intercourse for seven months without conception. Cycles are regular, and neither has known medical problems. What is the most appropriate next step?",
+  "options": [
+   "Reassure them to try for a full two years before any testing",
+   "Start letrozole immediately without any investigation",
+   "Order only female testing, because male factor is rare",
+   "Recommend donor gametes as the first step",
+   "Begin infertility evaluation now, including semen analysis, ovulation assessment, ovarian reserve testing as indicated, and tubal evaluation, with referral"
+  ],
+  "correct": 4,
+  "rationale": "Infertility evaluation begins after 12 months of trying when the woman is under 35, after six months at age 35 or older, and promptly over age 40 or with known risk factors. At 36 with seven months of trying, evaluation is due now because age-related decline makes delay costly. Semen analysis is essential early, as male factor contributes to a large share of cases, alongside ovulation, ovarian reserve, uterine, and tubal assessment. Empiric ovulation induction without diagnosis, female-only testing, two-year reassurance, and donor gametes are all inappropriate first steps."
+ },
+ {
+  "id": "OBG-2026-019",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "General Obstetrics & Gynecology",
+  "text": "A 32-year-old woman with migraine with visual aura, occurring twice monthly, requests contraception. Blood pressure is 118/74 mmHg, she does not smoke, and she prefers a highly effective reversible method. Which option is most appropriate?",
+  "options": [
+   "Copper intrauterine device or a progestin-only method, avoiding estrogen-containing contraception",
+   "Combined oral contraceptive with the lowest available estrogen dose",
+   "Combined contraceptive patch, because transdermal estrogen avoids stroke risk",
+   "Estrogen-containing contraception only during aura-free weeks",
+   "No contraception until neurology clears estrogen use"
+  ],
+  "correct": 0,
+  "rationale": "Migraine with aura makes estrogen-containing contraception unacceptable because of increased ischemic stroke risk, regardless of estrogen dose or route. Copper intrauterine devices and progestin-only methods, including levonorgestrel intrauterine systems, implants, and progestin-only pills, provide highly effective contraception without that estrogen risk. The patch still delivers systemic estrogen and may have higher exposure than pills. Timing estrogen around auras does not make it safe, and she does not need to remain without contraception while awaiting neurology input when safe alternatives exist."
+ },
+ {
+  "id": "OBG-2026-020",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Benign Gynecology",
+  "text": "A 52-year-old woman, 18 months after her final menstrual period, has severe vasomotor symptoms disrupting sleep. She has an intact uterus, no history of breast cancer, venous thromboembolism, stroke, or liver disease, and blood pressure is controlled. She wishes to try hormone therapy after counselling. What regimen principle is essential?",
+  "options": [
+   "Estrogen alone, because progestogen increases all risks without benefit",
+   "Systemic estrogen combined with a progestogen to protect the endometrium, using the lowest effective dose with periodic reassessment",
+   "Testosterone alone for vasomotor symptoms",
+   "High-dose estrogen indefinitely without follow-up",
+   "Herbal estrogen only, because prescription therapy is contraindicated after menopause"
+  ],
+  "correct": 1,
+  "rationale": "In a woman with an intact uterus, systemic estrogen must be paired with a progestogen to prevent endometrial hyperplasia and carcinoma. At 52 and within a few years of menopause, with severe symptoms and no contraindications, hormone therapy has a favourable benefit-risk profile for many patients when individualized, using the lowest effective dose and reassessing periodically. Estrogen alone is reserved for women without a uterus. Testosterone is not primary vasomotor therapy, indefinite high-dose therapy without review is unsafe, and herbal products lack proven efficacy and regulation."
+ },
+ {
+  "id": "OBG-2026-021",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Benign Gynecology",
+  "text": "A 22-year-old woman presents with sudden severe right pelvic pain, nausea, and vomiting. Ultrasound shows an enlarged right ovary with peripheral follicles and midline displacement; Doppler flow is present. Pregnancy test is negative, and she is hemodynamically stable. What is the most appropriate management?",
+  "options": [
+   "Discharge with analgesia because Doppler flow excludes torsion",
+   "Oophorectomy as the routine first step in all suspected torsion",
+   "Antibiotics for presumed pelvic inflammatory disease without imaging review",
+   "Repeat ultrasound in one week to see whether pain resolves",
+   "Urgent diagnostic laparoscopy with detorsion and ovarian preservation, even if the ovary appears dusky"
+  ],
+  "correct": 4,
+  "rationale": "The presentation is classic for ovarian torsion, and preserved Doppler flow does not exclude it because venous and lymphatic obstruction precede arterial loss and flow can be intermittent. Urgent laparoscopy with detorsion and ovarian conservation is standard, even when the ovary looks blue-black, because function usually recovers and malignancy is uncommon in this age group; cystectomy may be performed as indicated. Routine oophorectomy sacrifices fertility unnecessarily. Discharge, antibiotics without evidence of infection, and delayed repeat imaging risk ovarian necrosis."
+ },
+ {
+  "id": "OBG-2026-022",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "General Obstetrics & Gynecology",
+  "text": "A 24-year-old woman has lower abdominal pain, deep dyspareunia, cervical motion tenderness, mucopurulent cervical discharge, and fever of 38.4 degrees Celsius. Pregnancy test is negative. She has a new sexual partner and inconsistent condom use. What is the most appropriate management?",
+  "options": [
+   "Await nucleic acid test results before starting any antibiotics",
+   "Empiric therapy covering gonorrhea, chlamydia, and anaerobes, plus STI testing, HIV and syphilis screening, partner treatment, and abstinence advice",
+   "Single-dose antifungal therapy for presumed candidiasis",
+   "Analgesia alone because pregnancy test is negative",
+   "Partner reassurance without treatment if he has no symptoms"
+  ],
+  "correct": 1,
+  "rationale": "This is pelvic inflammatory disease until proven otherwise, and empiric treatment must not wait for test results because delay increases risks of tubal infertility, ectopic pregnancy, and chronic pelvic pain. Canadian regimens cover Neisseria gonorrhoeae, Chlamydia trachomatis, and anaerobes, typically ceftriaxone plus doxycycline and metronidazole, adjusted to local guidance and severity, with testing for gonorrhea, chlamydia, HIV, and syphilis, partner notification and treatment, and abstinence until therapy is complete and partners are treated. Antifungals and analgesia alone miss the diagnosis, and asymptomatic partners still require treatment."
+ },
+ {
+  "id": "OBG-2026-023",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Gynecologic Oncology",
+  "text": "A 63-year-old woman, ten years postmenopausal, reports two episodes of vaginal bleeding. She takes no hormone therapy or anticoagulants. Examination shows an atrophic vagina, no visible cervical lesion, and cervical screening is up to date. What is the most appropriate evaluation?",
+  "options": [
+   "Attribute bleeding to atrophy and reassure without investigation",
+   "Repeat cervical cytology as the sole test",
+   "Prescribe estrogen cream and review in one year if bleeding recurs",
+   "Prompt endometrial assessment with transvaginal ultrasound and/or endometrial biopsy, with referral as indicated",
+   "Order CA-125 to exclude endometrial cancer"
+  ],
+  "correct": 3,
+  "rationale": "Postmenopausal bleeding is endometrial carcinoma until proven otherwise, even though atrophy is a common benign cause. Prompt assessment with transvaginal ultrasound, where an endometrial thickness above about 4 to 5 mm or a non-visualized endometrium warrants sampling, and/or direct endometrial biopsy, is required, with urgent gynecology referral for abnormal findings. Reassurance, estrogen cream without investigation, and delayed review risk missing cancer. Cervical cytology does not evaluate the endometrium, and CA-125 is neither sensitive nor specific for excluding endometrial carcinoma."
+ },
+ {
+  "id": "OBG-2026-024",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "Pregnancy Complications",
+  "text": "A 26-year-old woman at 10 weeks has vaginal bleeding, severe nausea, uterus large for dates, beta-hCG markedly elevated for gestation, and ultrasound showing a snowstorm appearance without a fetus. Suction curettage confirms a complete hydatidiform mole. What follow-up is most appropriate?",
+  "options": [
+   "No follow-up once bleeding stops, because curettage is curative in all cases",
+   "Immediate hysterectomy and chemotherapy for every complete mole",
+   "Serial beta-hCG surveillance until undetectable and for a defined period thereafter, effective contraception during surveillance, and referral to a gestational trophoblastic disease program",
+   "Attempt conception immediately to replace the lost pregnancy",
+   "Annual pelvic ultrasound only, without hCG monitoring"
+  ],
+  "correct": 2,
+  "rationale": "Complete molar pregnancy carries a significant risk of persistent gestational trophoblastic neoplasia, so serial beta-hCG surveillance after evacuation is essential, with contraception during follow-up so a new pregnancy does not confound hCG interpretation, and registration with a trophoblastic disease program where available. Plateauing or rising hCG triggers staging and chemotherapy, which is highly effective when detected early. Routine hysterectomy and chemotherapy for all patients overtreats, immediate conception obscures surveillance, and ultrasound without hCG misses persistent disease."
+ },
+ {
+  "id": "OBG-2026-025",
+  "cat": "Obstetrics & Gynecology",
+  "sub": "General Obstetrics & Gynecology",
+  "text": "A 34-year-old pregnant woman attends with her partner, who answers all questions and refuses to leave the room. She has bruising on the upper arms and appears anxious. She has decision-making capacity. What is the most appropriate approach?",
+  "options": [
+   "Create an opportunity to interview her alone, ask directly and non-judgmentally about safety, assess immediate risk, offer resources and safety planning, and document objectively",
+   "Confront the partner in the room about suspected abuse",
+   "Report her to police immediately without her consent in all circumstances",
+   "Avoid asking, because enquiry may offend her and pregnancy protects against violence",
+   "Document suspicions as fact and inform her family"
+  ],
+  "correct": 0,
+  "rationale": "Pregnancy does not protect against intimate partner violence, and controlling behaviour with unexplained bruising requires a private, trauma-informed enquiry. The clinician should see her alone, ask directly, validate her experience, assess safety for her and any children, offer community resources and safety planning, arrange follow-up, and document findings objectively, including her own words. Confronting the partner can escalate danger. For a competent adult, reporting to police without consent is generally not mandated, though child protection duties and imminent-harm exceptions vary by jurisdiction and must be considered. Informing family without consent breaches confidentiality."
  }
 ]
