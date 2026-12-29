@@ -238,146 +238,6 @@
   "rationale": "Patient autonomy allows informed patients to make their own choices."
  },
  {
-  "id": "PED062",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "A child develops petechiae and bruising after a viral infection. Platelet count is very low, but hemoglobin and white cells are normal. What is the diagnosis?",
-  "options": [
-   "Immune thrombocytopenic purpura",
-   "Leukemia",
-   "Sepsis",
-   "Hemophilia"
-  ],
-  "correct": 0,
-  "rationale": "Isolated thrombocytopenia after viral illness is classic for ITP."
- },
- {
-  "id": "PED067",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "A child has pruritic lesions in the finger webs and wrists, with other family members itching. What is the most likely diagnosis?",
-  "options": [
-   "Scabies",
-   "Psoriasis",
-   "Impetigo",
-   "Atopic dermatitis"
-  ],
-  "correct": 0,
-  "rationale": "Pruritic finger-web lesions with household spread suggest scabies."
- },
- {
-  "id": "PED068",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "A child presents with honey-colored crusted lesions around the mouth. What is the most likely diagnosis?",
-  "options": [
-   "Varicella",
-   "Impetigo",
-   "Herpes zoster",
-   "Eczema"
-  ],
-  "correct": 1,
-  "rationale": "Honey-colored crusted lesions are typical of impetigo."
- },
- {
-  "id": "PED069",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Gastroenterology",
-  "text": "A school-aged child has recurrent abdominal pain, weight loss, and chronic diarrhea. What diagnosis should be considered?",
-  "options": [
-   "Bronchiolitis",
-   "Inflammatory bowel disease",
-   "Simple constipation",
-   "Otitis media"
-  ],
-  "correct": 1,
-  "rationale": "Chronic diarrhea with weight loss suggests inflammatory bowel disease or another organic cause."
- },
- {
-  "id": "PED070",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Pulmonology",
-  "text": "A child eats peanuts and rapidly develops hives, wheeze, and hypotension. What is the first treatment?",
-  "options": [
-   "Steroids alone",
-   "Antihistamine alone",
-   "Observation",
-   "Intramuscular epinephrine"
-  ],
-  "correct": 3,
-  "rationale": "Anaphylaxis requires immediate intramuscular epinephrine."
- },
- {
-  "id": "PED074",
-  "cat": "Pediatrics",
-  "sub": "Growth & Development",
-  "text": "A child with sore throat, fever, muffled voice, and drooling should be presumed to have:",
-  "options": [
-   "Epiglottitis",
-   "Croup",
-   "Asthma",
-   "Bronchiolitis"
-  ],
-  "correct": 0,
-  "rationale": "Drooling and muffled voice with airway symptoms suggest epiglottitis."
- },
- {
-  "id": "PED075",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "A child has pallor, fatigue, recurrent infections, bruising, and bone pain. What diagnosis should be suspected?",
-  "options": [
-   "Leukemia",
-   "Iron deficiency anemia",
-   "Appendicitis",
-   "Asthma"
-  ],
-  "correct": 0,
-  "rationale": "Pallor, bruising, infections, and bone pain suggest leukemia."
- },
- {
-  "id": "PED076",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "A child presents with cola-colored urine, edema, and hypertension after a sore throat. What is the most likely diagnosis?",
-  "options": [
-   "UTI",
-   "Post-streptococcal glomerulonephritis",
-   "Diabetes",
-   "Nephrotic syndrome"
-  ],
-  "correct": 1,
-  "rationale": "Hematuria, edema, and hypertension after streptococcal infection suggest PSGN."
- },
- {
-  "id": "PED079",
-  "cat": "Pediatrics",
-  "sub": "Growth & Development",
-  "text": "A child is very short for age and growth velocity is poor. Which test is important in the evaluation?",
-  "options": [
-   "ECG only",
-   "Urine culture only",
-   "Chest X-ray only",
-   "Growth chart review over time"
-  ],
-  "correct": 3,
-  "rationale": "Growth chart trend and growth velocity are central to evaluating short stature."
- },
- {
-  "id": "PED080",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "A child following a very restricted diet develops fatigue and pallor. Which nutritional deficiency is most likely?",
-  "options": [
-   "Iron deficiency",
-   "Calcium excess",
-   "Vitamin C excess",
-   "Sodium excess"
-  ],
-  "correct": 0,
-  "rationale": "Restricted diets commonly lead to iron deficiency and anemia."
- },
- {
   "id": "PED081",
   "cat": "Pediatrics",
   "sub": "Neonatology",
@@ -13540,5 +13400,380 @@
   ],
   "correct": 0,
   "rationale": "Pregnancy does not protect against intimate partner violence, and controlling behaviour with unexplained bruising requires a private, trauma-informed enquiry. The clinician should see her alone, ask directly, validate her experience, assess safety for her and any children, offer community resources and safety planning, arrange follow-up, and document findings objectively, including her own words. Confronting the partner can escalate danger. For a competent adult, reporting to police without consent is generally not mandated, though child protection duties and imminent-harm exceptions vary by jurisdiction and must be considered. Informing family without consent breaches confidentiality."
+ },
+ {
+  "id": "SUR-2026-001",
+  "cat": "Surgery",
+  "sub": "General Surgery",
+  "text": "A 27-year-old woman at 24 weeks of gestation has 18 hours of right-sided abdominal pain, anorexia, low-grade fever, and leukocytosis. The uterus is displaced upward and tenderness is in the right flank rather than McBurney point. Ultrasound is inconclusive because the appendix is not visualized and there is no free fluid. She is hemodynamically stable with no generalized peritonitis. What is the most appropriate next investigation?",
+  "options": [
+   "Immediate appendectomy without further imaging because ultrasound was inconclusive",
+   "Computed tomography with intravenous contrast as the routine first test in pregnancy",
+   "Magnetic resonance imaging of the abdomen and pelvis without gadolinium",
+   "Reassurance and discharge because leukocytosis is physiological in pregnancy",
+   "Barium enema to exclude appendicitis"
+  ],
+  "correct": 2,
+  "rationale": "In pregnancy the appendix is displaced and examination and leukocytosis are less reliable, so an inconclusive ultrasound does not exclude appendicitis. MRI without gadolinium is the preferred next test in a stable patient because it avoids ionizing radiation and has high accuracy. CT is reserved when MRI is unavailable or the diagnosis remains uncertain and the risk of delay outweighs radiation concerns. Immediate surgery without imaging risks negative appendectomy, while discharge risks perforation, which increases fetal loss. Barium enema has no role."
+ },
+ {
+  "id": "SUR-2026-002",
+  "cat": "Surgery",
+  "sub": "General Surgery",
+  "text": "A 68-year-old man taking daily naproxen presents with sudden severe epigastric pain, a rigid board-like abdomen, heart rate 118/min, blood pressure 96/60 mmHg, and free air under the diaphragm on upright chest radiograph. He has received one litre of balanced crystalloid and broad-spectrum antibiotics. What is the most appropriate next step?",
+  "options": [
+   "Urgent surgical consultation for operative repair after continued resuscitation, with nil by mouth and nasogastric decompression",
+   "Upper endoscopy to clip the ulcer before any resuscitation",
+   "Oral proton pump inhibitor and discharge if pain improves",
+   "Helicobacter pylori breath testing and outpatient eradication therapy",
+   "Colonoscopy to look for a colonic source of free air"
+  ],
+  "correct": 0,
+  "rationale": "Sudden pain, peritonitis, shock physiology, and pneumoperitoneum indicate perforated peptic ulcer, a surgical emergency. Management is resuscitation, nil by mouth, nasogastric decompression, intravenous proton pump inhibitor, broad-spectrum antibiotics, analgesia, and urgent operative repair, usually omental patch closure, without delaying for endoscopy. Endoscopy can worsen perforation and does not control peritoneal contamination. H. pylori testing and eradication matter later for recurrence prevention, not before source control. Discharge or colonoscopy would be dangerous."
+ },
+ {
+  "id": "SUR-2026-003",
+  "cat": "Surgery",
+  "sub": "General Surgery",
+  "text": "A 59-year-old woman with a prior open hysterectomy has 2 days of colicky central abdominal pain, vomiting, distension, and absolute constipation. CT shows dilated small bowel with a transition point, no mass, and small-volume free fluid. She is afebrile, heart rate 92/min, lactate normal, and pain eases between waves. Nasogastric decompression and intravenous fluids are started. Which finding would most strongly mandate immediate operation rather than a trial of conservative management?",
+  "options": [
+   "Nasogastric output of 800 mL in the first 6 hours",
+   "Persistent severe localized tenderness with fever, tachycardia, and rising lactate",
+   "Failure to pass flatus during the first 12 hours",
+   "Mild hypokalemia from vomiting",
+   "A dilated loop measuring 3.5 cm on CT"
+  ],
+  "correct": 1,
+  "rationale": "Adhesive small bowel obstruction without ischemia often resolves with nasogastric decompression, fluids, electrolyte correction, and serial examination, sometimes aided by water-soluble contrast. Persistent localized tenderness, fever, tachycardia, leukocytosis, metabolic acidosis, or rising lactate suggest strangulation or ischemia and mandate immediate operation. High nasogastric output, no flatus early, mild hypokalemia, and moderate dilatation are expected in obstruction and alone do not prove bowel compromise."
+ },
+ {
+  "id": "SUR-2026-004",
+  "cat": "Surgery",
+  "sub": "Vascular Surgery",
+  "text": "A 74-year-old man with untreated atrial fibrillation presents with 4 hours of severe diffuse abdominal pain that is out of proportion to a soft, minimally tender abdomen. He has had one episode of bloody diarrhea. Lactate is 3.8 mmol/L. He is hemodynamically stable after fluids. What is the most appropriate next step?",
+  "options": [
+   "Discharge with antispasmodics because the abdomen is soft",
+   "Colonoscopy with bowel preparation to look for colitis",
+   "Plain abdominal radiograph and reassessment in 24 hours",
+   "Oral anticoagulation and outpatient echocardiography in 6 weeks",
+   "Urgent CT angiography of the abdomen and pelvis, heparin anticoagulation if no contraindication, and immediate vascular and general surgery consultation"
+  ],
+  "correct": 4,
+  "rationale": "Pain out of proportion to examination in atrial fibrillation is classic for acute embolic mesenteric ischemia, and bloody diarrhea and raised lactate increase urgency. Stable patients need urgent CT angiography, resuscitation, broad-spectrum antibiotics if ischemia is likely, heparin unless contraindicated, and immediate surgical and vascular involvement for embolectomy, bypass, endovascular therapy, or laparotomy if bowel is infarcted. A soft abdomen early does not exclude ischemia. Colonoscopy, plain film delay, or outpatient workup risk transmural necrosis."
+ },
+ {
+  "id": "SUR-2026-005",
+  "cat": "Surgery",
+  "sub": "General Surgery",
+  "text": "A 52-year-old woman has 36 hours of right upper quadrant pain, fever 38.4 C, Murphy sign, leukocytosis, and ultrasound showing gallstones, gallbladder wall thickening, and pericholecystic fluid. Total bilirubin is 68 micromol/L, alkaline phosphatase is three times normal, and the common bile duct measures 11 mm with a possible distal stone. She is stable after fluids and antibiotics. What is the most appropriate plan?",
+  "options": [
+   "Discharge on oral antibiotics and elective cholecystectomy in 1 year",
+   "Percutaneous cholecystostomy as definitive therapy because she is stable",
+   "ERCP for every patient with cholecystitis regardless of duct findings",
+   "Early laparoscopic cholecystectomy during this admission with assessment of the common bile duct, such as MRCP or intraoperative cholangiography, and duct clearance as indicated",
+   "Open cholecystectomy with routine T-tube in all cases"
+  ],
+  "correct": 3,
+  "rationale": "She has acute cholecystitis and intermediate-to-high risk of a common bile duct stone given jaundice, cholestatic enzymes, and a dilated duct. Fit patients benefit from early laparoscopic cholecystectomy during the same admission, with duct evaluation by MRCP, endoscopic ultrasound, or intraoperative cholangiography and clearance by ERCP or duct exploration as findings dictate. Delaying a year invites recurrence and complications. Cholecystostomy is for patients unfit for surgery. ERCP is therapeutic, not automatic, and carries pancreatitis risk."
+ },
+ {
+  "id": "SUR-2026-006",
+  "cat": "Surgery",
+  "sub": "General Surgery",
+  "text": "A 71-year-old man presents with fever 39.2 C, rigors, right upper quadrant pain, jaundice, confusion, and blood pressure 88/54 mmHg despite 2 litres of crystalloid. Ultrasound shows a dilated common bile duct with stones. Broad-spectrum antibiotics have been given. What is the most appropriate next intervention?",
+  "options": [
+   "Elective cholecystectomy in 6 weeks after oral antibiotics",
+   "Urgent biliary drainage, usually ERCP with sphincterotomy and stone extraction or stent, after resuscitation",
+   "MRCP in 3 days to confirm the diagnosis before treatment",
+   "Percutaneous liver biopsy to explain jaundice",
+   "Discharge if fever settles for 6 hours"
+  ],
+  "correct": 1,
+  "rationale": "Fever, jaundice, right upper quadrant pain, confusion, and hypotension indicate severe acute cholangitis with septic shock from an obstructed infected biliary tree. Antibiotics and fluids alone do not achieve source control; urgent biliary decompression, usually by ERCP, is required, with percutaneous transhepatic drainage if ERCP fails or is unavailable. Delaying for MRCP or elective surgery allows progressive sepsis. Cholecystectomy is considered later once sepsis resolves if he is fit."
+ },
+ {
+  "id": "SUR-2026-007",
+  "cat": "Surgery",
+  "sub": "Hepatobiliary & Pancreatic Surgery",
+  "text": "A 45-year-old woman is admitted with mild gallstone pancreatitis: lipase eight times normal, no organ failure, no necrosis on imaging, and pain resolving by day 3 with oral intake tolerated. Ultrasound confirms gallstones, bilirubin is normalizing, and there is no cholangitis. She is fit for surgery. What is the most appropriate definitive plan?",
+  "options": [
+   "Cholecystectomy delayed 6 months to allow complete pancreatic recovery",
+   "ERCP with sphincterotomy as a substitute for cholecystectomy in a fit patient",
+   "No surgery because one episode of pancreatitis rarely recurs",
+   "Laparoscopic cholecystectomy during the same admission once pancreatitis is settling",
+   "Prophylactic pancreatic resection to prevent recurrence"
+  ],
+  "correct": 3,
+  "rationale": "In mild gallstone pancreatitis, same-admission laparoscopic cholecystectomy once pain and inflammation are settling prevents recurrent pancreatitis, cholecystitis, and biliary events that occur while waiting. Delaying months increases readmissions. ERCP is indicated for cholangitis or persistent duct obstruction, not as a substitute for gallbladder removal in a fit patient, though it may be used if she later becomes unfit. Pancreatic resection has no preventive role."
+ },
+ {
+  "id": "SUR-2026-008",
+  "cat": "Surgery",
+  "sub": "Colorectal Surgery",
+  "text": "A 63-year-old man has left lower quadrant pain, fever, and leukocytosis. CT shows sigmoid diverticulitis with a 5.5 cm pericolic abscess, no generalized peritonitis, and no fistula. He remains febrile after 24 hours of intravenous antibiotics and bowel rest. What is the most appropriate next step?",
+  "options": [
+   "Image-guided percutaneous drainage of the abscess with continued antibiotics and surgical consultation",
+   "Immediate sigmoid resection with end colostomy in all abscess cases",
+   "Colonoscopy during the acute episode to drain the abscess",
+   "Discharge on no antibiotics because abscesses resolve spontaneously",
+   "Barium enema to define the abscess cavity"
+  ],
+  "correct": 0,
+  "rationale": "A diverticular abscess larger than about 4 cm, or one with persistent sepsis despite antibiotics, is usually managed with image-guided percutaneous drainage plus antibiotics, reserving emergency resection for generalized peritonitis, uncontrolled sepsis, or failure of drainage. Small abscesses may resolve with antibiotics alone. Colonoscopy during acute diverticulitis risks perforation and is deferred until inflammation resolves, when it also excludes malignancy. Barium enema is contraindicated in acute perforation risk."
+ },
+ {
+  "id": "SUR-2026-009",
+  "cat": "Surgery",
+  "sub": "Colorectal Surgery",
+  "text": "A 58-year-old asymptomatic man in a Canadian screening program has a positive fecal immunochemical test. He has no iron deficiency anemia, weight loss, or change in bowel habit. Examination is normal. What is the most appropriate next step?",
+  "options": [
+   "Repeat FIT in 6 months to see if it becomes negative",
+   "CT abdomen and pelvis as the definitive screening follow-up",
+   "Reassurance because he has no symptoms",
+   "Flexible sigmoidoscopy only, regardless of findings",
+   "Colonoscopy with biopsy of any lesion found"
+  ],
+  "correct": 4,
+  "rationale": "A positive FIT in an average-risk screening patient requires diagnostic colonoscopy to identify colorectal cancer or advanced adenomas; absence of symptoms does not lower that need. Repeating FIT delays diagnosis and a negative repeat does not exclude neoplasia. CT colonography is an alternative only when colonoscopy is incomplete or contraindicated. Flexible sigmoidoscopy misses proximal lesions. If colonoscopy is normal, he returns to programmatic screening intervals."
+ },
+ {
+  "id": "SUR-2026-010",
+  "cat": "Surgery",
+  "sub": "Breast & Endocrine Surgery",
+  "text": "A 41-year-old woman finds a new 2 cm firm, irregular, non-tender breast lump. There is no skin change, nipple discharge, or palpable axillary node. She has no family history of breast cancer. What is the most appropriate diagnostic approach?",
+  "options": [
+   "Reassurance and review in 6 months because she is under 50",
+   "Mammogram alone, with no tissue sampling if it looks benign",
+   "Clinical examination, diagnostic mammography with targeted ultrasound, and core needle biopsy of the suspicious lump",
+   "Fine-needle aspiration cytology as the only test needed",
+   "Excisional biopsy under general anesthesia as the first step for every lump"
+  ],
+  "correct": 2,
+  "rationale": "A new firm irregular lump requires triple assessment: clinical examination, imaging, and tissue diagnosis, usually core needle biopsy, which gives histology, grade, and receptor status. Age under 50 does not exclude cancer. Imaging alone cannot exclude malignancy in a palpable suspicious lump, and fine-needle aspiration cannot distinguish in situ from invasive disease or reliably provide biomarkers. Excisional biopsy is reserved for selected discordant or inaccessible lesions after core sampling attempts."
+ },
+ {
+  "id": "SUR-2026-011",
+  "cat": "Surgery",
+  "sub": "Breast & Endocrine Surgery",
+  "text": "A 38-year-old woman has a 1.8 cm thyroid nodule found incidentally. She is euthyroid, has no compressive symptoms, no childhood radiation, and no suspicious lymph nodes. Ultrasound shows a solid hypoechoic nodule with microcalcifications and irregular margins. What is the most appropriate next step?",
+  "options": [
+   "Fine-needle aspiration biopsy of the nodule guided by ultrasound risk stratification",
+   "Immediate total thyroidectomy without cytology",
+   "Radioactive iodine ablation",
+   "Levothyroxine suppression and repeat ultrasound in 5 years",
+   "Reassurance because she is euthyroid"
+  ],
+  "correct": 0,
+  "rationale": "Suspicious ultrasound features, microcalcifications, hypoechogenicity, and irregular margins, in a nodule of this size warrant ultrasound-guided fine-needle aspiration to stratify malignancy risk before any surgery. Total thyroidectomy without cytology overtreats benign disease and risks hypoparathyroidism and recurrent laryngeal nerve injury. Radioactive iodine is not treatment for an undiagnosed nodule. Suppressive levothyroxine is not recommended for benign-appearing nodules and does not replace biopsy. Normal thyroid function does not exclude cancer."
+ },
+ {
+  "id": "SUR-2026-012",
+  "cat": "Surgery",
+  "sub": "Breast & Endocrine Surgery",
+  "text": "A 56-year-old woman has primary hyperparathyroidism: corrected calcium 2.78 mmol/L, elevated parathyroid hormone, normal vitamin D, and no kidney stones. Dual-energy X-ray absorptiometry shows osteoporosis at the lumbar spine, and estimated glomerular filtration rate is 52 mL/min/1.73 m2. She has no fractures. What is the most appropriate recommendation?",
+  "options": [
+   "Observation only because she has no symptoms",
+   "Bisphosphonate alone as definitive cure",
+   "Thiazide diuretic to lower calcium",
+   "Calcium-restricted diet and no follow-up",
+   "Parathyroidectomy referral, as osteoporosis and reduced renal function are surgical indications"
+  ],
+  "correct": 4,
+  "rationale": "Parathyroidectomy is the only cure for primary hyperparathyroidism and is recommended even without classic symptoms when there is osteoporosis or fragility fracture, eGFR below 60, kidney stones or nephrocalcinosis, hypercalciuria with stone risk, calcium more than 0.25 mmol/L above normal, or age under 50. This patient has both osteoporosis and renal impairment. Bisphosphonates may help bone density but do not cure hypercalcemia. Thiazides can worsen hypercalcemia, and dietary calcium restriction is not treatment."
+ },
+ {
+  "id": "SUR-2026-013",
+  "cat": "Surgery",
+  "sub": "Vascular Surgery",
+  "text": "A 76-year-old man with a known 6.5 cm abdominal aortic aneurysm presents with sudden back and abdominal pain, a pulsatile abdominal mass, heart rate 124/min, and blood pressure 78/46 mmHg. He is drowsy. Large-bore access is obtained and blood is being transfused. What is the most appropriate next step?",
+  "options": [
+   "CT angiography before alerting the vascular team, however unstable he is",
+   "Aggressive crystalloid to normalize blood pressure to 140 mmHg systolic before transfer",
+   "Immediate activation of vascular surgery and operating room or endovascular suite for hemorrhage control, with permissive hypotension and massive transfusion",
+   "Intravenous beta-blockade to reduce aortic wall stress as definitive therapy",
+   "Discharge with urgent outpatient vascular follow-up if pain eases"
+  ],
+  "correct": 2,
+  "rationale": "Pain, hypotension, and a known aneurysm indicate ruptured abdominal aortic aneurysm until proven otherwise. Unstable patients go directly to hemorrhage control by open repair or endovascular aneurysm repair depending on anatomy and local expertise, with permissive hypotension, blood products, and minimal delay. CT angiography is appropriate only if he stabilizes enough that imaging will not delay control and will change the approach. Normalizing pressure with crystalloid can dislodge clot and worsen bleeding. Beta-blockade is not definitive therapy."
+ },
+ {
+  "id": "SUR-2026-014",
+  "cat": "Surgery",
+  "sub": "Vascular Surgery",
+  "text": "A 69-year-old woman had a transient ischemic attack 10 days ago with right arm weakness lasting 20 minutes. Brain imaging shows no hemorrhage and a small infarct. Carotid duplex and CT angiography show 85% stenosis of the left internal carotid artery. She is on antiplatelet and statin therapy and is fit for surgery. What is the most appropriate plan?",
+  "options": [
+   "Delay endarterectomy for 6 months until the plaque stabilizes",
+   "Carotid endarterectomy as soon as feasible, ideally within 2 weeks of the index event, at an experienced centre",
+   "No revascularization because the event was only transient",
+   "Anticoagulation alone as definitive treatment for severe carotid stenosis",
+   "Carotid ultrasound repeated yearly with no intervention"
+  ],
+  "correct": 1,
+  "rationale": "Recently symptomatic severe carotid stenosis carries a high early recurrent stroke risk, and carotid endarterectomy benefit is greatest when performed within 2 weeks of the index transient ischemic attack or minor stroke in fit patients at centres with low perioperative risk. Delaying months loses most benefit. A transient event is a warning, not reassurance. Anticoagulation is not a substitute for revascularization in atherosclerotic carotid stenosis, and surveillance alone leaves preventable stroke risk unaddressed."
+ },
+ {
+  "id": "SUR-2026-015",
+  "cat": "Surgery",
+  "sub": "Vascular Surgery",
+  "text": "A 70-year-old man with atrial fibrillation develops sudden severe left leg pain 5 hours ago. The leg is pale, cool, pulseless, and paresthetic, with mild weakness of toe movement. Calf compartments feel tense and pain worsens with passive stretch. What is the most appropriate management?",
+  "options": [
+   "Elevation, warm compresses, and reassessment tomorrow",
+   "Oral analgesia and outpatient duplex ultrasound in 1 week",
+   "Thrombolysis at home with leg elevation only",
+   "Immediate heparin anticoagulation, urgent vascular surgery involvement for revascularization, and assessment for fasciotomy",
+   "Amputation without vascular assessment because pain is severe"
+  ],
+  "correct": 3,
+  "rationale": "Pain, pallor, pulselessness, paresthesia, and early paralysis indicate acute limb ischemia, likely embolic, threatening limb viability within hours. Heparin prevents clot propagation while urgent vascular assessment proceeds to embolectomy, bypass, or catheter-directed therapy depending on severity and anatomy. Tense compartments and pain on passive stretch suggest compartment syndrome, which may need fasciotomy, especially after reperfusion. Delay, warmth, or outpatient imaging risk irreversible muscle and nerve injury. Amputation is not decided without vascular evaluation."
+ },
+ {
+  "id": "SUR-2026-016",
+  "cat": "Surgery",
+  "sub": "Trauma",
+  "text": "A 24-year-old man after a motorcycle collision is agitated, respiratory rate 34/min, oxygen saturation 82% on high-flow oxygen, blood pressure 84/50 mmHg, and heart rate 132/min. The left chest is hyperresonant with absent breath sounds and distended neck veins. Tracheal deviation is not obvious. What is the most appropriate immediate action?",
+  "options": [
+   "Chest radiograph to confirm before any intervention",
+   "CT chest to define the injury",
+   "Intravenous fluids alone and reassessment in 30 minutes",
+   "Immediate left-sided decompression by finger thoracostomy or needle decompression followed by chest tube insertion",
+   "Bronchoscopy to look for airway injury"
+  ],
+  "correct": 3,
+  "rationale": "Hypoxia, hypotension, absent breath sounds, and hyperresonance after trauma indicate tension pneumothorax, a clinical diagnosis that kills by obstructing venous return. Immediate decompression, preferably finger thoracostomy in a monitored trauma setting or needle decompression as a bridge, followed by tube thoracostomy, must not wait for radiography or CT. Tracheal deviation is late and often absent. Fluids do not relieve intrathoracic pressure. Bronchoscopy has no role before decompression."
+ },
+ {
+  "id": "SUR-2026-017",
+  "cat": "Surgery",
+  "sub": "Trauma",
+  "text": "A 35-year-old woman after a high-speed collision has hypotension, tachycardia, an unstable pelvis on gentle assessment, and no external bleeding. Chest radiograph is normal and focused abdominal ultrasound is negative. She has received tranexamic acid within 1 hour and balanced blood products are running. What is the most appropriate next step in hemorrhage control?",
+  "options": [
+   "Repeated pelvic spring testing to confirm instability",
+   "CT pelvis with contrast before any binder while she remains hypotensive",
+   "Pelvic binder application at the greater trochanters, massive transfusion protocol, and urgent orthopedic and interventional radiology involvement for packing, external fixation, or angioembolization",
+   "Discharge to ward with oral analgesia if blood pressure rises briefly",
+   "Laparotomy as the automatic first step despite negative abdominal ultrasound"
+  ],
+  "correct": 2,
+  "rationale": "An unstable pelvic fracture can bleed massively into the retroperitoneum with negative chest and abdominal studies. Priorities are a pelvic binder correctly placed at the greater trochanters, balanced massive transfusion, calcium and temperature management, tranexamic acid early, and rapid involvement of orthopedics, trauma surgery, and interventional radiology for preperitoneal packing, external fixation, or angioembolization. Repeated spring testing disrupts clot. CT is for stabilized patients. Laparotomy is not automatic when the abdomen is not the source."
+ },
+ {
+  "id": "SUR-2026-018",
+  "cat": "Surgery",
+  "sub": "Trauma",
+  "text": "A 40-year-old man is rescued from a house fire with burns to the face, neck, chest, and both arms estimated at 35% total body surface area. He has singed nasal hairs, soot in the mouth, hoarseness, and oxygen saturation 94% on high-flow oxygen. He weighs 80 kg. What is the most appropriate initial plan?",
+  "options": [
+   "Discharge with topical ointment because saturation is acceptable",
+   "Ice water immersion of all burns for 1 hour",
+   "Prophylactic oral antibiotics and no fluids until urine output falls",
+   "Tetanus immunization as the only urgent intervention",
+   "Early airway assessment with preparation for intubation before edema progresses, large-bore access, warmed balanced crystalloid resuscitation guided by urine output, analgesia, warming, and urgent burn centre referral"
+  ],
+  "correct": 4,
+  "rationale": "Facial burns, soot, singed nasal hairs, and hoarseness suggest inhalation injury, and airway edema can obstruct rapidly, so early assessment and often early intubation by an experienced clinician are priorities. Burns over 20% body surface area need formal fluid resuscitation, commonly estimated by Parkland-type formulas then titrated to urine output around 0.5 mL/kg/hour, plus warming, analgesia, wound coverage, tetanus update, and burn centre transfer. Ice worsens hypothermia and tissue injury. Antibiotics are not prophylactic."
+ },
+ {
+  "id": "SUR-2026-019",
+  "cat": "Surgery",
+  "sub": "Orthopedic Surgery",
+  "text": "A 22-year-old man with a tibial shaft fracture in a cast reports escalating leg pain despite opioids 8 hours after injury. Pain is severe with passive toe stretch, the anterior compartment is tense, sensation is reduced over the dorsum of the foot, and pulses remain palpable. What is the most appropriate next step?",
+  "options": [
+   "Split the cast and dressings completely, keep the limb at heart level, urgent orthopedic assessment for emergency fasciotomy without delaying for pressure measurement if clinical diagnosis is clear",
+   "Reassurance because palpable pulses exclude compartment syndrome",
+   "Elevate the leg high above the heart and apply ice",
+   "Increase opioids and reassess in the morning",
+   "CT angiography before any surgical consultation"
+  ],
+  "correct": 0,
+  "rationale": "Pain out of proportion, pain on passive stretch, tense compartments, and paresthesia after fracture indicate acute compartment syndrome; palpable pulses do not exclude it because compartment pressure compromises muscle perfusion before major arterial occlusion. Remove constrictive dressings and split the cast, keep the limb at heart level rather than high elevation, and obtain urgent orthopedic care for fasciotomy. Pressure measurement helps only when diagnosis is uncertain and must not delay decompression. Ice and opioids mask progression to muscle necrosis."
+ },
+ {
+  "id": "SUR-2026-020",
+  "cat": "Surgery",
+  "sub": "General Surgery",
+  "text": "A 58-year-old woman with diabetes has 24 hours of severe calf pain, fever, tachycardia, and rapidly spreading erythema with dusky bullae and crepitus. Blood pressure is 92/58 mmHg. Laboratory risk scores are intermediate. What is the most appropriate management?",
+  "options": [
+   "Oral antibiotics and outpatient review in 48 hours",
+   "Resuscitation, broad-spectrum intravenous antibiotics including toxin-suppressing therapy, and immediate surgical exploration and debridement without waiting for imaging or score confirmation",
+   "Incision and drainage of a presumed simple abscess in clinic",
+   "MRI to confirm fascial necrosis before consulting surgery",
+   "Hyperbaric oxygen as a substitute for debridement"
+  ],
+  "correct": 1,
+  "rationale": "Severe pain, bullae, crepitus, rapid spread, and shock indicate necrotizing soft tissue infection, where mortality rises with delayed debridement. Management is aggressive resuscitation, broad-spectrum antibiotics covering gram-positive, gram-negative, and anaerobic organisms plus clindamycin for toxin suppression, and immediate operative exploration and debridement of necrotic tissue, often repeated. Scores and imaging must not delay surgery when clinical suspicion is high. Simple drainage and hyperbaric oxygen are inadequate substitutes."
+ },
+ {
+  "id": "SUR-2026-021",
+  "cat": "Surgery",
+  "sub": "Perioperative Care",
+  "text": "A 66-year-old man is on postoperative day 6 after sigmoid resection with primary anastomosis for cancer. He develops fever 38.6 C, heart rate 118/min, ileus, increasing abdominal pain, and oliguria. The wound looks clean. White cell count and C-reactive protein are rising. What is the most concerning diagnosis and next step?",
+  "options": [
+   "Atelectasis; encourage spirometry only",
+   "Urinary retention; insert a catheter and discharge",
+   "Normal postoperative course; reassure",
+   "Cellulitis of the wound; oral antibiotics only",
+   "Anastomotic leak; resuscitate, give broad-spectrum antibiotics, obtain urgent CT abdomen and pelvis with contrast, and involve the surgical team immediately"
+  ],
+  "correct": 4,
+  "rationale": "Fever, tachycardia, ileus, pain, oliguria, and rising inflammatory markers around day 5 to 7 after colorectal anastomosis are classic for anastomotic leak until proven otherwise. Tachycardia is often the earliest sign. He needs resuscitation, antibiotics, nil by mouth, urgent cross-sectional imaging, and immediate surgical involvement for drainage, diversion, or reoperation depending on findings. Attributing this picture to atelectasis or wound cellulitis delays source control of intra-abdominal sepsis."
+ },
+ {
+  "id": "SUR-2026-022",
+  "cat": "Surgery",
+  "sub": "Perioperative Care",
+  "text": "A 72-year-old woman with hypertension, type 2 diabetes, and a drug-eluting coronary stent placed 14 months ago is scheduled for elective hip arthroplasty. She takes metoprolol, ramipril, metformin, empagliflozin, and aspirin. Which perioperative plan is most appropriate?",
+  "options": [
+   "Stop metoprolol abruptly on the morning of surgery to avoid hypotension",
+   "Continue beta-blocker, hold the ACE inhibitor and empagliflozin perioperatively as directed, manage metformin and glucose monitoring, and continue aspirin in most arthroplasty pathways after surgical and anesthesia agreement",
+   "Stop aspirin for 1 month because the stent was over a year ago",
+   "Start a new high-dose beta-blocker on the day of surgery in a beta-blocker-naive patient",
+   "Bridge with therapeutic heparin because she takes aspirin"
+  ],
+  "correct": 1,
+  "rationale": "Chronic beta-blockers should be continued perioperatively to avoid withdrawal ischemia, while starting high-dose beta-blockade on the day of surgery in naive patients increases harm. ACE inhibitors are commonly held the morning of surgery to reduce hypotension risk, sodium-glucose cotransporter-2 inhibitors are held several days before surgery because of euglycemic ketoacidosis risk, and metformin management depends on renal function and contrast or acute illness. Aspirin for secondary prevention is usually continued for arthroplasty unless bleeding risk dictates otherwise, by shared surgical, anesthesia, and cardiology decision. Heparin bridging is not indicated for aspirin."
+ },
+ {
+  "id": "SUR-2026-023",
+  "cat": "Surgery",
+  "sub": "General Surgery",
+  "text": "A 79-year-old man has a painful irreducible right groin swelling for 10 hours with vomiting, abdominal distension, erythema over the swelling, fever, and localized peritoneal tenderness. He is tachycardic. What is the most appropriate management?",
+  "options": [
+   "Forceful manual reduction and discharge with a truss",
+   "Ultrasound in 1 week to confirm hernia contents",
+   "Oral antibiotics and elective repair in 3 months",
+   "Resuscitation, nil by mouth, nasogastric decompression, antibiotics, analgesia, and urgent surgical exploration for strangulated hernia",
+   "Application of ice and reassessment tomorrow"
+  ],
+  "correct": 3,
+  "rationale": "Irreducible painful hernia with obstruction, erythema, fever, and peritoneal signs indicates strangulation with possible bowel necrosis. He needs resuscitation, decompression, antibiotics, and urgent operation to inspect bowel viability and repair the hernia, with resection if necrotic. Forceful reduction risks reducing nonviable bowel into the abdomen and masking perforation. Imaging or elective delay is unsafe with peritonitis and systemic signs."
+ },
+ {
+  "id": "SUR-2026-024",
+  "cat": "Surgery",
+  "sub": "Urology",
+  "text": "A 16-year-old boy presents with 3 hours of sudden severe left testicular pain, nausea, a high-riding horizontally lying testis, and absent cremasteric reflex. There is no fever or urinary symptoms. Ultrasound is available but would take 45 minutes. What is the most appropriate next step?",
+  "options": [
+   "Antibiotics for epididymitis and review tomorrow",
+   "Manual detorsion and discharge if pain improves",
+   "Urgent urology consultation and scrotal exploration without delaying for ultrasound when clinical suspicion is high, with bilateral orchiopexy if torsion is confirmed",
+   "Urinalysis and discharge if negative",
+   "Ice and scrotal support for 24 hours"
+  ],
+  "correct": 2,
+  "rationale": "Sudden pain, nausea, high-riding horizontal testis, and absent cremasteric reflex in an adolescent indicate testicular torsion, where salvage falls sharply after about 6 hours. High clinical suspicion warrants immediate urology involvement and exploration; Doppler ultrasound is useful only when it does not delay surgery and diagnosis is uncertain. If torsion is confirmed, detorsion and bilateral orchiopexy are performed because of bell-clapper predisposition. Manual detorsion is a bridge only, never definitive discharge care. Epididymitis is usually gradual with fever and urinary symptoms."
+ },
+ {
+  "id": "SUR-2026-025",
+  "cat": "Surgery",
+  "sub": "General Surgery",
+  "text": "An 84-year-old woman with frailty, mild cognitive impairment, and metastatic colon cancer causing partial obstruction is offered emergency surgery with high risk of death, prolonged intensive care, and permanent stoma. She is capable, understands the options, and says avoiding prolonged suffering matters more to her than living longer. Her adult son insists she must have surgery. What is the most appropriate approach?",
+  "options": [
+   "Hold a goals-of-care discussion with her, document her capable informed choice among surgery, stenting or diversion, and comfort-focused care, involve palliative care, and respect her decision while supporting the family",
+   "Proceed with surgery because the son is next of kin",
+   "Declare her incapable because she disagrees with the surgical recommendation",
+   "Withhold information about operative mortality to avoid distressing her",
+   "Ask the son to sign consent on her behalf"
+  ],
+  "correct": 0,
+  "rationale": "A capable patient decides for herself, even when family disagrees and even with mild cognitive impairment, provided she understands relevant information and appreciates consequences. Informed consent for high-risk surgery requires honest discussion of mortality, complications, stoma, intensive care, alternatives including endoscopic stent or diversion where feasible, and comfort-focused care aligned with her values. Palliative care supports symptom control and family communication. Next of kin do not override a capable adult, and disagreement is not incapacity."
  }
 ]
