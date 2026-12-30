@@ -238,146 +238,6 @@
   "rationale": "Patient autonomy allows informed patients to make their own choices."
  },
  {
-  "id": "PED081",
-  "cat": "Pediatrics",
-  "sub": "Neonatology",
-  "text": "A newborn develops respiratory distress shortly after birth and chest X-ray shows ground-glass appearance. What is the most likely diagnosis?",
-  "options": [
-   "Pneumonia",
-   "Respiratory distress syndrome",
-   "Asthma",
-   "Bronchiolitis"
-  ],
-  "correct": 1,
-  "rationale": "Surfactant deficiency in premature infants causes respiratory distress syndrome with ground-glass lungs."
- },
- {
-  "id": "PED082",
-  "cat": "Pediatrics",
-  "sub": "Neonatology",
-  "text": "A newborn presents with vesicular skin lesions, seizures, and lethargy. Which infection should be suspected?",
-  "options": [
-   "Neonatal herpes",
-   "Measles",
-   "Varicella",
-   "Rubella"
-  ],
-  "correct": 0,
-  "rationale": "Vesicular lesions with neurologic symptoms suggest neonatal HSV infection."
- },
- {
-  "id": "PED083",
-  "cat": "Pediatrics",
-  "sub": "Neonatology",
-  "text": "A newborn has hypotonia, flat facial features, and a single palmar crease. What condition is most likely?",
-  "options": [
-   "Klinefelter syndrome",
-   "Fragile X syndrome",
-   "Down syndrome",
-   "Turner syndrome"
-  ],
-  "correct": 2,
-  "rationale": "Hypotonia and characteristic facial features suggest trisomy 21."
- },
- {
-  "id": "PED084",
-  "cat": "Pediatrics",
-  "sub": "Neonatology",
-  "text": "A newborn develops vomiting, lethargy, and metabolic acidosis after starting feeds. What should be suspected?",
-  "options": [
-   "Inborn error of metabolism",
-   "Asthma",
-   "Gastroenteritis",
-   "Appendicitis"
-  ],
-  "correct": 0,
-  "rationale": "Early metabolic decompensation after feeding suggests metabolic disorder."
- },
- {
-  "id": "PED085",
-  "cat": "Pediatrics",
-  "sub": "Neonatology",
-  "text": "A newborn with weak femoral pulses and hypertension in the arms should be evaluated for:",
-  "options": [
-   "Coarctation of the aorta",
-   "Atrial septal defect",
-   "Ventricular septal defect",
-   "Tetralogy of Fallot"
-  ],
-  "correct": 0,
-  "rationale": "Weak femoral pulses with upper body hypertension suggests coarctation."
- },
- {
-  "id": "PED088",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "A child has itchy flexural rash with dry skin and recurrent flares. What diagnosis is most likely?",
-  "options": [
-   "Atopic dermatitis",
-   "Impetigo",
-   "Psoriasis",
-   "Scabies"
-  ],
-  "correct": 0,
-  "rationale": "Flexural eczema with pruritus is typical of atopic dermatitis."
- },
- {
-  "id": "PED089",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "A child suddenly develops repetitive blinking and facial movements that worsen with stress. What diagnosis is most likely?",
-  "options": [
-   "Seizure",
-   "Stroke",
-   "Tic disorder",
-   "Bell palsy"
-  ],
-  "correct": 2,
-  "rationale": "Motor tics are sudden repetitive movements often worsened by stress."
- },
- {
-  "id": "PED090",
-  "cat": "Pediatrics",
-  "sub": "Pediatric Neurology",
-  "text": "A child has a brief staring episode lasting a few seconds with immediate recovery. What seizure type is most likely?",
-  "options": [
-   "Absence seizure",
-   "Febrile seizure",
-   "Tonic seizure",
-   "Focal seizure"
-  ],
-  "correct": 0,
-  "rationale": "Absence seizures cause brief staring spells with immediate recovery."
- },
- {
-  "id": "PED098",
-  "cat": "Pediatrics",
-  "sub": "General Pediatrics",
-  "text": "A child presents with bone pain, pallor, bruising, and fatigue. What condition is most likely?",
-  "options": [
-   "Pneumonia",
-   "Acute leukemia",
-   "Iron deficiency",
-   "Asthma"
-  ],
-  "correct": 1,
-  "rationale": "Bone pain, anemia, bruising, and infections suggest leukemia."
- },
- {
-  "id": "PED121",
-  "cat": "Pediatrics",
-  "sub": "Neonatology",
-  "text": "A newborn is not breathing and has poor muscle tone immediately after birth. What is the first step in neonatal resuscitation?",
-  "options": [
-   "Start chest compressions",
-   "Provide warmth, position airway, and stimulate breathing",
-   "Intubate immediately",
-   "Give epinephrine"
-  ],
-  "correct": 1,
-  "rationale": "Initial neonatal resuscitation focuses on warmth, airway positioning, and stimulation."
- },
- {
   "id": "PED122",
   "cat": "Pediatrics",
   "sub": "Neonatology",
@@ -13775,5 +13635,380 @@
   ],
   "correct": 0,
   "rationale": "A capable patient decides for herself, even when family disagrees and even with mild cognitive impairment, provided she understands relevant information and appreciates consequences. Informed consent for high-risk surgery requires honest discussion of mortality, complications, stoma, intensive care, alternatives including endoscopic stent or diversion where feasible, and comfort-focused care aligned with her values. Palliative care supports symptom control and family communication. Next of kin do not override a capable adult, and disagreement is not incapacity."
+ },
+ {
+  "id": "EM-2026-001",
+  "cat": "Emergency Medicine",
+  "sub": "Resuscitation & Shock",
+  "text": "A 34-year-old woman develops urticaria, wheeze, and hypotension minutes after eating shrimp. She receives two intramuscular doses of epinephrine 0.5 mg into the lateral thigh, high-flow oxygen, and 2 L of crystalloid, but her blood pressure remains 78/44 mmHg with persistent bronchospasm. What is the most appropriate next step?",
+  "options": [
+   "Oral antihistamine and observation, because two epinephrine doses exclude ongoing anaphylaxis",
+   "Subcutaneous epinephrine, because intramuscular absorption has clearly failed",
+   "Intravenous epinephrine infusion with continuous monitoring, titrated to perfusion",
+   "Intravenous corticosteroid as the main therapy to reverse shock",
+   "Discharge with an epinephrine auto-injector once wheeze improves, regardless of blood pressure"
+  ],
+  "correct": 2,
+  "rationale": "Persistent hypotension and bronchospasm despite repeated intramuscular epinephrine and fluids is refractory anaphylaxis and needs a monitored intravenous epinephrine infusion, with expert airway and critical care support. Antihistamines and corticosteroids are adjuncts only and never reverse shock or airway obstruction. Subcutaneous epinephrine is absorbed more slowly and less reliably than intramuscular. Discharge requires resolution of symptoms, a period of observation for biphasic reaction, an auto-injector prescription with training, an action plan, and allergy referral."
+ },
+ {
+  "id": "EM-2026-002",
+  "cat": "Emergency Medicine",
+  "sub": "Neurologic Emergencies",
+  "text": "A 58-year-old man has generalized convulsions for 9 minutes. He received lorazepam 4 mg intravenously twice with only brief pauses, glucose is normal, and he remains unconscious with ongoing rhythmic jerking. Airway support and continuous monitoring are in place. What is the most appropriate next step?",
+  "options": [
+   "An urgent second-line antiseizure infusion such as levetiracetam, fosphenytoin, or valproate, with preparation for refractory status epilepticus care",
+   "A third and fourth benzodiazepine dose before considering any other agent",
+   "Immediate lumbar puncture before further antiseizure therapy",
+   "Oral phenytoin loading because intravenous agents act too slowly",
+   "Observation, because convulsions under 15 minutes are self-limited"
+  ],
+  "correct": 0,
+  "rationale": "Convulsive status epilepticus is defined from 5 minutes, and failure of adequate first-line benzodiazepine dosing requires urgent second-line intravenous therapy; levetiracetam, fosphenytoin, and valproate are accepted options with similar efficacy. Repeated benzodiazepine doses delay definitive therapy and increase respiratory depression without improving control. Lumbar puncture never precedes seizure termination. Oral loading is too slow and unsafe in an unconscious convulsing patient. Ongoing convulsions injure the brain and must be stopped, with escalation to anesthetic infusion and EEG monitoring if seizures persist."
+ },
+ {
+  "id": "EM-2026-003",
+  "cat": "Emergency Medicine",
+  "sub": "Toxicology",
+  "text": "A 46-year-old woman taking prescribed methadone is found with respiratory rate 6/min, pinpoint pupils, and oxygen saturation 82%. After titrated intravenous naloxone she wakes, breathes normally, and asks to leave 40 minutes later, saying she feels completely well. What is the most appropriate management?",
+  "options": [
+   "Discharge immediately because naloxone has reversed the overdose",
+   "Observe with continuous monitoring for recurrent respiratory depression and consider a naloxone infusion, because methadone outlasts naloxone",
+   "Give flumazenil to prevent recurrent sedation",
+   "Discharge if she signs against-medical-advice forms, without further discussion",
+   "Give a large naloxone bolus now so she can safely leave"
+  ],
+  "correct": 1,
+  "rationale": "Methadone has a long and variable half-life, while naloxone acts for roughly 30 to 90 minutes, so recurrent respiratory depression is expected and mandates prolonged monitored observation, often with a naloxone infusion titrated to ventilation. Feeling well shortly after naloxone does not exclude relapse. Flumazenil has no role in opioid toxicity and can precipitate seizures. A large naloxone bolus risks acute withdrawal and does not extend protection. If she insists on leaving, capacity assessment, informed-refusal discussion, harm-reduction advice, and a take-home naloxone kit are required, but observation remains the recommendation."
+ },
+ {
+  "id": "EM-2026-004",
+  "cat": "Emergency Medicine",
+  "sub": "Toxicology",
+  "text": "A 22-year-old woman presents 6 hours after a single intentional ingestion of approximately 18 g of acetaminophen. She is asymptomatic. The 6-hour serum acetaminophen concentration plots above the treatment line on the Rumack-Matthew nomogram. AST and ALT are normal. What is the most appropriate management?",
+  "options": [
+   "Withhold treatment because liver enzymes are normal and she has no symptoms",
+   "Repeat the level in 12 hours and treat only if enzymes rise",
+   "Activated charcoal now as the sole therapy",
+   "Discharge with outpatient liver enzymes in one week",
+   "Start N-acetylcysteine now, because the timed level is above the treatment line"
+  ],
+  "correct": 4,
+  "rationale": "For a single acute ingestion with a known time, a level above the Rumack-Matthew treatment line is an indication to start N-acetylcysteine immediately; benefit is greatest early and should not wait for enzyme elevation, which signals injury already occurring. Normal transaminases at 6 hours do not exclude impending hepatotoxicity. Activated charcoal is useful only early, generally within about 2 hours in a protected airway, and never replaces antidote when the level is toxic. The nomogram does not apply the same way to staggered or unknown-time ingestions, which need a lower threshold for treatment and specialist advice."
+ },
+ {
+  "id": "EM-2026-005",
+  "cat": "Emergency Medicine",
+  "sub": "Toxicology",
+  "text": "A 70-year-old man taking high-dose aspirin for arthritis presents with tinnitus, hyperventilation, confusion, and sweating. Arterial blood gas shows pH 7.32 with a mixed respiratory alkalosis and anion-gap metabolic acidosis, potassium 3.0 mmol/L, and a high serum salicylate concentration. He is protecting his airway. What is the most appropriate management?",
+  "options": [
+   "Intubate and hypoventilate to correct the respiratory alkalosis",
+   "Give acetazolamide to acidify the urine and enhance excretion",
+   "Restrict fluids because salicylate causes cerebral edema in all patients",
+   "Give sodium bicarbonate infusion to alkalinize serum and urine, replete potassium, give dextrose, and arrange urgent hemodialysis assessment",
+   "Give activated charcoal repeatedly regardless of mental status"
+  ],
+  "correct": 3,
+  "rationale": "Chronic salicylism in an older adult with confusion, acidemia, and a high level is severe toxicity. Serum and urinary alkalinization with a bicarbonate infusion traps salicylate in ionized form and enhances elimination, but hypokalemia must be corrected or the kidney cannot alkalinize urine. Dextrose is given because CNS glucose may be low despite normal serum glucose. Hemodialysis is indicated for altered mental status, acidemia, renal failure, or very high levels. Intubation is hazardous: losing compensatory hyperventilation raises PaCO2, drops pH, and drives salicylate into the brain. Acetazolamide acidifies serum and worsens CNS entry."
+ },
+ {
+  "id": "EM-2026-006",
+  "cat": "Emergency Medicine",
+  "sub": "Toxicology",
+  "text": "A 39-year-old man is brought in after an amitriptyline overdose. He is drowsy, heart rate 128/min, blood pressure 92/58 mmHg, QRS duration 148 ms with a terminal R wave in aVR, and he has a brief generalized seizure. What is the most appropriate treatment for the cardiotoxicity?",
+  "options": [
+   "Physostigmine to reverse anticholinergic effects",
+   "Intravenous sodium bicarbonate to narrow the QRS and support blood pressure",
+   "Class Ia antiarrhythmic such as procainamide for the wide QRS",
+   "Flumazenil for sedation",
+   "Beta-blocker to control sinus tachycardia"
+  ],
+  "correct": 1,
+  "rationale": "Tricyclic antidepressants block cardiac fast sodium channels, producing QRS widening, terminal R in aVR, hypotension, seizures, and ventricular arrhythmia risk. Intravenous sodium bicarbonate provides sodium load and alkalinization that overcome channel blockade and is first-line for QRS prolongation, hypotension, or arrhythmia. Physostigmine can precipitate asystole in tricyclic poisoning and is contraindicated. Class Ia and Ic agents worsen sodium-channel blockade. Flumazenil risks seizures. Beta-blockers worsen hypotension and conduction delay. Benzodiazepines treat seizures and agitation."
+ },
+ {
+  "id": "EM-2026-007",
+  "cat": "Emergency Medicine",
+  "sub": "Toxicology",
+  "text": "A 64-year-old woman presents 3 hours after ingesting a large amount of verapamil and metoprolol. Heart rate is 38/min, blood pressure 74/40 mmHg, glucose 11.8 mmol/L, and she remains hypotensive despite atropine, calcium, glucagon, and vasopressor infusion. What is the most appropriate next therapy?",
+  "options": [
+   "Repeated atropine boluses until heart rate normalizes",
+   "Intravenous beta-blocker to reduce myocardial oxygen demand",
+   "Oral activated charcoal as the only further step",
+   "High-dose insulin euglycemic therapy with dextrose and potassium monitoring, alongside continued vasopressors",
+   "Immediate discharge to a ward bed because calcium was given"
+  ],
+  "correct": 3,
+  "rationale": "Refractory shock from beta-blocker or calcium-channel blocker poisoning is treated with high-dose insulin euglycemic therapy, which improves myocardial carbohydrate use and inotropy, given with dextrose infusion and close potassium and glucose monitoring, while vasopressors continue. Atropine rarely reverses this bradycardia. Additional beta-blockade worsens shock. Charcoal has no role hours later in a hypotensive patient and never replaces hemodynamic therapy. These patients need intensive care, possible pacing, lipid emulsion in selected refractory cases, and early extracorporeal support consultation."
+ },
+ {
+  "id": "EM-2026-008",
+  "cat": "Emergency Medicine",
+  "sub": "Toxicology",
+  "text": "A 29-year-old woman at 26 weeks of gestation is rescued from a house fire with headache, vomiting, and confusion. Pulse oximetry reads 99% on room air, but co-oximetry shows carboxyhemoglobin 28%. Fetal heart tracing shows reduced variability. What is the most appropriate management?",
+  "options": [
+   "Give high-flow 100% oxygen by non-rebreather, obtain urgent hyperbaric oxygen consultation, and continue fetal monitoring",
+   "Reassure her because pulse oximetry is normal",
+   "Give methylene blue for methemoglobinemia",
+   "Discharge after 1 hour if headache improves",
+   "Give hyperbaric therapy only if carboxyhemoglobin exceeds 50%"
+  ],
+  "correct": 0,
+  "rationale": "Standard pulse oximetry cannot distinguish carboxyhemoglobin from oxyhemoglobin and reads falsely normal; co-oximetry is required. Treatment is immediate high-flow 100% oxygen to accelerate carbon monoxide elimination. Pregnancy lowers the threshold for hyperbaric oxygen consultation because fetal hemoglobin binds carbon monoxide more avidly and fetal elimination is slower, and she also has neurologic symptoms and an abnormal fetal tracing. Methylene blue treats methemoglobinemia, not carbon monoxide poisoning. Discharge after brief improvement risks delayed neuropsychiatric sequelae and fetal injury."
+ },
+ {
+  "id": "EM-2026-009",
+  "cat": "Emergency Medicine",
+  "sub": "Resuscitation & Shock",
+  "text": "A 76-year-old man with pneumonia has temperature 38.9 C, heart rate 124/min, respiratory rate 28/min, blood pressure 84/50 mmHg, lactate 4.6 mmol/L, and new confusion. Blood cultures are drawn and broad-spectrum antibiotics are being prepared. He remains hypotensive after 1.5 L of balanced crystalloid. What is the most appropriate next step?",
+  "options": [
+   "Wait for culture results before antibiotics to avoid masking the organism",
+   "Continue fluids alone to 5 L before any vasopressor, regardless of lung findings",
+   "Give corticosteroids as a substitute for vasopressors",
+   "Order CT of the chest before antibiotics or vasopressors",
+   "Start norepinephrine promptly, peripherally if needed, while completing antibiotics and reassessing perfusion and fluid responsiveness"
+  ],
+  "correct": 4,
+  "rationale": "This is septic shock with hypotension and hyperlactatemia. Priorities are early broad-spectrum antibiotics after cultures, balanced crystalloid with reassessment, lactate measurement, source control, and prompt norepinephrine when mean arterial pressure remains low despite initial fluids; peripheral initiation through a good proximal vein is acceptable rather than delaying for central access. Waiting for cultures or imaging before antibiotics increases mortality. Indiscriminate large-volume fluids without reassessment cause overload, especially in older adults. Steroids are an adjunct in refractory shock, never a substitute for vasopressors."
+ },
+ {
+  "id": "EM-2026-010",
+  "cat": "Emergency Medicine",
+  "sub": "Cardiac Emergencies",
+  "text": "A 61-year-old woman 5 days after hip replacement develops sudden dyspnea, pleuritic pain, heart rate 132/min, blood pressure 76/44 mmHg, and oxygen saturation 86%. Bedside ultrasound shows a dilated, hypokinetic right ventricle with septal flattening. There is no active bleeding. What is the most appropriate management?",
+  "options": [
+   "Anticoagulation alone and routine ward admission",
+   "Large-volume fluid bolus of 3 L to fill the right ventricle",
+   "Systemic thrombolysis for high-risk pulmonary embolism with hemodynamic instability, with anticoagulation and critical care support",
+   "Thrombolysis only if troponin is markedly elevated",
+   "Discharge on a direct oral anticoagulant if pain improves"
+  ],
+  "correct": 2,
+  "rationale": "Pulmonary embolism with sustained hypotension is high-risk and carries high mortality; systemic thrombolysis is indicated when there is no absolute contraindication, alongside anticoagulation, oxygen, cautious vasopressor support, and critical care or reperfusion-team involvement. Anticoagulation alone is insufficient with shock. Aggressive fluids worsen right ventricular dilation and septal shift; small cautious boluses only if clearly fluid responsive. Troponin and natriuretic peptides risk-stratify normotensive patients but do not gate thrombolysis in shock. Recent surgery raises bleeding risk and needs explicit risk-benefit discussion and consideration of catheter or surgical options, but untreated obstructive shock is usually the greater threat."
+ },
+ {
+  "id": "EM-2026-011",
+  "cat": "Emergency Medicine",
+  "sub": "Cardiac Emergencies",
+  "text": "A 67-year-old man with hypertension presents with abrupt tearing chest pain radiating to the back, blood pressure 196/104 mmHg in the right arm and 158/88 mmHg in the left, and a widened mediastinum. CT aortography is being arranged and he is not hypotensive. What is the most appropriate initial medical therapy while imaging and surgical consultation proceed?",
+  "options": [
+   "Heart-rate and contractility control first, such as esmolol, then vasodilation if needed, targeting heart rate under 60/min and systolic pressure about 100 to 120 mmHg",
+   "Intravenous vasodilator alone first to lower blood pressure rapidly",
+   "Thrombolysis in case this is myocardial infarction",
+   "Large-volume crystalloid to equalize arm pressures",
+   "Oral antihypertensive and discharge if pain settles"
+  ],
+  "correct": 0,
+  "rationale": "In aortic dissection, shear stress drives propagation, so negative inotropy and chronotropy come first, typically esmolol, before any vasodilator; vasodilator alone causes reflex tachycardia and increased shear. Targets are heart rate under 60/min and the lowest systolic pressure maintaining perfusion, roughly 100 to 120 mmHg, with analgesia. Thrombolysis or anticoagulation for presumed infarction can be fatal. Fluids are for hypotension or tamponade physiology, not pressure equalization. Type A dissection needs emergent surgery; type B is usually medical unless complicated, so urgent imaging and consultation are essential."
+ },
+ {
+  "id": "EM-2026-012",
+  "cat": "Emergency Medicine",
+  "sub": "Neurologic Emergencies",
+  "text": "A 44-year-old woman describes a thunderclap headache reaching maximum intensity in under a minute during exertion, with vomiting and neck stiffness. She presents 3 hours after onset, is neurologically intact, and non-contrast head CT is reported normal by an experienced radiologist. What is the most appropriate interpretation and next step?",
+  "options": [
+   "Subarachnoid hemorrhage is excluded and she can be discharged without further workup",
+   "Lumbar puncture is mandatory in every thunderclap headache regardless of CT timing or findings",
+   "MRI of the cervical spine is the test of choice",
+   "Reassure her that exertional headache is always benign",
+   "A high-quality CT within 6 hours is highly sensitive, but persistent high suspicion still warrants shared decision-making about lumbar puncture or CT angiography and specialist input"
+  ],
+  "correct": 4,
+  "rationale": "Modern non-contrast head CT performed within 6 hours of thunderclap headache and read by an experienced radiologist has very high sensitivity for subarachnoid hemorrhage, and many pathways accept it without routine lumbar puncture when the presentation and scan quality fit. It is not absolute exclusion in every circumstance: atypical features, anemia, poor scan quality, or ongoing high suspicion should prompt shared decision-making about lumbar puncture, ideally timed for xanthochromia, or CT angiography, recognizing incidental aneurysms. Mandatory LP for all ignores current evidence and patient preference. Exertional thunderclap headache is a classic hemorrhage presentation until proven otherwise."
+ },
+ {
+  "id": "EM-2026-013",
+  "cat": "Emergency Medicine",
+  "sub": "Neurologic Emergencies",
+  "text": "A 72-year-old man arrives 2 hours after onset of aphasia and right hemiplegia, NIHSS 16. CT head shows no hemorrhage and CT angiography shows a left middle cerebral artery M1 occlusion. Blood pressure is 178/96 mmHg, glucose normal, no anticoagulant use, and no recent surgery or bleeding. What is the most appropriate management?",
+  "options": [
+   "Withhold all reperfusion because blood pressure exceeds 160 mmHg systolic",
+   "Aspirin alone, because large-vessel occlusion does not benefit from intervention",
+   "Give intravenous thrombolysis if eligible and arrange emergent mechanical thrombectomy without waiting to see thrombolysis response",
+   "Lower blood pressure aggressively to 120/80 mmHg before any treatment",
+   "Wait 24 hours for MRI to confirm infarct size"
+  ],
+  "correct": 2,
+  "rationale": "Within the intravenous thrombolysis window and without contraindications, thrombolysis should be given promptly, and a large-vessel occlusion with disabling deficit requires emergent thrombectomy activation in parallel; do not delay transfer or groin puncture to judge thrombolysis effect. Blood pressure must be under 185/110 mmHg for thrombolysis, so 178/96 does not bar treatment, and aggressive lowering harms penumbral perfusion. Aspirin alone abandons proven reperfusion therapy. Waiting for MRI wastes brain; time is the dominant determinant of outcome."
+ },
+ {
+  "id": "EM-2026-014",
+  "cat": "Emergency Medicine",
+  "sub": "Neurologic Emergencies",
+  "text": "A 19-year-old university student presents with fever 39.6 C, severe headache, photophobia, neck stiffness, and a petechial rash. He is drowsy but protecting his airway, blood pressure 98/60 mmHg. CT head will be delayed at least 45 minutes. What is the most appropriate next step?",
+  "options": [
+   "Wait for CT and lumbar puncture before any antibiotics so cultures are not sterilized",
+   "Draw blood cultures, give empiric antibiotics and dexamethasone immediately, and perform lumbar puncture when safe",
+   "Give oral antibiotics and observe in the waiting room",
+   "Lumbar puncture first despite drowsiness and delay, because diagnosis precedes treatment",
+   "Antiviral therapy alone, because meningitis in students is usually viral"
+  ],
+  "correct": 1,
+  "rationale": "Suspected bacterial meningitis, especially meningococcal disease with petechiae, is a minutes-level emergency: blood cultures, then immediate empiric antibiotics with dexamethasone given with or just before the first dose, without waiting for CT or lumbar puncture. Imaging before LP is reserved for features such as focal deficit, papilledema, seizures, or severely reduced consciousness, and even then antibiotics come first. Delay for diagnostic purity increases death and disability. Droplet precautions, resuscitation, and public-health notification with contact prophylaxis assessment follow."
+ },
+ {
+  "id": "EM-2026-015",
+  "cat": "Emergency Medicine",
+  "sub": "General Emergency Medicine",
+  "text": "A 78-year-old woman with chronic kidney disease on an ACE inhibitor and trimethoprim presents with weakness. Potassium is 7.1 mmol/L, ECG shows peaked T waves, widened QRS, and bradycardia at 42/min. What is the most appropriate first treatment?",
+  "options": [
+   "Insulin and dextrose, then recheck potassium in 4 hours",
+   "Oral sodium polystyrene sulfonate as sole therapy",
+   "Loop diuretic alone because she makes some urine",
+   "Intravenous calcium gluconate immediately to stabilize the myocardium, followed by shifting and elimination therapies",
+   "Repeat potassium first and treat only if the second sample agrees"
+  ],
+  "correct": 3,
+  "rationale": "Hyperkalemia with ECG changes, especially wide QRS and bradycardia, is immediately life-threatening. Intravenous calcium stabilizes the cardiac membrane within minutes and is given first, while insulin-dextrose, beta-agonist, bicarbonate if acidemic, potassium binders, diuresis if appropriate, and urgent dialysis assessment remove or shift potassium. Insulin alone acts too slowly to protect the heart. Oral binders are adjuncts, not rescue therapy. A repeat sample must not delay treatment when the ECG confirms toxicity; stop offending drugs and monitor continuously."
+ },
+ {
+  "id": "EM-2026-016",
+  "cat": "Emergency Medicine",
+  "sub": "General Emergency Medicine",
+  "text": "A 69-year-old woman taking a thiazide presents with vomiting, confusion, and a generalized seizure. Sodium is 112 mmol/L, glucose normal, and she is euvolemic on examination. What is the most appropriate immediate management?",
+  "options": [
+   "Restrict fluids and recheck sodium tomorrow",
+   "Give 2 L of normal saline rapidly to raise sodium by 12 mmol/L in 2 hours",
+   "Give desmopressin alone to stop urine output",
+   "Give a hypertonic saline bolus, such as 100 mL of 3% saline, repeated as needed for severe symptoms, with frequent sodium checks and correction limits",
+   "Give oral salt tablets and discharge once the seizure stops"
+  ],
+  "correct": 3,
+  "rationale": "Seizure with sodium 112 mmol/L is severe symptomatic hyponatremia and needs hypertonic saline bolus therapy to raise sodium by about 4 to 6 mmol/L and stop cerebral edema symptoms, with hourly monitoring and specialist input. Correction must then be limited, generally no more than 8 to 10 mmol/L in 24 hours in high-risk patients, to avoid osmotic demyelination, watching for overcorrection from water diuresis once the thiazide effect stops. Fluid restriction alone is far too slow for seizures. Rapid large-volume isotonic saline can overcorrect unpredictably. The thiazide is stopped and the cause worked up after stabilization."
+ },
+ {
+  "id": "EM-2026-017",
+  "cat": "Emergency Medicine",
+  "sub": "Abdominal Emergencies",
+  "text": "A 58-year-old man with cirrhosis presents with large-volume hematemesis, heart rate 124/min, blood pressure 88/54 mmHg, and hemoglobin 72 g/L. He has had prior varices. Airway is currently protected. What is the most appropriate management bundle?",
+  "options": [
+   "Transfuse to hemoglobin above 110 g/L, then endoscopy next week",
+   "Oral proton pump inhibitor and discharge if bleeding stops",
+   "Restrictive transfusion targeting about 70 g/L, vasoactive therapy such as octreotide, prophylactic ceftriaxone, urgent endoscopy after resuscitation, and avoid over-transfusion",
+   "Nasogastric lavage until clear before any therapy",
+   "Beta-blocker bolus to lower portal pressure during shock"
+  ],
+  "correct": 2,
+  "rationale": "Suspected variceal hemorrhage needs airway assessment, large-bore access, restrictive transfusion around 70 g/L because over-transfusion raises portal pressure and rebleeding, early vasoactive therapy, prophylactic antibiotics which reduce infection and mortality in cirrhosis with GI bleeding, correction of coagulopathy guided by clinical context rather than INR alone, and urgent endoscopy with band ligation after resuscitation, with rescue options such as balloon tamponade or TIPS for uncontrolled bleeding. Waiting a week or discharging risks fatal rebleed. Lavage does not improve outcomes and delays therapy. Non-selective beta-blockers are for prophylaxis, not acute shock."
+ },
+ {
+  "id": "EM-2026-018",
+  "cat": "Emergency Medicine",
+  "sub": "Abdominal Emergencies",
+  "text": "A 31-year-old woman with 7 weeks of amenorrhea and a positive pregnancy test presents with severe lower abdominal pain, shoulder-tip pain, heart rate 128/min, and blood pressure 78/46 mmHg. Bedside ultrasound shows free fluid in Morison pouch and no intrauterine pregnancy. What is the most appropriate management?",
+  "options": [
+   "Outpatient serial beta-hCG in 48 hours",
+   "Methotrexate, because she has not yet had formal ultrasound",
+   "Discharge with analgesia if pain improves after fluids",
+   "Culdocentesis as the definitive diagnostic test before treatment",
+   "Immediate resuscitation with blood products and emergent operative management, without delaying for formal imaging"
+  ],
+  "correct": 4,
+  "rationale": "Hypotension, peritoneal signs, positive pregnancy test, and free intraperitoneal fluid define ruptured ectopic pregnancy until proven otherwise. Management is simultaneous resuscitation, type and crossmatch with blood available, Rh(D) immune globulin if Rh-negative, and emergent surgery, usually salpingectomy in instability. Methotrexate is only for stable, unruptured, carefully selected patients. Formal ultrasound and serial beta-hCG waste time while she bleeds. Culdocentesis is obsolete when bedside ultrasound and clinical findings already mandate action."
+ },
+ {
+  "id": "EM-2026-019",
+  "cat": "Emergency Medicine",
+  "sub": "General Emergency Medicine",
+  "text": "A 27-year-old man with sickle cell disease presents with a painful rigid erection lasting 7 hours despite oral analgesia. The corpora cavernosa are tense and tender; the glans is soft. What is the most appropriate management?",
+  "options": [
+   "Urgent corporal aspiration and irrigation with intracavernosal phenylephrine, with urology involvement and sickle cell supportive care",
+   "Reassurance and discharge, because priapism resolves spontaneously within 24 hours",
+   "Oral pseudoephedrine as definitive therapy at 7 hours",
+   "Ice packs and observation for another 12 hours",
+   "Immediate penile prosthesis surgery as first-line treatment"
+  ],
+  "correct": 0,
+  "rationale": "Painful rigid corpora with a soft glans for over 4 hours is ischemic priapism, a compartment syndrome of the penis where delay causes fibrosis and permanent erectile dysfunction. First-line treatment is urgent aspiration and irrigation plus intracavernosal sympathomimetic such as phenylephrine, with urology consultation, analgesia, and treatment of the sickle cell trigger with hydration and oxygenation; exchange transfusion decisions need hematology input and must not delay local therapy. Oral agents are unreliable at this duration. Observation guarantees injury. Prosthesis is a later option for refractory cases, not first-line."
+ },
+ {
+  "id": "EM-2026-020",
+  "cat": "Emergency Medicine",
+  "sub": "Respiratory Emergencies",
+  "text": "A 66-year-old woman taking lisinopril for 3 years presents with progressive tongue and lip swelling over 2 hours, drooling, and a muffled voice. There is no urticaria or wheeze, and she has not responded to antihistamines and corticosteroids. What is the most appropriate management?",
+  "options": [
+   "Discharge because ACE-inhibitor angioedema cannot occur after years of use",
+   "Early definitive airway planning with anesthesia and ENT support, stop the ACE inhibitor permanently, and consider bradykinin-targeted therapy where available",
+   "Epinephrine infusion as the sole definitive therapy",
+   "Oral antihistamine and observation at home with return precautions",
+   "Rechallenge with a lower ACE-inhibitor dose once swelling resolves"
+  ],
+  "correct": 1,
+  "rationale": "ACE-inhibitor angioedema is bradykinin-mediated, often without urticaria, can occur after years of uneventful use, and responds poorly to antihistamines, steroids, and epinephrine. Progressive tongue swelling with drooling and voice change threatens the airway, so early expert airway management, often awake fiberoptic intubation with surgical backup, is the priority before obstruction makes intubation impossible. The drug is stopped permanently and documented as an allergy, with caution about future ARB use. Bradykinin-pathway agents such as icatibant or C1 inhibitor concentrate may be considered with specialist input but never replace airway control."
+ },
+ {
+  "id": "EM-2026-021",
+  "cat": "Emergency Medicine",
+  "sub": "General Emergency Medicine",
+  "text": "A 21-day-old term infant presents with temperature 38.4 C, poor feeding, and irritability. He was born vaginally to a group B streptococcus-negative mother, has no focal findings, and appears ill. What is the most appropriate evaluation and management?",
+  "options": [
+   "Discharge with antipyretics because most febrile infants have viral illness",
+   "Urine dipstick only, with outpatient follow-up in 3 days",
+   "Oral amoxicillin at home without cultures",
+   "Chest radiograph as the only investigation",
+   "Full septic workup including blood culture, catheterized urinalysis and culture, lumbar puncture, empiric antibiotics including herpes simplex coverage assessment, and admission"
+  ],
+  "correct": 4,
+  "rationale": "Febrile infants 21 days and younger have a substantial risk of serious bacterial infection, including bacteremia and meningitis, and ill appearance raises concern further. Standard care is blood culture, catheterized urine studies, lumbar puncture, empiric parenteral antibiotics, admission, and assessment for herpes simplex risk factors that would add acyclovir. Risk-stratification pathways that allow selective testing apply to older, well-appearing infants, not a 21-day-old who looks ill. Outpatient oral therapy without cultures risks missed meningitis."
+ },
+ {
+  "id": "EM-2026-022",
+  "cat": "Emergency Medicine",
+  "sub": "General Emergency Medicine",
+  "text": "A 24-year-old runner collapses during a summer race. He is confused and combative, skin is hot and sweaty, rectal temperature is 41.2 C, heart rate 152/min, blood pressure 104/62 mmHg. What is the most appropriate immediate management?",
+  "options": [
+   "Acetaminophen and oral fluids, then reassess in 1 hour",
+   "Immediate whole-body cold-water immersion cooling, targeting temperature under 39 C within 30 minutes, with airway and organ-injury monitoring",
+   "Cooling only after CT head excludes intracranial hemorrhage",
+   "Warm blankets to prevent shivering before any cooling",
+   "Discharge once he is alert, without laboratory testing"
+  ],
+  "correct": 1,
+  "rationale": "Exertional heat stroke is defined by hyperthermia with central nervous system dysfunction and is treated by rapid cooling, ideally cold-water immersion, before transport delays or extensive workup; cooling within 30 minutes markedly improves survival and organ outcomes. Antipyretics do not work because the hypothalamic set point is not raised and may worsen hepatic injury. Sweaty skin does not exclude heat stroke in exertional cases. After cooling begins, monitor for rhabdomyolysis, acute kidney injury, liver failure, and disseminated intravascular coagulation. Shivering is managed without stopping cooling."
+ },
+ {
+  "id": "EM-2026-023",
+  "cat": "Emergency Medicine",
+  "sub": "Resuscitation & Shock",
+  "text": "A 52-year-old man is found outdoors in winter, unresponsive with no palpable pulse, core temperature 26.5 C, and a slow organized rhythm on the monitor without signs of life. There are no lethal injuries. What is the most appropriate management?",
+  "options": [
+   "Declare death because core temperature under 28 C is incompatible with survival",
+   "Stop CPR after 10 minutes if there is no response",
+   "Rapid external rewarming of limbs first to restore circulation",
+   "Continue CPR, handle gently, give warmed fluids and oxygen, limit defibrillation and drug attempts at very low temperature per protocol, and transport to a centre capable of extracorporeal rewarming",
+   "Give repeated epinephrine every 2 minutes regardless of temperature"
+  ],
+  "correct": 3,
+  "rationale": "Severe hypothermia protects the brain during arrest, and patients are not dead until warm and dead unless there are lethal injuries or other futility markers. Management is continuous CPR with gentle handling to avoid precipitating ventricular fibrillation, warmed intravenous fluids and humidified oxygen, core rewarming, and early transport to an extracorporeal life support centre. Defibrillation and vasoactive drugs are less effective at very low core temperatures and are spaced or limited per protocol until rewarming. Peripheral rewarming first can cause afterdrop and rewarming shock."
+ },
+ {
+  "id": "EM-2026-024",
+  "cat": "Emergency Medicine",
+  "sub": "General Emergency Medicine",
+  "text": "A 35-year-old woman was bitten on the hand by a stray dog that fled and cannot be observed. She has two deep puncture wounds. She has never received rabies vaccination. Wounds have been washed thoroughly. What is the most appropriate management?",
+  "options": [
+   "Antibiotics alone, because dog bites rarely transmit rabies in Canada",
+   "A single vaccine dose now and no immune globulin because washing was thorough",
+   "Rabies immune globulin infiltrated around the wounds plus a full vaccine series, wound care, tetanus update, and public-health notification",
+   "Wait 10 days to see whether symptoms develop",
+   "Suture the puncture wounds tightly and discharge"
+  ],
+  "correct": 2,
+  "rationale": "A bite from an unavailable stray animal is a high-risk exposure requiring post-exposure prophylaxis for an unvaccinated person: thorough wound washing, rabies immune globulin infiltrated into and around the wounds with any remainder intramuscularly at a site distant from vaccine, plus the vaccine series on schedule, arranged with public health. Washing reduces risk but does not replace immunoprophylaxis. Waiting for symptoms is fatal, as rabies is almost universally lethal once symptomatic. Puncture wounds are generally left open or loosely managed, with antibiotics for bite infection risk and tetanus prophylaxis as indicated."
+ },
+ {
+  "id": "EM-2026-025",
+  "cat": "Emergency Medicine",
+  "sub": "Ethics & Communication",
+  "text": "A 57-year-old man with a gastrointestinal bleed, hemoglobin 68 g/L, is alert, understands that transfusion is recommended and that refusal may lead to death, appreciates how this applies to him, reasons consistently with his long-held religious beliefs, and communicates a clear refusal of blood products while accepting other care. What is the most appropriate approach?",
+  "options": [
+   "Respect his capacitated refusal, document the informed-refusal discussion, involve hematology and critical care for bloodless management options, and continue all other accepted treatment",
+   "Transfuse anyway because hemoglobin under 70 g/L removes decision-making capacity",
+   "Discharge him immediately for refusing recommended care",
+   "Ask family to override his decision",
+   "Sedate him and transfuse while he is unconscious"
+  ],
+  "correct": 0,
+  "rationale": "Capacity is decision-specific and is shown by understanding, appreciation, reasoning, and communication, all present here; a low hemoglobin or a decision clinicians disagree with does not remove capacity. A capacitated adult may refuse transfusion even if refusal risks death, and overriding it is battery. Appropriate care is meticulous documentation, exploration of acceptable alternatives such as iron, erythropoietin, cell salvage, or fractions according to his beliefs, minimization of blood draws, and continued full treatment he accepts. Family cannot override a capacitated patient, and refusal of one intervention is not refusal of all care."
  }
 ]
