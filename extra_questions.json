@@ -434,76 +434,6 @@
   "rationale": "Symptoms lasting longer than one month after trauma indicate PTSD."
  },
  {
-  "id": "PSY023",
-  "cat": "Psychiatry",
-  "sub": "Anxiety & Trauma Disorders",
-  "text": "A patient develops anxiety and flashbacks 2 days after a car accident. What is the most likely diagnosis?",
-  "options": [
-   "Panic disorder",
-   "Acute stress disorder",
-   "PTSD",
-   "Major depression"
-  ],
-  "correct": 1,
-  "rationale": "Symptoms occurring within 1 month after trauma indicate acute stress disorder."
- },
- {
-  "id": "PSY024",
-  "cat": "Psychiatry",
-  "sub": "Child & Adolescent Psychiatry",
-  "text": "A young woman has intense fear of weight gain and severely restricts food intake. What is the most likely diagnosis?",
-  "options": [
-   "Depression",
-   "Bulimia nervosa",
-   "Binge eating disorder",
-   "Anorexia nervosa"
-  ],
-  "correct": 3,
-  "rationale": "Restriction of food intake and fear of gaining weight suggest anorexia."
- },
- {
-  "id": "PSY040",
-  "cat": "Psychiatry",
-  "sub": "Neurocognitive Disorders",
-  "text": "An elderly hospitalized patient develops acute confusion and fluctuating consciousness. What is the most likely diagnosis?",
-  "options": [
-   "Schizophrenia",
-   "Dementia",
-   "Depression",
-   "Delirium"
-  ],
-  "correct": 3,
-  "rationale": "Delirium has acute onset and fluctuating awareness."
- },
- {
-  "id": "PSY048",
-  "cat": "Psychiatry",
-  "sub": "General Psychiatry",
-  "text": "A patient repeatedly seeks medical care for multiple physical symptoms with no medical explanation. What is the likely diagnosis?",
-  "options": [
-   "Somatic symptom disorder",
-   "Schizophrenia",
-   "PTSD",
-   "Bipolar disorder"
-  ],
-  "correct": 0,
-  "rationale": "Somatic symptom disorder involves excessive concern about physical symptoms."
- },
- {
-  "id": "PSY049",
-  "cat": "Psychiatry",
-  "sub": "Anxiety & Trauma Disorders",
-  "text": "A patient is excessively worried about having a serious illness despite normal tests. What is the diagnosis?",
-  "options": [
-   "Depression",
-   "Illness anxiety disorder",
-   "OCD",
-   "Schizophrenia"
-  ],
-  "correct": 1,
-  "rationale": "Illness anxiety disorder involves fear of illness despite reassurance."
- },
- {
   "id": "PSY081",
   "cat": "Psychiatry",
   "sub": "Mood Disorders",
@@ -518,62 +448,6 @@
   "rationale": "Emotional symptoms occurring after a stressor without full criteria for depression suggest adjustment disorder."
  },
  {
-  "id": "PSY082",
-  "cat": "Psychiatry",
-  "sub": "Anxiety & Trauma Disorders",
-  "text": "A patient experiences intense fear when seeing spiders and avoids places where spiders may be present. What is the diagnosis?",
-  "options": [
-   "Specific phobia",
-   "OCD",
-   "Generalized anxiety disorder",
-   "Panic disorder"
-  ],
-  "correct": 0,
-  "rationale": "Fear triggered by a specific object indicates specific phobia."
- },
- {
-  "id": "PSY083",
-  "cat": "Psychiatry",
-  "sub": "Anxiety & Trauma Disorders",
-  "text": "A patient avoids social gatherings due to fear of embarrassment or humiliation. What is the diagnosis?",
-  "options": [
-   "Social anxiety disorder",
-   "Depression",
-   "Generalized anxiety disorder",
-   "PTSD"
-  ],
-  "correct": 0,
-  "rationale": "Fear of social judgment characterizes social anxiety disorder."
- },
- {
-  "id": "PSY084",
-  "cat": "Psychiatry",
-  "sub": "General Psychiatry",
-  "text": "Which condition involves fear of situations where escape may be difficult such as crowds or public transport?",
-  "options": [
-   "Panic disorder",
-   "PTSD",
-   "Agoraphobia",
-   "OCD"
-  ],
-  "correct": 2,
-  "rationale": "Agoraphobia involves avoidance of places where escape is difficult."
- },
- {
-  "id": "PSY087",
-  "cat": "Psychiatry",
-  "sub": "General Psychiatry",
-  "text": "A patient believes he is a famous historical figure with special powers. What type of delusion is this?",
-  "options": [
-   "Grandiose delusion",
-   "Jealous delusion",
-   "Persecutory delusion",
-   "Somatic delusion"
-  ],
-  "correct": 0,
-  "rationale": "Grandiosity involves exaggerated importance or identity."
- },
- {
   "id": "PSY101",
   "cat": "Psychiatry",
   "sub": "Mood Disorders",
@@ -586,20 +460,6 @@
   ],
   "correct": 3,
   "rationale": "Symptoms lasting more than 2 weeks postpartum with depressed mood suggest postpartum depression."
- },
- {
-  "id": "PSY102",
-  "cat": "Psychiatry",
-  "sub": "Mood Disorders",
-  "text": "A woman develops mood swings and tearfulness 3 days after delivery but improves within 10 days. What is the diagnosis?",
-  "options": [
-   "Psychosis",
-   "Postpartum blues",
-   "Postpartum depression",
-   "Anxiety disorder"
-  ],
-  "correct": 1,
-  "rationale": "Postpartum blues occur in the first week and resolve spontaneously."
  },
  {
   "id": "PSY103",
@@ -14010,5 +13870,380 @@
   ],
   "correct": 0,
   "rationale": "Capacity is decision-specific and is shown by understanding, appreciation, reasoning, and communication, all present here; a low hemoglobin or a decision clinicians disagree with does not remove capacity. A capacitated adult may refuse transfusion even if refusal risks death, and overriding it is battery. Appropriate care is meticulous documentation, exploration of acceptable alternatives such as iron, erythropoietin, cell salvage, or fractions according to his beliefs, minimization of blood draws, and continued full treatment he accepts. Family cannot override a capacitated patient, and refusal of one intervention is not refusal of all care."
+ },
+ {
+  "id": "FM-2026-001",
+  "cat": "Family Medicine",
+  "sub": "Chronic Disease Management",
+  "text": "A 67-year-old man with type 2 diabetes and albuminuric chronic kidney disease has office blood pressure 152/88 mmHg on two visits and home average 148/86 mmHg despite ramipril 10 mg daily. Potassium is 4.6 mmol/L, eGFR 48 mL/min/1.73 m2, and he has no cough or edema. What is the most appropriate next step?",
+  "options": [
+   "Stop ramipril because the eGFR is below 60",
+   "Add atenolol as first add-on therapy and aim below 120/70 mmHg at any cost",
+   "Add amlodipine and titrate toward a blood pressure below 130/80 mmHg if tolerated",
+   "Reassure him because home readings below 160/90 mmHg need no treatment in diabetes",
+   "Add spironolactone before any calcium channel blocker or thiazide-like diuretic"
+  ],
+  "correct": 2,
+  "rationale": "Diabetes with albuminuric CKD is high cardiovascular and kidney risk, so Canadian guidance targets blood pressure below 130/80 mmHg if tolerated. An ACE inhibitor is already present for albuminuria; the usual next agents are a dihydropyridine calcium channel blocker such as amlodipine or a thiazide-like diuretic. An eGFR of 48 is not a reason to stop an ACE inhibitor when potassium and creatinine are acceptable, though monitoring is required. Beta-blockers are not preferred first add-on therapy without a compelling indication such as coronary disease or heart failure, and chasing very low pressures risks falls and kidney injury. Home averages of 148/86 mmHg are well above target. Spironolactone is reserved for resistant hypertension after the standard three-drug combination, with potassium and kidney monitoring."
+ },
+ {
+  "id": "FM-2026-002",
+  "cat": "Family Medicine",
+  "sub": "Preventive Care & Screening",
+  "text": "A 62-year-old woman smoked one pack daily for 35 years and quit 6 years ago. She has no cough, weight loss, or hemoptysis and asks whether she should have screening for lung cancer. What is the most appropriate advice?",
+  "options": [
+   "Offer referral for annual low-dose CT screening through an organized program, with shared decision-making about benefits and false positives",
+   "Chest X-ray every year, because it is the proven screening test",
+   "No screening is ever offered to former smokers",
+   "Sputum cytology every 6 months",
+   "CT chest with contrast every 6 months indefinitely"
+  ],
+  "correct": 0,
+  "rationale": "Adults roughly 55 to 74 years old with at least a 30 pack-year history who currently smoke or quit within about the past 15 years are the group in whom annual low-dose CT reduces lung cancer mortality, and Canadian guidance supports offering it with shared decision-making. She has 35 pack-years and quit 6 years ago, so she fits. Chest X-ray and sputum cytology do not reduce mortality as screening tests. Former smokers remain at elevated risk for years, so quitting does not remove eligibility within the window. Contrast CT every 6 months is not a screening strategy and adds radiation, cost, and incidental findings without evidence. Counselling must cover false positives, invasive follow-up, overdiagnosis, and continued abstinence support."
+ },
+ {
+  "id": "FM-2026-003",
+  "cat": "Family Medicine",
+  "sub": "Preventive Care & Screening",
+  "text": "A healthy 68-year-old man who smoked for 20 years in his youth has no abdominal pain and a normal abdominal examination. He has never had aortic imaging. What screening, if any, is most appropriate?",
+  "options": [
+   "No screening, because a normal examination excludes aneurysm",
+   "One-time abdominal ultrasound to screen for abdominal aortic aneurysm",
+   "Annual CT angiography of the abdomen",
+   "Ankle-brachial index every year",
+   "Echocardiogram to measure the abdominal aorta"
+  ],
+  "correct": 1,
+  "rationale": "One-time ultrasound screening for abdominal aortic aneurysm is recommended for men aged 65 to 75 years, particularly those who have ever smoked, because most aneurysms are asymptomatic, examination is insensitive, and elective repair of large aneurysms prevents rupture death. A normal examination does not exclude an aneurysm. Annual CT angiography is excessive radiation and contrast for screening and is reserved for characterization or repair planning. Ankle-brachial index assesses peripheral arterial disease, not aortic diameter. Echocardiography images the thoracic aorta and heart, not reliably the infrarenal abdominal aorta. If an aneurysm is found, surveillance interval and vascular referral depend on diameter, with repair generally considered around 5.5 cm in men."
+ },
+ {
+  "id": "FM-2026-004",
+  "cat": "Family Medicine",
+  "sub": "Chronic Disease Management",
+  "text": "A 24-year-old woman with asthma uses a short-acting beta-agonist inhaler 4 to 5 days per week, wakes at night twice a month, and had an emergency visit last year treated with prednisone. She takes no controller therapy and says she feels fine between episodes. What is the most appropriate management?",
+  "options": [
+   "Continue reliever alone because she feels well between episodes",
+   "Add a daily oral corticosteroid at low dose",
+   "Prescribe a leukotriene antagonist alone and stop the reliever",
+   "Order spirometry annually and defer treatment until obstruction is documented",
+   "Start an inhaled corticosteroid-containing controller, such as as-needed or daily inhaled corticosteroid-formoterol per current guidance, with an action plan and inhaler technique review"
+  ],
+  "correct": 4,
+  "rationale": "Frequent reliever use, nocturnal symptoms, and a prior exacerbation requiring systemic corticosteroids mark uncontrolled asthma with high future exacerbation risk, even if she feels well between episodes. Modern Canadian and international guidance no longer supports short-acting beta-agonist-only treatment; an inhaled corticosteroid-containing regimen, including as-needed low-dose inhaled corticosteroid-formoterol in appropriate patients, reduces severe exacerbations. Daily oral corticosteroids cause major long-term harm and are not maintenance therapy. A leukotriene antagonist alone is less effective than inhaled corticosteroids and stopping reliever therapy is unsafe. Spirometry helps confirm diagnosis and monitor lung function but must not delay controller therapy in a patient already at risk. Triggers, adherence, technique, rhinitis, and a written action plan complete the visit."
+ },
+ {
+  "id": "FM-2026-005",
+  "cat": "Family Medicine",
+  "sub": "Chronic Disease Management",
+  "text": "A 71-year-old man with COPD, FEV1 42% predicted, uses a long-acting muscarinic antagonist plus long-acting beta-agonist correctly. He has had two moderate exacerbations in the past year treated with antibiotics and prednisone. Blood eosinophils are 320 cells/microL. He quit smoking 2 years ago and is vaccinated. What is the most appropriate next step?",
+  "options": [
+   "Stop bronchodilators because exacerbations prove they do not work",
+   "Start daily oral prednisone indefinitely",
+   "Prescribe prophylactic azithromycin before considering inhaled therapy changes",
+   "Add an inhaled corticosteroid as triple therapy, given recurrent exacerbations and eosinophils at or above 300 cells/microL",
+   "Refer for lung volume reduction surgery as the immediate next step"
+  ],
+  "correct": 3,
+  "rationale": "Recurrent moderate exacerbations despite dual long-acting bronchodilators, with blood eosinophils at or above 300 cells/microL, identify the patient most likely to benefit from adding an inhaled corticosteroid, forming triple therapy, while weighing pneumonia risk. Bronchodilators improve symptoms and reduce exacerbations and should not be stopped. Daily oral prednisone causes osteoporosis, diabetes, infection, and myopathy without maintenance benefit. Azithromycin prophylaxis is considered in selected frequent exacerbators after inhaler optimization, with hearing, QT, liver, and resistance concerns, and is not the step before triple therapy here. Lung volume reduction is for carefully selected severe emphysema with hyperinflation after specialist assessment, not the immediate response. Pulmonary rehabilitation, action plan, and vaccination status should also be reviewed."
+ },
+ {
+  "id": "FM-2026-006",
+  "cat": "Family Medicine",
+  "sub": "General Family Medicine",
+  "text": "A 45-year-old warehouse worker has 8 weeks of mechanical low back pain radiating to the buttock but not below the knee. Strength, reflexes, and perianal sensation are normal, bladder function is normal, and he has no fever, weight loss, trauma, cancer history, or injection drug use. He requests an MRI because a coworker had one. What is the most appropriate management?",
+  "options": [
+   "Order MRI lumbar spine to reassure him and guide therapy",
+   "Explain why imaging is not indicated now, encourage staying active, arrange physiotherapy and graded exercise, use simple analgesia, and give red-flag return precautions",
+   "Order plain X-rays to look for disc herniation",
+   "Prescribe bed rest for 2 weeks and a muscle relaxant",
+   "Refer urgently for surgical decompression"
+  ],
+  "correct": 1,
+  "rationale": "Without red flags or progressive neurologic deficit, imaging for low back pain does not improve outcomes and commonly finds age-related changes that provoke anxiety, labelling, and unnecessary procedures; Choosing Wisely Canada advises against it. Plain X-rays do not show disc herniation and add radiation without changing management. The effective plan is education, staying active rather than bed rest, exercise-based physiotherapy, heat, and time-limited simple analgesia, with attention to work modification, sleep, mood, and fear-avoidance. Urgent surgical referral requires cauda equina features, progressive motor deficit, or another surgical emergency, none present here. Clear return precautions cover saddle anesthesia, bladder or bowel change, leg weakness, fever, or unexplained weight loss."
+ },
+ {
+  "id": "FM-2026-007",
+  "cat": "Family Medicine",
+  "sub": "General Family Medicine",
+  "text": "A 34-year-old woman has migraine without aura on 7 days per month, missing work twice monthly despite ibuprofen and sumatriptan. Blood pressure is 108/68 mmHg, she has mild asthma, is not pregnant, and uses a copper intrauterine device. She wants preventive therapy. What is the most appropriate choice?",
+  "options": [
+   "Propranolol, because asthma is only mild",
+   "Valproate without pregnancy testing or contraception counselling",
+   "Daily sumatriptan to prevent attacks",
+   "Amitriptyline at night, titrated slowly, counselling about dry mouth, sedation, and weight gain",
+   "Oral contraceptive with estrogen to stabilize hormones"
+  ],
+  "correct": 3,
+  "rationale": "Seven migraine days monthly with disability despite acute therapy warrants prophylaxis. Amitriptyline is a reasonable first-line preventive, started low at night and titrated, with counselling on anticholinergic effects, sedation, weight gain, and cardiac conduction caution. Propranolol is effective for migraine but non-selective beta-blockade can worsen asthma, so it is a poor choice here. Valproate is teratogenic and requires strict pregnancy prevention and specialist-level counselling in a woman of childbearing potential; it is not a casual first choice. Daily triptan use causes medication-overuse headache and does not prevent migraine. Estrogen-containing contraception is not migraine prophylaxis and is problematic with aura and vascular risk; she already has effective non-hormonal contraception. Acute therapy limits, trigger diary, sleep, and exercise should be reviewed, with reassessment after an adequate trial of 2 to 3 months."
+ },
+ {
+  "id": "FM-2026-008",
+  "cat": "Family Medicine",
+  "sub": "Chronic Disease Management",
+  "text": "A 58-year-old woman started levothyroxine 75 micrograms daily 6 weeks ago for overt hypothyroidism with TSH 28 mIU/L. She now feels better. Repeat TSH is 6.8 mIU/L with normal free T4. She takes the tablet with breakfast and an iron supplement. What is the most appropriate next step?",
+  "options": [
+   "Counsel her to take levothyroxine on an empty stomach separated from iron and calcium, make a small dose increase if needed, and recheck TSH in about 6 weeks",
+   "Stop levothyroxine because free T4 is normal",
+   "Increase the dose by a large amount immediately and recheck in 1 week",
+   "Switch to desiccated thyroid because TSH remains elevated",
+   "Add liothyronine routinely"
+  ],
+  "correct": 0,
+  "rationale": "TSH has fallen substantially but remains above target 6 weeks after starting therapy, and absorption is likely impaired by food and iron taken at the same time. Levothyroxine should be taken consistently on an empty stomach, separated by several hours from iron and calcium. A small dose adjustment, typically 12.5 to 25 micrograms, with repeat TSH in about 6 weeks reflects the long half-life of thyroxine and pituitary equilibration. Stopping therapy because free T4 normalized ignores the still-elevated TSH and the original overt hypothyroidism. Large increases and 1-week rechecks overshoot and misread a lagging TSH. Desiccated thyroid has variable hormone content and is not recommended as standard replacement, and routine combination therapy with liothyronine is not supported. Review symptoms, adherence, interacting drugs, and pregnancy plans if relevant."
+ },
+ {
+  "id": "FM-2026-009",
+  "cat": "Family Medicine",
+  "sub": "General Family Medicine",
+  "text": "A 63-year-old man reports 4 months of heartburn and regurgitation, now with progressive solid-food dysphagia and 6 kg unintentional weight loss. He takes ibuprofen for knee pain. Hemoglobin is normal. What is the most appropriate next step?",
+  "options": [
+   "Trial of a proton pump inhibitor for 8 weeks and reassess",
+   "Reassure him that normal hemoglobin excludes serious disease",
+   "Barium swallow as the definitive test for mucosal disease",
+   "H. pylori breath test and antibiotics without endoscopy",
+   "Urgent upper endoscopy referral for alarm features, while reviewing NSAID use"
+  ],
+  "correct": 4,
+  "rationale": "Progressive solid-food dysphagia with weight loss in an older adult is an alarm presentation requiring urgent upper endoscopy to exclude stricture, Barrett esophagus with dysplasia, malignancy, eosinophilic esophagitis, and severe esophagitis, with biopsies as indicated. An empiric proton pump inhibitor trial is appropriate for uncomplicated reflux without alarm features, not here, where it could delay diagnosis. Normal hemoglobin does not exclude cancer or stricture. Barium studies can outline narrowing but cannot biopsy mucosa and are not definitive. H. pylori testing does not explain progressive dysphagia and must not replace endoscopy. NSAID review, smoking and alcohol history, and safety-netting while awaiting endoscopy complete the plan."
+ },
+ {
+  "id": "FM-2026-010",
+  "cat": "Family Medicine",
+  "sub": "Chronic Disease Management",
+  "text": "A 74-year-old woman with hypertension and diabetes has newly documented atrial fibrillation, rate 88/min, and no valvular disease. She has had no stroke. Blood pressure is 138/82 mmHg. She fears bleeding and asks to take aspirin instead. What is the most appropriate management?",
+  "options": [
+   "Aspirin alone, because it prevents stroke as well as anticoagulants with less bleeding",
+   "No antithrombotic therapy because she has no symptoms",
+   "Oral anticoagulation with a direct oral anticoagulant at the correct dose, after assessing bleeding risk, kidney function, interacting drugs, and blood pressure control",
+   "Warfarin with target INR 1.5 to 2.0 as a compromise",
+   "Dual antiplatelet therapy with aspirin and clopidogrel"
+  ],
+  "correct": 2,
+  "rationale": "Age 74 with hypertension and diabetes gives a high stroke risk in atrial fibrillation, well above the threshold where oral anticoagulation is recommended in Canadian guidance. A direct oral anticoagulant dosed by age, weight, and kidney function is preferred for most non-valvular atrial fibrillation, with attention to interactions and adherence. Aspirin is not effective stroke prevention in atrial fibrillation and still causes bleeding. Absence of symptoms does not lower embolic risk. Subtherapeutic warfarin gives bleeding risk without proven protection. Dual antiplatelet therapy is for selected coronary indications, not a substitute for anticoagulation. Bleeding concerns are addressed by controlling blood pressure, limiting alcohol and NSAIDs, and reviewing fall risk, not by withholding therapy."
+ },
+ {
+  "id": "FM-2026-011",
+  "cat": "Family Medicine",
+  "sub": "Preventive Care & Screening",
+  "text": "A 58-year-old man who smokes has blood pressure 142/86 mmHg, LDL cholesterol 3.9 mmol/L, no diabetes, and an estimated 10-year cardiovascular risk of 22%. He has no muscle symptoms and liver enzymes are normal. What is the most appropriate approach?",
+  "options": [
+   "Offer a statin for primary prevention with shared decision-making, alongside smoking cessation, blood pressure treatment, diet, and activity",
+   "No statin, because he has never had a cardiovascular event",
+   "Repeat lipids in 5 years before any discussion",
+   "Niacin as first-line therapy to raise HDL",
+   "Aspirin instead of a statin for primary prevention"
+  ],
+  "correct": 0,
+  "rationale": "A 10-year cardiovascular risk above 20% is high risk in Canadian lipid guidance, and statin therapy for primary prevention is recommended with shared decision-making about absolute benefit, muscle symptoms, and a small increase in diabetes risk. Primary prevention is exactly when statins prevent first events; waiting for an event forfeits benefit. Repeating lipids in 5 years without acting ignores a clearly elevated risk driven by smoking, hypertension, and LDL. Niacin does not reduce events on top of modern therapy and causes flushing and metabolic effects. Aspirin for primary prevention increases bleeding without a favourable net benefit in most patients and does not replace lipid lowering. Smoking cessation remains the single most powerful intervention and should be offered pharmacotherapy and follow-up."
+ },
+ {
+  "id": "FM-2026-012",
+  "cat": "Family Medicine",
+  "sub": "General Family Medicine",
+  "text": "A 46-year-old woman smoking 20 cigarettes daily wants to quit. She has a history of depression, stable on sertraline, no seizures, no eating disorder, and normal kidney function. She previously failed nicotine gum alone. What is the most appropriate pharmacotherapy discussion?",
+  "options": [
+   "Bupropion is absolutely contraindicated by any history of depression",
+   "No medication is safe with depression, so advise willpower alone",
+   "Electronic cigarettes are the proven first-line medical therapy with no uncertainty",
+   "Nicotine gum at the same dose that already failed, with no other change",
+   "Varenicline as a first-line option, with counselling on nausea, vivid dreams, and mood monitoring, plus behavioural support"
+  ],
+  "correct": 4,
+  "rationale": "Varenicline is among the most effective smoking cessation medications and is appropriate here with counselling and follow-up; a stable history of depression is not a contraindication, though mood should be monitored as with any quit attempt. Bupropion is also an option and is not contraindicated by depression itself; its key cautions are seizure disorder, eating disorders, and interactions. Advising willpower alone after a failed attempt abandons effective therapy. Vaping may help some smokers quit but is not established first-line medical therapy and carries its own uncertainties and dual-use risk. Repeating the same failed monotherapy without combination nicotine replacement, dose review, or behavioural support repeats failure. Combination nicotine replacement, quit date, triggers, and follow-up within the first weeks improve success."
+ },
+ {
+  "id": "FM-2026-013",
+  "cat": "Family Medicine",
+  "sub": "General Family Medicine",
+  "text": "A 52-year-old man has BMI 36 kg/m2, type 2 diabetes with A1c 7.8% on metformin, hypertension, and obstructive sleep apnea. He has repeatedly lost and regained weight with diet programs and asks for help. He has no history of pancreatitis or gastroparesis. What is the most appropriate approach?",
+  "options": [
+   "Tell him weight is solely a matter of willpower and review in a year",
+   "Prescribe phentermine indefinitely without monitoring",
+   "Discuss evidence-based obesity management including nutrition, activity, sleep apnea treatment, and pharmacotherapy such as a GLP-1 receptor agonist, with counselling on cost, gastrointestinal effects, and long-term use",
+   "Recommend a very-low-calorie diet without medical supervision",
+   "Stop metformin because weight loss will certainly cure his diabetes"
+  ],
+  "correct": 2,
+  "rationale": "Obesity is a chronic relapsing disease, and this patient has class II obesity with diabetes, hypertension, and sleep apnea despite repeated lifestyle attempts. Canadian guidance supports structured lifestyle therapy plus pharmacotherapy, and GLP-1 receptor agonists produce meaningful weight loss and improve glycemia, with counselling on nausea, vomiting, gallbladder disease, cost and coverage, and weight regain after stopping. Willpower framing is stigmatizing and ineffective. Phentermine is short-term only where available, with cardiovascular and dependence concerns, not indefinite unmonitored therapy. Unsupervised very-low-calorie diets risk gallstones, electrolyte disturbance, and lean mass loss. Metformin should not be stopped on a promise of cure; diabetes therapy is adjusted as weight and A1c change. Bariatric surgery referral criteria can also be discussed given BMI and comorbidity."
+ },
+ {
+  "id": "FM-2026-014",
+  "cat": "Family Medicine",
+  "sub": "General Family Medicine",
+  "text": "A 69-year-old man reports weak urinary stream, hesitancy, nocturia three times nightly, and a sense of incomplete emptying. He has no hematuria, fever, or retention. Digital rectal examination shows a smoothly enlarged prostate without nodules. Urinalysis is normal and creatinine is normal. What is the most appropriate initial management?",
+  "options": [
+   "Immediate transurethral resection of the prostate",
+   "An alpha-blocker such as tamsulosin, counselling on dizziness and ejaculatory effects, plus fluid and caffeine timing advice and follow-up",
+   "Antibiotics for presumed prostatitis",
+   "Finasteride alone with expected benefit within 48 hours",
+   "Reassurance with no follow-up because nocturia is normal at his age"
+  ],
+  "correct": 1,
+  "rationale": "This is classic benign prostatic hyperplasia with bothersome lower urinary tract symptoms and no retention, infection, hematuria, or kidney injury. An alpha-blocker such as tamsulosin improves flow and symptoms within days to weeks, with counselling on orthostatic dizziness, especially with antihypertensives, and retrograde ejaculation. Surgery is reserved for retention, recurrent infection, bladder stones, hematuria from the prostate, kidney injury, or refractory symptoms. Antibiotics treat bacterial prostatitis or urinary infection, neither suggested here. A 5-alpha-reductase inhibitor such as finasteride shrinks the prostate over months and suits larger prostates or combination therapy, not 48-hour relief, and it lowers PSA, which must be remembered in screening. Dismissing symptoms without follow-up misses progression and retention risk; review symptom score, post-void residual if indicated, and PSA discussion."
+ },
+ {
+  "id": "FM-2026-015",
+  "cat": "Family Medicine",
+  "sub": "General Family Medicine",
+  "text": "A 66-year-old woman with BMI 31 kg/m2 has chronic medial knee pain worse with stairs, brief morning stiffness under 20 minutes, crepitus, and no swelling, locking, or instability. X-ray shows medial joint space narrowing and osteophytes. She takes occasional acetaminophen. What is the most appropriate management?",
+  "options": [
+   "Arthroscopic debridement as first-line therapy",
+   "Daily oral opioids for chronic pain",
+   "Complete rest and avoidance of walking to protect the joint",
+   "Structured exercise and physiotherapy, weight management, topical NSAID, and education, reserving oral NSAIDs for short courses with gastroprotection assessment",
+   "Intra-articular steroid injection every month indefinitely"
+  ],
+  "correct": 3,
+  "rationale": "Knee osteoarthritis management rests on education, structured strengthening and aerobic exercise, weight management, and topical NSAIDs, which give good local effect with far less systemic risk than oral agents. Arthroscopic debridement for degenerative meniscal and cartilage changes does not improve pain or function over sham or exercise therapy and is not first-line. Opioids are not recommended for chronic osteoarthritis pain given dependence, falls, and modest benefit. Rest deconditions quadriceps and worsens pain and metabolic risk; activity is treatment. Steroid injections can help short-term flares, especially with effusion, but monthly indefinite injections risk cartilage and metabolic harm and do not replace exercise. Oral NSAIDs, if used, should be the lowest effective dose for the shortest time after assessing gastrointestinal, kidney, and cardiovascular risk, with a proton pump inhibitor when indicated. Referral for joint replacement is for severe refractory pain and disability."
+ },
+ {
+  "id": "FM-2026-016",
+  "cat": "Family Medicine",
+  "sub": "Preventive Care & Screening",
+  "text": "A 72-year-old woman had a wrist fracture from a fall at standing height last year. DXA shows femoral neck T-score -2.6. She takes calcium and vitamin D, does not smoke, and has normal kidney function and calcium. What is the most appropriate management?",
+  "options": [
+   "Calcium and vitamin D alone, because her fracture was only a wrist",
+   "Repeat DXA in 5 years before deciding",
+   "Estrogen therapy as first-line bone treatment at age 72",
+   "Start antiresorptive therapy such as a bisphosphonate, with fall prevention, exercise, and dental and kidney checks",
+   "Teriparatide as mandatory first-line therapy for every patient"
+  ],
+  "correct": 3,
+  "rationale": "A fragility fracture plus a T-score at or below -2.5 establishes osteoporosis at high fracture risk, and pharmacotherapy is indicated; a wrist fragility fracture predicts hip and vertebral fractures and is not a minor event. An oral bisphosphonate is usual first-line therapy with normal kidney function, after checking calcium, vitamin D, dental health, and ability to dose upright on an empty stomach, alongside resistance and balance exercise and fall-risk reduction. Calcium and vitamin D alone do not adequately reduce fracture risk in established osteoporosis. Waiting 5 years leaves her unprotected during the highest-risk period after a fracture. Estrogen is not first-line bone therapy at 72 given stroke, clot, and breast risks. Anabolic agents such as teriparatide or romosozumab are for very high risk or specialist-selected cases, not mandatory for everyone."
+ },
+ {
+  "id": "FM-2026-017",
+  "cat": "Family Medicine",
+  "sub": "General Family Medicine",
+  "text": "An 80-year-old woman takes lorazepam 1 mg nightly for 6 years for sleep. She has fallen twice, reports morning grogginess and memory lapses, and lives alone. She is frightened of stopping suddenly. What is the most appropriate approach?",
+  "options": [
+   "Stop lorazepam abruptly today because of the falls",
+   "Continue indefinitely because she has taken it for years without addiction",
+   "A gradual taper with sleep hygiene and cognitive behavioural therapy for insomnia, fall-risk assessment, and close follow-up, explaining withdrawal and rebound insomnia",
+   "Switch to zopiclone nightly as a safe long-term alternative",
+   "Add diphenhydramine at night to allow a faster taper"
+  ],
+  "correct": 2,
+  "rationale": "Long-term benzodiazepine use in an 80-year-old with falls and cognitive symptoms is high-risk prescribing, but abrupt cessation after 6 years risks withdrawal, rebound insomnia, anxiety, and seizures. The appropriate approach is a slow taper, often 10 to 25% every 1 to 2 weeks and slower near the end, combined with cognitive behavioural therapy for insomnia, sleep hygiene, treatment of pain or nocturia, vision and home fall assessment, and medication review. Continuing indefinitely accepts fall, fracture, and cognitive harm. Zopiclone and related drugs carry similar fall and cognitive risks in older adults and are not a safe substitution. Diphenhydramine adds anticholinergic burden, confusion, dry mouth, and urinary retention, worsening the very problems being treated. Involve pharmacy, family if she wishes, and document a shared plan with follow-up."
+ },
+ {
+  "id": "FM-2026-018",
+  "cat": "Family Medicine",
+  "sub": "General Family Medicine",
+  "text": "A 29-year-old woman with migraine with visual aura, who smokes 10 cigarettes daily, requests combined oral contraception because her friend uses it. Blood pressure is 122/78 mmHg and pregnancy test is negative. What is the most appropriate counselling?",
+  "options": [
+   "Prescribe combined oral contraception; aura does not matter if blood pressure is normal",
+   "Prescribe combined oral contraception at a higher estrogen dose to control migraine",
+   "Advise barrier methods only, because all hormonal methods are contraindicated",
+   "Prescribe combined oral contraception if she stops smoking, regardless of aura",
+   "Explain that estrogen-containing contraception is contraindicated with migraine with aura due to ischemic stroke risk, and offer a progestin-only or long-acting reversible method"
+  ],
+  "correct": 4,
+  "rationale": "Migraine with aura is a contraindication to combined estrogen-containing contraception because estrogen further increases ischemic stroke risk, and smoking compounds vascular risk. Appropriate options include a copper or levonorgestrel intrauterine device, implant, progestin-only pill, or depot medroxyprogesterone after counselling on each method's bleeding pattern and return to fertility. Normal blood pressure does not remove the aura contraindication, and higher estrogen doses increase risk. Barrier methods alone are not required, since progestin-only and intrauterine methods are safe and more effective. Stopping smoking is important but does not make estrogen acceptable with aura. Document aura history carefully, distinguish it from non-specific visual symptoms, and arrange migraine follow-up."
+ },
+ {
+  "id": "FM-2026-019",
+  "cat": "Family Medicine",
+  "sub": "General Family Medicine",
+  "text": "A 53-year-old woman, 18 months after her last period, has severe hot flashes and night sweats disrupting sleep and work. She has a uterus, no history of breast cancer, clots, stroke, or liver disease, blood pressure 126/80 mmHg, and BMI 27 kg/m2. She asks about hormone therapy. What is the most appropriate counselling?",
+  "options": [
+   "Systemic estrogen plus a progestogen for endometrial protection is a reasonable option for severe vasomotor symptoms in a healthy woman under 60 within 10 years of menopause, after discussing benefits, clot, stroke, and breast risks and using the lowest effective dose",
+   "Hormone therapy is never appropriate after menopause",
+   "Estrogen alone is sufficient despite an intact uterus",
+   "Testosterone is first-line therapy for hot flashes",
+   "Compounded bioidentical hormones are proven safer and need no monitoring"
+  ],
+  "correct": 0,
+  "rationale": "For a healthy woman under 60 and within 10 years of menopause with severe vasomotor symptoms, systemic hormone therapy has a favourable benefit-risk balance for symptom relief and bone protection, with shared decision-making about venous thromboembolism, stroke, gallbladder disease, and breast cancer risk with combined therapy. Because she has a uterus, a progestogen is required to prevent endometrial hyperplasia and cancer; estrogen alone is only for women without a uterus. Transdermal estrogen may lower clot risk compared with oral in higher-risk patients. Testosterone is not first-line for vasomotor symptoms. Compounded bioidentical preparations lack proven safety, dose consistency, and regulatory oversight. Review duration annually, use the lowest effective dose, and address bone health, mood, sleep, and genitourinary symptoms, for which local vaginal estrogen is separate."
+ },
+ {
+  "id": "FM-2026-020",
+  "cat": "Family Medicine",
+  "sub": "Preventive Care & Screening",
+  "text": "A healthy 67-year-old man is up to date with childhood vaccines and had influenza vaccine this fall. He had chickenpox as a child and has never had shingles or pneumococcal vaccine. He asks what else he needs. What is the most appropriate recommendation?",
+  "options": [
+   "No further vaccines are needed after age 65",
+   "Recombinant zoster vaccine in two doses and pneumococcal vaccination per Canadian adult schedule, with tetanus-diphtheria booster review",
+   "Live zoster vaccine is preferred over recombinant vaccine",
+   "Annual pneumococcal vaccine every year like influenza",
+   "Measles vaccine yearly"
+  ],
+  "correct": 1,
+  "rationale": "Adults 50 years and older should receive recombinant zoster vaccine in two doses, including those with prior chickenpox or shingles, because it is highly effective against shingles and post-herpetic neuralgia. Pneumococcal vaccination is recommended at age 65 and for younger adults with risk conditions, using the conjugate and polysaccharide products in the current Canadian schedule. Influenza vaccine is annual, and COVID vaccination follows current seasonal guidance. The live zoster vaccine has been replaced by the more effective recombinant vaccine and is unsuitable for many immunocompromised patients. Pneumococcal vaccine is not given yearly. Tetanus-diphtheria boosters are every 10 years, with pertussis-containing vaccine once in adulthood if not previously given. Document vaccines and check provincial coverage, since funding varies."
+ },
+ {
+  "id": "FM-2026-021",
+  "cat": "Family Medicine",
+  "sub": "Chronic Disease Management",
+  "text": "A 60-year-old woman with type 2 diabetes has eGFR 38 mL/min/1.73 m2, urine albumin-to-creatinine ratio 85 mg/mmol, potassium 4.8 mmol/L, and blood pressure 134/80 mmHg on ramipril and metformin. A1c is 7.4%. What is the most appropriate addition to slow kidney progression?",
+  "options": [
+   "Stop ramipril because albuminuria persists",
+   "Add a sulfonylurea as the kidney-protective agent",
+   "Restrict protein severely and avoid all diabetes drugs",
+   "Start dialysis planning immediately because eGFR is below 40",
+   "Add an SGLT2 inhibitor with kidney and cardiovascular benefit, counselling on genital infection, volume status, and sick-day guidance"
+  ],
+  "correct": 4,
+  "rationale": "Diabetes with eGFR 38 and severely increased albuminuria is high-risk chronic kidney disease. SGLT2 inhibitors slow kidney progression and reduce heart failure and cardiovascular events in type 2 diabetes with albuminuric CKD, independent of glucose lowering, and are added to maximally tolerated ACE inhibition. Counselling covers genital mycotic infection, hydration, foot care, and holding the drug during acute illness with poor intake. Persistent albuminuria is a reason to optimize therapy, not stop the ACE inhibitor when potassium and creatinine allow. Sulfonylureas lower glucose but do not protect the kidney and cause hypoglycemia and weight gain. Severe protein restriction risks malnutrition and is not standard care. An eGFR of 38 requires monitoring, cardiovascular risk reduction, medication dose review, and nephrology referral thresholds, not immediate dialysis. Check potassium, creatinine, A1c, lipids, anemia, and mineral bone parameters over time."
+ },
+ {
+  "id": "FM-2026-022",
+  "cat": "Family Medicine",
+  "sub": "General Family Medicine",
+  "text": "A 49-year-old man drinks 6 to 8 beers daily, has morning tremor relieved by alcohol, hypertension, and elevated gamma-glutamyl transferase. He wants to cut down but fears withdrawal. He has no liver failure, seizures, or opioid use. What is the most appropriate approach?",
+  "options": [
+   "Advise abrupt unsupervised cessation at home today",
+   "Assess withdrawal risk and use a planned approach with thiamine, possible medically supervised withdrawal, and relapse-prevention pharmacotherapy such as naltrexone or acamprosate with counselling",
+   "Prescribe benzodiazepines indefinitely for maintenance",
+   "Tell him pharmacotherapy does not work for alcohol use disorder",
+   "Order liver ultrasound as the only intervention"
+  ],
+  "correct": 1,
+  "rationale": "Daily heavy drinking with morning tremor indicates physiological dependence, so abrupt unsupervised cessation risks withdrawal seizures and delirium tremens. Assessment covers quantity, last drink, prior withdrawal, comorbidities, other substances, mood, and safety, followed by a planned withdrawal strategy in the appropriate setting, thiamine and nutrition, and electrolyte correction. Relapse-prevention medications such as naltrexone or acamprosate reduce heavy drinking and relapse and should be offered with counselling and follow-up, checking liver function, kidney function, and opioid use. Benzodiazepines are for time-limited withdrawal management, not indefinite maintenance. Saying pharmacotherapy does not work is false and discourages effective care. Imaging does not treat the disorder. Brief intervention, goals agreed with the patient, mutual-help options, and treatment of hypertension and mood complete longitudinal family practice care."
+ },
+ {
+  "id": "FM-2026-023",
+  "cat": "Family Medicine",
+  "sub": "General Family Medicine",
+  "text": "A 57-year-old woman has taken oxycodone 60 mg daily for 4 years for chronic back pain. Pain remains 7/10, function has declined, she is sedated in the afternoon, and she also takes clonazepam nightly. Urine drug screen is consistent with prescriptions. What is the most appropriate approach?",
+  "options": [
+   "Increase oxycodone because pain remains severe",
+   "Stop both drugs abruptly at this visit",
+   "Add a stimulant to counter sedation",
+   "Discuss that benefits are not outweighing harms, agree on a slow opioid taper with function-based goals, address the benzodiazepine co-prescription, offer naloxone, and add non-drug pain strategies",
+   "Refill early because she reports tolerance"
+  ],
+  "correct": 3,
+  "rationale": "High-dose long-term opioid therapy with persistent severe pain, declining function, sedation, and concurrent benzodiazepine use has an unfavourable benefit-harm balance and elevated overdose risk. Canadian guidance supports a slow, collaborative taper, often about 5 to 10% every 2 to 4 weeks and slower after long-term use, with function-based goals, withdrawal symptom management, and close follow-up, rather than abrupt cessation which causes withdrawal and loss of trust. Benzodiazepine co-prescription must be addressed with its own taper plan. Naloxone should be offered and household members trained. Non-drug strategies such as graded exercise, physiotherapy, cognitive behavioural therapy for pain, sleep treatment, and topical agents are core therapy. Escalating dose for tolerance or adding a stimulant compounds harm. Screen for opioid use disorder, mood, and sleep apnea, and document a treatment agreement."
+ },
+ {
+  "id": "FM-2026-024",
+  "cat": "Family Medicine",
+  "sub": "General Family Medicine",
+  "text": "A 78-year-old man with mild dementia, confirmed on cognitive testing, has had two minor collisions and gets lost driving familiar routes. His wife is worried. He insists he is a safe driver and refuses to stop. What is the most appropriate action?",
+  "options": [
+   "Respect his autonomy and take no action",
+   "Tell his wife to hide the keys without any assessment or documentation",
+   "Advise him not to drive, arrange formal driving assessment, and report to the provincial licensing authority as required, documenting the discussion",
+   "Order a brain MRI and allow driving until results return",
+   "Prescribe a cholinesterase inhibitor to restore driving safety"
+  ],
+  "correct": 2,
+  "rationale": "Dementia with collisions and getting lost on familiar routes indicates unsafe driving, and public safety plus legal duty outweigh a simple appeal to autonomy. The physician should advise him not to drive, arrange formal occupational therapy driving assessment where appropriate, and report to the provincial or territorial licensing authority as required by law, which varies by jurisdiction and is mandatory in some provinces. Documentation, empathy, alternative transportation planning, and involving family with consent preserve trust while acting on risk. Hiding keys without assessment or reporting leaves the hazard and liability unaddressed. Imaging does not determine fitness to drive and must not delay action. Cholinesterase inhibitors do not restore driving safety. Reassess cognition, vision, medications, and other contributors, and support the caregiver."
+ },
+ {
+  "id": "FM-2026-025",
+  "cat": "Family Medicine",
+  "sub": "General Family Medicine",
+  "text": "An 84-year-old woman with moderate dementia and a hip fracture needs surgery. She cannot retain or weigh information about the operation despite simple explanations, hearing aids, and treatment of pain and delirium. Her daughter holds a valid power of attorney for personal care. What is the most appropriate approach?",
+  "options": [
+   "Assess and document capacity for this decision, involve the patient as much as possible, and obtain consent from the authorized substitute decision-maker based on her prior wishes and best interests",
+   "Proceed on the daughter's signature without assessing the patient's capacity",
+   "Delay surgery indefinitely because she cannot consent herself",
+   "Ask the surgical resident to consent on her behalf",
+   "Seek consent from whichever family member agrees with the team"
+  ],
+  "correct": 0,
+  "rationale": "Capacity is decision-specific and must be assessed and documented after optimizing communication, treating pain and delirium, and using hearing and vision aids. If she lacks capacity for the surgical decision, consent comes from the legally authorized substitute decision-maker, here the daughter with power of attorney for personal care, who must follow the patient's prior capable wishes or, if unknown, her best interests, while the patient is involved to the extent possible. A signature without a capacity assessment skips a legal and ethical requirement. Indefinite delay of hip fracture surgery increases pain, delirium, and mortality. Clinicians cannot consent on a patient's behalf. Choosing the agreeable relative ignores the legal hierarchy of substitute decision-makers, which varies by province and must be followed. Document the assessment, the hierarchy check, and the discussion."
  }
 ]
