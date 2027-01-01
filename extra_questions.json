@@ -462,76 +462,6 @@
   "rationale": "Symptoms lasting more than 2 weeks postpartum with depressed mood suggest postpartum depression."
  },
  {
-  "id": "PSY103",
-  "cat": "Psychiatry",
-  "sub": "Psychotic Disorders",
-  "text": "A woman 1 week postpartum develops hallucinations and bizarre behavior. What is the most likely diagnosis?",
-  "options": [
-   "OCD",
-   "Postpartum blues",
-   "Generalized anxiety disorder",
-   "Postpartum psychosis"
-  ],
-  "correct": 3,
-  "rationale": "Psychosis shortly after childbirth is a psychiatric emergency."
- },
- {
-  "id": "PSY105",
-  "cat": "Psychiatry",
-  "sub": "General Psychiatry",
-  "text": "A patient experiences memory loss for personal information after severe trauma. What is the most likely diagnosis?",
-  "options": [
-   "Dissociative amnesia",
-   "Anxiety disorder",
-   "Depression",
-   "Schizophrenia"
-  ],
-  "correct": 0,
-  "rationale": "Trauma-related memory loss suggests dissociative amnesia."
- },
- {
-  "id": "PSY106",
-  "cat": "Psychiatry",
-  "sub": "General Psychiatry",
-  "text": "A patient reports having multiple distinct identities controlling behavior. What is the most likely diagnosis?",
-  "options": [
-   "OCD",
-   "Schizophrenia",
-   "Dissociative identity disorder",
-   "Bipolar disorder"
-  ],
-  "correct": 2,
-  "rationale": "Presence of multiple identities defines dissociative identity disorder."
- },
- {
-  "id": "PSY107",
-  "cat": "Psychiatry",
-  "sub": "General Psychiatry",
-  "text": "A patient intentionally produces symptoms to assume the sick role without obvious external rewards. What is the diagnosis?",
-  "options": [
-   "Somatic symptom disorder",
-   "Malingering",
-   "Factitious disorder",
-   "Conversion disorder"
-  ],
-  "correct": 2,
-  "rationale": "Factitious disorder involves intentional symptom production for psychological gain."
- },
- {
-  "id": "PSY115",
-  "cat": "Psychiatry",
-  "sub": "Anxiety & Trauma Disorders",
-  "text": "A child refuses to attend school due to severe anxiety when separated from parents. What is the diagnosis?",
-  "options": [
-   "Autism",
-   "Separation anxiety disorder",
-   "ADHD",
-   "Depression"
-  ],
-  "correct": 1,
-  "rationale": "Excessive distress when separated from caregivers suggests separation anxiety."
- },
- {
   "id": "PSY121",
   "cat": "Psychiatry",
   "sub": "Mood Disorders",
@@ -686,20 +616,6 @@
   "rationale": "Sympathomimetic signs with chest pain strongly suggest cocaine intoxication."
  },
  {
-  "id": "PSY132",
-  "cat": "Psychiatry",
-  "sub": "Substance Use Disorders",
-  "text": "A 31-year-old man is found unresponsive with pinpoint pupils and respiratory depression. What is the most likely diagnosis?",
-  "options": [
-   "Panic attack",
-   "Cocaine intoxication",
-   "Opioid overdose",
-   "Alcohol withdrawal"
-  ],
-  "correct": 2,
-  "rationale": "Pinpoint pupils and respiratory depression are classic for opioid overdose."
- },
- {
   "id": "PSY133",
   "cat": "Psychiatry",
   "sub": "Substance Use Disorders",
@@ -812,48 +728,6 @@
   "rationale": "Emotional instability, fear of abandonment, and self-harm are typical of borderline personality disorder."
  },
  {
-  "id": "PSY141",
-  "cat": "Psychiatry",
-  "sub": "Psychopharmacology",
-  "text": "A patient on haloperidol develops neck stiffness, jaw spasm, and painful muscle contractions. What is the most likely adverse effect?",
-  "options": [
-   "Acute dystonia",
-   "Serotonin syndrome",
-   "Neuroleptic malignant syndrome",
-   "Tardive dyskinesia"
-  ],
-  "correct": 0,
-  "rationale": "Acute dystonia is an extrapyramidal effect causing painful sustained muscle contractions."
- },
- {
-  "id": "PSY142",
-  "cat": "Psychiatry",
-  "sub": "Psychopharmacology",
-  "text": "A patient taking a dopamine-blocking antipsychotic develops inner restlessness and cannot sit still. What is the most likely diagnosis?",
-  "options": [
-   "Parkinsonism",
-   "Akathisia",
-   "Acute dystonia",
-   "Tardive dyskinesia"
-  ],
-  "correct": 1,
-  "rationale": "Akathisia causes subjective inner restlessness and motor pacing."
- },
- {
-  "id": "PSY143",
-  "cat": "Psychiatry",
-  "sub": "General Psychiatry",
-  "text": "A patient on antipsychotics develops fever, severe rigidity, confusion, and autonomic instability. What is the most likely diagnosis?",
-  "options": [
-   "Panic disorder",
-   "Alcohol withdrawal",
-   "Serotonin syndrome",
-   "Neuroleptic malignant syndrome"
-  ],
-  "correct": 3,
-  "rationale": "Fever, lead-pipe rigidity, and autonomic instability after antipsychotics suggest NMS."
- },
- {
   "id": "PSY144",
   "cat": "Psychiatry",
   "sub": "General Psychiatry",
@@ -880,20 +754,6 @@
   ],
   "correct": 3,
   "rationale": "Intentional symptom fabrication without obvious external gain suggests factitious disorder."
- },
- {
-  "id": "PSY146",
-  "cat": "Psychiatry",
-  "sub": "General Psychiatry",
-  "text": "A man exaggerates back pain after a workplace injury to obtain disability payments. What is the most likely diagnosis?",
-  "options": [
-   "Conversion disorder",
-   "Somatic symptom disorder",
-   "Factitious disorder",
-   "Malingering"
-  ],
-  "correct": 3,
-  "rationale": "Intentional symptom exaggeration for external gain is malingering."
  },
  {
   "id": "PSY147",
@@ -14245,5 +14105,380 @@
   ],
   "correct": 0,
   "rationale": "Capacity is decision-specific and must be assessed and documented after optimizing communication, treating pain and delirium, and using hearing and vision aids. If she lacks capacity for the surgical decision, consent comes from the legally authorized substitute decision-maker, here the daughter with power of attorney for personal care, who must follow the patient's prior capable wishes or, if unknown, her best interests, while the patient is involved to the extent possible. A signature without a capacity assessment skips a legal and ethical requirement. Indefinite delay of hip fracture surgery increases pain, delirium, and mortality. Clinicians cannot consent on a patient's behalf. Choosing the agreeable relative ignores the legal hierarchy of substitute decision-makers, which varies by province and must be followed. Document the assessment, the hierarchy check, and the discussion."
+ },
+ {
+  "id": "NEU-2027-001",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 74-year-old woman arrives 2 hours after sudden right arm weakness and expressive aphasia. CT head shows no hemorrhage or established infarct. Blood pressure is 178/96 mmHg, glucose 6.8 mmol/L, platelets and INR normal, and she takes no anticoagulant. NIHSS is 9. What is the most appropriate next step?",
+  "options": [
+   "Give aspirin 325 mg and observe because her blood pressure is above 160 systolic",
+   "Lower blood pressure to below 120/80 mmHg first, then reassess in 6 hours",
+   "Give IV thrombolysis now after confirming eligibility, without waiting for MRI",
+   "Start therapeutic heparin infusion for presumed cardioembolism",
+   "Wait for troponin and echocardiogram before any reperfusion decision"
+  ],
+  "correct": 2,
+  "rationale": "She is within the IV thrombolysis window (up to 4.5 hours in selected patients) with a disabling deficit, no hemorrhage on CT, acceptable glucose, and no anticoagulant use. Blood pressure must be below 185/110 mmHg before thrombolysis; 178/96 already qualifies, so treatment should not be delayed for MRI, troponin, or echocardiography. Aspirin alone wastes the reperfusion window. Aggressive blood pressure lowering before treatment delays therapy and can worsen penumbral perfusion. Heparin increases hemorrhage risk and is not acute stroke therapy, especially around thrombolysis."
+ },
+ {
+  "id": "NEU-2027-002",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 68-year-old man has sudden left hemiplegia, gaze deviation, and neglect 5 hours ago. CT shows no hemorrhage, ASPECTS 8, and CT angiography shows a right middle cerebral artery M1 occlusion. He received no thrombolysis because he arrived late. What is the most appropriate management?",
+  "options": [
+   "Urgent endovascular thrombectomy assessment, as selected large vessel occlusions benefit up to 24 hours",
+   "Aspirin only, because all reperfusion options close at 4.5 hours",
+   "Therapeutic anticoagulation with apixaban immediately",
+   "Induced hypertension and repeat imaging in 48 hours",
+   "Carotid endarterectomy within 24 hours"
+  ],
+  "correct": 0,
+  "rationale": "Selected patients with large vessel occlusion, favourable imaging (ASPECTS 8, no hemorrhage), and a disabling deficit benefit from mechanical thrombectomy up to 24 hours from onset, well beyond the IV thrombolysis window. Aspirin alone ignores a treatable M1 occlusion. Immediate anticoagulation risks hemorrhagic transformation and does not reopen the artery. Induced hypertension is not a substitute for reperfusion. The occlusion is intracranial, not a symptomatic carotid stenosis, so endarterectomy does not address it."
+ },
+ {
+  "id": "NEU-2027-003",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 71-year-old woman had 20 minutes of right hand weakness and slurred speech yesterday, now fully resolved. CT head is normal, ECG sinus rhythm, carotid Doppler shows 30% stenosis, and she has no bleeding risk. What is the most appropriate secondary prevention?",
+  "options": [
+   "Warfarin indefinitely for presumed embolism",
+   "Short-course dual antiplatelet therapy (aspirin plus clopidogrel for about 21 days), then single antiplatelet therapy, with urgent stroke clinic follow-up",
+   "Aspirin alone for 1 year, then stop all antiplatelet therapy",
+   "No therapy because symptoms resolved within 24 hours",
+   "Dual antiplatelet therapy for 12 months"
+  ],
+  "correct": 1,
+  "rationale": "A high-risk TIA or minor ischemic stroke benefits from short-course dual antiplatelet therapy started within 24 hours, typically aspirin plus clopidogrel for about 21 days, then a single agent long term. Resolved symptoms do not mean low risk; early recurrence risk is highest in the first days. Anticoagulation is for atrial fibrillation or another cardioembolic source, absent here. Aspirin alone is inferior in this early window, and 12 months of dual therapy adds bleeding without added benefit. Carotid stenosis of 30% does not need endarterectomy."
+ },
+ {
+  "id": "NEU-2027-004",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 46-year-old man describes a sudden thunderclap headache reaching maximum intensity in under a minute, with vomiting and neck stiffness. CT head done 3 hours after onset is normal and he is neurologically intact. What is the most appropriate next step?",
+  "options": [
+   "Discharge with migraine treatment because CT is normal",
+   "MRI brain in 2 weeks as an outpatient",
+   "Start sumatriptan and observe for 1 hour",
+   "Temporal artery biopsy",
+   "Lumbar puncture to look for blood/xanthochromia, or CT angiography per local protocol, before discharge"
+  ],
+  "correct": 4,
+  "rationale": "Thunderclap headache with vomiting and neck stiffness is subarachnoid hemorrhage until proven otherwise. A normal CT within 6 hours is highly sensitive but, depending on timing, scanner, and local protocol, further testing with lumbar puncture for xanthochromia (best after about 12 hours) or CT angiography is still used when suspicion remains; he must not simply be discharged as migraine. Outpatient MRI delays a potentially fatal diagnosis. Sumatriptan does not exclude hemorrhage and vasoconstriction is unsafe if an aneurysm has bled. There are no features of giant cell arteritis."
+ },
+ {
+  "id": "NEU-2027-005",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 59-year-old man has fever, headache, photophobia, and neck stiffness. He is alert, blood cultures are drawn, and lumbar puncture is planned. Which empiric regimen is most appropriate?",
+  "options": [
+   "Ceftriaxone alone, and steroids only if he deteriorates",
+   "Acyclovir alone pending culture results",
+   "Oral amoxicillin and outpatient follow-up in 48 hours",
+   "Vancomycin plus ceftriaxone plus ampicillin, with dexamethasone given with or just before the first antibiotic dose",
+   "Wait for lumbar puncture results before any antibiotics"
+  ],
+  "correct": 3,
+  "rationale": "Empiric bacterial meningitis therapy in an adult over 50 covers Streptococcus pneumoniae, Neisseria meningitidis, and Listeria: vancomycin plus a third-generation cephalosporin plus ampicillin. Dexamethasone given with or just before the first antibiotic dose reduces mortality and hearing loss in pneumococcal meningitis and should not wait for deterioration. Antibiotics must not be delayed for lumbar puncture if it cannot be done immediately. Acyclovir alone misses bacterial causes, and oral outpatient therapy is unsafe."
+ },
+ {
+  "id": "NEU-2027-006",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 38-year-old woman has 3 days of fever, confusion, personality change, and a focal seizure. MRI shows medial temporal lobe hyperintensity. Lumbar puncture is being arranged. What is the most appropriate immediate therapy?",
+  "options": [
+   "Wait for CSF PCR before starting any antiviral therapy",
+   "IV acyclovir now, without waiting for PCR results",
+   "Oral valacyclovir as an outpatient",
+   "Phenytoin load and discharge if seizures stop",
+   "High-dose steroids alone for presumed autoimmune encephalitis"
+  ],
+  "correct": 1,
+  "rationale": "Fever, encephalopathy, personality change, focal seizure, and medial temporal MRI changes are classic for herpes simplex encephalitis, where delayed acyclovir worsens death and disability. IV acyclovir starts empirically as soon as the diagnosis is suspected; CSF PCR must not delay it. Oral valacyclovir is inadequate for encephalitis. Seizure control alone ignores the underlying infection, and steroids alone would worsen untreated HSV even though autoimmune encephalitis remains in the differential."
+ },
+ {
+  "id": "NEU-2027-007",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 29-year-old man has generalized convulsions for 8 minutes. He received two doses of IV lorazepam with ongoing seizures, glucose is normal, and airway support is in place. What is the most appropriate next step?",
+  "options": [
+   "A third and fourth dose of lorazepam over the next hour",
+   "Oral carbamazepine and observation",
+   "IV phenytoin pushed rapidly without cardiac monitoring",
+   "IV levetiracetam (or fosphenytoin/valproate) as second-line therapy and urgent neurology/ICU involvement",
+   "Wait 30 minutes to see if seizures stop spontaneously"
+  ],
+  "correct": 3,
+  "rationale": "Convulsive status epilepticus is defined at 5 minutes; after adequate benzodiazepine doses fail, a second-line IV agent such as levetiracetam, fosphenytoin, or valproate is given promptly, with ICU and neurology involvement and preparation for refractory status. Repeated benzodiazepine doses delay definitive therapy and add respiratory depression. Oral agents cannot be given safely during convulsions. Rapid phenytoin without monitoring risks hypotension and arrhythmia, and waiting allows excitotoxic injury."
+ },
+ {
+  "id": "NEU-2027-008",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 24-year-old woman has a first unprovoked generalized tonic-clonic seizure at work. Examination, glucose, electrolytes, and CT head are normal. She drives to work daily. What is the most appropriate plan?",
+  "options": [
+   "Arrange EEG and MRI brain, neurology referral, safety counselling, and advise her not to drive pending provincial reporting/assessment requirements",
+   "Start lifelong antiseizure medication today and tell her she may keep driving",
+   "Reassure her it was a one-off and no follow-up is needed",
+   "Order a sleep study only and clear her to drive",
+   "Start carbamazepine and review in 1 year"
+  ],
+  "correct": 0,
+  "rationale": "After a first unprovoked seizure, EEG and MRI brain with neurology referral stratify recurrence risk; antiseizure medication is a shared decision based on recurrence risk, not automatic lifelong therapy. She must stop driving and follow provincial mandatory reporting and waiting-period rules, with safety counselling about bathing, heights, and supervision. Reassurance without workup misses structural or epileptic causes, and clearing her to drive endangers her and others."
+ },
+ {
+  "id": "NEU-2027-009",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 34-year-old woman with relapsing-remitting multiple sclerosis develops worsening leg weakness and urinary urgency during a febrile urinary tract infection. She had similar weakness in a prior relapse. What is the most appropriate management?",
+  "options": [
+   "High-dose IV methylprednisolone immediately for relapse",
+   "Start plasma exchange",
+   "Stop her disease-modifying therapy permanently",
+   "Order lumbar puncture to confirm relapse",
+   "Treat the urinary infection and reassess, as fever/infection commonly causes a pseudo-relapse without new demyelination"
+  ],
+  "correct": 4,
+  "rationale": "Infection and fever transiently worsen conduction through previously demyelinated axons, producing a pseudo-relapse that mimics old deficits; treating the urinary infection and reassessing avoids unnecessary steroids. True relapses are new deficits lasting over 24 hours without infection or fever. Plasma exchange is for severe steroid-refractory relapses, not infection-triggered worsening. Stopping disease-modifying therapy or doing lumbar puncture does not address the trigger."
+ },
+ {
+  "id": "NEU-2027-010",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 45-year-old man develops ascending symmetric leg weakness and areflexia 2 weeks after Campylobacter diarrhea. He is now dyspneic with forced vital capacity 55% predicted and falling. CSF shows high protein with normal white cells. What is the most appropriate management?",
+  "options": [
+   "High-dose corticosteroids as primary therapy",
+   "Reassurance because CSF white cells are normal",
+   "ICU admission with serial vital capacity monitoring and IV immunoglobulin or plasma exchange",
+   "Oral prednisone and outpatient physiotherapy",
+   "Therapeutic heparin for presumed pulmonary embolism"
+  ],
+  "correct": 2,
+  "rationale": "Ascending areflexic weakness after Campylobacter infection with albuminocytologic dissociation is Guillain-Barre syndrome. Falling forced vital capacity predicts respiratory failure, so ICU monitoring with serial spirometry and disease-modifying therapy with IV immunoglobulin or plasma exchange is required; both hasten recovery when given early. Corticosteroids alone are ineffective in Guillain-Barre syndrome. Normal CSF white cells support, not exclude, the diagnosis. Heparin does not treat neuromuscular respiratory failure."
+ },
+ {
+  "id": "NEU-2027-011",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 52-year-old woman with myasthenia gravis on pyridostigmine presents with worsening dyspnea, weak cough, dysphagia, and a recent pneumonia. Vital capacity is reduced. What is the most appropriate management?",
+  "options": [
+   "ICU admission, treat the pneumonia, hold or reduce cholinesterase inhibitor during crisis, and give IV immunoglobulin or plasma exchange",
+   "Increase pyridostigmine dose and discharge home",
+   "Start high-dose beta-blocker for tachycardia",
+   "Give IV magnesium for muscle weakness",
+   "Reassure her this is anxiety"
+  ],
+  "correct": 0,
+  "rationale": "Respiratory and bulbar weakness with infection in myasthenia gravis is myasthenic crisis, a neuromuscular emergency needing ICU care, treatment of the precipitant, and rapid immunotherapy with IV immunoglobulin or plasma exchange. Cholinesterase inhibitors are often held during intubation/crisis to reduce secretions and avoid cholinergic excess. Beta-blockers and magnesium can worsen myasthenia. Increasing pyridostigmine and discharging risks respiratory arrest."
+ },
+ {
+  "id": "NEU-2027-012",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 70-year-old man with Parkinson disease on levodopa/carbidopa three times daily now freezes and becomes stiff 30 minutes before each dose, with troublesome dyskinesia after doses. Cognition is intact. What is the most appropriate adjustment?",
+  "options": [
+   "Stop levodopa abruptly to reset receptors",
+   "Add haloperidol for dyskinesia",
+   "Switch to benztropine monotherapy",
+   "Reassure him fluctuations mean the diagnosis is wrong",
+   "Fractionate levodopa into smaller, more frequent doses and consider adding a COMT inhibitor or MAO-B inhibitor with specialist input"
+  ],
+  "correct": 4,
+  "rationale": "Wearing-off before each dose with peak-dose dyskinesia is a classic levodopa motor fluctuation. Smaller, more frequent levodopa doses smooth plasma levels, and COMT or MAO-B inhibitors extend levodopa effect; specialist-guided adjustment is appropriate. Abrupt levodopa withdrawal can cause a neuroleptic malignant-like syndrome. Haloperidol worsens parkinsonism. Anticholinergic monotherapy is inadequate and harmful in older adults. Fluctuations confirm, rather than refute, advancing Parkinson disease."
+ },
+ {
+  "id": "NEU-2027-013",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 63-year-old woman has a 10-year bilateral hand tremor worse when holding a cup and writing, improved by a small amount of alcohol, with no rigidity, bradykinesia, or gait change. Her father had the same. What is the most likely diagnosis and first-line symptomatic option if tremor impairs function?",
+  "options": [
+   "Parkinson disease; start levodopa",
+   "Wilson disease; start penicillamine",
+   "Essential tremor; propranolol or primidone if treatment is needed",
+   "Enhanced physiologic tremor; start levodopa",
+   "Cerebellar tremor; start carbamazepine"
+  ],
+  "correct": 2,
+  "rationale": "Long-standing bilateral action/postural tremor, family history, alcohol responsiveness, and absence of rigidity or bradykinesia define essential tremor. Propranolol or primidone are first-line when function is impaired. Parkinson tremor is typically resting, asymmetric, and accompanied by bradykinesia and rigidity, and levodopa does not treat essential tremor. Wilson disease presents younger with hepatic and psychiatric features. Cerebellar tremor is intention-based with ataxia and dysarthria."
+ },
+ {
+  "id": "NEU-2027-014",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 78-year-old man has a magnetic, shuffling gait with falls, urinary incontinence, and slowed thinking over a year. CT shows ventriculomegaly out of proportion to sulcal atrophy. What is the most appropriate next step?",
+  "options": [
+   "Start donepezil and reassure the family",
+   "Referral for large-volume lumbar puncture / tap test and neurosurgical assessment for possible shunt-responsive normal pressure hydrocephalus",
+   "Start levodopa trial as the only investigation",
+   "Insert a urinary catheter and discharge",
+   "High-dose steroids for presumed vasculitis"
+  ],
+  "correct": 1,
+  "rationale": "Gait disturbance (often earliest and most shunt-responsive), urinary incontinence, and cognitive slowing with ventriculomegaly out of proportion to atrophy is normal pressure hydrocephalus. A large-volume tap test predicting gait improvement helps select patients for ventriculoperitoneal shunting. Donepezil does not treat hydrocephalus, levodopa alone misses a reversible cause, and catheterization ignores the underlying disorder. There is no vasculitis picture."
+ },
+ {
+  "id": "NEU-2027-015",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 31-year-old woman has migraine on 9 days per month despite acute therapy, with aura. She also has asthma and depression treated with an SSRI, and plans pregnancy in 2 years. Which preventive choice is most appropriate to discuss first?",
+  "options": [
+   "Propranolol, ignoring asthma",
+   "Valproate, ignoring pregnancy plans",
+   "Daily triptan prophylaxis",
+   "A preventive suited to her comorbidities, such as a CGRP-targeted therapy or amitriptyline, avoiding beta-blockers in asthma and valproate given teratogenicity",
+   "Opioid prophylaxis"
+  ],
+  "correct": 3,
+  "rationale": "Frequent migraine days despite acute therapy warrant prevention, chosen around comorbidity: beta-blockers can worsen asthma, and valproate is teratogenic and avoided in people who may become pregnant. CGRP-targeted therapies or options such as amitriptyline (also helping sleep/pain) are reasonable specialist-guided choices. Daily triptans or opioids cause medication-overuse headache and dependence and are not prophylaxis."
+ },
+ {
+  "id": "NEU-2027-016",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 40-year-old man has nightly attacks of severe right orbital pain lasting 45 minutes with tearing, conjunctival injection, rhinorrhea, and restlessness, in clusters for 3 weeks. What is the most appropriate acute and preventive plan?",
+  "options": [
+   "Oral acetaminophen and reassurance",
+   "Daily opioids during the cluster",
+   "Carbamazepine as sole acute therapy",
+   "High-flow 100% oxygen and/or subcutaneous sumatriptan acutely, with verapamil prophylaxis during the cluster",
+   "Lumbar puncture during every attack"
+  ],
+  "correct": 3,
+  "rationale": "Short, severe, strictly unilateral orbital pain with ipsilateral autonomic features and restlessness in clusters is cluster headache. Acute therapy is high-flow 100% oxygen and/or subcutaneous sumatriptan (oral agents act too slowly), and verapamil is first-line prophylaxis during a cluster bout. Acetaminophen and opioids are ineffective and harmful. Carbamazepine treats trigeminal neuralgia, not cluster headache. Repeated lumbar puncture has no role."
+ },
+ {
+  "id": "NEU-2027-017",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 66-year-old woman has brief electric-shock pains in the right cheek triggered by chewing and light touch, with normal examination between attacks. MRI excludes a compressive lesion. What is the first-line treatment?",
+  "options": [
+   "Sumatriptan at attack onset",
+   "High-flow oxygen",
+   "Carbamazepine, titrated with sodium and blood count monitoring",
+   "Amitriptyline as sole first-line therapy",
+   "Immediate microvascular decompression without a drug trial"
+  ],
+  "correct": 2,
+  "rationale": "Brief, triggered, electric-shock facial pain in a trigeminal distribution with a normal examination is trigeminal neuralgia, and carbamazepine (or oxcarbazepine) is first-line, with monitoring for hyponatremia, cytopenias, and drug interactions. Sumatriptan and oxygen treat migraine/cluster headache, not trigeminal neuralgia. Amitriptyline is not first-line here. Surgery is reserved for drug-refractory cases, not before a medication trial."
+ },
+ {
+  "id": "NEU-2027-018",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 35-year-old man wakes with right facial weakness including the forehead, incomplete eye closure, and hyperacusis, without rash, ear pain, or limb weakness, 24 hours after onset. What is the most appropriate management?",
+  "options": [
+   "Reassurance only, steroids never help",
+   "IV acyclovir alone as the only therapy",
+   "MRI brain before any treatment in all cases",
+   "Start aspirin for presumed stroke",
+   "Oral corticosteroids started within 72 hours, eye protection/lubrication, and advice to return if vesicles, bilateral weakness, or other neurology develops"
+  ],
+  "correct": 4,
+  "rationale": "Acute unilateral facial weakness involving the forehead (lower motor neuron pattern) with hyperacusis is Bell palsy. Corticosteroids within 72 hours improve recovery, and eye protection prevents corneal injury from incomplete closure. Antivirals alone are not sufficient, though they are sometimes added in severe cases. Forehead involvement argues against stroke, where the forehead is typically spared, and routine MRI is not needed without atypical features such as vesicles (Ramsay Hunt), bilateral palsy, or other deficits."
+ },
+ {
+  "id": "NEU-2027-019",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 49-year-old man with chronic back pain now has bilateral leg weakness, saddle anesthesia, urinary retention with overflow, and reduced anal tone. What is the most appropriate next step?",
+  "options": [
+   "Urgent MRI lumbosacral spine and immediate spine surgery referral for cauda equina syndrome",
+   "Outpatient MRI in 6 weeks and physiotherapy",
+   "Start oral steroids and reassess in 1 week",
+   "Reassure him this is sciatica and prescribe NSAIDs",
+   "Lumbar puncture to measure opening pressure"
+  ],
+  "correct": 0,
+  "rationale": "Bilateral leg weakness, saddle anesthesia, bladder retention with overflow, and reduced anal tone define cauda equina syndrome, a surgical emergency where delayed decompression risks permanent bladder, bowel, and sexual dysfunction. Urgent MRI and immediate spine referral are required. Outpatient imaging, steroids with delayed review, or reassurance as simple sciatica lose the window for recovery. Lumbar puncture does not diagnose or treat compressive cauda equina syndrome."
+ },
+ {
+  "id": "NEU-2027-020",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 76-year-old woman has new temporal headache, scalp tenderness, jaw claudication, shoulder girdle pain, ESR 92 mm/h, and transient monocular vision loss yesterday. What is the most appropriate immediate management?",
+  "options": [
+   "Wait for temporal artery biopsy before any steroids",
+   "Start high-dose corticosteroids immediately (IV pulse if vision threatened) and arrange urgent ophthalmology/rheumatology and biopsy, without delaying steroids",
+   "Start low-dose aspirin only",
+   "Order outpatient MRI brain in 1 month",
+   "Start sumatriptan for migraine"
+  ],
+  "correct": 1,
+  "rationale": "New headache, scalp tenderness, jaw claudication, polymyalgia symptoms, markedly raised ESR, and amaurosis fugax in a patient over 50 is giant cell arteritis with threatened vision. High-dose steroids start immediately; biopsy remains informative for days to about 2 weeks after steroids begin and must never delay treatment, because the fellow eye can infarct within days. Aspirin alone, delayed imaging, or migraine therapy risks irreversible blindness."
+ },
+ {
+  "id": "NEU-2027-021",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "An 84-year-old woman on day 2 after hip fracture surgery is acutely confused, inattentive, hallucinating, and pulling at lines, worse at night. She takes oxybutynin and received diphenhydramine for sleep. What is the most appropriate management?",
+  "options": [
+   "Start scheduled haloperidol as first-line for all delirium",
+   "Restrain her and keep the room dark all day",
+   "Start donepezil for acute confusion",
+   "Discharge her because confusion is expected at her age",
+   "Search for and treat precipitants, stop anticholinergic/sedating drugs, ensure hydration, orientation, mobilization, glasses/hearing aids, and reserve antipsychotics for severe distress or danger"
+  ],
+  "correct": 4,
+  "rationale": "Acute fluctuating inattention after surgery with anticholinergic burden is delirium. Management is identifying precipitants (infection, pain, retention, electrolytes, drugs), deprescribing anticholinergics and sedatives, and non-pharmacologic measures: hydration, orientation, early mobilization, sensory aids, and sleep hygiene. Antipsychotics do not shorten delirium and carry mortality risk in older adults, so they are reserved for severe agitation threatening safety. Donepezil is not delirium therapy, and restraints worsen outcomes."
+ },
+ {
+  "id": "NEU-2027-022",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 58-year-old woman has brief spinning vertigo lasting under a minute when rolling over in bed or looking up, with fatigable torsional nystagmus on Dix-Hallpike testing and no hearing loss or focal neurology. What is the most appropriate treatment?",
+  "options": [
+   "Meclizine daily for 3 months",
+   "Canalith repositioning (Epley manoeuvre) for benign paroxysmal positional vertigo",
+   "MRI brain and lumbar puncture urgently",
+   "Start betahistine and low-salt diet as sole therapy",
+   "Carotid endarterectomy"
+  ],
+  "correct": 1,
+  "rationale": "Brief position-triggered vertigo with fatigable torsional nystagmus on Dix-Hallpike and no auditory or focal signs is benign paroxysmal positional vertigo from canalithiasis, treated effectively with the Epley repositioning manoeuvre. Prolonged vestibular suppressants such as meclizine delay compensation and cause sedation in older adults. Meniere disease gives longer episodes with tinnitus and hearing loss. Urgent imaging is for central red flags, absent here."
+ },
+ {
+  "id": "NEU-2027-023",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 79-year-old man with progressive amnestic cognitive decline, impaired daily function, and a normal workup for reversible causes is diagnosed with Alzheimer dementia. He still drives and has had two minor collisions. What is the most appropriate plan?",
+  "options": [
+   "Promise cholinesterase inhibitors will restore memory and clear him to drive",
+   "Start high-dose antipsychotic prophylaxis",
+   "Advise no follow-up is needed once diagnosed",
+   "Start a cholinesterase inhibitor, discuss realistic benefits, assess driving safety with reporting per provincial rules, and plan supports and advance care",
+   "Start benzodiazepine for memory"
+  ],
+  "correct": 3,
+  "rationale": "Cholinesterase inhibitors offer modest symptomatic benefit in Alzheimer dementia, not restoration, and must be paired with safety planning. Collisions mandate formal driving assessment and provincial reporting processes, plus caregiver supports, medication review, and advance care planning. Antipsychotics increase mortality in dementia and are not prophylaxis. Benzodiazepines worsen cognition and falls. Ongoing follow-up is essential as needs evolve."
+ },
+ {
+  "id": "NEU-2027-024",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 62-year-old man with long-standing type 2 diabetes has burning feet pain at night, reduced pinprick in a stocking distribution, and absent ankle reflexes. B12 is normal. What is the most appropriate symptomatic therapy?",
+  "options": [
+   "Chronic opioid therapy as first-line",
+   "NSAIDs alone indefinitely",
+   "A first-line neuropathic pain agent such as duloxetine, pregabalin, gabapentin, or a tricyclic, chosen by comorbidity, plus foot care and glycemic/lipid optimization",
+   "Carbamazepine as the only option",
+   "Reassurance that pain means nerves are healing"
+  ],
+  "correct": 2,
+  "rationale": "Painful diabetic peripheral neuropathy is treated with first-line neuropathic agents (duloxetine, pregabalin/gabapentin, or tricyclics) tailored to comorbidity, alongside foot surveillance and cardiometabolic risk control; tight glucose control helps prevent progression more than it relieves established pain. Chronic opioids are not first-line given dependence and limited efficacy. NSAIDs do not treat neuropathic pain. Carbamazepine is first-line for trigeminal neuralgia, not diabetic neuropathy."
+ },
+ {
+  "id": "NEU-2027-025",
+  "cat": "Internal Medicine",
+  "sub": "Neurology",
+  "text": "A 57-year-old man has 8 months of progressive painless right hand weakness with thenar wasting, fasciculations in the arms and tongue, brisk reflexes in weak limbs, and no sensory loss. What is the most appropriate next step?",
+  "options": [
+   "Urgent neurology referral for suspected amyotrophic lateral sclerosis, with EMG and multidisciplinary planning including respiratory and nutrition assessment",
+   "Reassure him this is carpal tunnel syndrome",
+   "Start high-dose steroids for vasculitis",
+   "Order cervical spine surgery referral as sole plan",
+   "Start pyridostigmine for myasthenia"
+  ],
+  "correct": 0,
+  "rationale": "Progressive painless weakness combining lower motor neuron signs (wasting, fasciculations including tongue) with upper motor neuron signs (brisk reflexes in weak limbs) and no sensory loss is amyotrophic lateral sclerosis until proven otherwise. Urgent neurology referral, EMG, and early multidisciplinary care (respiratory, nutrition, communication, riluzole discussion) improve planning and outcomes. Carpal tunnel does not cause tongue fasciculations or brisk reflexes. Steroids, isolated spine surgery, or pyridostigmine miss the diagnosis."
  }
 ]
